@@ -1,0 +1,492 @@
+{
+ "fecha": "2026-11-29",
+ "franja": "tarde",
+ "generada": "2026-11-29T15:39+01:00",
+ "con_ia": true,
+ "resumen_dia": "La jornada electoral del 29-N transcurre con una participación récord: a las 14.00 ya había votado el 45,7% del censo, la cifra más alta de la serie histórica. Los cuatro diarios centran la información en las elecciones generales, con colas en los colegios, el llamamiento de los candidatos a votar y los escenarios de mayoría. Fuera de España, destacan la recesión en Argentina y Chile y la expansión del conflicto entre Ucrania y Rusia.",
+ "temas_comunes": [
+  {
+   "titulo": "Récord de participación a mediodía",
+   "resumen": "A las 14.00 la participación alcanzó el 45,7%, unos cinco puntos más que en 2023 y por encima del máximo de 1993 para esa hora. Varios diarios sitúan el dato en primer plano desde las primeras horas.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Lo presenta como récord histórico y añade un mapa municipal de la participación comparado con 2023.",
+     "noticias": [
+      {
+       "titular": "Elecciones generales 29N, en directo | La participación a las 14.00 marca un récord histórico: se sitúa en el 45,7%, cinco puntos más que en 2023",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
+       "seccion": "Elecciones Generales"
+      },
+      {
+       "titular": "Récord histórico de participación en unas elecciones generales a las 14.00: el 45,7% ya ha votado",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/datos-de-participacion-de-las-elecciones-generales-del-29-n.html",
+       "seccion": "Elecciones Generales"
+      },
+      {
+       "titular": "El mapa de la participación en las elecciones generales del 29-N, municipio a municipio",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/el-mapa-de-la-participacion-en-las-elecciones-generales-del-29-n-municipio-a-municipio.html",
+       "seccion": "Elecciones Generales"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Subraya el avance de la participación y destaca que Comunidad Valenciana y La Rioja superan el 50%.",
+     "noticias": [
+      {
+       "titular": "Récord histórico de participación en el primer avance: se dispara hasta el 45,7%, cinco puntos más que en 2023",
+       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0b0f3efdddff99588b458f.html",
+       "seccion": "Elecciones Generales"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Destaca que es la cifra más alta de la historia y ofrece un seguimiento en directo de la jornada.",
+     "noticias": [
+      {
+       "titular": "El dato de participación a las 14.00 horas alcanza el 45,7%, la más alta de la historia",
+       "url": "https://www.abc.es/espana/elecciones-generales-espana-29n-directo-resultados-ganador-20261129151338-di.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Recoge el 45,75% y lo compara con los cinco puntos adicionales respecto a 2023.",
+     "noticias": [
+      {
+       "titular": "Elecciones generales | Récord de participación a las 14.00: un 45,75%, cinco puntos más que en el 2023",
+       "url": "https://www.lavanguardia.com/politica/20261129/11695141/elecciones-generales-2026-29n-votaciones-participacion-ultima-hora-en-directo.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Escenarios de mayoría y previsiones electorales",
+   "resumen": "Los diarios repasan las posibles mayorías tras los comicios. El modelo de El País considera probable un gobierno de PP y Vox, mientras La Vanguardia describe cuatro escenarios posibles.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Recurre a su modelo de probabilidades y al voto útil, con unos 40 escaños en el aire según sus cálculos.",
+     "noticias": [
+      {
+       "titular": "¿Quién va a ganar las elecciones? La probabilidad de cada mayoría según las encuestas",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-11-26/quien-va-a-ganar-las-elecciones-la-probabilidad-de-cada-mayoria-segun-las-encuestas.html",
+       "seccion": "Elecciones Generales"
+      },
+      {
+       "titular": "Voto útil con todas las encuestas: Las opciones de izquierda y derecha en cada provincia",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-11-21/se-ha-movido-el-voto-util-las-opciones-de-izquierda-y-derecha-en-cada-provincia-con-las-ultimas-encuestas.html",
+       "seccion": "Elecciones Generales"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Enfoca el relato en la derecha, que confía en el cambio y señala que el PP mantiene su ventaja.",
+     "noticias": [
+      {
+       "titular": "La derecha llega a su gran domingo segura del cambio: \"Sánchez ha movilizado pero se va a poner fin a su era\"",
+       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/28/6b0b09c4e4d4d8da3d8b4574.html",
+       "seccion": "Artículos Lucía Méndez"
+      },
+      {
+       "titular": "Feijóo cierra su segunda carrera a La Moncloa sin desinflarse y con \"muchos pequeños éxitos\": \"La campaña ha sido nuestra y solo nuestra\"",
+       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0b03b421efa0b6378b4577.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Plantea cuatro escenarios y señala que la derecha podría lograr una mayoría histórica dependiendo de la movilización de la izquierda.",
+     "noticias": [
+      {
+       "titular": "Elecciones generales | Los cuatro escenarios posibles para el 29-N",
+       "url": "https://www.lavanguardia.com/politica/20261129/11692590/cuatro-escenarios-29-n.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "El enigma de la lista más votada, desaparecida en combate súbitamente",
+       "url": "https://www.lavanguardia.com/politica/20261129/11696034/enigma-lista-mas-votada-subitamente-desaparecida-combate.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Llamamientos al voto y campaña de los candidatos",
+   "resumen": "Sánchez, Feijóo, Abascal y Colau piden participación y expresan sus expectativas tras votar. Sánchez habla de movilización histórica y Feijóo de votar con memoria.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Recoge las declaraciones de Sánchez, Feijóo, Abascal y Colau en el directo, junto con anécdotas de la mañana electoral.",
+     "noticias": [
+      {
+       "titular": "Elecciones generales 29N, en directo | La participación a las 14.00 marca un récord histórico: se sitúa en el 45,7%, cinco puntos más que en 2023",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
+       "seccion": "Elecciones Generales"
+      },
+      {
+       "titular": "Bromas con “Anotop At” a Feijóo y olvidos de DNI: las anécdotas de la mañana electoral",
+       "url": "https://elpais.com/videos/2026-11-29/bromas-con-anotop-at-a-feijoo-y-olvidos-de-dni-las-anecdotas-de-la-manana-electoral.html",
+       "seccion": "Elecciones Generales"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Centra la información en el voto de los candidatos y en el llamamiento de Abascal a los abstencionistas.",
+     "noticias": [
+      {
+       "titular": "Colau pide que las mujeres no estén calladas y llama a los catalanes a parar los pies al fascismo",
+       "url": "https://www.abc.es/espana/cataluna/colau-pide-mujeres-calladas-llama-catalanes-parar-20261129113901-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Abascal llama a una participación «masiva» en las elecciones: «Para no arrepentirse mañana»",
+       "url": "https://www.abc.es/espana/abascal-20261129112520-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Sánchez madruga para votar: «Veo una movilización histórica y tengo buenas sensaciones»",
+       "url": "https://www.abc.es/espana/sanchez-madruga-votar-veo-movilizacion-historica-buenas-20261129093058-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Feijóo anima a votar «sin miedo»: «Nos jugamos el destino de España en la próxima década»",
+       "url": "https://www.abc.es/espana/feijoo-anima-gente-votar-miedo-jugamos-destino-20261129105424-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Describe a qué hora votó cada candidato, con Sánchez como el más madrugador.",
+     "noticias": [
+      {
+       "titular": "Así han votado los candidatos: Sánchez el más madrugador; Feijóo, “sin miedo”",
+       "url": "https://www.lavanguardia.com/politica/20261129/11696198/asi-han-votado-candidatos-pedro-sanchez-mas-madrugador.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Incidencias y colas en los colegios electorales",
+   "resumen": "Se registran largas colas desde primera hora y algunas incidencias, como retrasos con el DNI digital y una denuncia del PP sobre una supuesta orden policial.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Destaca las largas colas desde primera hora y los momentos virales, como olvidos de DNI.",
+     "noticias": [
+      {
+       "titular": "Las largas colas en los colegios electorales desde primera hora marcan la jornada de este 29-N",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/la-jornada-electoral-arranca-con-colas-desde-primera-hora-de-la-manana.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "Bromas con “Anotop At” a Feijóo y olvidos de DNI: las anécdotas de la mañana electoral",
+       "url": "https://elpais.com/videos/2026-11-29/bromas-con-anotop-at-a-feijoo-y-olvidos-de-dni-las-anecdotas-de-la-manana-electoral.html",
+       "seccion": "Elecciones Generales"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Detalla las incidencias: denuncia del PP, una herida por una cabina y retrasos por el DNI digital.",
+     "noticias": [
+      {
+       "titular": "Las incidencias de las elecciones: denuncia del PP contra una supuesta orden policial para retirar votos, una mujer herida al caerle una cabina y una camiseta sobre Gaza",
+       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0c1e1de85ecef10a8b4578.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Pone el foco en las colas y en la escasez de incidencias, con el 100% de mesas constituidas.",
+     "noticias": [
+      {
+       "titular": "Las largas colas para votar marcan las imágenes de la jornada electoral",
+       "url": "https://www.lavanguardia.com/politica/elecciones/20261129/11696267/imagenes-jornada-electoral.html",
+       "seccion": "Elecciones"
+      },
+      {
+       "titular": "Las anécdotas de la jornada electoral: la carrera por ser el primer colegio electoral en cerrar, una mesa 'sin nietos' y más",
+       "url": "https://www.lavanguardia.com/politica/elecciones/20261129/11696252/voto-correo-evita-villarroya-rioja-cierre-urnas-segundos.html",
+       "seccion": "Elecciones"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "La vivienda como eje del voto",
+   "resumen": "La vivienda aparece como uno de los asuntos centrales de la campaña y del adelanto electoral. Los diarios lo abordan desde el voto joven y las propuestas de los candidatos.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Analiza el voto de los jóvenes de 18 a 24 años y su preocupación por la vivienda.",
+     "noticias": [
+      {
+       "titular": "La vivienda, en el centro para el voto joven: \"No creo que nunca pueda comprarme una casa\"",
+       "url": "https://www.elmundo.es/espana/2026/11/29/6b0b45a2e9cf4ac3648b4583.html",
+       "seccion": "Future Makers"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Recoge la propuesta de Albiol sobre la vivienda y el desahucio que precipitó el adelanto electoral.",
+     "noticias": [
+      {
+       "titular": "Xavier García Albiol, convencido sobre cuál es la solución al problema de la vivienda en España",
+       "url": "https://www.abc.es/espana/cataluna/xabier-garcia-albiol-convencido-sobre-solucion-problema-20261129090000-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Ilustra la portada con balcones de Barcelona para retratar unas elecciones marcadas por la vivienda.",
+     "noticias": [
+      {
+       "titular": "Así se hizo la portada de LaVanguardia del 29-N: en balcones de Barcelona para retratar unas elecciones marcadas por la vivienda",
+       "url": "https://www.lavanguardia.com/politica/20261129/11696004/hizo-foto-portada-29-n.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "medios": [
+  {
+   "medio": "elpais",
+   "nombre": "El País",
+   "resumen": "Prioriza la cobertura en directo de la jornada y el seguimiento de la participación, con datos históricos y mapas. También incluye análisis sobre probabilidades de mayoría y el voto útil.",
+   "noticias": [
+    {
+     "titular": "Elecciones generales 29N, en directo | La participación a las 14.00 marca un récord histórico: se sitúa en el 45,7%, cinco puntos más que en 2023",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "Seguimiento en directo: la participación a las 14.00 es la más alta registrada y los candidatos hacen sus primeras declaraciones."
+    },
+    {
+     "titular": "Récord histórico de participación en unas elecciones generales a las 14.00: el 45,7% ya ha votado",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/datos-de-participacion-de-las-elecciones-generales-del-29-n.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "El 45,7% de los electores había votado a las 14.00, por encima del máximo de junio de 1993 a esa misma hora."
+    },
+    {
+     "titular": "¿Quién va a ganar las elecciones? La probabilidad de cada mayoría según las encuestas",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-11-26/quien-va-a-ganar-las-elecciones-la-probabilidad-de-cada-mayoria-segun-las-encuestas.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "Según el modelo del diario, un gobierno de PP y Vox es el resultado probable, aunque el PSOE tiene la tendencia a favor."
+    },
+    {
+     "titular": "Voto útil con todas las encuestas: Las opciones de izquierda y derecha en cada provincia",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-11-21/se-ha-movido-el-voto-util-las-opciones-de-izquierda-y-derecha-en-cada-provincia-con-las-ultimas-encuestas.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "El modelo sitúa 40 escaños en juego y ofrece una guía de voto útil por provincia."
+    },
+    {
+     "titular": "Las largas colas en los colegios electorales desde primera hora marcan la jornada de este 29-N",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/la-jornada-electoral-arranca-con-colas-desde-primera-hora-de-la-manana.html",
+     "seccion": "España",
+     "resumen": "Largas colas desde primera hora; todos los candidatos a presidir el Gobierno ya han votado."
+    },
+    {
+     "titular": "El mapa de la participación en las elecciones generales del 29-N, municipio a municipio",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/el-mapa-de-la-participacion-en-las-elecciones-generales-del-29-n-municipio-a-municipio.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "Mapa municipal de la participación con comparación con el voto de 2023."
+    },
+    {
+     "titular": "Cómo fue el escrutinio de 2023: el PSOE empezó ganando y luego creció el PP",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/como-fue-el-escrutinio-de-2023-el-psoe-empezo-ganando-y-luego-crecio-el-pp.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "Análisis del escrutinio de 2023 y 2019: en el recuento la izquierda suele bajar y la derecha subir."
+    },
+    {
+     "titular": "Bromas con “Anotop At” a Feijóo y olvidos de DNI: las anécdotas de la mañana electoral",
+     "url": "https://elpais.com/videos/2026-11-29/bromas-con-anotop-at-a-feijoo-y-olvidos-de-dni-las-anecdotas-de-la-manana-electoral.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "Anécdotas de la mañana electoral, como una broma del presidente de mesa a Feijóo y olvidos de DNI."
+    }
+   ]
+  },
+  {
+   "medio": "elmundo",
+   "nombre": "El Mundo",
+   "resumen": "Pone el acento en la movilización de la derecha y en la confianza del PP en la victoria. También recoge incidencias en las mesas y temas de agenda económica.",
+   "noticias": [
+    {
+     "titular": "Récord histórico de participación en el primer avance: se dispara hasta el 45,7%, cinco puntos más que en 2023",
+     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0b0f3efdddff99588b458f.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "La participación supera el 45,7% a las 14.00; Comunidad Valenciana y La Rioja superan el 50%."
+    },
+    {
+     "titular": "La derecha llega a su gran domingo segura del cambio: \"Sánchez ha movilizado pero se va a poner fin a su era\"",
+     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/28/6b0b09c4e4d4d8da3d8b4574.html",
+     "seccion": "Artículos Lucía Méndez",
+     "resumen": "Análisis de la expectativa de cambio en la derecha tras una campaña que, según el texto, el PSOE remontó."
+    },
+    {
+     "titular": "Feijóo cierra su segunda carrera a La Moncloa sin desinflarse y con \"muchos pequeños éxitos\": \"La campaña ha sido nuestra y solo nuestra\"",
+     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0b03b421efa0b6378b4577.html",
+     "seccion": "España",
+     "resumen": "Feijóo cierra la campaña con la ventaja del PP y se desvincula de la tendencia a desinflarse al final."
+    },
+    {
+     "titular": "Las incidencias de las elecciones: denuncia del PP contra una supuesta orden policial para retirar votos, una mujer herida al caerle una cabina y una camiseta sobre Gaza",
+     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0c1e1de85ecef10a8b4578.html",
+     "seccion": "España",
+     "resumen": "Incidencias: denuncia del PP sobre una supuesta orden policial, una mujer herida por una cabina y retrasos por el DNI digital."
+    },
+    {
+     "titular": "La movilización de la derecha: con el cuchillo entre los dientes (y el abuelo del brazo)",
+     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0c2dc321efa0f20a8b458e.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "La derecha madrugó para votar con el objetivo de evitar otra legislatura de Sánchez."
+    },
+    {
+     "titular": "La vivienda, en el centro para el voto joven: \"No creo que nunca pueda comprarme una casa\"",
+     "url": "https://www.elmundo.es/espana/2026/11/29/6b0b45a2e9cf4ac3648b4583.html",
+     "seccion": "Future Makers",
+     "resumen": "Los jóvenes de 18 a 24 años, con más de 3,2 millones llamados a votar, sitúan la vivienda como preocupación central."
+    },
+    {
+     "titular": "Así se sube el sueldo en campaña a los empleados públicos con 9.700 millones sin tener Presupuestos: decreto-ley, crédito extra y al BOE",
+     "url": "https://www.elmundo.es/economia/macroeconomia/2026/11/29/6b087376e4d4d861268b4573.html",
+     "seccion": "Artículos Carlos Segovia",
+     "resumen": "Subida del 5% a los funcionarios por decreto-ley y crédito extra en plena campaña, sin Presupuestos aprobados."
+    },
+    {
+     "titular": "¿A qué partido político voto este 29-N?",
+     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/25/6b043899e85ecee5408b4597.html",
+     "seccion": "Artículos María Alcántara",
+     "resumen": "Cuestionario para comparar las propuestas de PP, PSOE, Vox y Frente Amplio con las preferencias del lector."
+    }
+   ]
+  },
+  {
+   "medio": "abc",
+   "nombre": "ABC",
+   "resumen": "Dedica gran parte de la portada a la jornada electoral, con seguimiento de participación y declaraciones de los líderes. Incluye también contenidos de deportes y de sociedad.",
+   "noticias": [
+    {
+     "titular": "El dato de participación a las 14.00 horas alcanza el 45,7%, la más alta de la historia",
+     "url": "https://www.abc.es/espana/elecciones-generales-espana-29n-directo-resultados-ganador-20261129151338-di.html",
+     "seccion": "",
+     "resumen": "La participación a las 14.00 alcanza el 45,7%, la cifra más alta de la historia, con seguimiento en directo de la jornada."
+    },
+    {
+     "titular": "Sánchez madruga para votar: «Veo una movilización histórica y tengo buenas sensaciones»",
+     "url": "https://www.abc.es/espana/sanchez-madruga-votar-veo-movilizacion-historica-buenas-20261129093058-nt.html",
+     "seccion": "",
+     "resumen": "Sánchez anticipa una movilización histórica y dice tener buenas sensaciones tras votar temprano."
+    },
+    {
+     "titular": "Feijóo anima a votar «sin miedo»: «Nos jugamos el destino de España en la próxima década»",
+     "url": "https://www.abc.es/espana/feijoo-anima-gente-votar-miedo-jugamos-destino-20261129105424-nt.html",
+     "seccion": "",
+     "resumen": "Feijóo llama a votar sin miedo y afirma que se juega el destino de España en la próxima década."
+    },
+    {
+     "titular": "Abascal llama a una participación «masiva» en las elecciones: «Para no arrepentirse mañana»",
+     "url": "https://www.abc.es/espana/abascal-20261129112520-nt.html",
+     "seccion": "",
+     "resumen": "Abascal pide una participación masiva y se dirige a los abstencionistas para que acudan a votar."
+    },
+    {
+     "titular": "Colau pide que las mujeres no estén calladas y llama a los catalanes a parar los pies al fascismo",
+     "url": "https://www.abc.es/espana/cataluna/colau-pide-mujeres-calladas-llama-catalanes-parar-20261129113901-nt.html",
+     "seccion": "",
+     "resumen": "Colau pide que las mujeres no se queden calladas y llama a frenar el fascismo tras votar en Barcelona."
+    },
+    {
+     "titular": "Aznar, sobre lo que pasará en España si Sánchez gana las elecciones: «Se carga la continuidad histórica de nuestro país y nuestra Constitución»",
+     "url": "https://www.abc.es/recreo/jose-maria-aznar-convencido-pasara-espana-pedro-20261129093000-nt.html",
+     "seccion": "",
+     "resumen": "Aznar advierte de que una victoria de Sánchez rompería la continuidad histórica de España y de la Constitución."
+    },
+    {
+     "titular": "Xavier García Albiol, convencido sobre cuál es la solución al problema de la vivienda en España",
+     "url": "https://www.abc.es/espana/cataluna/xabier-garcia-albiol-convencido-sobre-solucion-problema-20261129090000-nt.html",
+     "seccion": "",
+     "resumen": "Albiol expone su solución para la vivienda, un problema que, según el texto, precipitó el adelanto electoral."
+    },
+    {
+     "titular": "Vivas vota en Ceuta: «Estamos en una encrucijada y los ciudadanos deciden nuestro camino»",
+     "url": "https://www.abc.es/espana/juan-jesus-vivas-vota-ceuta-encrucijada-ciudadanos-20261129111346-nt.html",
+     "seccion": "",
+     "resumen": "El presidente de Ceuta vota y vincula la jornada con la invasión sufrida por la ciudad en julio."
+    }
+   ]
+  },
+  {
+   "medio": "lavanguardia",
+   "nombre": "La Vanguardia",
+   "resumen": "Combina la cobertura electoral con análisis sobre escenarios y sistema electoral. Incluye también información económica e internacional sobre Argentina, Chile y Ucrania.",
+   "noticias": [
+    {
+     "titular": "Elecciones generales | Récord de participación a las 14.00: un 45,75%, cinco puntos más que en el 2023",
+     "url": "https://www.lavanguardia.com/politica/20261129/11695141/elecciones-generales-2026-29n-votaciones-participacion-ultima-hora-en-directo.html",
+     "seccion": "Política",
+     "resumen": "A las 14.00 la participación ya es del 45,75%, cinco puntos por encima de 2023."
+    },
+    {
+     "titular": "Elecciones generales | Los cuatro escenarios posibles para el 29-N",
+     "url": "https://www.lavanguardia.com/politica/20261129/11692590/cuatro-escenarios-29-n.html",
+     "seccion": "Política",
+     "resumen": "Cuatro escenarios posibles: la derecha podría lograr una mayoría histórica, mientras la izquierda depende de su movilización."
+    },
+    {
+     "titular": "A qué hora se sabe quién gana, los escaños decisivos y el papel del voto exterior",
+     "url": "https://www.lavanguardia.com/politica/20261129/11695857/guia-seguir-recuento-electoral-ley-d-hondt-umbral-46-mayoria-absoluta.html",
+     "seccion": "Política",
+     "resumen": "Explicación de cuándo se conocerá el ganador, de los escaños decisivos y del voto exterior."
+    },
+    {
+     "titular": "Así han votado los candidatos: Sánchez el más madrugador; Feijóo, “sin miedo”",
+     "url": "https://www.lavanguardia.com/politica/20261129/11696198/asi-han-votado-candidatos-pedro-sanchez-mas-madrugador.html",
+     "seccion": "Política",
+     "resumen": "Recoge el momento en que votó cada candidato, con Sánchez como el más madrugador."
+    },
+    {
+     "titular": "La prensa internacional se fija en España y la ve por primera vez a un paso de la extrema derecha",
+     "url": "https://www.lavanguardia.com/politica/20261129/11696206/prensa-internacional-ve-espana-paso-extrema-derecha-primera-vez-franco.html",
+     "seccion": "Política",
+     "resumen": "La prensa internacional ve al PP necesitado de Vox para gobernar, sin descartar una sorpresa con votos de izquierdas."
+    },
+    {
+     "titular": "Las largas colas para votar marcan las imágenes de la jornada electoral",
+     "url": "https://www.lavanguardia.com/politica/elecciones/20261129/11696267/imagenes-jornada-electoral.html",
+     "seccion": "Elecciones",
+     "resumen": "Cifras oficiales de la jornada: 22.493 locales, 61.033 mesas y 210.000 urnas, con largas colas."
+    },
+    {
+     "titular": "Argentina vuelve a la recesión 25 años después del corralito",
+     "url": "https://www.lavanguardia.com/dinero/20261129/11695307/argentina-recesion-crisis-economia-javier-milei-corralito.html",
+     "seccion": "Dinero",
+     "resumen": "Argentina vuelve a la recesión 25 años después del corralito, por el ajuste de Milei."
+    },
+    {
+     "titular": "La guerra entre Ucrania y Rusia se expande a nuevos frentes en África",
+     "url": "https://www.lavanguardia.com/internacional/20261129/11695677/guerra-ucrania-rusia-expande-nuevos-frentes-africa.html",
+     "seccion": "Internacional",
+     "resumen": "Ucrania extiende sus ataques a centros logísticos y de financiación rusos en Libia, Sudán y Mali."
+    }
+   ]
+  }
+ ]
+}
