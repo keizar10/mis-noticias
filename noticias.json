@@ -1,79 +1,84 @@
 {
- "fecha": "2026-11-29",
+ "fecha": "2026-11-30",
  "franja": "tarde",
- "generada": "2026-11-29T23:56+01:00",
+ "generada": "2026-11-30T18:33+01:00",
  "con_ia": true,
- "resumen_dia": "Tras las elecciones generales del 29N, el PP gana con 132-133 diputados y, junto a Vox (52), suma unos 185-187 escaños, mayoría absoluta según los cuatro diarios. El PSOE queda segundo con 115-116 escaños, Frente Amplio se hunde hasta 10 y Podemos pierde su representación propia. La participación es la más alta de la democracia, con datos récord en Euskadi, donde EH Bildu supera al PNV. Trump celebra la derrota de Sánchez, mientras que en la jornada hubo dos muertos en colegios electorales y denuncias del PP.",
+ "resumen_dia": "Pedro Sánchez anunció su dimisión como secretario general del PSOE tras la derrota del 29-N y no recogerá su acta de diputado; una gestora dirigirá el partido hasta un comité federal este fin de semana. Tras las elecciones, el bloque PP-Vox suma mayoría absoluta y Feijóo prevé formar gobierno en enero. Los cuatro diarios dan protagonismo a la dimisión, a las reacciones de PP y Vox y a la reconfiguración del PSOE, con la participación más alta en décadas como dato destacado.",
  "temas_comunes": [
   {
-   "titulo": "Resultado electoral y mayoría PP-Vox",
-   "resumen": "El PP gana las elecciones generales con unos 132-133 diputados y suma con Vox (52) unos 185-187 escaños, según el escrutinio con más del 95% contado. El PSOE queda con 115-116 y Frente Amplio cae a 10.",
+   "titulo": "Dimisión de Pedro Sánchez y gestora del PSOE",
+   "resumen": "Sánchez deja la secretaría general del PSOE y no recoge su acta de diputado. Un comité federal designará este sábado una gestora que dirigirá el partido.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Destaca la participación histórica y el ascenso de Vox (+19 escaños) como factor que cambia el ciclo político.",
+     "enfoque": "Destaca el perfil del líder y su trayectoria desde 2014, con un análisis de su salida como jugada de todo o nada que terminó en derrota.",
      "noticias": [
       {
-       "titular": "España entrega el poder al PP y Vox con una participación histórica",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/espana-entrega-el-poder-al-pp-y-vox-con-una-participacion-historica.html",
+       "titular": "Sánchez dimite como secretario general del PSOE tras la derrota electoral del 29-N y anuncia que no recogerá su acta de diputado",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/sanchez-dimite-como-secretario-general-del-psoe-tras-la-derrota-electoral-del-29-n.html",
        "seccion": "Elecciones Generales"
       },
       {
-       "titular": "Resultados de las elecciones generales 29N, en directo | Feijóo: “Además de ganar las elecciones, hemos conseguido derribar el muro”",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
+       "titular": "Pedro Sánchez dimite: así ha sido la comparecencia íntegra del líder socialista",
+       "url": "https://elpais.com/videos/2026-11-30/pedro-sanchez-dimite-asi-ha-sido-la-comparecencia-integra-del-lider-socialista.html",
+       "seccion": "Elecciones"
+      },
+      {
+       "titular": "Perfil | Pedro Sánchez, el último baile del jugador eterno",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/el-penultimo-baile-del-jugador-eterno.html",
+       "seccion": "Elecciones Generales"
+      },
+      {
+       "titular": "De lanzarse a las primarias en 2014 a dejar sus cargos tras la derrota electoral del 29-N: los principales momentos de Sánchez en el PSOE",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/de-lanzarse-a-las-primarias-en-2014-a-dejar-sus-cargos-tras-la-derrota-electoral-del-29-n-los-principales-momentos-de-sanchez-en-el-psoe.html",
        "seccion": "Elecciones Generales"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Recoge la celebración en la calle Génova y el escrutinio municipio a municipio como eje informativo.",
+     "enfoque": "Subraya que la decisión se tomó la misma noche electoral y que no ejercerá como líder de la oposición.",
      "noticias": [
       {
-       "titular": "Votar, beber, siesta, y Génova no se quedó 'callaíta'",
-       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0c768ce85ece73528b4586.html",
+       "titular": "Pedro Sánchez dimite como secretario general del PSOE tras la derrota electoral del 29-N y no recogerá su acta de diputado",
+       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0d51abfdddff9b428b4583.html",
        "seccion": "PSOE"
-      },
-      {
-       "titular": "Los resultados de las elecciones del 29-N, municipio a municipio",
-       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b09b6c3fdddff4f258b45af.html",
-       "seccion": "Elecciones Generales"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Subraya la amplia mayoría absoluta de 187 diputados y el récord de participación a las seis de la tarde.",
+     "enfoque": "Enmarca la salida como el final de una etapa y recoge el periodo de interinidad con gestora.",
      "noticias": [
       {
-       "titular": "Feijóo gana las elecciones y logra una amplia mayoría absoluta de 187 diputados junto a Vox",
-       "url": "https://www.abc.es/espana/pp-vox-superan-mayoria-absoluta-escrutado-20261129213327-nt.html",
+       "titular": "Sánchez dimite",
+       "url": "https://www.abc.es/espana/sanchez-dimite-lider-psoe-20261130113604-nt.html",
        "seccion": ""
       },
       {
-       "titular": "Ahora toca gobernar",
-       "url": "https://www.abc.es/opinion/juan-ramon-rallo-toca-gobernar-20261129223051-nt.html",
-       "seccion": ""
-      },
-      {
-       "titular": "Mapa | Los resultados, municipio a municipio",
-       "url": "https://www.abc.es/espana/mapa-resultados-tiempo-real-elecciones-29n-municipio-20261129210420-nt.html",
+       "titular": "El PSOE se divide entre el homenaje a Sánchez y la exigencia de autocrítica tras su dimisión",
+       "url": "https://www.abc.es/espana/psoe-parte-homenaje-sanchez-exigencia-autocritica-tras-20261130140024-nt.html",
        "seccion": ""
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Presenta a Feijóo como ganador que gobernará con Vox con mayoría holgada, con cifras del 95% escrutado.",
+     "enfoque": "Resalta la sorpresa de la renuncia y su peso en la lectura del resultado electoral.",
      "noticias": [
       {
-       "titular": "Feijóo gana y gobernará con Vox con una mayoría absoluta holgada",
-       "url": "https://www.lavanguardia.com/politica/20261129/11695141/elecciones-generales-2026-29n-votaciones-participacion-ultima-hora-en-directo.html",
+       "titular": "Sánchez dimite como secretario general del PSOE tras la derrota electoral",
+       "url": "https://www.lavanguardia.com/politica/20261130/11696893/sanchez-dimite-deja-psoe-manos-gestora-convocara-congreso-mayo.html",
        "seccion": "Política"
       },
       {
-       "titular": "Feijóo podrá gobernar con Abascal al sumar 185 escaños, con más del 95% del voto escrutado",
-       "url": "https://www.lavanguardia.com/politica/20261129/11696413/resultados-elecciones-generales-sanchez-feijoo-escrutinio.html",
+       "titular": "Sánchez desaparece",
+       "url": "https://www.lavanguardia.com/politica/20261130/11697170/sanchez-desaparece.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "El segundo adiós de Pedro Sánchez... diez años después",
+       "url": "https://www.lavanguardia.com/politica/20261130/11697148/segundo-adios-pedro-sanchez-diez-anos.html",
        "seccion": "Política"
       }
      ]
@@ -81,49 +86,69 @@
    ]
   },
   {
-   "titulo": "Trump celebra la derrota de Sánchez",
-   "resumen": "El presidente de EE UU valoró como una buena noticia la derrota del líder socialista, y Meloni felicitó a los 'amigos' de su espacio político en España.",
+   "titulo": "Reacciones del PP y Vox tras la dimisión",
+   "resumen": "Feijóo pide respeto y pasar página, mientras Abascal advierte de que Vox hará valer sus votos para cualquier pacto con el PP.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Pone el foco en los choques previos de Sánchez con Trump por inmigración, defensa y aranceles.",
+     "enfoque": "Recoge la ironía del PP en redes y la advertencia de Abascal a Feijóo sobre una investidura con la abstención del PSOE.",
      "noticias": [
       {
-       "titular": "Trump, sobre la derrota electoral de Pedro Sánchez: “Ha hecho un trabajo terrible, merece perder. Es una gran noticia”",
-       "url": "https://elpais.com/us/2026-11-29/trump-sobre-la-derrota-electoral-de-pedro-sanchez-ha-hecho-muy-mal-trabajo-merece-perder.html",
-       "seccion": "Estados Unidos"
+       "titular": "Feijóo pide “respeto” y “pasar página” tras la dimisión de Sánchez",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/feijoo-pide-respeto-y-pasar-pagina-tras-la-dimision-de-sanchez.html",
+       "seccion": "Elecciones Generales"
+      },
+      {
+       "titular": "Abascal advierte a Feijóo contra la tentación de ser investido con la abstención del PSOE",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/abascal-advierte-a-feijoo-contra-la-tentacion-de-ser-investido-con-la-abstencion-del-psoe.html",
+       "seccion": "Elecciones Generales"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Incluye la reacción de Meloni y la incredulidad de Trump al ser informado del resultado.",
+     "enfoque": "Centra el foco en el contacto entre Abascal y Feijóo y en la falta de fórmulas concretas de Vox.",
      "noticias": [
       {
-       "titular": "Trump califica como \"gran noticia\" la derrota de Pedro Sánchez y Meloni felicita a sus \"amigos\"",
-       "url": "https://www.elmundo.es/internacional/2026/11/29/6b0c9ed2fdddff914d8b458b.html",
-       "seccion": "Donald Trump"
+       "titular": "Abascal guarda silencio sobre las \"fórmulas\" para cambiar el signo de La Moncloa pero avisa: \"Vamos a hacer valer los votos\"",
+       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0d5d54fdddff93258b45a9.html",
+       "seccion": "Vox"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Recoge la cita textual de Trump en la Casa Blanca sobre el 'trabajo terrible' de Sánchez.",
+     "enfoque": "Destaca el mensaje de Feijóo sobre el fin de los muros y el análisis de los programas comunes de PP y Vox.",
      "noticias": [
       {
-       "titular": "Trump celebra la derrota de Sánchez: «Es una gran noticia. Ha hecho un trabajo terrible»",
-       "url": "https://www.abc.es/espana/trump-celebra-derrota-sanchez-gran-noticia-trabajo-20261129225809-nt.html",
+       "titular": "Feijóo pide «respeto» tras la dimisión de Sánchez y mira al futuro: «Se acabaron los muros»",
+       "url": "https://www.abc.es/espana/primera-reaccion-pp-dimision-sanchez-casa-hora-20261130121941-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Líneas rojas y puntos en común entre los programas del PP y Vox",
+       "url": "https://www.abc.es/espana/van-chocar-pp-vox-gobiernan-juntos-20261130011259-nt.html",
        "seccion": ""
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Añade la felicitación de Meloni a Feijóo y Abascal, con quienes espera trabajar.",
+     "enfoque": "Incluye el mensaje de Feijóo y la advertencia de Abascal sobre el peso de sus votos y los casos de Adamuz, Urda y Ceuta.",
      "noticias": [
       {
-       "titular": "Trump celebra la derrota de Sánchez: “Es una noticia genial, ha hecho un trabajo terrible”",
-       "url": "https://www.lavanguardia.com/politica/20261129/11696431/trump-celebra-derrota-sanchez-noticia-genial-politico-horrible.html",
+       "titular": "Feijóo pide “pasar página” ante la dimisión de Sánchez y Abascal, “un juicio justo”",
+       "url": "https://www.lavanguardia.com/politica/20261130/11696963/feijoo-pide-respeto-dimision-sanchez-espana-pasa-pagina.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "Abascal indica que hay fórmulas diversas para pactar con el PP y avisa del peso de sus votos",
+       "url": "https://www.lavanguardia.com/politica/20261130/11697105/abascal-indica-hay-formulas-diversas-pactar-pp-avisa-peso-votos.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "El PP da por hecho que “sin duda” habrá gobierno de Feijóo en enero",
+       "url": "https://www.lavanguardia.com/politica/20261130/11696899/pp-da-hecho-enero-habra-gobierno-duda.html",
        "seccion": "Política"
       }
      ]
@@ -131,92 +156,134 @@
    ]
   },
   {
-   "titulo": "Euskadi: EH Bildu supera al PNV",
-   "resumen": "EH Bildu es la fuerza más votada en el País Vasco, mientras el PNV pierde su grupo propio en el Congreso con tres diputados.",
+   "titulo": "Resultado electoral y giro a la derecha",
+   "resumen": "El bloque PP-Vox obtiene mayoría absoluta con 187 escaños según El Mundo, con una participación del 79,5%. La izquierda retrocede de forma notable y Podemos queda con dos escaños.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Señala que el PSE-EE supera a Bildu en escaños pese a quedar Bildu primero en votos, y el descalabro del PNV.",
+     "enfoque": "Analiza la derechización en todas las provincias y grandes ciudades y el impacto internacional del nuevo escenario.",
      "noticias": [
       {
-       "titular": "Los socialistas y EH Bildu, grandes triunfadores en Euskadi mientras el PNV sufre un descalabro",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/los-socialistas-y-eh-bildu-son-los-grandes-triunfadores-en-el-pais-vasco.html",
+       "titular": "Derechización récord: las claves de las elecciones en siete gráficos",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/derechizacion-record-las-claves-de-las-elecciones-en-siete-graficos.html",
        "seccion": "Elecciones Generales"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Destaca la participación récord en Euskadi (79,69%) y el sobrepaso de Bildu al PNV.",
-     "noticias": [
+      },
       {
-       "titular": "Bildu gana en el País Vasco y el PNV pierde el grupo en el Congreso",
-       "url": "https://www.abc.es/espana/pais-vasco/bildu-dobla-escanos-pnv-pierde-grupo-congreso-20261129213306-nt.html",
-       "seccion": ""
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Centra el dato en el mínimo histórico del PNV y el avance del PSOE de 5 a 7 diputados.",
-     "noticias": [
-      {
-       "titular": "El PSOE y EH Bildu ganan terreno en Euskadi y el PNV cae a su mínimo histórico",
-       "url": "https://www.lavanguardia.com/politica/20261129/11696391/psoe-eh-bildu-ganan-terreno-euskadi-pnv-cae-minimo-historico.html",
-       "seccion": "Política"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Frente Amplio y Podemos pierden representación",
-   "resumen": "Frente Amplio baja hasta unos 10 diputados y Podemos solo logra dos escaños por acuerdos con otras formaciones, mientras Irene Montero deja su escaño en el Parlamento europeo.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Recoge el hundimiento de Frente Amplio y la salida de Irene Montero de la política.",
-     "noticias": [
+       "titular": "¿Qué impacto tendrá a nivel internacional la victoria del PP y Vox el 29-N?: claves del giro de España en política exterior",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/que-impacto-tendra-a-nivel-internacional-la-victoria-del-pp-y-vox-el-29-n-claves-del-giro-de-espana-en-politica-exterior.html",
+       "seccion": "Elecciones Generales"
+      },
       {
        "titular": "Irene Montero deja su escaño como eurodiputada y abandona la política",
        "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/podemos-se-hunde-en-las-urnas-y-deja-a-irene-montero-sin-escano.html",
        "seccion": "Elecciones Generales"
-      },
-      {
-       "titular": "Pocas ganas de fiesta en Frente Amplio: “Mañana a seguir dando la batalla”",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/pocas-ganas-fiesta-en-frente-amplio-manana-a-seguir-dando-la-batalla.html",
-       "seccion": "Elecciones Generales"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "No recoge este tema en su portada.",
-     "noticias": []
+     "enfoque": "Destaca la cifra de escaños del bloque de derechas y la caída de la izquierda, junto con el hundimiento de Podemos.",
+     "noticias": [
+      {
+       "titular": "Los resultados de las elecciones del 29-N, calle a calle",
+       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0c9dfcfc6c83610c8b458f.html",
+       "seccion": "Elecciones Generales"
+      },
+      {
+       "titular": "La muerte en tres actos de Podemos hasta el 29-N: de la \"ilusión\" a la deriva \"tóxica\" y empresarial de una \"minoría\"",
+       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0d76bce85ecec6538b45a2.html",
+       "seccion": "Podemos"
+      }
+     ]
     },
     {
      "medio": "abc",
-     "enfoque": "Vincula el resultado de Frente Amplio con la estrategia de Sánchez de voto útil y la crítica de Colau.",
+     "enfoque": "Recoge la noche electoral en Génova y la mayoría absoluta de la derecha.",
      "noticias": [
       {
-       "titular": "Sánchez aguanta a costa de hundir a sus socios de Frente Amplio",
-       "url": "https://www.abc.es/espana/sanchez-aguanta-costa-hundir-socios-frente-amplio-20261129231334-nt.html",
-       "seccion": ""
-      },
-      {
-       "titular": "Colau: «La estrategia del voto útil no ha funcionado»",
-       "url": "https://www.abc.es/espana/resultados-elecciones-2026-espana-directo-escanos-pp-psoe-vox-frente-amplio-resto-partidos-20261129113745-di.html",
+       "titular": "El fiestón del PP en el que apareció Albert Rivera",
+       "url": "https://www.abc.es/espana/fieston-pp-aparecio-albert-rivera-20261130160257-nt.html",
        "seccion": ""
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Refleja la caída de Frente Amplio hasta 10 diputados en el escrutinio.",
+     "enfoque": "Titula con la victoria clara del bloque PP-Vox y los 52 escaños de Vox.",
      "noticias": [
       {
-       "titular": "Feijóo podrá gobernar con Abascal al sumar 185 escaños, con más del 95% del voto escrutado",
-       "url": "https://www.lavanguardia.com/politica/20261129/11696413/resultados-elecciones-generales-sanchez-feijoo-escrutinio.html",
+       "titular": "España, a la derecha",
+       "url": "https://www.lavanguardia.com/politica/20261130/11696490/espana-derecha.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "España gira a la derecha",
+       "url": "https://www.lavanguardia.com/opinion/20261130/11696481/espana-gira-derecha.html",
+       "seccion": "Opinión"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Crisis y futuro del PSOE tras el 29-N",
+   "resumen": "Dirigentes socialistas piden autocrítica y revisión del partido, mientras Illa descarta relevar a Sánchez al frente de la formación.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Señala que Illa se descarta como sucesor y seguirá como primer secretario del PSC y president.",
+     "noticias": [
+      {
+       "titular": "Salvador Illa se descarta como sucesor de Pedro Sánchez al frente del PSOE",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/salvador-illa-se-descarta-como-sucesor-de-pedro-sanchez-al-frente-del-psoe.html",
+       "seccion": "Elecciones Generales"
+      },
+      {
+       "titular": "Resultados de las elecciones generales 29N, en directo | El exministro Puente: “Ha triunfado un proyecto de eliminación del adversario, incluso física”",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/resultados-y-reacciones-tras-las-elecciones-generales-29n-en-directo.html",
+       "seccion": "Elecciones Generales"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Recoge la petición de autocrítica y repensar el partido entre cargos socialistas.",
+     "noticias": [
+      {
+       "titular": "Cargos del PSOE piden ya \"autocrítica\" y \"repensar\" el partido tras perder las elecciones generales del 29-N",
+       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0d432ce4d4d8587f8b459e.html",
+       "seccion": "Artículos Raúl Piña"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Describe la división entre el homenaje a Sánchez y las voces que piden autocrítica, y sitúa a Illa como principal referente del sanchismo.",
+     "noticias": [
+      {
+       "titular": "El PSOE se divide entre el homenaje a Sánchez y la exigencia de autocrítica tras su dimisión",
+       "url": "https://www.abc.es/espana/psoe-parte-homenaje-sanchez-exigencia-autocritica-tras-20261130140024-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Illa se queda solo como gran baluarte del sanchismo",
+       "url": "https://www.abc.es/espana/cataluna/illa-queda-solo-gran-baluarte-sanchismo-20261130122515-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Recoge que el PSC descarta que Illa presida la gestora y que ERC descarta un gobierno de concentración en Cataluña.",
+     "noticias": [
+      {
+       "titular": "El PSC descarta que Illa suceda a Sánchez y que forme un Govern de unidad progresista",
+       "url": "https://www.lavanguardia.com/politica/20261130/11697191/psc-descarta-illa-suceda-sanchez-forme-govern-unidad-progresista.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "ERC seguirá “ayudando” al Govern de Illa pero descarta un Executiu de concentración",
+       "url": "https://www.lavanguardia.com/politica/20261130/11697121/erc-seguira-ayudando-gobernabilidad-catalunya-descarta-executiu-concentracion.html",
        "seccion": "Política"
       }
      ]
@@ -228,196 +295,220 @@
   {
    "medio": "elpais",
    "nombre": "El País",
-   "resumen": "Prioriza el resultado electoral con enfoque en la participación histórica, el ascenso de Vox y la caída de la izquierda. Incluye también análisis de opinión sobre el giro político.",
+   "resumen": "Prioriza la dimisión de Sánchez con perfiles y análisis de su trayectoria, junto con los datos de la derechización y las encuestas. Dedica espacio también a la política exterior y al impacto del resultado en Podemos.",
    "noticias": [
     {
-     "titular": "España entrega el poder al PP y Vox con una participación histórica",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/espana-entrega-el-poder-al-pp-y-vox-con-una-participacion-historica.html",
+     "titular": "Sánchez dimite como secretario general del PSOE tras la derrota electoral del 29-N y anuncia que no recogerá su acta de diputado",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/sanchez-dimite-como-secretario-general-del-psoe-tras-la-derrota-electoral-del-29-n.html",
      "seccion": "Elecciones Generales",
-     "resumen": "El PP y Vox suman 187 escaños con participación histórica, mientras el PSOE resiste y Frente Amplio se hunde."
+     "resumen": "Sánchez dimite como secretario general del PSOE y no recogerá su acta; el comité federal del fin de semana aprobará la gestora."
     },
     {
-     "titular": "Resultados de las elecciones generales 29N, en directo | Feijóo: “Además de ganar las elecciones, hemos conseguido derribar el muro”",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
+     "titular": "Derechización récord: las claves de las elecciones en siete gráficos",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/derechizacion-record-las-claves-de-las-elecciones-en-siete-graficos.html",
      "seccion": "Elecciones Generales",
-     "resumen": "Recoge las primeras reacciones de Feijóo, Sánchez, Abascal y Rufián con el 97% escrutado: PP 132, PSOE 116, Vox 52."
+     "resumen": "El giro a la derecha se dio en todas las provincias y grandes ciudades, impulsado por antiguos votantes socialistas y nuevos votantes."
     },
     {
-     "titular": "Trump, sobre la derrota electoral de Pedro Sánchez: “Ha hecho un trabajo terrible, merece perder. Es una gran noticia”",
-     "url": "https://elpais.com/us/2026-11-29/trump-sobre-la-derrota-electoral-de-pedro-sanchez-ha-hecho-muy-mal-trabajo-merece-perder.html",
-     "seccion": "Estados Unidos",
-     "resumen": "Trump celebra la derrota de Sánchez, con quien había tenido choques por inmigración, defensa y aranceles."
+     "titular": "Feijóo pide “respeto” y “pasar página” tras la dimisión de Sánchez",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/feijoo-pide-respeto-y-pasar-pagina-tras-la-dimision-de-sanchez.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "El PP reacciona con ironía en redes a la salida de Sánchez y pide pasar página."
     },
     {
-     "titular": "Los socialistas y EH Bildu, grandes triunfadores en Euskadi mientras el PNV sufre un descalabro",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/los-socialistas-y-eh-bildu-son-los-grandes-triunfadores-en-el-pais-vasco.html",
+     "titular": "Abascal advierte a Feijóo contra la tentación de ser investido con la abstención del PSOE",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/abascal-advierte-a-feijoo-contra-la-tentacion-de-ser-investido-con-la-abstencion-del-psoe.html",
      "seccion": "Elecciones Generales",
-     "resumen": "En Euskadi, Bildu es la fuerza más votada pero el PSE la supera en escaños, y el PNV baja a tres diputados."
+     "resumen": "Abascal advierte a Feijóo de que no debe ser investido con la abstención del PSOE y le pide pactar con Vox."
     },
     {
-     "titular": "El PP consolida su hegemonía en Andalucía, donde Adelante irrumpe en el Congreso con cuatro diputados",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/el-pp-consolida-su-hegemonia-en-andalucia-donde-adelante-irrumpe-en-el-congreso-con-cuatro-diputados.html",
+     "titular": "Salvador Illa se descarta como sucesor de Pedro Sánchez al frente del PSOE",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/salvador-illa-se-descarta-como-sucesor-de-pedro-sanchez-al-frente-del-psoe.html",
      "seccion": "Elecciones Generales",
-     "resumen": "En Andalucía el PP consolida su peso, el PSOE pierde Sevilla y Adelante entra en el Congreso con cuatro diputados."
+     "resumen": "Illa descarta ser el sucesor de Sánchez y seguirá al frente del PSC y la Generalitat."
+    },
+    {
+     "titular": "¿Qué impacto tendrá a nivel internacional la victoria del PP y Vox el 29-N?: claves del giro de España en política exterior",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/que-impacto-tendra-a-nivel-internacional-la-victoria-del-pp-y-vox-el-29-n-claves-del-giro-de-espana-en-politica-exterior.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "Análisis del posible impacto internacional: más distancia con Marruecos, acercamiento a EE UU y giro hacia Latinoamérica."
     },
     {
      "titular": "Irene Montero deja su escaño como eurodiputada y abandona la política",
      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/podemos-se-hunde-en-las-urnas-y-deja-a-irene-montero-sin-escano.html",
      "seccion": "Elecciones Generales",
-     "resumen": "Irene Montero deja su escaño europeo y Podemos se queda sin representación propia en el Congreso."
+     "resumen": "Irene Montero deja su escaño en el Parlamento Europeo y Podemos solo logra dos escaños por acuerdos con otras formaciones."
     },
     {
-     "titular": "No es solo la marea mundial: 12 claves de la victoria de las derechas",
-     "url": "https://elpais.com/opinion/2026-11-29/no-es-solo-la-marea-mundial-12-claves-de-la-victoria-de-las-derechas.html",
-     "seccion": "Opinión",
-     "resumen": "Análisis que atribuye la victoria de las derechas a la tendencia europea y al desgaste por escándalos, cesiones y accidentes de tren."
+     "titular": "¿Acertaron las encuestas? El promedio casi clavó el resultado",
+     "url": "https://elpais.com/espana/2026-12-01/acertaron-las-encuestas-el-promedio-casi-clavo-el-resultado.html",
+     "seccion": "España",
+     "resumen": "Las encuestas acertaron en general; el CIS sobreestimó a la izquierda."
     }
    ]
   },
   {
    "medio": "elmundo",
    "nombre": "El Mundo",
-   "resumen": "Combina la crónica electoral con la reacción de Trump y la fiesta en Génova. Dedica varias piezas a deportes y sucesos.",
+   "resumen": "Pone el foco en la cifra de escaños del bloque de derechas, la caída de la izquierda y el final de Podemos. Incluye también la agenda del nuevo Gobierno y varios asuntos judiciales y económicos.",
    "noticias": [
     {
-     "titular": "Las incidencias de las elecciones: denuncia del PP por una supuesta orden policial para retirar votos, dos muertos en colegios electorales y un apoderado herido",
-     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0c1e1de85ecef10a8b4578.html",
-     "seccion": "España",
-     "resumen": "Incidencias de la jornada: denuncia del PP por una supuesta orden policial, dos muertos en colegios y retrasos por el DNI digital."
-    },
-    {
-     "titular": "Trump califica como \"gran noticia\" la derrota de Pedro Sánchez y Meloni felicita a sus \"amigos\"",
-     "url": "https://www.elmundo.es/internacional/2026/11/29/6b0c9ed2fdddff914d8b458b.html",
-     "seccion": "Donald Trump",
-     "resumen": "Trump califica de gran noticia la derrota de Sánchez y Meloni felicita a sus amigos."
-    },
-    {
-     "titular": "La venganza de la vieja política",
-     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0c6875e85ece73528b4579.html",
-     "seccion": "Elecciones Generales",
-     "resumen": "Análisis sobre el perfil de Feijóo y su estrategia de normalidad en la campaña."
-    },
-    {
-     "titular": "Votar, beber, siesta, y Génova no se quedó 'callaíta'",
-     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b0c768ce85ece73528b4586.html",
+     "titular": "Pedro Sánchez dimite como secretario general del PSOE tras la derrota electoral del 29-N y no recogerá su acta de diputado",
+     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0d51abfdddff9b428b4583.html",
      "seccion": "PSOE",
-     "resumen": "Crónica de la noche electoral en Génova y del voto de la derecha a lo largo del día."
+     "resumen": "Sánchez deja la secretaría general del PSOE tras la derrota, decidió la renuncia la misma noche electoral y no ejercerá como líder de la oposición."
     },
     {
-     "titular": "Los resultados de las elecciones del 29-N, municipio a municipio",
-     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/29/6b09b6c3fdddff4f258b45af.html",
+     "titular": "Los resultados de las elecciones del 29-N, calle a calle",
+     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0c9dfcfc6c83610c8b458f.html",
      "seccion": "Elecciones Generales",
-     "resumen": "Mapa municipio a municipio del escrutinio y de qué partido gana en cada localidad."
+     "resumen": "El bloque de derechas suma 187 escaños con una participación del 79,5%, la segunda más alta de la historia."
     },
     {
-     "titular": "El drama de las familias del colegio Decroly, tras anunciar los dueños su cierre: \"Esto no es un Corte Inglés. Es un centro del que dependen 700 niños. Ha sido un atraco a mano armada\"",
-     "url": "https://www.elmundo.es/madrid/2026/11/29/6b0ad5c9e4d4d862698b458f.html",
-     "seccion": "Educación",
-     "resumen": "Las familias del colegio Decroly en Chamberí se movilizan tras el anuncio de cierre por parte de los propietarios."
+     "titular": "Hacia la formación del nuevo Gobierno: todas las fechas, todos los trámites y un presidente en funciones dimitido como líder del PSOE",
+     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0d4a07e9cf4ae2038b459b.html",
+     "seccion": "PP",
+     "resumen": "Calendario de la formación del Gobierno: escrutinio general el 4 de diciembre y trámites posteriores."
     },
     {
-     "titular": "Mueren una mujer y su hija en el incendio de una vivienda en Torrent (Valencia)",
-     "url": "https://www.elmundo.es/comunidad-valenciana/2026/11/29/6b0c9e68e9cf4a7c228b4575.html",
-     "seccion": "Sucesos",
-     "resumen": "Mueren una mujer y su hija en un incendio de vivienda en Torrent (Valencia)."
+     "titular": "Abascal guarda silencio sobre las \"fórmulas\" para cambiar el signo de La Moncloa pero avisa: \"Vamos a hacer valer los votos\"",
+     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0d5d54fdddff93258b45a9.html",
+     "seccion": "Vox",
+     "resumen": "Abascal no concreta fórmulas de gobierno pero advierte de que hará valer sus votos; ya ha hablado con Feijóo."
+    },
+    {
+     "titular": "La muerte en tres actos de Podemos hasta el 29-N: de la \"ilusión\" a la deriva \"tóxica\" y empresarial de una \"minoría\"",
+     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0d76bce85ecec6538b45a2.html",
+     "seccion": "Podemos",
+     "resumen": "Podemos pasa de 5,2 millones de votos en 2015 a 91.900 en estas elecciones."
+    },
+    {
+     "titular": "Cargos del PSOE piden ya \"autocrítica\" y \"repensar\" el partido tras perder las elecciones generales del 29-N",
+     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0d432ce4d4d8587f8b459e.html",
+     "seccion": "Artículos Raúl Piña",
+     "resumen": "Cargos socialistas piden autocrítica y repensar el partido tras perder La Moncloa."
+    },
+    {
+     "titular": "La Audiencia ve \"sospechas de corrupción\" en las cuentas de los Pujol en Andorra pero rechaza la asociación ilícita y solo condena a dos de ellos por fraude fiscal",
+     "url": "https://www.elmundo.es/espana/2026/11/30/6b0d76ebfc6c83d4518b45a7.html",
+     "seccion": "Jordi Pujol Ferrusola",
+     "resumen": "La Audiencia Nacional condena a Jordi Pujol Ferrusola a 16 años por delitos contra Hacienda, aunque rechaza la asociación ilícita."
+    },
+    {
+     "titular": "Sánchez se va disparando la factura de fondos europeos que ya ha perdido España a 824 millones y con siete incumplimientos más en el último pago",
+     "url": "https://www.elmundo.es/economia/2026/11/30/6b0da935e85ece6c6d8b45af.html",
+     "seccion": "",
+     "resumen": "Bruselas aprueba un desembolso parcial de fondos europeos y España pierde definitivamente 824 millones."
     }
    ]
   },
   {
    "medio": "abc",
    "nombre": "ABC",
-   "resumen": "Pone el acento en la mayoría absoluta de PP y Vox y en el análisis de la derrota de Sánchez. Mantiene un tono de opinión marcado en varias piezas.",
+   "resumen": "Combina la dimisión de Sánchez y las reacciones políticas con asuntos judiciales (caso Plus Ultra, Pujol) y económicos (euríbor). Presta atención también a la lectura de la derecha tras las elecciones.",
    "noticias": [
     {
-     "titular": "Feijóo gana las elecciones y logra una amplia mayoría absoluta de 187 diputados junto a Vox",
-     "url": "https://www.abc.es/espana/pp-vox-superan-mayoria-absoluta-escrutado-20261129213327-nt.html",
+     "titular": "Sánchez dimite",
+     "url": "https://www.abc.es/espana/sanchez-dimite-lider-psoe-20261130113604-nt.html",
      "seccion": "",
-     "resumen": "PP y Vox logran 187 diputados; Feijóo recuerda el 23J y la participación récord a las seis de la tarde."
+     "resumen": "Sánchez anuncia en la ejecutiva de Ferraz su dimisión como líder y abre un periodo de interinidad con una gestora."
     },
     {
-     "titular": "Abascal, exultante: «¡Misión cumplida! ¡Se va, se va, se va porque le hemos echado todos juntos!»",
-     "url": "https://www.abc.es/espana/abascal-exultante-tras-resultado-elecciones-mision-cumplida-20261129231806-nt.html",
+     "titular": "Feijóo pide «respeto» tras la dimisión de Sánchez y mira al futuro: «Se acabaron los muros»",
+     "url": "https://www.abc.es/espana/primera-reaccion-pp-dimision-sanchez-casa-hora-20261130121941-nt.html",
      "seccion": "",
-     "resumen": "Abascal celebra el resultado de Vox, que suma 18 escaños más que en 2023 y se consolida como alternativa al PP."
+     "resumen": "Feijóo pide respeto y afirma que se acabaron los muros, en un mensaje en redes sociales."
     },
     {
-     "titular": "Cataluña vira a la derecha pese al alza de ERC y el declive Junts",
-     "url": "https://www.abc.es/espana/cataluna/analisis-cataluna-20261129195417-nt.html",
+     "titular": "Líneas rojas y puntos en común entre los programas del PP y Vox",
+     "url": "https://www.abc.es/espana/van-chocar-pp-vox-gobiernan-juntos-20261130011259-nt.html",
      "seccion": "",
-     "resumen": "Cataluña gira a la derecha: ERC sube y Junts cae, y Illa queda como referente socialista."
+     "resumen": "Análisis de los puntos en común y las líneas rojas entre los programas del PP y Vox ante una posible coalición."
     },
     {
-     "titular": "Bildu gana en el País Vasco y el PNV pierde el grupo en el Congreso",
-     "url": "https://www.abc.es/espana/pais-vasco/bildu-dobla-escanos-pnv-pierde-grupo-congreso-20261129213306-nt.html",
+     "titular": "El fiestón del PP en el que apareció Albert Rivera",
+     "url": "https://www.abc.es/espana/fieston-pp-aparecio-albert-rivera-20261130160257-nt.html",
      "seccion": "",
-     "resumen": "Bildu gana en el País Vasco con participación del 79,69% y el PNV pierde la posibilidad de formar grupo."
+     "resumen": "Crónica de la noche electoral en Génova, con la mayoría absoluta de la derecha y una participación histórica."
     },
     {
-     "titular": "Adelante Andalucía irrumpe con 4 escaños y roza el grupo propio",
-     "url": "https://www.abc.es/espana/andalucia/elecciones-generales-29n-andalucia-ganador-analisis-claves-reacciones-20261129184225-nts.html",
+     "titular": "El PSOE se divide entre el homenaje a Sánchez y la exigencia de autocrítica tras su dimisión",
+     "url": "https://www.abc.es/espana/psoe-parte-homenaje-sanchez-exigencia-autocritica-tras-20261130140024-nt.html",
      "seccion": "",
-     "resumen": "Adelante Andalucía entra con 4 escaños en un contexto marcado por los accidentes de Adamuz y Urda."
+     "resumen": "El PSOE se divide entre homenajear a Sánchez y exigir autocrítica tras su renuncia."
     },
     {
-     "titular": "Mapa | Los resultados, municipio a municipio",
-     "url": "https://www.abc.es/espana/mapa-resultados-tiempo-real-elecciones-29n-municipio-20261129210420-nt.html",
+     "titular": "Illa se queda solo como gran baluarte del sanchismo",
+     "url": "https://www.abc.es/espana/cataluna/illa-queda-solo-gran-baluarte-sanchismo-20261130122515-nt.html",
      "seccion": "",
-     "resumen": "El PP gana con 132 diputados, cinco menos que en 2023, y el PSOE baja a 116 con seis asientos menos."
+     "resumen": "Illa queda como principal referente institucional del sanchismo tras la salida de Sánchez."
     },
     {
-     "titular": "Trump celebra la derrota de Sánchez: «Es una gran noticia. Ha hecho un trabajo terrible»",
-     "url": "https://www.abc.es/espana/trump-celebra-derrota-sanchez-gran-noticia-trabajo-20261129225809-nt.html",
+     "titular": "La Audiencial Nacional condena a 16 años de prisión a Jordi Pujol Ferrusola por cinco delitos fiscales",
+     "url": "https://www.abc.es/espana/cataluna/audiencia-nacional-condena-anos-prision-jordi-pujol-20261130141351-nt.html",
      "seccion": "",
-     "resumen": "Trump celebra la derrota de Sánchez en la Casa Blanca con críticas a su gestión."
+     "resumen": "La Audiencia Nacional condena a Jordi Pujol Ferrusola a 16 años de prisión por cinco delitos fiscales."
+    },
+    {
+     "titular": "Una de las hijas de Zapatero defiende sus trabajos para la empresa de Julio Martínez y niega comisiones a su padre",
+     "url": "https://www.abc.es/espana/hijas-zapatero-defiende-trabajos-empresa-julio-martinez-20261130113418-nt.html",
+     "seccion": "",
+     "resumen": "Una hija de Zapatero defiende ante el juez del caso Plus Ultra los trabajos para una empresa y niega comisiones a su padre."
     }
    ]
   },
   {
    "medio": "lavanguardia",
    "nombre": "La Vanguardia",
-   "resumen": "Sigue el escrutinio en directo y pone el foco en la mayoría de PP y Vox y en los resultados territoriales. Incluye también noticias de sucesos y deportes.",
+   "resumen": "Pone el acento en la dimisión de Sánchez como hecho sorpresivo y en la victoria del bloque PP-Vox. Dedica atención a la política catalana y a los escaños en distintas provincias.",
    "noticias": [
     {
-     "titular": "Feijóo gana y gobernará con Vox con una mayoría absoluta holgada",
-     "url": "https://www.lavanguardia.com/politica/20261129/11695141/elecciones-generales-2026-29n-votaciones-participacion-ultima-hora-en-directo.html",
+     "titular": "Sánchez dimite como secretario general del PSOE tras la derrota electoral",
+     "url": "https://www.lavanguardia.com/politica/20261130/11696893/sanchez-dimite-deja-psoe-manos-gestora-convocara-congreso-mayo.html",
      "seccion": "Política",
-     "resumen": "Feijóo gana y gobernará con Vox con una mayoría absoluta holgada, según el escrutinio en directo."
+     "resumen": "Sánchez anuncia ante la ejecutiva de Ferraz su dimisión como secretario general y no recogerá su acta de diputado."
     },
     {
-     "titular": "Feijóo podrá gobernar con Abascal al sumar 185 escaños, con más del 95% del voto escrutado",
-     "url": "https://www.lavanguardia.com/politica/20261129/11696413/resultados-elecciones-generales-sanchez-feijoo-escrutinio.html",
+     "titular": "El segundo adiós de Pedro Sánchez... diez años después",
+     "url": "https://www.lavanguardia.com/politica/20261130/11697148/segundo-adios-pedro-sanchez-diez-anos.html",
      "seccion": "Política",
-     "resumen": "Con más del 95% escrutado, PP 133, PSOE 115, Vox 52 y Frente Amplio 10: suma de 185 escaños para la derecha."
+     "resumen": "La salida de Sánchez pone fin a una trayectoria política acelerada, tras la derrota frente a PP y Vox."
     },
     {
-     "titular": "Trump celebra la derrota de Sánchez: “Es una noticia genial, ha hecho un trabajo terrible”",
-     "url": "https://www.lavanguardia.com/politica/20261129/11696431/trump-celebra-derrota-sanchez-noticia-genial-politico-horrible.html",
+     "titular": "España, a la derecha",
+     "url": "https://www.lavanguardia.com/politica/20261130/11696490/espana-derecha.html",
      "seccion": "Política",
-     "resumen": "Trump celebra la derrota de Sánchez y Meloni felicita a Feijóo y Abascal."
+     "resumen": "Tras la victoria del bloque PP-Vox, Vox obtiene 52 escaños, lo que da una clara mayoría a la derecha."
     },
     {
-     "titular": "El PSOE y EH Bildu ganan terreno en Euskadi y el PNV cae a su mínimo histórico",
-     "url": "https://www.lavanguardia.com/politica/20261129/11696391/psoe-eh-bildu-ganan-terreno-euskadi-pnv-cae-minimo-historico.html",
+     "titular": "El PP da por hecho que “sin duda” habrá gobierno de Feijóo en enero",
+     "url": "https://www.lavanguardia.com/politica/20261130/11696899/pp-da-hecho-enero-habra-gobierno-duda.html",
      "seccion": "Política",
-     "resumen": "En Euskadi, EH Bildu iguala su mejor registro con 7 escaños y el PNV cae a su mínimo histórico con 3."
+     "resumen": "El PP da por hecho un gobierno de Feijóo en enero y descarta un gobierno de rodillo."
     },
     {
-     "titular": "La dana no pasa factura al PP, que vuelve a ganar en la Comunidad Valenciana",
-     "url": "https://www.lavanguardia.com/local/valencia/20261129/11696417/dana-pasa-factura-pp-vuelve-ganar-generales-comunidad-valenciana.html",
-     "seccion": "Comunidad Valenciana",
-     "resumen": "En la Comunidad Valenciana el PP mantiene 13 escaños pese a la dana, con el PSPV en 10 y Vox sube dos."
-    },
-    {
-     "titular": "PP y Vox se hacen con cinco de los ocho escaños en juego en Baleares y el PSOE pierde uno",
-     "url": "https://www.lavanguardia.com/politica/20261129/11696423/pp-vox-cinco-ocho-escanos-juego-baleares-psoe-pierde.html",
+     "titular": "Abascal indica que hay fórmulas diversas para pactar con el PP y avisa del peso de sus votos",
+     "url": "https://www.lavanguardia.com/politica/20261130/11697105/abascal-indica-hay-formulas-diversas-pactar-pp-avisa-peso-votos.html",
      "seccion": "Política",
-     "resumen": "En Baleares, PP y Vox se reparten cinco de los ocho escaños y el PSOE pierde uno."
+     "resumen": "Abascal habla de fórmulas diversas para pactar con el PP y descarta pasar página con Sánchez."
     },
     {
-     "titular": "Los detenidos en Pacs del Penedès apuñalaron al niño para llevarse un perro",
-     "url": "https://www.lavanguardia.com/local/barcelona/20261129/11696361/nino-apunalado-pacs-penedes-discutio-detenidos-perro.html",
-     "seccion": "Barcelona",
-     "resumen": "Detenidos en Pacs del Penedès por apuñalar a un niño para robarle un perro."
+     "titular": "El PSC descarta que Illa suceda a Sánchez y que forme un Govern de unidad progresista",
+     "url": "https://www.lavanguardia.com/politica/20261130/11697191/psc-descarta-illa-suceda-sanchez-forme-govern-unidad-progresista.html",
+     "seccion": "Política",
+     "resumen": "El PSC descarta que Illa suceda a Sánchez y que presida la gestora del PSOE."
+    },
+    {
+     "titular": "ERC seguirá “ayudando” al Govern de Illa pero descarta un Executiu de concentración",
+     "url": "https://www.lavanguardia.com/politica/20261130/11697121/erc-seguira-ayudando-gobernabilidad-catalunya-descarta-executiu-concentracion.html",
+     "seccion": "Política",
+     "resumen": "Junqueras pide no forzar elecciones catalanas anticipadas y ERC seguirá apoyando al Govern de Illa."
+    },
+    {
+     "titular": "España gira a la derecha",
+     "url": "https://www.lavanguardia.com/opinion/20261130/11696481/espana-gira-derecha.html",
+     "seccion": "Opinión",
+     "resumen": "Opinión sobre el giro a la derecha y el mensaje de Feijóo de gobernar para todos."
     }
    ]
   }
