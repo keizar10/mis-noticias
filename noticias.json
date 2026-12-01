@@ -1,84 +1,94 @@
 {
- "fecha": "2026-11-30",
- "franja": "tarde",
- "generada": "2026-11-30T18:33+01:00",
+ "fecha": "2026-12-01",
+ "franja": "mañana",
+ "generada": "2026-12-01T08:22+01:00",
  "con_ia": true,
- "resumen_dia": "Pedro Sánchez anunció su dimisión como secretario general del PSOE tras la derrota del 29-N y no recogerá su acta de diputado; una gestora dirigirá el partido hasta un comité federal este fin de semana. Tras las elecciones, el bloque PP-Vox suma mayoría absoluta y Feijóo prevé formar gobierno en enero. Los cuatro diarios dan protagonismo a la dimisión, a las reacciones de PP y Vox y a la reconfiguración del PSOE, con la participación más alta en décadas como dato destacado.",
+ "resumen_dia": "Tras las elecciones generales del 29 de noviembre, el PP gana con 134 escaños y suma mayoría absoluta con Vox (52). Pedro Sánchez dimite como secretario general del PSOE y no recogerá su acta de diputado, lo que abre una gestora y una sucesión sin plazos definidos. Feijóo inicia la negociación con Vox para una investidura prevista hacia la tercera semana de enero.",
  "temas_comunes": [
   {
-   "titulo": "Dimisión de Pedro Sánchez y gestora del PSOE",
-   "resumen": "Sánchez deja la secretaría general del PSOE y no recoge su acta de diputado. Un comité federal designará este sábado una gestora que dirigirá el partido.",
+   "titulo": "Dimisión de Sánchez y relevo en el PSOE",
+   "resumen": "Sánchez deja la secretaría general del PSOE tras la derrota electoral y no recogerá su acta de diputado. El partido negocia una gestora de transición, con Torró y Montero como nombres citados, y la elección del sucesor se aplaza a después del 23 de mayo según ABC.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Destaca el perfil del líder y su trayectoria desde 2014, con un análisis de su salida como jugada de todo o nada que terminó en derrota.",
+     "enfoque": "Destaca las dudas internas: gestora que evite una explosión interna, con Patxi López y Rebeca Torró como opciones para pilotar la transición.",
      "noticias": [
       {
-       "titular": "Sánchez dimite como secretario general del PSOE tras la derrota electoral del 29-N y anuncia que no recogerá su acta de diputado",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/sanchez-dimite-como-secretario-general-del-psoe-tras-la-derrota-electoral-del-29-n.html",
+       "titular": "El PSOE encaja la dimisión de Pedro Sánchez y negocia una gestora que evite la explosión interna antes de las municipales",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-psoe-encaja-la-dimision-de-pedro-sanchez-y-negocia-una-gestora-que-evite-la-explosion-interna-antes-de-las-municipales.html",
        "seccion": "Elecciones Generales"
       },
       {
-       "titular": "Pedro Sánchez dimite: así ha sido la comparecencia íntegra del líder socialista",
-       "url": "https://elpais.com/videos/2026-11-30/pedro-sanchez-dimite-asi-ha-sido-la-comparecencia-integra-del-lider-socialista.html",
-       "seccion": "Elecciones"
+       "titular": "Salió mal, pero era la mejor jugada posible: el PSOE cree que Sánchez acertó adelantando las elecciones",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/salio-mal-pero-era-la-mejor-jugada-posible-el-psoe-cree-que-sanchez-acerto-adelantando-las-elecciones.html",
+       "seccion": "España"
       },
       {
-       "titular": "Perfil | Pedro Sánchez, el último baile del jugador eterno",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/el-penultimo-baile-del-jugador-eterno.html",
-       "seccion": "Elecciones Generales"
-      },
-      {
-       "titular": "De lanzarse a las primarias en 2014 a dejar sus cargos tras la derrota electoral del 29-N: los principales momentos de Sánchez en el PSOE",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/de-lanzarse-a-las-primarias-en-2014-a-dejar-sus-cargos-tras-la-derrota-electoral-del-29-n-los-principales-momentos-de-sanchez-en-el-psoe.html",
-       "seccion": "Elecciones Generales"
+       "titular": "Sánchez dimite: ¿quién manda ahora en el PSOE?",
+       "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-01/sanchez-dimite-quien-manda-ahora-en-el-psoe.html",
+       "seccion": "Podcast"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Subraya que la decisión se tomó la misma noche electoral y que no ejercerá como líder de la oposición.",
+     "enfoque": "Subraya la decisión tomada en familia y el encargo a Torró para dirigir una gestora que podría postularse a liderar el partido.",
      "noticias": [
       {
-       "titular": "Pedro Sánchez dimite como secretario general del PSOE tras la derrota electoral del 29-N y no recogerá su acta de diputado",
-       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0d51abfdddff9b428b4583.html",
+       "titular": "Sánchez decidió con su familia su dimisión por la \"derrota contundente\" y pidió a Torró y Montero guardar el secreto antes de dar \"libertad para elegir nuevos liderazgos\"",
+       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0db262e9cf4ad1688b45a1.html",
+       "seccion": "Elecciones Generales"
+      },
+      {
+       "titular": "Torró asume el timón de la transición en el PSOE para formar una Gestora que podría postularse a dirigir ante las reticencias de varias federaciones",
+       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/01/6b0df1aae85ecee1348b459c.html",
        "seccion": "PSOE"
+      },
+      {
+       "titular": "La quiniela de candidatos para la sucesión de Sánchez: Puente, Alegría, Illa y Page son los contados referentes en un PSOE sin relevo \"consolidado\"",
+       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0db13621efa030648b458b.html",
+       "seccion": "Elecciones Generales"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Enmarca la salida como el final de una etapa y recoge el periodo de interinidad con gestora.",
+     "enfoque": "Pone el foco en la sucesión como debate hasta ahora vetado y en el riesgo de un vacío de liderazgo de seis meses.",
      "noticias": [
       {
-       "titular": "Sánchez dimite",
-       "url": "https://www.abc.es/espana/sanchez-dimite-lider-psoe-20261130113604-nt.html",
+       "titular": "El PSOE se inclina por elegir al sucesor de Sánchez después del 23 de mayo",
+       "url": "https://www.abc.es/espana/psoe-inclina-elegir-sucesor-sanchez-partir-junio-20261201012759-nt.html",
        "seccion": ""
       },
       {
-       "titular": "El PSOE se divide entre el homenaje a Sánchez y la exigencia de autocrítica tras su dimisión",
-       "url": "https://www.abc.es/espana/psoe-parte-homenaje-sanchez-exigencia-autocritica-tras-20261130140024-nt.html",
+       "titular": "Joaquín Prat: «Pedro Sánchez dice adiós, se va a su casa y deja al PSOE en las cenizas. Renuncia muy a su estilo, desde el egocentrismo»",
+       "url": "https://www.abc.es/play/television/noticias/joaquin-prat-pedro-sanchez-dice-adios-casa-20261201053000-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "«Esperar obligaría al PSOE a estar seis meses con un vacío de liderazgo en momentos clave»",
+       "url": "https://www.abc.es/espana/esperar-despues-mayo-obligaria-psoe-estar-seis-20261130012855-nt.html",
        "seccion": ""
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Resalta la sorpresa de la renuncia y su peso en la lectura del resultado electoral.",
+     "enfoque": "Enfoca la devolución a los militantes de la decisión sobre el relevo y las primarias como foro sobre pactos.",
      "noticias": [
       {
-       "titular": "Sánchez dimite como secretario general del PSOE tras la derrota electoral",
-       "url": "https://www.lavanguardia.com/politica/20261130/11696893/sanchez-dimite-deja-psoe-manos-gestora-convocara-congreso-mayo.html",
+       "titular": "Sánchez deja la dirección del PSOE y devuelve a los militantes la decisión sobre su relevo",
+       "url": "https://www.lavanguardia.com/politica/20261201/11697450/psoe-desnudo.html",
        "seccion": "Política"
       },
       {
-       "titular": "Sánchez desaparece",
-       "url": "https://www.lavanguardia.com/politica/20261130/11697170/sanchez-desaparece.html",
+       "titular": "Sánchez se va jugando al ajedrez",
+       "url": "https://www.lavanguardia.com/politica/20261201/11697502/sanchez-jugando-ajedrez.html",
        "seccion": "Política"
       },
       {
-       "titular": "El segundo adiós de Pedro Sánchez... diez años después",
-       "url": "https://www.lavanguardia.com/politica/20261130/11697148/segundo-adios-pedro-sanchez-diez-anos.html",
+       "titular": "Arranca el baile sucesorio en el PSOE sin mostrar los aspirantes sus cartas por ahora",
+       "url": "https://www.lavanguardia.com/politica/20261201/11697491/arranca-baile-sucesorio-mostrar-aspirantes-cartas.html",
        "seccion": "Política"
       }
      ]
@@ -86,204 +96,131 @@
    ]
   },
   {
-   "titulo": "Reacciones del PP y Vox tras la dimisión",
-   "resumen": "Feijóo pide respeto y pasar página, mientras Abascal advierte de que Vox hará valer sus votos para cualquier pacto con el PP.",
+   "titulo": "Resultado electoral y mayoría PP-Vox",
+   "resumen": "El PP gana las generales y, con Vox, suma mayoría absoluta; PP y PSOE conservan más del 60% del voto. Las fuerzas de izquierda a la izquierda del PSOE, sobre todo nacionalistas, mejoran escaños según los análisis.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Recoge la ironía del PP en redes y la advertencia de Abascal a Feijóo sobre una investidura con la abstención del PSOE.",
+     "enfoque": "Subraya que PP y PSOE concentran más del 60% del voto y que Vox será la prueba de resistencia de Feijóo; critica el error de previsión del CIS.",
      "noticias": [
       {
-       "titular": "Feijóo pide “respeto” y “pasar página” tras la dimisión de Sánchez",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/feijoo-pide-respeto-y-pasar-pagina-tras-la-dimision-de-sanchez.html",
+       "titular": "El PP y el PSOE conservan más del 60% del voto, pero los populares afrontan una prueba decisiva ante el auge de Vox",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-pp-y-el-psoe-conservan-mas-del-60-del-voto-pero-los-populares-afrontan-una-prueba-decisiva-ante-el-auge-de-vox.html",
        "seccion": "Elecciones Generales"
       },
       {
-       "titular": "Abascal advierte a Feijóo contra la tentación de ser investido con la abstención del PSOE",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/abascal-advierte-a-feijoo-contra-la-tentacion-de-ser-investido-con-la-abstencion-del-psoe.html",
+       "titular": "El abismal error del CIS y la dimisión de Sánchez ponen a Tezanos en la picota",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-abismal-error-del-cis-y-la-dimision-de-sanchez-ponen-a-tezanos-en-la-picota.html",
+       "seccion": "Elecciones Generales"
+      },
+      {
+       "titular": "El 29-N avala la ‘tesis Rufián’: a la izquierda del PSOE lo potente era el soberanismo",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-29-n-avala-la-tesis-rufian-a-la-izquierda-del-psoe-lo-potente-era-el-soberanismo.html",
        "seccion": "Elecciones Generales"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Centra el foco en el contacto entre Abascal y Feijóo y en la falta de fórmulas concretas de Vox.",
+     "enfoque": "Centra el análisis en Gerona y en la mayoría absoluta de las derechas en el conjunto del país.",
      "noticias": [
       {
-       "titular": "Abascal guarda silencio sobre las \"fórmulas\" para cambiar el signo de La Moncloa pero avisa: \"Vamos a hacer valer los votos\"",
-       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0d5d54fdddff93258b45a9.html",
-       "seccion": "Vox"
+       "titular": "\"He votado a Vox contra mi voluntad; hay que limpiar España\": el ex concejal con Pujol que simboliza cómo Gerona echó a Sánchez",
+       "url": "https://www.elmundo.es/cataluna/2026/11/30/6b0dd848fdddffa5708b457a.html",
+       "seccion": "NLPremium"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Destaca el mensaje de Feijóo sobre el fin de los muros y el análisis de los programas comunes de PP y Vox.",
+     "enfoque": "Detalla la cifra de escaños del PP (134) y de Vox (52) y las propuestas de ambos sobre el ingreso mínimo vital.",
      "noticias": [
       {
-       "titular": "Feijóo pide «respeto» tras la dimisión de Sánchez y mira al futuro: «Se acabaron los muros»",
-       "url": "https://www.abc.es/espana/primera-reaccion-pp-dimision-sanchez-casa-hora-20261130121941-nt.html",
+       "titular": "Qué va a pasar con el ingreso mínimo vital tras los resultados de las elecciones: las propuestas de PP y Vox",
+       "url": "https://www.abc.es/economia/cuentas-corrientes/pasar-ingreso-minimo-vital-tras-resultados-elecciones-20261130125659-nt.html",
        "seccion": ""
-      },
-      {
-       "titular": "Líneas rojas y puntos en común entre los programas del PP y Vox",
-       "url": "https://www.abc.es/espana/van-chocar-pp-vox-gobiernan-juntos-20261130011259-nt.html",
-       "seccion": ""
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Incluye el mensaje de Feijóo y la advertencia de Abascal sobre el peso de sus votos y los casos de Adamuz, Urda y Ceuta.",
-     "noticias": [
-      {
-       "titular": "Feijóo pide “pasar página” ante la dimisión de Sánchez y Abascal, “un juicio justo”",
-       "url": "https://www.lavanguardia.com/politica/20261130/11696963/feijoo-pide-respeto-dimision-sanchez-espana-pasa-pagina.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "Abascal indica que hay fórmulas diversas para pactar con el PP y avisa del peso de sus votos",
-       "url": "https://www.lavanguardia.com/politica/20261130/11697105/abascal-indica-hay-formulas-diversas-pactar-pp-avisa-peso-votos.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "El PP da por hecho que “sin duda” habrá gobierno de Feijóo en enero",
-       "url": "https://www.lavanguardia.com/politica/20261130/11696899/pp-da-hecho-enero-habra-gobierno-duda.html",
-       "seccion": "Política"
       }
      ]
     }
    ]
   },
   {
-   "titulo": "Resultado electoral y giro a la derecha",
-   "resumen": "El bloque PP-Vox obtiene mayoría absoluta con 187 escaños según El Mundo, con una participación del 79,5%. La izquierda retrocede de forma notable y Podemos queda con dos escaños.",
+   "titulo": "Negociación PP-Vox e investidura",
+   "resumen": "Feijóo abre la negociación con Vox sin fecha cerrada y apunta a una investidura en enero. Génova prepara reformas en vivienda, fiscalidad y regeneración para los primeros días de gobierno.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Analiza la derechización en todas las provincias y grandes ciudades y el impacto internacional del nuevo escenario.",
+     "enfoque": "Recoge la postura de Feijóo de priorizar un buen acuerdo frente a uno rápido, y la expectativa de barones de ver a Vox en el Gobierno.",
      "noticias": [
       {
-       "titular": "Derechización récord: las claves de las elecciones en siete gráficos",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/derechizacion-record-las-claves-de-las-elecciones-en-siete-graficos.html",
-       "seccion": "Elecciones Generales"
-      },
-      {
-       "titular": "¿Qué impacto tendrá a nivel internacional la victoria del PP y Vox el 29-N?: claves del giro de España en política exterior",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/que-impacto-tendra-a-nivel-internacional-la-victoria-del-pp-y-vox-el-29-n-claves-del-giro-de-espana-en-politica-exterior.html",
-       "seccion": "Elecciones Generales"
-      },
-      {
-       "titular": "Irene Montero deja su escaño como eurodiputada y abandona la política",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/podemos-se-hunde-en-las-urnas-y-deja-a-irene-montero-sin-escano.html",
-       "seccion": "Elecciones Generales"
+       "titular": "Feijóo inicia de cero la negociación con Abascal: “Es mejor un buen acuerdo que uno rápido”",
+       "url": "https://elpais.com/espana/2026-12-01/feijoo-inicia-de-cero-la-negociacion-con-abascal-es-mejor-un-buen-acuerdo-que-uno-rapido.html",
+       "seccion": "Pactos postelectorales"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Destaca la cifra de escaños del bloque de derechas y la caída de la izquierda, junto con el hundimiento de Podemos.",
+     "enfoque": "Describe el plan de Feijóo de tres baterías de reformas al inicio de su Gobierno y los contactos con Moncloa para la transición.",
      "noticias": [
       {
-       "titular": "Los resultados de las elecciones del 29-N, calle a calle",
-       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0c9dfcfc6c83610c8b458f.html",
+       "titular": "Feijóo lanzará tres \"baterías\" de reformas de vivienda, fiscalidad y regeneración en los primeros días de Gobierno: \"Va a comenzar a saco\"",
+       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0db2c9e85ece8f438b459e.html",
        "seccion": "Elecciones Generales"
-      },
-      {
-       "titular": "La muerte en tres actos de Podemos hasta el 29-N: de la \"ilusión\" a la deriva \"tóxica\" y empresarial de una \"minoría\"",
-       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0d76bce85ecec6538b45a2.html",
-       "seccion": "Podemos"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Recoge la noche electoral en Génova y la mayoría absoluta de la derecha.",
-     "noticias": [
-      {
-       "titular": "El fiestón del PP en el que apareció Albert Rivera",
-       "url": "https://www.abc.es/espana/fieston-pp-aparecio-albert-rivera-20261130160257-nt.html",
-       "seccion": ""
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Titula con la victoria clara del bloque PP-Vox y los 52 escaños de Vox.",
+     "enfoque": "Recoge la reclamación de Albiol de tener voz en la agenda catalana de Feijóo y la petición de los propietarios de derogar la ley de Vivienda.",
      "noticias": [
       {
-       "titular": "España, a la derecha",
-       "url": "https://www.lavanguardia.com/politica/20261130/11696490/espana-derecha.html",
+       "titular": "Albiol reclama tener voz en la agenda catalana de Feijóo",
+       "url": "https://www.lavanguardia.com/politica/20261201/11697395/albiol-reclama-voz-agenda-catalana-feijoo.html",
        "seccion": "Política"
       },
       {
-       "titular": "España gira a la derecha",
-       "url": "https://www.lavanguardia.com/opinion/20261130/11696481/espana-gira-derecha.html",
-       "seccion": "Opinión"
+       "titular": "Los propietarios catalanes piden al futuro Gobierno de Feijóo derogar la ley de Vivienda",
+       "url": "https://www.lavanguardia.com/economia/20261130/11697240/propietarios-catalanes-piden-futuro-gobierno-feijoo-derogar-ley-vivienda.html",
+       "seccion": "Economía"
       }
      ]
     }
    ]
   },
   {
-   "titulo": "Crisis y futuro del PSOE tras el 29-N",
-   "resumen": "Dirigentes socialistas piden autocrítica y revisión del partido, mientras Illa descarta relevar a Sánchez al frente de la formación.",
+   "titulo": "Causas judiciales que afectan a Sánchez y al PSOE",
+   "resumen": "Varias causas judiciales siguen abiertas contra Sánchez y el PSOE, y la pérdida del aforamiento del líder es uno de los escenarios que se abren. La designación del próximo fiscal general será clave.",
    "medios": [
     {
-     "medio": "elpais",
-     "enfoque": "Señala que Illa se descarta como sucesor y seguirá como primer secretario del PSC y president.",
-     "noticias": [
-      {
-       "titular": "Salvador Illa se descarta como sucesor de Pedro Sánchez al frente del PSOE",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/salvador-illa-se-descarta-como-sucesor-de-pedro-sanchez-al-frente-del-psoe.html",
-       "seccion": "Elecciones Generales"
-      },
-      {
-       "titular": "Resultados de las elecciones generales 29N, en directo | El exministro Puente: “Ha triunfado un proyecto de eliminación del adversario, incluso física”",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/resultados-y-reacciones-tras-las-elecciones-generales-29n-en-directo.html",
-       "seccion": "Elecciones Generales"
-      }
-     ]
-    },
-    {
      "medio": "elmundo",
-     "enfoque": "Recoge la petición de autocrítica y repensar el partido entre cargos socialistas.",
+     "enfoque": "Señala las instrucciones que afectan al partido, a exsecretarios de Organización y al propio Sánchez, incluido el caso 'el one' y la financiación.",
      "noticias": [
       {
-       "titular": "Cargos del PSOE piden ya \"autocrítica\" y \"repensar\" el partido tras perder las elecciones generales del 29-N",
-       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0d432ce4d4d8587f8b459e.html",
-       "seccion": "Artículos Raúl Piña"
+       "titular": "Las dos pesadillas judiciales de Sánchez: \"el one\" y la financiación del PSOE le persiguen en su adiós",
+       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0db3a1e85ece75068b45ac.html",
+       "seccion": "Elecciones Generales"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Describe la división entre el homenaje a Sánchez y las voces que piden autocrítica, y sitúa a Illa como principal referente del sanchismo.",
+     "enfoque": "Cuenta ocho causas judiciales que salpican a Sánchez y explica que perdería el aforamiento al dejar el escaño.",
      "noticias": [
       {
-       "titular": "El PSOE se divide entre el homenaje a Sánchez y la exigencia de autocrítica tras su dimisión",
-       "url": "https://www.abc.es/espana/psoe-parte-homenaje-sanchez-exigencia-autocritica-tras-20261130140024-nt.html",
-       "seccion": ""
-      },
-      {
-       "titular": "Illa se queda solo como gran baluarte del sanchismo",
-       "url": "https://www.abc.es/espana/cataluna/illa-queda-solo-gran-baluarte-sanchismo-20261130122515-nt.html",
+       "titular": "Ocho causas judiciales salpican a Sánchez",
+       "url": "https://www.abc.es/espana/ocho-causas-judiciales-salpican-sanchez-queda-aforamiento-20261130012919-nt.html",
        "seccion": ""
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Recoge que el PSC descarta que Illa presida la gestora y que ERC descarta un gobierno de concentración en Cataluña.",
+     "enfoque": "Vincula el futuro judicial del presidente con el nombramiento del fiscal general del Estado.",
      "noticias": [
       {
-       "titular": "El PSC descarta que Illa suceda a Sánchez y que forme un Govern de unidad progresista",
-       "url": "https://www.lavanguardia.com/politica/20261130/11697191/psc-descarta-illa-suceda-sanchez-forme-govern-unidad-progresista.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "ERC seguirá “ayudando” al Govern de Illa pero descarta un Executiu de concentración",
-       "url": "https://www.lavanguardia.com/politica/20261130/11697121/erc-seguira-ayudando-gobernabilidad-catalunya-descarta-executiu-concentracion.html",
+       "titular": "Pedro Sánchez, en la diana de las causas judiciales que afectan al PSOE",
+       "url": "https://www.lavanguardia.com/politica/20261201/11697425/pedro-sanchez-diana-causas-judiciales-afectan-psoe.html",
        "seccion": "Política"
       }
      ]
@@ -295,220 +232,220 @@
   {
    "medio": "elpais",
    "nombre": "El País",
-   "resumen": "Prioriza la dimisión de Sánchez con perfiles y análisis de su trayectoria, junto con los datos de la derechización y las encuestas. Dedica espacio también a la política exterior y al impacto del resultado en Podemos.",
+   "resumen": "Prioriza la lectura política del resultado: la dimisión de Sánchez, el futuro del PSOE y la prueba que supone Vox para Feijóo. Dedica también espacio a análisis electorales y a la pérdida de referencia de Ayuso.",
    "noticias": [
     {
-     "titular": "Sánchez dimite como secretario general del PSOE tras la derrota electoral del 29-N y anuncia que no recogerá su acta de diputado",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/sanchez-dimite-como-secretario-general-del-psoe-tras-la-derrota-electoral-del-29-n.html",
+     "titular": "El PSOE encaja la dimisión de Pedro Sánchez y negocia una gestora que evite la explosión interna antes de las municipales",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-psoe-encaja-la-dimision-de-pedro-sanchez-y-negocia-una-gestora-que-evite-la-explosion-interna-antes-de-las-municipales.html",
      "seccion": "Elecciones Generales",
-     "resumen": "Sánchez dimite como secretario general del PSOE y no recogerá su acta; el comité federal del fin de semana aprobará la gestora."
+     "resumen": "El PSOE negocia una gestora de transición con Patxi López y Rebeca Torró como opciones, para evitar una crisis interna antes de las municipales."
     },
     {
-     "titular": "Derechización récord: las claves de las elecciones en siete gráficos",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/derechizacion-record-las-claves-de-las-elecciones-en-siete-graficos.html",
+     "titular": "El PP y el PSOE conservan más del 60% del voto, pero los populares afrontan una prueba decisiva ante el auge de Vox",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-pp-y-el-psoe-conservan-mas-del-60-del-voto-pero-los-populares-afrontan-una-prueba-decisiva-ante-el-auge-de-vox.html",
      "seccion": "Elecciones Generales",
-     "resumen": "El giro a la derecha se dio en todas las provincias y grandes ciudades, impulsado por antiguos votantes socialistas y nuevos votantes."
+     "resumen": "PP y PSOE suman más del 60% del voto, pero el PP afronta el reto de Vox, que no alcanza los apoyos de la ultraderecha en Italia o Francia."
     },
     {
-     "titular": "Feijóo pide “respeto” y “pasar página” tras la dimisión de Sánchez",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/feijoo-pide-respeto-y-pasar-pagina-tras-la-dimision-de-sanchez.html",
-     "seccion": "Elecciones Generales",
-     "resumen": "El PP reacciona con ironía en redes a la salida de Sánchez y pide pasar página."
+     "titular": "Feijóo inicia de cero la negociación con Abascal: “Es mejor un buen acuerdo que uno rápido”",
+     "url": "https://elpais.com/espana/2026-12-01/feijoo-inicia-de-cero-la-negociacion-con-abascal-es-mejor-un-buen-acuerdo-que-uno-rapido.html",
+     "seccion": "Pactos postelectorales",
+     "resumen": "Feijóo inicia la negociación con Vox sin plazos y con la investidura apuntada para la tercera semana de enero."
     },
     {
-     "titular": "Abascal advierte a Feijóo contra la tentación de ser investido con la abstención del PSOE",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/abascal-advierte-a-feijoo-contra-la-tentacion-de-ser-investido-con-la-abstencion-del-psoe.html",
+     "titular": "El abismal error del CIS y la dimisión de Sánchez ponen a Tezanos en la picota",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-abismal-error-del-cis-y-la-dimision-de-sanchez-ponen-a-tezanos-en-la-picota.html",
      "seccion": "Elecciones Generales",
-     "resumen": "Abascal advierte a Feijóo de que no debe ser investido con la abstención del PSOE y le pide pactar con Vox."
+     "resumen": "El CIS había dado ventaja al PSOE de diez puntos; el resultado final dio al PP el mayor diferencial de la historia y pone en cuestión al organismo."
     },
     {
-     "titular": "Salvador Illa se descarta como sucesor de Pedro Sánchez al frente del PSOE",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/salvador-illa-se-descarta-como-sucesor-de-pedro-sanchez-al-frente-del-psoe.html",
+     "titular": "El 29-N avala la ‘tesis Rufián’: a la izquierda del PSOE lo potente era el soberanismo",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-29-n-avala-la-tesis-rufian-a-la-izquierda-del-psoe-lo-potente-era-el-soberanismo.html",
      "seccion": "Elecciones Generales",
-     "resumen": "Illa descarta ser el sucesor de Sánchez y seguirá al frente del PSC y la Generalitat."
+     "resumen": "Los partidos nacionalistas (ERC, Bildu, BNG y Adelante Andalucía) mejoran sus escaños mientras Frente Amplio retrocede."
     },
     {
-     "titular": "¿Qué impacto tendrá a nivel internacional la victoria del PP y Vox el 29-N?: claves del giro de España en política exterior",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/que-impacto-tendra-a-nivel-internacional-la-victoria-del-pp-y-vox-el-29-n-claves-del-giro-de-espana-en-politica-exterior.html",
-     "seccion": "Elecciones Generales",
-     "resumen": "Análisis del posible impacto internacional: más distancia con Marruecos, acercamiento a EE UU y giro hacia Latinoamérica."
-    },
-    {
-     "titular": "Irene Montero deja su escaño como eurodiputada y abandona la política",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/podemos-se-hunde-en-las-urnas-y-deja-a-irene-montero-sin-escano.html",
-     "seccion": "Elecciones Generales",
-     "resumen": "Irene Montero deja su escaño en el Parlamento Europeo y Podemos solo logra dos escaños por acuerdos con otras formaciones."
-    },
-    {
-     "titular": "¿Acertaron las encuestas? El promedio casi clavó el resultado",
-     "url": "https://elpais.com/espana/2026-12-01/acertaron-las-encuestas-el-promedio-casi-clavo-el-resultado.html",
+     "titular": "Salió mal, pero era la mejor jugada posible: el PSOE cree que Sánchez acertó adelantando las elecciones",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/salio-mal-pero-era-la-mejor-jugada-posible-el-psoe-cree-que-sanchez-acerto-adelantando-las-elecciones.html",
      "seccion": "España",
-     "resumen": "Las encuestas acertaron en general; el CIS sobreestimó a la izquierda."
+     "resumen": "Dirigentes del PSOE creen que adelantar las elecciones fue acertado y ven margen para que los territorios se distancien de Sánchez."
+    },
+    {
+     "titular": "La incógnita de una Ayuso sin Sánchez",
+     "url": "https://elpais.com/espana/madrid/2026-12-01/y-ahora-que-ayuso.html",
+     "seccion": "Comunidad de Madrid",
+     "resumen": "La salida de Sánchez deja a Ayuso sin el adversario sobre el que ha construido su perfil político."
+    },
+    {
+     "titular": "El PP se abre paso en los municipios más ricos de Cataluña: “Aquí tenemos ‘expats’, no inmigrantes”",
+     "url": "https://elpais.com/espana/catalunya/2026-12-01/el-pp-se-abre-paso-en-los-municipios-mas-ricos-de-cataluna-aqui-tenemos-expats-no-inmigrantes.html",
+     "seccion": "Cataluña",
+     "resumen": "El PP gana terreno en municipios de renta alta de Cataluña, incluidos feudos de Junts como Sant Cugat."
     }
    ]
   },
   {
    "medio": "elmundo",
    "nombre": "El Mundo",
-   "resumen": "Pone el foco en la cifra de escaños del bloque de derechas, la caída de la izquierda y el final de Podemos. Incluye también la agenda del nuevo Gobierno y varios asuntos judiciales y económicos.",
+   "resumen": "Pone el foco en la sucesión de Sánchez, los candidatos posibles y las causas judiciales que le afectan. Recoge también la agenda que espera al nuevo Gobierno del PP, incluida la exterior y la económica.",
    "noticias": [
     {
-     "titular": "Pedro Sánchez dimite como secretario general del PSOE tras la derrota electoral del 29-N y no recogerá su acta de diputado",
-     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0d51abfdddff9b428b4583.html",
-     "seccion": "PSOE",
-     "resumen": "Sánchez deja la secretaría general del PSOE tras la derrota, decidió la renuncia la misma noche electoral y no ejercerá como líder de la oposición."
-    },
-    {
-     "titular": "Los resultados de las elecciones del 29-N, calle a calle",
-     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0c9dfcfc6c83610c8b458f.html",
+     "titular": "Sánchez decidió con su familia su dimisión por la \"derrota contundente\" y pidió a Torró y Montero guardar el secreto antes de dar \"libertad para elegir nuevos liderazgos\"",
+     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0db262e9cf4ad1688b45a1.html",
      "seccion": "Elecciones Generales",
-     "resumen": "El bloque de derechas suma 187 escaños con una participación del 79,5%, la segunda más alta de la historia."
+     "resumen": "Sánchez dimite tras decidirlo con su familia y pide a Torró y Montero mantener el secreto mientras se elige nuevo liderazgo."
     },
     {
-     "titular": "Hacia la formación del nuevo Gobierno: todas las fechas, todos los trámites y un presidente en funciones dimitido como líder del PSOE",
-     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0d4a07e9cf4ae2038b459b.html",
-     "seccion": "PP",
-     "resumen": "Calendario de la formación del Gobierno: escrutinio general el 4 de diciembre y trámites posteriores."
+     "titular": "Torró asume el timón de la transición en el PSOE para formar una Gestora que podría postularse a dirigir ante las reticencias de varias federaciones",
+     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/01/6b0df1aae85ecee1348b459c.html",
+     "seccion": "PSOE",
+     "resumen": "Torró asume la transición al frente de una gestora que podría postularse a dirigir el partido, con posible integración de Montero."
     },
     {
-     "titular": "Abascal guarda silencio sobre las \"fórmulas\" para cambiar el signo de La Moncloa pero avisa: \"Vamos a hacer valer los votos\"",
-     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0d5d54fdddff93258b45a9.html",
-     "seccion": "Vox",
-     "resumen": "Abascal no concreta fórmulas de gobierno pero advierte de que hará valer sus votos; ya ha hablado con Feijóo."
+     "titular": "La quiniela de candidatos para la sucesión de Sánchez: Puente, Alegría, Illa y Page son los contados referentes en un PSOE sin relevo \"consolidado\"",
+     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0db13621efa030648b458b.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "Puente, Alegría, Illa y Page aparecen como referentes para la sucesión en un PSOE sin relevo consolidado."
     },
     {
-     "titular": "La muerte en tres actos de Podemos hasta el 29-N: de la \"ilusión\" a la deriva \"tóxica\" y empresarial de una \"minoría\"",
-     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0d76bce85ecec6538b45a2.html",
-     "seccion": "Podemos",
-     "resumen": "Podemos pasa de 5,2 millones de votos en 2015 a 91.900 en estas elecciones."
+     "titular": "Las dos pesadillas judiciales de Sánchez: \"el one\" y la financiación del PSOE le persiguen en su adiós",
+     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0db3a1e85ece75068b45ac.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "Sánchez afronta causas judiciales relativas al caso 'el one' y a la financiación del PSOE, que seguirán tras su salida de la política."
     },
     {
-     "titular": "Cargos del PSOE piden ya \"autocrítica\" y \"repensar\" el partido tras perder las elecciones generales del 29-N",
-     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0d432ce4d4d8587f8b459e.html",
-     "seccion": "Artículos Raúl Piña",
-     "resumen": "Cargos socialistas piden autocrítica y repensar el partido tras perder La Moncloa."
+     "titular": "Los grandes bancos de inversión respaldan la victoria del PP, pero alertan del \"riesgo\" que supone Vox para el crecimiento de la economía española",
+     "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/01/6b0d5c44e4d4d8b8488b4599.html",
+     "seccion": "Artículos Laura de la Quintana",
+     "resumen": "Grandes bancos de inversión respaldan la victoria del PP, aunque señalan el riesgo que supone Vox por sus postulados antiinmigración."
     },
     {
-     "titular": "La Audiencia ve \"sospechas de corrupción\" en las cuentas de los Pujol en Andorra pero rechaza la asociación ilícita y solo condena a dos de ellos por fraude fiscal",
-     "url": "https://www.elmundo.es/espana/2026/11/30/6b0d76ebfc6c83d4518b45a7.html",
-     "seccion": "Jordi Pujol Ferrusola",
-     "resumen": "La Audiencia Nacional condena a Jordi Pujol Ferrusola a 16 años por delitos contra Hacienda, aunque rechaza la asociación ilícita."
+     "titular": "Feijóo lanzará tres \"baterías\" de reformas de vivienda, fiscalidad y regeneración en los primeros días de Gobierno: \"Va a comenzar a saco\"",
+     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0db2c9e85ece8f438b459e.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "Feijóo prepara tres bloques de reformas (vivienda, fiscalidad y regeneración) para los primeros días de Gobierno."
     },
     {
-     "titular": "Sánchez se va disparando la factura de fondos europeos que ya ha perdido España a 824 millones y con siete incumplimientos más en el último pago",
-     "url": "https://www.elmundo.es/economia/2026/11/30/6b0da935e85ece6c6d8b45af.html",
+     "titular": "El voto mulsumán, clave en el 'sorpasso' del PSOE en Melilla mientras el PP denuncia un pucherazo: \"Entraron desde Nador con DNI español\"",
+     "url": "https://www.elmundo.es/espana/2026/11/30/6b0d52eafdddff77628b4584.html",
+     "seccion": "Melilla",
+     "resumen": "El PSOE gana en Melilla por primera vez en 33 años y el PP denuncia irregularidades en el voto."
+    },
+    {
+     "titular": "Agenda exterior y europea de urgencia",
+     "url": "https://www.elmundo.es/internacional/2026/12/01/6b0dae79fdddffcb278b45b8.html",
      "seccion": "",
-     "resumen": "Bruselas aprueba un desembolso parcial de fondos europeos y España pierde definitivamente 824 millones."
+     "resumen": "Feijóo heredará una agenda exterior y europea compleja y urge recuperar alianzas."
     }
    ]
   },
   {
    "medio": "abc",
    "nombre": "ABC",
-   "resumen": "Combina la dimisión de Sánchez y las reacciones políticas con asuntos judiciales (caso Plus Ultra, Pujol) y económicos (euríbor). Presta atención también a la lectura de la derecha tras las elecciones.",
+   "resumen": "Combina la crisis del PSOE con información práctica y social, como permisos laborales, ayudas o empleo. Destaca también las consecuencias del resultado para las políticas de vivienda y de ingreso mínimo.",
    "noticias": [
     {
-     "titular": "Sánchez dimite",
-     "url": "https://www.abc.es/espana/sanchez-dimite-lider-psoe-20261130113604-nt.html",
+     "titular": "El PSOE se inclina por elegir al sucesor de Sánchez después del 23 de mayo",
+     "url": "https://www.abc.es/espana/psoe-inclina-elegir-sucesor-sanchez-partir-junio-20261201012759-nt.html",
      "seccion": "",
-     "resumen": "Sánchez anuncia en la ejecutiva de Ferraz su dimisión como líder y abre un periodo de interinidad con una gestora."
+     "resumen": "La sucesión de Sánchez se aplazaría después del 23 de mayo, en un proceso de relevo activado de forma acelerada."
     },
     {
-     "titular": "Feijóo pide «respeto» tras la dimisión de Sánchez y mira al futuro: «Se acabaron los muros»",
-     "url": "https://www.abc.es/espana/primera-reaccion-pp-dimision-sanchez-casa-hora-20261130121941-nt.html",
+     "titular": "Joaquín Prat: «Pedro Sánchez dice adiós, se va a su casa y deja al PSOE en las cenizas. Renuncia muy a su estilo, desde el egocentrismo»",
+     "url": "https://www.abc.es/play/television/noticias/joaquin-prat-pedro-sanchez-dice-adios-casa-20261201053000-nt.html",
      "seccion": "",
-     "resumen": "Feijóo pide respeto y afirma que se acabaron los muros, en un mensaje en redes sociales."
+     "resumen": "Joaquín Prat sostiene que la dimisión deja al PSOE en una situación de debilidad tras ocho años de Sánchez en Moncloa."
     },
     {
-     "titular": "Líneas rojas y puntos en común entre los programas del PP y Vox",
-     "url": "https://www.abc.es/espana/van-chocar-pp-vox-gobiernan-juntos-20261130011259-nt.html",
+     "titular": "Qué va a pasar con el ingreso mínimo vital tras los resultados de las elecciones: las propuestas de PP y Vox",
+     "url": "https://www.abc.es/economia/cuentas-corrientes/pasar-ingreso-minimo-vital-tras-resultados-elecciones-20261130125659-nt.html",
      "seccion": "",
-     "resumen": "Análisis de los puntos en común y las líneas rojas entre los programas del PP y Vox ante una posible coalición."
+     "resumen": "El PP suma 134 escaños y con Vox alcanza mayoría absoluta; ambos partidos proponen cambios en el ingreso mínimo vital."
     },
     {
-     "titular": "El fiestón del PP en el que apareció Albert Rivera",
-     "url": "https://www.abc.es/espana/fieston-pp-aparecio-albert-rivera-20261130160257-nt.html",
+     "titular": "Ocho causas judiciales salpican a Sánchez",
+     "url": "https://www.abc.es/espana/ocho-causas-judiciales-salpican-sanchez-queda-aforamiento-20261130012919-nt.html",
      "seccion": "",
-     "resumen": "Crónica de la noche electoral en Génova, con la mayoría absoluta de la derecha y una participación histórica."
+     "resumen": "Ocho causas judiciales salpican a Sánchez, que perderá el aforamiento al no recoger su acta de diputado."
     },
     {
-     "titular": "El PSOE se divide entre el homenaje a Sánchez y la exigencia de autocrítica tras su dimisión",
-     "url": "https://www.abc.es/espana/psoe-parte-homenaje-sanchez-exigencia-autocritica-tras-20261130140024-nt.html",
+     "titular": "Sánchez comunicó la dimisión a su 'núcleo duro' la noche electoral",
+     "url": "https://www.abc.es/espana/sanchez-comunico-dimision-nucleo-duro-noche-electoral-20261201012823-nt.html",
      "seccion": "",
-     "resumen": "El PSOE se divide entre homenajear a Sánchez y exigir autocrítica tras su renuncia."
+     "resumen": "El adelanto electoral se planteó como plebiscito sobre Sánchez, y su dimisión se comunicó al núcleo duro la noche electoral."
     },
     {
-     "titular": "Illa se queda solo como gran baluarte del sanchismo",
-     "url": "https://www.abc.es/espana/cataluna/illa-queda-solo-gran-baluarte-sanchismo-20261130122515-nt.html",
+     "titular": "Marruecos y Gaza, las claves del 'milagro' del PSOE en Melilla el 29N",
+     "url": "https://www.abc.es/espana/andalucia/marruecos-gaza-claves-milagro-psoe-melilla-29n-20261201070440-nts.html",
      "seccion": "",
-     "resumen": "Illa queda como principal referente institucional del sanchismo tras la salida de Sánchez."
+     "resumen": "El PSOE gana en Melilla con una participación que sube un 25% y 19.990 votos, según el análisis publicado."
     },
     {
-     "titular": "La Audiencial Nacional condena a 16 años de prisión a Jordi Pujol Ferrusola por cinco delitos fiscales",
-     "url": "https://www.abc.es/espana/cataluna/audiencia-nacional-condena-anos-prision-jordi-pujol-20261130141351-nt.html",
+     "titular": "Los Mossos y la Guardia Civil despliegan 1.000 agentes en Barcelona y en Madrid en una operación contra el tráfico de drogas",
+     "url": "https://www.abc.es/espana/mossos-guardia-civil-despliegan-1000-agentes-barcelona-20261201072451-nt.html",
      "seccion": "",
-     "resumen": "La Audiencia Nacional condena a Jordi Pujol Ferrusola a 16 años de prisión por cinco delitos fiscales."
+     "resumen": "Mossos y Guardia Civil despliegan unos 1.000 agentes en Barcelona y Madrid contra el tráfico de drogas, con más de 35 registros previstos."
     },
     {
-     "titular": "Una de las hijas de Zapatero defiende sus trabajos para la empresa de Julio Martínez y niega comisiones a su padre",
-     "url": "https://www.abc.es/espana/hijas-zapatero-defiende-trabajos-empresa-julio-martinez-20261130113418-nt.html",
+     "titular": "Nuevo permiso retribuido para acompañar en la eutanasia: requisitos y cómo pedirlo",
+     "url": "https://www.abc.es/economia/cuentas-corrientes/nuevo-permiso-retribuido-acompanar-eutanasia-requisitos-pedirlo-20261201010843-nt.html",
      "seccion": "",
-     "resumen": "Una hija de Zapatero defiende ante el juez del caso Plus Ultra los trabajos para una empresa y niega comisiones a su padre."
+     "resumen": "Entra en vigor un permiso retribuido para acompañar a un allegado en la eutanasia, aprobado por real decreto-ley."
     }
    ]
   },
   {
    "medio": "lavanguardia",
    "nombre": "La Vanguardia",
-   "resumen": "Pone el acento en la dimisión de Sánchez como hecho sorpresivo y en la victoria del bloque PP-Vox. Dedica atención a la política catalana y a los escaños en distintas provincias.",
+   "resumen": "Dedica su portada a la sucesión del PSOE y al impacto en Cataluña, con el retroceso del PSC y el avance de PP y Vox. Incluye también la repercusión internacional del giro en España y la sentencia contra Jordi Pujol Ferrusola.",
    "noticias": [
     {
-     "titular": "Sánchez dimite como secretario general del PSOE tras la derrota electoral",
-     "url": "https://www.lavanguardia.com/politica/20261130/11696893/sanchez-dimite-deja-psoe-manos-gestora-convocara-congreso-mayo.html",
+     "titular": "Sánchez deja la dirección del PSOE y devuelve a los militantes la decisión sobre su relevo",
+     "url": "https://www.lavanguardia.com/politica/20261201/11697450/psoe-desnudo.html",
      "seccion": "Política",
-     "resumen": "Sánchez anuncia ante la ejecutiva de Ferraz su dimisión como secretario general y no recogerá su acta de diputado."
+     "resumen": "Sánchez deja la dirección del PSOE y traslada a los militantes la decisión sobre el relevo."
     },
     {
-     "titular": "El segundo adiós de Pedro Sánchez... diez años después",
-     "url": "https://www.lavanguardia.com/politica/20261130/11697148/segundo-adios-pedro-sanchez-diez-anos.html",
+     "titular": "Catalunya ya no es tan isla",
+     "url": "https://www.lavanguardia.com/politica/20261201/11697459/catalunya-isla.html",
      "seccion": "Política",
-     "resumen": "La salida de Sánchez pone fin a una trayectoria política acelerada, tras la derrota frente a PP y Vox."
+     "resumen": "El retroceso del PSC y el avance de PP y Vox redibujan el escenario político catalán."
     },
     {
-     "titular": "España, a la derecha",
-     "url": "https://www.lavanguardia.com/politica/20261130/11696490/espana-derecha.html",
-     "seccion": "Política",
-     "resumen": "Tras la victoria del bloque PP-Vox, Vox obtiene 52 escaños, lo que da una clara mayoría a la derecha."
+     "titular": "El triunfo de PP y Vox en España da impulso a la ola derechista en la UE",
+     "url": "https://www.lavanguardia.com/internacional/20261201/11697410/triunfo-pp-vox-espana-da-impulso-ola-derechista-ue.html",
+     "seccion": "Internacional",
+     "resumen": "El resultado en España da impulso a las fuerzas conservadoras en la UE, que podrían sumar victorias en países clave."
     },
     {
-     "titular": "El PP da por hecho que “sin duda” habrá gobierno de Feijóo en enero",
-     "url": "https://www.lavanguardia.com/politica/20261130/11696899/pp-da-hecho-enero-habra-gobierno-duda.html",
+     "titular": "Los líderes de la derecha en todo el mundo celebran el giro conservador en España",
+     "url": "https://www.lavanguardia.com/politica/20261130/11696896/lideres-derecha-mundo-celebran-giro-conservador-espana.html",
      "seccion": "Política",
-     "resumen": "El PP da por hecho un gobierno de Feijóo en enero y descarta un gobierno de rodillo."
+     "resumen": "Líderes de la derecha internacional celebran el giro en España; el Kremlin se muestra dispuesto a cooperar con PP y Vox si moderan su postura sobre Rusia."
     },
     {
-     "titular": "Abascal indica que hay fórmulas diversas para pactar con el PP y avisa del peso de sus votos",
-     "url": "https://www.lavanguardia.com/politica/20261130/11697105/abascal-indica-hay-formulas-diversas-pactar-pp-avisa-peso-votos.html",
-     "seccion": "Política",
-     "resumen": "Abascal habla de fórmulas diversas para pactar con el PP y descarta pasar página con Sánchez."
+     "titular": "Los propietarios catalanes piden al futuro Gobierno de Feijóo derogar la ley de Vivienda",
+     "url": "https://www.lavanguardia.com/economia/20261130/11697240/propietarios-catalanes-piden-futuro-gobierno-feijoo-derogar-ley-vivienda.html",
+     "seccion": "Economía",
+     "resumen": "Propietarios catalanes piden al futuro Gobierno derogar la ley de Vivienda, con el tope de alquileres en el punto de mira."
     },
     {
-     "titular": "El PSC descarta que Illa suceda a Sánchez y que forme un Govern de unidad progresista",
-     "url": "https://www.lavanguardia.com/politica/20261130/11697191/psc-descarta-illa-suceda-sanchez-forme-govern-unidad-progresista.html",
+     "titular": "Las claves de la sentencia a Jordi Pujol Ferrusola: condenas, absoluciones y la incógnita del dinero en Andorra",
+     "url": "https://www.lavanguardia.com/politica/20261130/11697452/claves-sentencia-jordi-pujol-ferrusola-condenas-absoluciones-incognita-dinero-andorra.html",
      "seccion": "Política",
-     "resumen": "El PSC descarta que Illa suceda a Sánchez y que presida la gestora del PSOE."
+     "resumen": "Jordi Pujol Ferrusola es condenado a 16 años de cárcel por delito fiscal y a una multa de 8 millones."
     },
     {
-     "titular": "ERC seguirá “ayudando” al Govern de Illa pero descarta un Executiu de concentración",
-     "url": "https://www.lavanguardia.com/politica/20261130/11697121/erc-seguira-ayudando-gobernabilidad-catalunya-descarta-executiu-concentracion.html",
+     "titular": "Arranca el baile sucesorio en el PSOE sin mostrar los aspirantes sus cartas por ahora",
+     "url": "https://www.lavanguardia.com/politica/20261201/11697491/arranca-baile-sucesorio-mostrar-aspirantes-cartas.html",
      "seccion": "Política",
-     "resumen": "Junqueras pide no forzar elecciones catalanas anticipadas y ERC seguirá apoyando al Govern de Illa."
+     "resumen": "Los aspirantes a suceder a Sánchez aún no muestran sus cartas en un proceso que se dirime fuera de la vista pública."
     },
     {
-     "titular": "España gira a la derecha",
-     "url": "https://www.lavanguardia.com/opinion/20261130/11696481/espana-gira-derecha.html",
-     "seccion": "Opinión",
-     "resumen": "Opinión sobre el giro a la derecha y el mensaje de Feijóo de gobernar para todos."
+     "titular": "Pedro Sánchez, en la diana de las causas judiciales que afectan al PSOE",
+     "url": "https://www.lavanguardia.com/politica/20261201/11697425/pedro-sanchez-diana-causas-judiciales-afectan-psoe.html",
+     "seccion": "Política",
+     "resumen": "La designación del próximo fiscal general será clave para el futuro judicial de Sánchez."
     }
    ]
   }
