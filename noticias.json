@@ -1,94 +1,59 @@
 {
- "fecha": "2026-12-01",
+ "fecha": "2026-12-02",
  "franja": "mañana",
- "generada": "2026-12-01T08:22+01:00",
+ "generada": "2026-12-02T01:33+01:00",
  "con_ia": true,
- "resumen_dia": "Tras las elecciones generales del 29 de noviembre, el PP gana con 134 escaños y suma mayoría absoluta con Vox (52). Pedro Sánchez dimite como secretario general del PSOE y no recogerá su acta de diputado, lo que abre una gestora y una sucesión sin plazos definidos. Feijóo inicia la negociación con Vox para una investidura prevista hacia la tercera semana de enero.",
+ "resumen_dia": "Tras las elecciones generales del 29-N, PP y Vox concentran la atención: Feijóo pide lealtad al Gobierno en funciones y prepara la negociación con Vox, mientras el PSOE debate cuándo celebrar su congreso extraordinario. También destacan la muerte de Warren Buffett y de Michael Caine, y la elección de Voro como nuevo tres estrellas Michelin.",
  "temas_comunes": [
   {
-   "titulo": "Dimisión de Sánchez y relevo en el PSOE",
-   "resumen": "Sánchez deja la secretaría general del PSOE tras la derrota electoral y no recogerá su acta de diputado. El partido negocia una gestora de transición, con Torró y Montero como nombres citados, y la elección del sucesor se aplaza a después del 23 de mayo según ABC.",
+   "titulo": "Feijóo pide lealtad y negocia con Vox",
+   "resumen": "Feijóo reclama al Gobierno en funciones una actitud leal y responsable y plantea un gobierno estable, en un contexto en el que PP y Vox suman mayoría. El líder del PP prepara la negociación con Vox.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Destaca las dudas internas: gestora que evite una explosión interna, con Patxi López y Rebeca Torró como opciones para pilotar la transición.",
+     "enfoque": "Destaca que el PP aporta el 72% de los diputados del cambio y su objetivo de gobernar sin resistirse a todo.",
      "noticias": [
       {
-       "titular": "El PSOE encaja la dimisión de Pedro Sánchez y negocia una gestora que evite la explosión interna antes de las municipales",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-psoe-encaja-la-dimision-de-pedro-sanchez-y-negocia-una-gestora-que-evite-la-explosion-interna-antes-de-las-municipales.html",
-       "seccion": "Elecciones Generales"
-      },
-      {
-       "titular": "Salió mal, pero era la mejor jugada posible: el PSOE cree que Sánchez acertó adelantando las elecciones",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/salio-mal-pero-era-la-mejor-jugada-posible-el-psoe-cree-que-sanchez-acerto-adelantando-las-elecciones.html",
+       "titular": "Feijóo defiende ante los suyos formar un Gobierno estable “cuyo objetivo sea gobernar y no aguantar a toda costa”",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/feijoo-defiende-ante-los-suyos-formar-un-gobierno-estable-cuyo-objetivo-sea-gobernar-y-no-aguantar-a-toda-costa.html",
        "seccion": "España"
-      },
-      {
-       "titular": "Sánchez dimite: ¿quién manda ahora en el PSOE?",
-       "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-01/sanchez-dimite-quien-manda-ahora-en-el-psoe.html",
-       "seccion": "Podcast"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Subraya la decisión tomada en familia y el encargo a Torró para dirigir una gestora que podría postularse a liderar el partido.",
+     "enfoque": "Subraya que Feijóo negociará en solitario con Vox y traslada a los barones cautela sobre lo que se diga.",
      "noticias": [
       {
-       "titular": "Sánchez decidió con su familia su dimisión por la \"derrota contundente\" y pidió a Torró y Montero guardar el secreto antes de dar \"libertad para elegir nuevos liderazgos\"",
-       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0db262e9cf4ad1688b45a1.html",
+       "titular": "Feijóo fija las expectativas sobre Vox en privado con los barones: \"Fiaros sólo de lo que yo os diga\"",
+       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/01/6b0f2db9fdddff57698b45a9.html",
        "seccion": "Elecciones Generales"
       },
       {
-       "titular": "Torró asume el timón de la transición en el PSOE para formar una Gestora que podría postularse a dirigir ante las reticencias de varias federaciones",
-       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/01/6b0df1aae85ecee1348b459c.html",
-       "seccion": "PSOE"
-      },
-      {
-       "titular": "La quiniela de candidatos para la sucesión de Sánchez: Puente, Alegría, Illa y Page son los contados referentes en un PSOE sin relevo \"consolidado\"",
-       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0db13621efa030648b458b.html",
-       "seccion": "Elecciones Generales"
+       "titular": "Vox estrena estrategia poselectoral para negociar si entra en Moncloa: deliberación \"profunda\" tras los órdagos autonómicos",
+       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/02/6b0f307dfc6c83261f8b457b.html",
+       "seccion": "Vox"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Pone el foco en la sucesión como debate hasta ahora vetado y en el riesgo de un vacío de liderazgo de seis meses.",
+     "enfoque": "Recoge la junta directiva del PP con Aznar y Rajoy presentes y la petición de lealtad.",
      "noticias": [
       {
-       "titular": "El PSOE se inclina por elegir al sucesor de Sánchez después del 23 de mayo",
-       "url": "https://www.abc.es/espana/psoe-inclina-elegir-sucesor-sanchez-partir-junio-20261201012759-nt.html",
-       "seccion": ""
-      },
-      {
-       "titular": "Joaquín Prat: «Pedro Sánchez dice adiós, se va a su casa y deja al PSOE en las cenizas. Renuncia muy a su estilo, desde el egocentrismo»",
-       "url": "https://www.abc.es/play/television/noticias/joaquin-prat-pedro-sanchez-dice-adios-casa-20261201053000-nt.html",
-       "seccion": ""
-      },
-      {
-       "titular": "«Esperar obligaría al PSOE a estar seis meses con un vacío de liderazgo en momentos clave»",
-       "url": "https://www.abc.es/espana/esperar-despues-mayo-obligaria-psoe-estar-seis-20261130012855-nt.html",
+       "titular": "Feijóo pide «lealtad» al Gobierno en funciones y mira a Vox para pedir «un gobierno estable»",
+       "url": "https://www.abc.es/espana/feijoo-pide-lealtad-gobierno-funciones-mira-vox-20261201134040-nt.html",
        "seccion": ""
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Enfoca la devolución a los militantes de la decisión sobre el relevo y las primarias como foro sobre pactos.",
+     "enfoque": "Enmarca la petición de lealtad al Gobierno derrotado como hoja de ruta de su futuro Gobierno.",
      "noticias": [
       {
-       "titular": "Sánchez deja la dirección del PSOE y devuelve a los militantes la decisión sobre su relevo",
-       "url": "https://www.lavanguardia.com/politica/20261201/11697450/psoe-desnudo.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "Sánchez se va jugando al ajedrez",
-       "url": "https://www.lavanguardia.com/politica/20261201/11697502/sanchez-jugando-ajedrez.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "Arranca el baile sucesorio en el PSOE sin mostrar los aspirantes sus cartas por ahora",
-       "url": "https://www.lavanguardia.com/politica/20261201/11697491/arranca-baile-sucesorio-mostrar-aspirantes-cartas.html",
+       "titular": "Feijóo: “Pido lealtad al gobierno en funciones derrotado, debe actuar con responsabilidad”",
+       "url": "https://www.lavanguardia.com/politica/20261201/11698089/feijoo-pide-lealtad-gobierno-funciones-psoe-apuesta-pasar-pagina-perder-memoria-ocurrido.html",
        "seccion": "Política"
       }
      ]
@@ -96,132 +61,235 @@
    ]
   },
   {
-   "titulo": "Resultado electoral y mayoría PP-Vox",
-   "resumen": "El PP gana las generales y, con Vox, suma mayoría absoluta; PP y PSOE conservan más del 60% del voto. Las fuerzas de izquierda a la izquierda del PSOE, sobre todo nacionalistas, mejoran escaños según los análisis.",
+   "titulo": "Sucesión y fecha del congreso del PSOE",
+   "resumen": "El PSOE discute si acelerar el congreso extraordinario y elegir liderazgo antes de las municipales o aplazarlo a después. Hay propuestas para una gestora y dirigentes en el Congreso sin mando claro.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Subraya que PP y PSOE concentran más del 60% del voto y que Vox será la prueba de resistencia de Feijóo; critica el error de previsión del CIS.",
+     "enfoque": "Recoge la postura de los líderes de Madrid, Navarra y Euskadi a favor de adelantar el congreso antes de mayo.",
      "noticias": [
       {
-       "titular": "El PP y el PSOE conservan más del 60% del voto, pero los populares afrontan una prueba decisiva ante el auge de Vox",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-pp-y-el-psoe-conservan-mas-del-60-del-voto-pero-los-populares-afrontan-una-prueba-decisiva-ante-el-auge-de-vox.html",
-       "seccion": "Elecciones Generales"
-      },
-      {
-       "titular": "El abismal error del CIS y la dimisión de Sánchez ponen a Tezanos en la picota",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-abismal-error-del-cis-y-la-dimision-de-sanchez-ponen-a-tezanos-en-la-picota.html",
-       "seccion": "Elecciones Generales"
-      },
-      {
-       "titular": "El 29-N avala la ‘tesis Rufián’: a la izquierda del PSOE lo potente era el soberanismo",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-29-n-avala-la-tesis-rufian-a-la-izquierda-del-psoe-lo-potente-era-el-soberanismo.html",
+       "titular": "Los líderes del PSOE en Madrid, Navarra y Euskadi piden que el congreso extraordinario se celebre antes de las municipales y autonómicas",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/los-lideres-del-psoe-en-euskadi-y-navarra-piden-que-el-congreso-extraordinario-se-celebre-antes-de-las-municipales-y-autonomicas.html",
        "seccion": "Elecciones Generales"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Centra el análisis en Gerona y en la mayoría absoluta de las derechas en el conjunto del país.",
+     "enfoque": "Sitúa la prisa por el relevo en el entorno de Sánchez y señala la falta de mando en el grupo parlamentario.",
      "noticias": [
       {
-       "titular": "\"He votado a Vox contra mi voluntad; hay que limpiar España\": el ex concejal con Pujol que simboliza cómo Gerona echó a Sánchez",
-       "url": "https://www.elmundo.es/cataluna/2026/11/30/6b0dd848fdddffa5708b457a.html",
-       "seccion": "NLPremium"
+       "titular": "La guardia de Sánchez acelera el relevo para bloquear la alternativa: \"Quieren hacer un aquí te pillo, aquí te mato\"",
+       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/01/6b0f2c0d21efa030648b45c8.html",
+       "seccion": "Elecciones Generales"
+      },
+      {
+       "titular": "¿Quién liderará al PSOE en el Congreso? 20 vips y 86 anónimos sanchistas... en un partido sin mando",
+       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/01/6b0f1dadfc6c834f7e8b4577.html",
+       "seccion": "Elecciones Generales"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Detalla la cifra de escaños del PP (134) y de Vox (52) y las propuestas de ambos sobre el ingreso mínimo vital.",
+     "enfoque": "Se centra en la gestora del partido y en la posibilidad de que Francina Armengol la presida.",
      "noticias": [
       {
-       "titular": "Qué va a pasar con el ingreso mínimo vital tras los resultados de las elecciones: las propuestas de PP y Vox",
-       "url": "https://www.abc.es/economia/cuentas-corrientes/pasar-ingreso-minimo-vital-tras-resultados-elecciones-20261130125659-nt.html",
+       "titular": "El PSOE ofrece a Francina Armengol presidir la nueva gestora del partido",
+       "url": "https://www.abc.es/espana/psoe-ofrece-francina-armengol-presidir-nueva-gestoria-20261201224151-nt.html",
        "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Presenta la división territorial entre adelantar o posponer la sucesión.",
+     "noticias": [
+      {
+       "titular": "Primer pulso en el PSOE por acelerar o postergar la sucesión de Sánchez",
+       "url": "https://www.lavanguardia.com/politica/20261202/11698456/primer-pulso-psoe-acelerar-postergar-sucesion-sanchez.html",
+       "seccion": "Política"
       }
      ]
     }
    ]
   },
   {
-   "titulo": "Negociación PP-Vox e investidura",
-   "resumen": "Feijóo abre la negociación con Vox sin fecha cerrada y apunta a una investidura en enero. Génova prepara reformas en vivienda, fiscalidad y regeneración para los primeros días de gobierno.",
+   "titulo": "Sánchez y Feijóo ante la cumbre europea",
+   "resumen": "Sánchez prevé citar a Feijóo para fijar una posición común en el Consejo Europeo y preparar un traspaso de poder ordenado. Cuerpo acudirá en su lugar a la cumbre del G-20.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Recoge la postura de Feijóo de priorizar un buen acuerdo frente a uno rápido, y la expectativa de barones de ver a Vox en el Gobierno.",
+     "enfoque": "Recoge la invitación de Sánchez a Feijóo y la valoración de la portavoz sobre su mandato.",
      "noticias": [
       {
-       "titular": "Feijóo inicia de cero la negociación con Abascal: “Es mejor un buen acuerdo que uno rápido”",
-       "url": "https://elpais.com/espana/2026-12-01/feijoo-inicia-de-cero-la-negociacion-con-abascal-es-mejor-un-buen-acuerdo-que-uno-rapido.html",
-       "seccion": "Pactos postelectorales"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Describe el plan de Feijóo de tres baterías de reformas al inicio de su Gobierno y los contactos con Moncloa para la transición.",
-     "noticias": [
-      {
-       "titular": "Feijóo lanzará tres \"baterías\" de reformas de vivienda, fiscalidad y regeneración en los primeros días de Gobierno: \"Va a comenzar a saco\"",
-       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0db2c9e85ece8f438b459e.html",
-       "seccion": "Elecciones Generales"
+       "titular": "Sánchez citará a Feijóo para pactar la posición en la cumbre de la UE y preparar un traspaso tranquilo",
+       "url": "https://elpais.com/espana/2026-12-01/sanchez-citara-a-feijoo-para-pactar-la-posicion-en-la-cumbre-de-la-ue-y-preparar-un-traspaso-tranquilo.html",
+       "seccion": "España"
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Recoge la reclamación de Albiol de tener voz en la agenda catalana de Feijóo y la petición de los propietarios de derogar la ley de Vivienda.",
+     "enfoque": "Detalla que Sánchez delegará en Cuerpo la asistencia al G-20 de Miami, con Trump como anfitrión.",
      "noticias": [
       {
-       "titular": "Albiol reclama tener voz en la agenda catalana de Feijóo",
-       "url": "https://www.lavanguardia.com/politica/20261201/11697395/albiol-reclama-voz-agenda-catalana-feijoo.html",
+       "titular": "Sánchez prevé una cita con Feijóo para llevar a Bruselas su posición y un traspaso de poderes “elegante”",
+       "url": "https://www.lavanguardia.com/politica/20261201/11698128/sanchez-preve-cita-feijoo-llevar-bruselas-posicion-traspaso-poderes-elegante.html",
        "seccion": "Política"
-      },
-      {
-       "titular": "Los propietarios catalanes piden al futuro Gobierno de Feijóo derogar la ley de Vivienda",
-       "url": "https://www.lavanguardia.com/economia/20261130/11697240/propietarios-catalanes-piden-futuro-gobierno-feijoo-derogar-ley-vivienda.html",
-       "seccion": "Economía"
       }
      ]
     }
    ]
   },
   {
-   "titulo": "Causas judiciales que afectan a Sánchez y al PSOE",
-   "resumen": "Varias causas judiciales siguen abiertas contra Sánchez y el PSOE, y la pérdida del aforamiento del líder es uno de los escenarios que se abren. La designación del próximo fiscal general será clave.",
+   "titulo": "Crisis interna en IU tras el 29-N",
+   "resumen": "Sira Rego deja su cargo en la dirección federal de IU tras el resultado electoral. Su carta pide que cada responsable asuma sus obligaciones.",
    "medios": [
     {
-     "medio": "elmundo",
-     "enfoque": "Señala las instrucciones que afectan al partido, a exsecretarios de Organización y al propio Sánchez, incluido el caso 'el one' y la financiación.",
+     "medio": "elpais",
+     "enfoque": "Destaca la dimisión como muestra visible de la crisis interna.",
      "noticias": [
       {
-       "titular": "Las dos pesadillas judiciales de Sánchez: \"el one\" y la financiación del PSOE le persiguen en su adiós",
-       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0db3a1e85ece75068b45ac.html",
+       "titular": "Sira Rego dimite de su cargo en la dirección de IU y visibiliza la crisis interna",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/sira-rego-dimite-de-su-cargo-en-la-direccion-de-iu-y-visibiliza-la-crisis-interna.html",
        "seccion": "Elecciones Generales"
       }
      ]
     },
     {
-     "medio": "abc",
-     "enfoque": "Cuenta ocho causas judiciales que salpican a Sánchez y explica que perdería el aforamiento al dejar el escaño.",
+     "medio": "lavanguardia",
+     "enfoque": "Vincula la salida con el malestar hacia el liderazgo de Maíllo.",
      "noticias": [
       {
-       "titular": "Ocho causas judiciales salpican a Sánchez",
-       "url": "https://www.abc.es/espana/ocho-causas-judiciales-salpican-sanchez-queda-aforamiento-20261130012919-nt.html",
+       "titular": "Sira Rego deja su cargo en la dirección de IU y amplifica la crisis interna tras el desplome electoral",
+       "url": "https://www.lavanguardia.com/politica/20261201/11698160/sira-rego-dimite-direccion-iu-amplifica-crisis-interna-desplome-electoral.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Muerte de Michael Caine y Warren Buffett",
+   "resumen": "Fallecen el actor británico Michael Caine, a los 93 años, y el inversor estadounidense Warren Buffett, a los 96 años, figura clave de Berkshire Hathaway.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Dedica varias piezas a Caine (perfil, imágenes) y a Buffett como leyenda de la inversión.",
+     "noticias": [
+      {
+       "titular": "Warren Buffett, el ‘Oráculo de Omaha’, muere a los 96 años",
+       "url": "https://elpais.com/us/economia/2026-12-01/warren-buffet-el-oraculo-de-omaha-muere-a-los-96-anos.html",
+       "seccion": "Estados Unidos"
+      },
+      {
+       "titular": "Muere el legendario actor inglés Michael Caine a los 93 años",
+       "url": "https://elpais.com/cultura/cine/2026-12-01/muere-el-legendario-actor-michael-caine-a-los-93-anos.html",
+       "seccion": "Michael Caine"
+      },
+      {
+       "titular": "Michael Caine: el ‘cockney irónico’ que reinó en Hollywood",
+       "url": "https://elpais.com/cultura/cine/2026-12-01/michael-caine-el-cockney-ironico-que-reino-en-hollywood.html",
+       "seccion": "Cultura"
+      },
+      {
+       "titular": "La vida de Michael Caine, en imágenes",
+       "url": "https://elpais.com/cultura/cine/2026-12-01/la-vida-de-michael-caine-en-imagenes.html",
+       "seccion": "Michael Caine"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Recoge a Buffett como icono de Wall Street y defensor de que los ricos contribuyan más, y a Caine como orgullo de clase obrera.",
+     "noticias": [
+      {
+       "titular": "Warren Buffett, el 'Oráculo de Omaha' de Berkshire Hathaway y multimillonario filántropo, muere a los 96 años",
+       "url": "https://www.elmundo.es/economia/2026/12/02/6b0f57e821efa061668b4594.html",
+       "seccion": "Actualidad Económica"
+      },
+      {
+       "titular": "Michael Caine, orgullo de clase obrera",
+       "url": "https://www.elmundo.es/cultura/cine/2026/12/02/6b0f33aee9cf4a23568b4595.html",
+       "seccion": "cine"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Informa de la muerte de Buffett a partir del comunicado de Berkshire.",
+     "noticias": [
+      {
+       "titular": "Muere el multimillonario Warren Buffett, leyenda de las finanzas, a los 96 años",
+       "url": "https://www.abc.es/economia/muere-multimillonario-warren-buffett-leyenda-finanzas-anos-20261202002159-nt.html",
        "seccion": ""
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Vincula el futuro judicial del presidente con el nombramiento del fiscal general del Estado.",
+     "enfoque": "Presenta a Caine como gigante de la interpretación y recuerda su retirada hace tres años.",
      "noticias": [
       {
-       "titular": "Pedro Sánchez, en la diana de las causas judiciales que afectan al PSOE",
-       "url": "https://www.lavanguardia.com/politica/20261201/11697425/pedro-sanchez-diana-causas-judiciales-afectan-psoe.html",
-       "seccion": "Política"
+       "titular": "Muere Michael Caine, un gigante de la interpretación",
+       "url": "https://www.lavanguardia.com/cultura/20261201/11698337/muere-michael-caine-gigante-interpretacion.html",
+       "seccion": "Cultura"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Voro, nuevo tres estrellas Michelin",
+   "resumen": "La guía Michelin 2027 concede a Voro, en Mallorca, la tercera estrella y eleva a 313 los restaurantes con estrella en España, con 28 debutantes.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Destaca el nuevo tres estrellas y las segundas estrellas de otros tres locales.",
+     "noticias": [
+      {
+       "titular": "El restaurante Voro, el nuevo tres estrellas Michelin de España",
+       "url": "https://elpais.com/gastronomia/2026-12-01/el-restaurante-voro-el-nuevo-tres-estrellas-michelin-de-espana.html",
+       "seccion": "Cocineros"
+      },
+      {
+       "titular": "Mapa de todos los restaurantes con estrella Michelin 2027 en España",
+       "url": "https://elpais.com/gastronomia/2026-12-01/mapa-de-todos-los-restaurantes-con-estrella-michelin-2027-en-espana.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Recoge la gala celebrada en Huesca y las dos estrellas de Emi, Vandelvira y Villa Retiro.",
+     "noticias": [
+      {
+       "titular": "Gala Michelin 2027: Voro, nuevo tres estrellas Michelin; Emi, Vandelvira y Villa Retiro logran dos",
+       "url": "https://www.elmundo.es/metropoli/gastronomia/2026/12/01/6b0ee72afc6c83e3738b45a9.html",
+       "seccion": "Gastronomía"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Destaca que Voro es el primer triestrellado de Baleares y la vuelta de la guía a sumar uno nuevo.",
+     "noticias": [
+      {
+       "titular": "Así se come en Voro, un restaurante con recetario andaluz y despensa balear",
+       "url": "https://www.abc.es/gastronomia/come-cuesta-voro-nuevo-tres-estrellas-michelin-20261201214245-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Voro rompe la sequía y alcanza las tres estrellas Michelin",
+       "url": "https://www.abc.es/gastronomia/voro-rompe-sequia-alcanza-tres-estrellas-michelin-20261201220409-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "El mapa de todos los restaurantes con estrellas en 2027",
+       "url": "https://www.abc.es/gastronomia/mapa-restaurantes-estrellas-michelin-2027-espana-20261201230704-nt.html",
+       "seccion": ""
       }
      ]
     }
@@ -232,220 +300,220 @@
   {
    "medio": "elpais",
    "nombre": "El País",
-   "resumen": "Prioriza la lectura política del resultado: la dimisión de Sánchez, el futuro del PSOE y la prueba que supone Vox para Feijóo. Dedica también espacio a análisis electorales y a la pérdida de referencia de Ayuso.",
+   "resumen": "Prioriza la negociación postelectoral del PP y Vox y las tensiones en el PSOE sobre el congreso extraordinario. Incluye también análisis del voto por grupos y la muerte de Buffett y Caine.",
    "noticias": [
     {
-     "titular": "El PSOE encaja la dimisión de Pedro Sánchez y negocia una gestora que evite la explosión interna antes de las municipales",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-psoe-encaja-la-dimision-de-pedro-sanchez-y-negocia-una-gestora-que-evite-la-explosion-interna-antes-de-las-municipales.html",
-     "seccion": "Elecciones Generales",
-     "resumen": "El PSOE negocia una gestora de transición con Patxi López y Rebeca Torró como opciones, para evitar una crisis interna antes de las municipales."
-    },
-    {
-     "titular": "El PP y el PSOE conservan más del 60% del voto, pero los populares afrontan una prueba decisiva ante el auge de Vox",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-pp-y-el-psoe-conservan-mas-del-60-del-voto-pero-los-populares-afrontan-una-prueba-decisiva-ante-el-auge-de-vox.html",
-     "seccion": "Elecciones Generales",
-     "resumen": "PP y PSOE suman más del 60% del voto, pero el PP afronta el reto de Vox, que no alcanza los apoyos de la ultraderecha en Italia o Francia."
-    },
-    {
-     "titular": "Feijóo inicia de cero la negociación con Abascal: “Es mejor un buen acuerdo que uno rápido”",
-     "url": "https://elpais.com/espana/2026-12-01/feijoo-inicia-de-cero-la-negociacion-con-abascal-es-mejor-un-buen-acuerdo-que-uno-rapido.html",
-     "seccion": "Pactos postelectorales",
-     "resumen": "Feijóo inicia la negociación con Vox sin plazos y con la investidura apuntada para la tercera semana de enero."
-    },
-    {
-     "titular": "El abismal error del CIS y la dimisión de Sánchez ponen a Tezanos en la picota",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-abismal-error-del-cis-y-la-dimision-de-sanchez-ponen-a-tezanos-en-la-picota.html",
-     "seccion": "Elecciones Generales",
-     "resumen": "El CIS había dado ventaja al PSOE de diez puntos; el resultado final dio al PP el mayor diferencial de la historia y pone en cuestión al organismo."
-    },
-    {
-     "titular": "El 29-N avala la ‘tesis Rufián’: a la izquierda del PSOE lo potente era el soberanismo",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/el-29-n-avala-la-tesis-rufian-a-la-izquierda-del-psoe-lo-potente-era-el-soberanismo.html",
-     "seccion": "Elecciones Generales",
-     "resumen": "Los partidos nacionalistas (ERC, Bildu, BNG y Adelante Andalucía) mejoran sus escaños mientras Frente Amplio retrocede."
-    },
-    {
-     "titular": "Salió mal, pero era la mejor jugada posible: el PSOE cree que Sánchez acertó adelantando las elecciones",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/salio-mal-pero-era-la-mejor-jugada-posible-el-psoe-cree-que-sanchez-acerto-adelantando-las-elecciones.html",
+     "titular": "Feijóo defiende ante los suyos formar un Gobierno estable “cuyo objetivo sea gobernar y no aguantar a toda costa”",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/feijoo-defiende-ante-los-suyos-formar-un-gobierno-estable-cuyo-objetivo-sea-gobernar-y-no-aguantar-a-toda-costa.html",
      "seccion": "España",
-     "resumen": "Dirigentes del PSOE creen que adelantar las elecciones fue acertado y ven margen para que los territorios se distancien de Sánchez."
+     "resumen": "Feijóo pide al Gobierno en funciones lealtad y plantea un gobierno estable, con el PP como principal aportación al cambio según su cálculo de diputados."
     },
     {
-     "titular": "La incógnita de una Ayuso sin Sánchez",
-     "url": "https://elpais.com/espana/madrid/2026-12-01/y-ahora-que-ayuso.html",
+     "titular": "Los líderes del PSOE en Madrid, Navarra y Euskadi piden que el congreso extraordinario se celebre antes de las municipales y autonómicas",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/los-lideres-del-psoe-en-euskadi-y-navarra-piden-que-el-congreso-extraordinario-se-celebre-antes-de-las-municipales-y-autonomicas.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "Los líderes socialistas de Madrid, Navarra y Euskadi piden adelantar el congreso extraordinario antes de las elecciones de mayo."
+    },
+    {
+     "titular": "Sánchez citará a Feijóo para pactar la posición en la cumbre de la UE y preparar un traspaso tranquilo",
+     "url": "https://elpais.com/espana/2026-12-01/sanchez-citara-a-feijoo-para-pactar-la-posicion-en-la-cumbre-de-la-ue-y-preparar-un-traspaso-tranquilo.html",
+     "seccion": "España",
+     "resumen": "Sánchez citará a Feijóo para fijar una posición común ante la cumbre europea y facilitar el traspaso de poder."
+    },
+    {
+     "titular": "Los empresarios advierten al próximo gobierno de que España necesita más mano de obra extranjera",
+     "url": "https://elpais.com/economia/2026-12-01/los-empresarios-advierten-al-proximo-gobierno-de-que-espana-necesita-mas-mano-de-obra-extranjera.html",
+     "seccion": "Economía",
+     "resumen": "Las patronales piden más mano de obra extranjera al próximo Gobierno y esperan que Vox modere su postura migratoria."
+    },
+    {
+     "titular": "Sira Rego dimite de su cargo en la dirección de IU y visibiliza la crisis interna",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-01/sira-rego-dimite-de-su-cargo-en-la-direccion-de-iu-y-visibiliza-la-crisis-interna.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "Sira Rego deja la dirección de IU y señala la necesidad de abrir una nueva etapa tras los resultados."
+    },
+    {
+     "titular": "Los barrios obreros del este de Madrid, donde más crece Vox en la capital: “Es como si Abascal me leyera la mente”",
+     "url": "https://elpais.com/espana/madrid/2026-12-01/los-barrios-obreros-del-oeste-donde-mas-crece-vox-en-madrid-es-como-si-abascal-me-leyera-la-mente.html",
      "seccion": "Comunidad de Madrid",
-     "resumen": "La salida de Sánchez deja a Ayuso sin el adversario sobre el que ha construido su perfil político."
+     "resumen": "Vox crece más en cuatro distritos obreros del este de Madrid, según el reportaje sobre los barrios de Vicálvaro, San Blas, Villa de Vallecas y Puente de Vallecas."
     },
     {
-     "titular": "El PP se abre paso en los municipios más ricos de Cataluña: “Aquí tenemos ‘expats’, no inmigrantes”",
-     "url": "https://elpais.com/espana/catalunya/2026-12-01/el-pp-se-abre-paso-en-los-municipios-mas-ricos-de-cataluna-aqui-tenemos-expats-no-inmigrantes.html",
-     "seccion": "Cataluña",
-     "resumen": "El PP gana terreno en municipios de renta alta de Cataluña, incluidos feudos de Junts como Sant Cugat."
+     "titular": "Eisenkot sella un acuerdo clave para echar a Netanyahu del Gobierno en Israel",
+     "url": "https://elpais.com/internacional/2026-12-01/eisenkot-y-bennett-anuncian-un-acuerdo-de-coalicion-para-formar-gobierno-en-israel.html",
+     "seccion": "Israel",
+     "resumen": "Eisenkot cierra un acuerdo con el partido de Bennett para formar un Gobierno en minoría que desplace a Netanyahu."
+    },
+    {
+     "titular": "Warren Buffett, el ‘Oráculo de Omaha’, muere a los 96 años",
+     "url": "https://elpais.com/us/economia/2026-12-01/warren-buffet-el-oraculo-de-omaha-muere-a-los-96-anos.html",
+     "seccion": "Estados Unidos",
+     "resumen": "Muere Warren Buffett a los 96 años, con una fortuna estimada en casi 160.000 millones de dólares."
     }
    ]
   },
   {
    "medio": "elmundo",
    "nombre": "El Mundo",
-   "resumen": "Pone el foco en la sucesión de Sánchez, los candidatos posibles y las causas judiciales que le afectan. Recoge también la agenda que espera al nuevo Gobierno del PP, incluida la exterior y la económica.",
+   "resumen": "Pone el foco en las maniobras internas del PSOE y de Feijóo ante Vox, con análisis sobre el papel de Marruecos en el voto de Melilla. Dedica espacio a la agenda económica y a la OTAN.",
    "noticias": [
     {
-     "titular": "Sánchez decidió con su familia su dimisión por la \"derrota contundente\" y pidió a Torró y Montero guardar el secreto antes de dar \"libertad para elegir nuevos liderazgos\"",
-     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0db262e9cf4ad1688b45a1.html",
+     "titular": "La guardia de Sánchez acelera el relevo para bloquear la alternativa: \"Quieren hacer un aquí te pillo, aquí te mato\"",
+     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/01/6b0f2c0d21efa030648b45c8.html",
      "seccion": "Elecciones Generales",
-     "resumen": "Sánchez dimite tras decidirlo con su familia y pide a Torró y Montero mantener el secreto mientras se elige nuevo liderazgo."
+     "resumen": "Cargos afines a Sánchez piden cerrar cuanto antes su sucesión, en contra de barones como Page o Barbón que prefieren esperar a mayo."
     },
     {
-     "titular": "Torró asume el timón de la transición en el PSOE para formar una Gestora que podría postularse a dirigir ante las reticencias de varias federaciones",
-     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/01/6b0df1aae85ecee1348b459c.html",
-     "seccion": "PSOE",
-     "resumen": "Torró asume la transición al frente de una gestora que podría postularse a dirigir el partido, con posible integración de Montero."
-    },
-    {
-     "titular": "La quiniela de candidatos para la sucesión de Sánchez: Puente, Alegría, Illa y Page son los contados referentes en un PSOE sin relevo \"consolidado\"",
-     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0db13621efa030648b458b.html",
+     "titular": "Feijóo fija las expectativas sobre Vox en privado con los barones: \"Fiaros sólo de lo que yo os diga\"",
+     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/01/6b0f2db9fdddff57698b45a9.html",
      "seccion": "Elecciones Generales",
-     "resumen": "Puente, Alegría, Illa y Page aparecen como referentes para la sucesión en un PSOE sin relevo consolidado."
+     "resumen": "Feijóo avisa a los barones del PP de que él dirigirá en solitario la negociación con Vox."
     },
     {
-     "titular": "Las dos pesadillas judiciales de Sánchez: \"el one\" y la financiación del PSOE le persiguen en su adiós",
-     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0db3a1e85ece75068b45ac.html",
+     "titular": "Vox estrena estrategia poselectoral para negociar si entra en Moncloa: deliberación \"profunda\" tras los órdagos autonómicos",
+     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/02/6b0f307dfc6c83261f8b457b.html",
+     "seccion": "Vox",
+     "resumen": "Vox prepara una estrategia poselectoral de deliberación interna antes de negociar una entrada en el Gobierno."
+    },
+    {
+     "titular": "Marruecos favoreció el vuelco en Melilla para el PSOE con puertas abiertas en la frontera",
+     "url": "https://www.elmundo.es/espana/2026/12/01/6b0f1f76fc6c8311658b4598.html",
      "seccion": "Elecciones Generales",
-     "resumen": "Sánchez afronta causas judiciales relativas al caso 'el one' y a la financiación del PSOE, que seguirán tras su salida de la política."
+     "resumen": "El diario atribuye a Marruecos facilitar el éxito del PSOE en Ceuta y Melilla, con la vista puesta en las municipales de 2027."
     },
     {
-     "titular": "Los grandes bancos de inversión respaldan la victoria del PP, pero alertan del \"riesgo\" que supone Vox para el crecimiento de la economía española",
-     "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/01/6b0d5c44e4d4d8b8488b4599.html",
-     "seccion": "Artículos Laura de la Quintana",
-     "resumen": "Grandes bancos de inversión respaldan la victoria del PP, aunque señalan el riesgo que supone Vox por sus postulados antiinmigración."
+     "titular": "Estados Unidos ya pone deberes a Feijóo y le exige que eleve el gasto militar al 5% del PIB: \"Espero que España se sume a la senda de La Haya\"",
+     "url": "https://www.elmundo.es/internacional/2026/12/02/6b0ed3a221efa0c9708b458d.html",
+     "seccion": "Alberto Núñez Feijóo",
+     "resumen": "Un alto funcionario estadounidense pide a España elevar el gasto militar al 5% del PIB y sumarse a la senda de La Haya."
     },
     {
-     "titular": "Feijóo lanzará tres \"baterías\" de reformas de vivienda, fiscalidad y regeneración en los primeros días de Gobierno: \"Va a comenzar a saco\"",
-     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/11/30/6b0db2c9e85ece8f438b459e.html",
-     "seccion": "Elecciones Generales",
-     "resumen": "Feijóo prepara tres bloques de reformas (vivienda, fiscalidad y regeneración) para los primeros días de Gobierno."
+     "titular": "Sánchez encargó a la AIReF un nuevo examen del gasto público a cinco días del 29N y a las puertas de la auditoría de Feijóo",
+     "url": "https://www.elmundo.es/economia/2026/12/01/6b0ec700fdddffac348b458e.html",
+     "seccion": "NLPremium",
+     "resumen": "Sánchez encarga a la AIReF un nuevo examen del gasto público para el ciclo 2027-2031, que heredará el futuro Gobierno."
     },
     {
-     "titular": "El voto mulsumán, clave en el 'sorpasso' del PSOE en Melilla mientras el PP denuncia un pucherazo: \"Entraron desde Nador con DNI español\"",
-     "url": "https://www.elmundo.es/espana/2026/11/30/6b0d52eafdddff77628b4584.html",
-     "seccion": "Melilla",
-     "resumen": "El PSOE gana en Melilla por primera vez en 33 años y el PP denuncia irregularidades en el voto."
+     "titular": "Warren Buffett, el 'Oráculo de Omaha' de Berkshire Hathaway y multimillonario filántropo, muere a los 96 años",
+     "url": "https://www.elmundo.es/economia/2026/12/02/6b0f57e821efa061668b4594.html",
+     "seccion": "Actualidad Económica",
+     "resumen": "Buffett muere a los 96 años; el diario recuerda su defensa de que los más ricos paguen más impuestos y contribuyan a la sociedad."
     },
     {
-     "titular": "Agenda exterior y europea de urgencia",
-     "url": "https://www.elmundo.es/internacional/2026/12/01/6b0dae79fdddffcb278b45b8.html",
-     "seccion": "",
-     "resumen": "Feijóo heredará una agenda exterior y europea compleja y urge recuperar alianzas."
+     "titular": "Intrigas, tres posibles candidatos y un director de salida: espadas en alto por la dirección de la RAE",
+     "url": "https://www.elmundo.es/cultura/2026/12/01/6b0f1705e9cf4a574b8b45ad.html",
+     "seccion": "Lengua española",
+     "resumen": "La RAE vota el jueves a su nuevo director tras la renuncia de Muñoz Machado a un tercer mandato, con varios candidatos posibles."
     }
    ]
   },
   {
    "medio": "abc",
    "nombre": "ABC",
-   "resumen": "Combina la crisis del PSOE con información práctica y social, como permisos laborales, ayudas o empleo. Destaca también las consecuencias del resultado para las políticas de vivienda y de ingreso mínimo.",
+   "resumen": "Combina la actualidad política con noticias de servicio y de sociedad, como la vivienda, el consumo y la sanidad. Recoge también la gala Michelin con detalle sobre Voro.",
    "noticias": [
     {
-     "titular": "El PSOE se inclina por elegir al sucesor de Sánchez después del 23 de mayo",
-     "url": "https://www.abc.es/espana/psoe-inclina-elegir-sucesor-sanchez-partir-junio-20261201012759-nt.html",
+     "titular": "Feijóo pide «lealtad» al Gobierno en funciones y mira a Vox para pedir «un gobierno estable»",
+     "url": "https://www.abc.es/espana/feijoo-pide-lealtad-gobierno-funciones-mira-vox-20261201134040-nt.html",
      "seccion": "",
-     "resumen": "La sucesión de Sánchez se aplazaría después del 23 de mayo, en un proceso de relevo activado de forma acelerada."
+     "resumen": "Feijóo pide lealtad al Gobierno en funciones y un gobierno estable tras reunir a la Junta Directiva del PP con Aznar y Rajoy."
     },
     {
-     "titular": "Joaquín Prat: «Pedro Sánchez dice adiós, se va a su casa y deja al PSOE en las cenizas. Renuncia muy a su estilo, desde el egocentrismo»",
-     "url": "https://www.abc.es/play/television/noticias/joaquin-prat-pedro-sanchez-dice-adios-casa-20261201053000-nt.html",
+     "titular": "El PSOE ofrece a Francina Armengol presidir la nueva gestora del partido",
+     "url": "https://www.abc.es/espana/psoe-ofrece-francina-armengol-presidir-nueva-gestoria-20261201224151-nt.html",
      "seccion": "",
-     "resumen": "Joaquín Prat sostiene que la dimisión deja al PSOE en una situación de debilidad tras ocho años de Sánchez en Moncloa."
+     "resumen": "El PSOE ofrece a Francina Armengol presidir la gestora que dirigirá el partido hasta que haya un nuevo líder."
     },
     {
-     "titular": "Qué va a pasar con el ingreso mínimo vital tras los resultados de las elecciones: las propuestas de PP y Vox",
-     "url": "https://www.abc.es/economia/cuentas-corrientes/pasar-ingreso-minimo-vital-tras-resultados-elecciones-20261130125659-nt.html",
+     "titular": "El vuelco de un cayuco con destino Canarias en aguas de Mauritania podría dejar un balance de más de 220 muertos",
+     "url": "https://www.abc.es/espana/canarias/100-muertos-aguas-mauritania-naufragar-cayuco-iba-20261201171055-nt.html",
      "seccion": "",
-     "resumen": "El PP suma 134 escaños y con Vox alcanza mayoría absoluta; ambos partidos proponen cambios en el ingreso mínimo vital."
+     "resumen": "Un naufragio de un cayuco rumbo a Canarias frente a Mauritania podría dejar más de 150 muertos, según fuentes locales."
     },
     {
-     "titular": "Ocho causas judiciales salpican a Sánchez",
-     "url": "https://www.abc.es/espana/ocho-causas-judiciales-salpican-sanchez-queda-aforamiento-20261130012919-nt.html",
+     "titular": "Madrid prepara un nuevo decreto para reforzar la autoridad de los profesores y agilizar las sanciones en las aulas",
+     "url": "https://www.abc.es/espana/madrid/madrid-prepara-nuevo-decreto-reforzar-autoridad-profesores-20261202010919-nt.html",
      "seccion": "",
-     "resumen": "Ocho causas judiciales salpican a Sánchez, que perderá el aforamiento al no recoger su acta de diputado."
+     "resumen": "La Comunidad de Madrid prepara un decreto de convivencia para reforzar la autoridad del profesorado y agilizar las sanciones."
     },
     {
-     "titular": "Sánchez comunicó la dimisión a su 'núcleo duro' la noche electoral",
-     "url": "https://www.abc.es/espana/sanchez-comunico-dimision-nucleo-duro-noche-electoral-20261201012823-nt.html",
+     "titular": "Escándalo en Inglaterra: las prótesis de cadera en la sanidad pública triplican las complicaciones graves frente a la privada",
+     "url": "https://www.abc.es/salud/escandalo-inglaterra-protesis-cadera-sanidad-publica-triplican-20261201200000-nt.html",
      "seccion": "",
-     "resumen": "El adelanto electoral se planteó como plebiscito sobre Sánchez, y su dimisión se comunicó al núcleo duro la noche electoral."
+     "resumen": "Un estudio en PLOS Medicine asocia las prótesis de cadera en hospitales públicos ingleses a más complicaciones graves que en la privada."
     },
     {
-     "titular": "Marruecos y Gaza, las claves del 'milagro' del PSOE en Melilla el 29N",
-     "url": "https://www.abc.es/espana/andalucia/marruecos-gaza-claves-milagro-psoe-melilla-29n-20261201070440-nts.html",
+     "titular": "Muere el multimillonario Warren Buffett, leyenda de las finanzas, a los 96 años",
+     "url": "https://www.abc.es/economia/muere-multimillonario-warren-buffett-leyenda-finanzas-anos-20261202002159-nt.html",
      "seccion": "",
-     "resumen": "El PSOE gana en Melilla con una participación que sube un 25% y 19.990 votos, según el análisis publicado."
+     "resumen": "Berkshire Hathaway anuncia la muerte de Warren Buffett a los 96 años."
     },
     {
-     "titular": "Los Mossos y la Guardia Civil despliegan 1.000 agentes en Barcelona y en Madrid en una operación contra el tráfico de drogas",
-     "url": "https://www.abc.es/espana/mossos-guardia-civil-despliegan-1000-agentes-barcelona-20261201072451-nt.html",
+     "titular": "Voro rompe la sequía y alcanza las tres estrellas Michelin",
+     "url": "https://www.abc.es/gastronomia/voro-rompe-sequia-alcanza-tres-estrellas-michelin-20261201220409-nt.html",
      "seccion": "",
-     "resumen": "Mossos y Guardia Civil despliegan unos 1.000 agentes en Barcelona y Madrid contra el tráfico de drogas, con más de 35 registros previstos."
+     "resumen": "Voro, en Mallorca, logra las tres estrellas Michelin tras un año sin nuevos triestrellados."
     },
     {
-     "titular": "Nuevo permiso retribuido para acompañar en la eutanasia: requisitos y cómo pedirlo",
-     "url": "https://www.abc.es/economia/cuentas-corrientes/nuevo-permiso-retribuido-acompanar-eutanasia-requisitos-pedirlo-20261201010843-nt.html",
+     "titular": "Santiago Muñoz Machado no seguirá al frente de la RAE: «Mi obligación es abrir paso y no estorbar»",
+     "url": "https://www.abc.es/cultura/santiago-munoz-machado-seguira-frente-rae-obligacion-20261201160149-nt.html",
      "seccion": "",
-     "resumen": "Entra en vigor un permiso retribuido para acompañar a un allegado en la eutanasia, aprobado por real decreto-ley."
+     "resumen": "Muñoz Machado no seguirá al frente de la RAE; la primera votación se celebra el jueves y exige mayoría absoluta."
     }
    ]
   },
   {
    "medio": "lavanguardia",
    "nombre": "La Vanguardia",
-   "resumen": "Dedica su portada a la sucesión del PSOE y al impacto en Cataluña, con el retroceso del PSC y el avance de PP y Vox. Incluye también la repercusión internacional del giro en España y la sentencia contra Jordi Pujol Ferrusola.",
+   "resumen": "Prioriza la reacción política al 29-N desde la perspectiva catalana y municipal, con foco en Feijóo, ERC y el PSOE. Incluye también la agenda internacional de Sánchez.",
    "noticias": [
     {
-     "titular": "Sánchez deja la dirección del PSOE y devuelve a los militantes la decisión sobre su relevo",
-     "url": "https://www.lavanguardia.com/politica/20261201/11697450/psoe-desnudo.html",
+     "titular": "Feijóo: “Pido lealtad al gobierno en funciones derrotado, debe actuar con responsabilidad”",
+     "url": "https://www.lavanguardia.com/politica/20261201/11698089/feijoo-pide-lealtad-gobierno-funciones-psoe-apuesta-pasar-pagina-perder-memoria-ocurrido.html",
      "seccion": "Política",
-     "resumen": "Sánchez deja la dirección del PSOE y traslada a los militantes la decisión sobre el relevo."
+     "resumen": "Feijóo pide al Gobierno derrotado que actúe con responsabilidad y marca la hoja de ruta de su futuro Ejecutivo."
     },
     {
-     "titular": "Catalunya ya no es tan isla",
-     "url": "https://www.lavanguardia.com/politica/20261201/11697459/catalunya-isla.html",
+     "titular": "Sánchez prevé una cita con Feijóo para llevar a Bruselas su posición y un traspaso de poderes “elegante”",
+     "url": "https://www.lavanguardia.com/politica/20261201/11698128/sanchez-preve-cita-feijoo-llevar-bruselas-posicion-traspaso-poderes-elegante.html",
      "seccion": "Política",
-     "resumen": "El retroceso del PSC y el avance de PP y Vox redibujan el escenario político catalán."
+     "resumen": "Sánchez prevé reunirse con Feijóo antes del Consejo Europeo y delegará en Cuerpo la cumbre del G-20 en Miami."
     },
     {
-     "titular": "El triunfo de PP y Vox en España da impulso a la ola derechista en la UE",
-     "url": "https://www.lavanguardia.com/internacional/20261201/11697410/triunfo-pp-vox-espana-da-impulso-ola-derechista-ue.html",
-     "seccion": "Internacional",
-     "resumen": "El resultado en España da impulso a las fuerzas conservadoras en la UE, que podrían sumar victorias en países clave."
-    },
-    {
-     "titular": "Los líderes de la derecha en todo el mundo celebran el giro conservador en España",
-     "url": "https://www.lavanguardia.com/politica/20261130/11696896/lideres-derecha-mundo-celebran-giro-conservador-espana.html",
+     "titular": "Primer pulso en el PSOE por acelerar o postergar la sucesión de Sánchez",
+     "url": "https://www.lavanguardia.com/politica/20261202/11698456/primer-pulso-psoe-acelerar-postergar-sucesion-sanchez.html",
      "seccion": "Política",
-     "resumen": "Líderes de la derecha internacional celebran el giro en España; el Kremlin se muestra dispuesto a cooperar con PP y Vox si moderan su postura sobre Rusia."
+     "resumen": "Los territorios socialistas se dividen entre adelantar o aplazar después de las municipales la sucesión de Sánchez."
     },
     {
-     "titular": "Los propietarios catalanes piden al futuro Gobierno de Feijóo derogar la ley de Vivienda",
-     "url": "https://www.lavanguardia.com/economia/20261130/11697240/propietarios-catalanes-piden-futuro-gobierno-feijoo-derogar-ley-vivienda.html",
+     "titular": "El nuevo Gobierno tendrá un margen limitado para reducir impuestos, según los analistas",
+     "url": "https://www.lavanguardia.com/economia/20261201/11697961/nuevo-gobierno-tendra-margen-limitado-reducir-impuestos-analistas.html",
      "seccion": "Economía",
-     "resumen": "Propietarios catalanes piden al futuro Gobierno derogar la ley de Vivienda, con el tope de alquileres en el punto de mira."
+     "resumen": "Los analistas advierten de que el nuevo Gobierno tendrá margen limitado para bajar impuestos por el control de deuda y gasto de Bruselas."
     },
     {
-     "titular": "Las claves de la sentencia a Jordi Pujol Ferrusola: condenas, absoluciones y la incógnita del dinero en Andorra",
-     "url": "https://www.lavanguardia.com/politica/20261130/11697452/claves-sentencia-jordi-pujol-ferrusola-condenas-absoluciones-incognita-dinero-andorra.html",
+     "titular": "Mensaje claro de la judicatura a Vox: la violencia machista existe y asesina a mujeres y niños",
+     "url": "https://www.lavanguardia.com/politica/20261201/11698090/mensaje-claro-judicatura-vox-violencia-machista-existe-asesina-mujeres-ninos.html",
      "seccion": "Política",
-     "resumen": "Jordi Pujol Ferrusola es condenado a 16 años de cárcel por delito fiscal y a una multa de 8 millones."
+     "resumen": "Jueces, fiscales y administraciones reafirman que la violencia machista existe y responde a un patrón específico, en respuesta a Vox."
     },
     {
-     "titular": "Arranca el baile sucesorio en el PSOE sin mostrar los aspirantes sus cartas por ahora",
-     "url": "https://www.lavanguardia.com/politica/20261201/11697491/arranca-baile-sucesorio-mostrar-aspirantes-cartas.html",
+     "titular": "Sira Rego deja su cargo en la dirección de IU y amplifica la crisis interna tras el desplome electoral",
+     "url": "https://www.lavanguardia.com/politica/20261201/11698160/sira-rego-dimite-direccion-iu-amplifica-crisis-interna-desplome-electoral.html",
      "seccion": "Política",
-     "resumen": "Los aspirantes a suceder a Sánchez aún no muestran sus cartas en un proceso que se dirime fuera de la vista pública."
+     "resumen": "Sira Rego abandona la ejecutiva federal de IU y hace visible el malestar con el liderazgo de Maíllo."
     },
     {
-     "titular": "Pedro Sánchez, en la diana de las causas judiciales que afectan al PSOE",
-     "url": "https://www.lavanguardia.com/politica/20261201/11697425/pedro-sanchez-diana-causas-judiciales-afectan-psoe.html",
+     "titular": "Rufián llama a las izquierdas soberanistas a juntarse y avisa: “El voto prestado no se consolida con frases vacías”",
+     "url": "https://www.lavanguardia.com/politica/20261201/11698106/rufian-llama-izquierdas-soberanistas-juntarse-avisa-voto-prestado-consolida-frases-vacias.html",
      "seccion": "Política",
-     "resumen": "La designación del próximo fiscal general será clave para el futuro judicial de Sánchez."
+     "resumen": "Rufián pide a las izquierdas soberanistas unirse y advierte de que el voto prestado no se consolida."
+    },
+    {
+     "titular": "Muere Michael Caine, un gigante de la interpretación",
+     "url": "https://www.lavanguardia.com/cultura/20261201/11698337/muere-michael-caine-gigante-interpretacion.html",
+     "seccion": "Cultura",
+     "resumen": "Muere Michael Caine, con más de 160 películas y dos Oscar, retirado desde hace tres años."
     }
    ]
   }
