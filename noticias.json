@@ -1,74 +1,89 @@
 {
- "fecha": "2026-12-02",
- "franja": "tarde",
- "generada": "2026-12-02T15:13+01:00",
+ "fecha": "2026-12-03",
+ "franja": "mañana",
+ "generada": "2026-12-03T06:45+01:00",
  "con_ia": true,
- "resumen_dia": "La UCO pide al juez investigar el papel de Pedro Sánchez en la trama del 'caso Leire Díez', y el juez Pedraz pregunta a la Fiscalía si plantea su imputación ante el Supremo. Tezanos dimite como presidente del CIS tras las elecciones generales, y el PP y Vox inician conversaciones para una posible negociación de gobierno. La Fiscalía pide imputar a la secretaria de Estado de Seguridad por la crisis de Ceuta, y el juez Calama cita a Zapatero como investigado el 26 de febrero.",
+ "resumen_dia": "La UCO pide al juez investigar a Pedro Sánchez por presuntas maniobras en la trama del caso Leire Díez, con 22 indicios recogidos en su informe; Sánchez los niega. El PSOE prepara la sucesión con una gestora presidida por Francina Armengol, mientras PP y Vox inician la negociación de un posible Gobierno. En el ámbito internacional destaca la interceptación de un buque de la flota fantasma rusa por una fragata española.",
  "temas_comunes": [
   {
-   "titulo": "Informe de la UCO sobre Sánchez y caso Leire Díez",
-   "resumen": "La UCO atribuye a Pedro Sánchez un papel relevante en la trama de Leire Díez y pide al juez Pedraz que investigue su relación con ella. El juez ha pedido a Anticorrupción un informe, y el presidente en funciones, aforado, solo podría ser investigado por el Supremo.",
+   "titulo": "Informe de la UCO sobre Sánchez y caso Leire",
+   "resumen": "La Guardia Civil remite al juez un informe con 22 indicios que apuntan a la participación del presidente en la trama, y pide que se investigue. Sánchez rechaza las acusaciones y denuncia falta de garantías.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Destaca la petición de la Guardia Civil y la pregunta del juez a la Fiscalía sobre llevar al presidente al Supremo.",
+     "enfoque": "Destaca el papel de Santos Cerdán como nexo de unión y el intercambio de mensajes con Sánchez recuperado tras haber sido borrado.",
      "noticias": [
       {
-       "titular": "La UCO pide al juez investigar la “relación” de Pedro Sánchez con la trama del ‘caso Leire Díez’",
-       "url": "https://elpais.com/espana/2026-12-02/la-uco-pide-al-juez-investigar-la-relacion-de-pedro-sanchez-con-la-trama-del-caso-leire-diez.html",
+       "titular": "Anticorrupción resolverá “en los próximos días” su informe sobre la imputación de Pedro Sánchez",
+       "url": "https://elpais.com/espana/2026-12-03/anticorrupcion-resolvera-en-los-proximos-dias-su-informe-sobre-la-imputacion-de-pedro-sanchez.html",
        "seccion": "España"
       },
       {
-       "titular": "La Fiscalía pide la imputación de la ‘número dos’ de Marlaska por la gestión de la crisis migratoria de Ceuta",
-       "url": "https://elpais.com/espana/2026-12-02/la-fiscalia-pide-la-imputacion-de-la-numero-dos-de-marlaska-por-la-gestion-de-la-crisis-migratoria-de-ceuta.html",
+       "titular": "Las 22 sospechas que la UCO presenta y que Sánchez califica de “absolutamente falsas”: supuestas reuniones, mensajes de la trama y referencias al “one”",
+       "url": "https://elpais.com/espana/2026-12-03/las-22-sospechas-que-la-uco-presenta-y-que-sanchez-califica-de-absolutamente-falsas-supuestas-reuniones-mensajes-de-la-trama-y-referencias-al-one.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "La UCO sitúa a Santos Cerdán como el “nexo de unión” entre la presunta trama de Leire Díez y Pedro Sánchez",
+       "url": "https://elpais.com/espana/2026-12-03/la-uco-situa-a-santos-cerdan-como-el-nexo-de-union-entre-la-presunta-trama-de-leire-diez-y-pedro-sanchez.html",
        "seccion": "España"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Subraya la implicación en el caso 'Cloacas' y el requisito del aforamiento para investigarlo.",
+     "enfoque": "Subraya que el informe pide investigar a Sánchez por liderar una organización criminal y el efecto de la causa en la unidad del PSOE.",
      "noticias": [
       {
-       "titular": "La UCO implica a Sánchez en el caso Cloacas y le atribuye \"un papel relevante y de responsabilidad en su relación directa con la organización criminal\"",
-       "url": "https://www.elmundo.es/espana/2026/12/02/6b10149be9cf4a87318b45a5.html",
+       "titular": "La UCO recopila 22 indicios contra el presidente y pide al juez que se le investigue por liderar una \"organización criminal\"",
+       "url": "https://www.elmundo.es/espana/2026/12/02/6b105f46e9cf4a2b6f8b45ca.html",
        "seccion": "Pedro Sánchez"
       },
       {
-       "titular": "El PP cree que el informe de la UCO \"explica el adelanto electoral\" y advierte de que \"no habrá amnistía ni indulto\" para Sánchez",
-       "url": "https://www.elmundo.es/espana/2026/12/02/6b1023f0fdddff2d188b45b5.html",
+       "titular": "El futuro judicial de Sánchez, condicionado por el aforamiento y los testimonios de Cerdán, la 'fontanera' del PSOE y Dolset",
+       "url": "https://www.elmundo.es/espana/2026/12/02/6b106063fdddff9f4b8b4582.html",
+       "seccion": "Pedro Sánchez"
+      },
+      {
+       "titular": "El informe que implica a Sánchez en las cloacas ejerce de pegamento en un PSOE dividido: \"Creíamos que la UCO era algo serio\"",
+       "url": "https://www.elmundo.es/espana/2026/12/02/6b1061df21efa0605b8b45bb.html",
        "seccion": "Pedro Sánchez"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Enfoca la petición de investigar a Sánchez como parte de la organización criminal de las cloacas del PSOE.",
+     "enfoque": "Relaciona la dimisión de Sánchez con la previsión de su imputación y con la trama Leire y la financiación del PSOE.",
      "noticias": [
       {
-       "titular": "La UCO pide investigar a Sánchez por su papel en la «organización criminal» de las cloacas",
-       "url": "https://www.abc.es/espana/uco-responsabilidad-directa-sanchez-cloacas-pide-juez-20261202135248-nt.html",
+       "titular": "Sánchez vio venir su imputación y «no caerá en el error de Ábalos»",
+       "url": "https://www.abc.es/espana/sanchez-dimitio-caer-error-abalos-20261202013959-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Cerdán eliminó mensajes con Sánchez una semana antes del informe de la UCO que le llevó a prisión",
+       "url": "https://www.abc.es/espana/cerdan-elimino-mensajes-sanchez-semana-informe-uco-20261203014010-nt.html",
        "seccion": ""
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Presenta los indicios contra Sánchez y señala la designación del próximo fiscal general como clave para su futuro judicial.",
+     "enfoque": "Centra la información en que los agentes piden iniciar una investigación contra el presidente en funciones, con un resumen de las claves del caso.",
      "noticias": [
       {
-       "titular": "La UCO apunta a la participación de Pedro Sánchez en la trama de Leire Díez",
-       "url": "https://www.lavanguardia.com/politica/20261202/11699098/uco-apunta-participacion-pedro-sanchez-trama-leire-diez.html",
+       "titular": "La UCO da el pistoletazo de salida para llevar a Sánchez ante los tribunales",
+       "url": "https://www.lavanguardia.com/politica/20261203/11699360/uco-da-pistoletazo-salida-llevar-sanchez-tribunales.html",
        "seccion": "Política"
       },
       {
-       "titular": "Pedro Sánchez, en la diana de las causas judiciales que afectan al PSOE",
-       "url": "https://www.lavanguardia.com/politica/20261201/11697425/pedro-sanchez-diana-causas-judiciales-afectan-psoe.html",
+       "titular": "Todas las claves sobre el caso Leire",
+       "url": "https://www.lavanguardia.com/politica/20261202/11699140/todas-claves-sobre-caso-leire.html",
        "seccion": "Política"
       },
       {
-       "titular": "El PP avisa a Sánchez tras el informe de la UCO por el caso Leire: “No habrá amnistía”",
-       "url": "https://www.lavanguardia.com/politica/20261202/11699112/pp-avisa-sanchez-informe-uco-caso-leire-habra-amnistia.html",
+       "titular": "Sánchez niega las acusaciones de la UCO y critica haber sido investigado “sin garantía”",
+       "url": "https://www.lavanguardia.com/politica/20261202/11699322/sanchez-niega-acusaciones-uco-critica-haber-sido-investigado-ninguna-garantia-control.html",
        "seccion": "Política"
       }
      ]
@@ -76,49 +91,53 @@
    ]
   },
   {
-   "titulo": "Dimisión de Tezanos al frente del CIS",
-   "resumen": "José Félix Tezanos ha presentado su dimisión como presidente del CIS, dos días después de la de Sánchez, tras las polémicas por sus sondeos electorales. La renuncia se hará efectiva cuando se nombre al nuevo ministro de la Presidencia.",
+   "titulo": "Relevo y gestora en el PSOE",
+   "resumen": "El PSOE busca fórmula para la sucesión de Sánchez y los barones pactan una gestora. Francina Armengol encabezaría la gestora con amplio consenso.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Relaciona la dimisión con las polémicas por sobreestimar a la izquierda en sus encuestas y con su pasado en la ejecutiva del PSOE.",
+     "enfoque": "Presenta a Armengol como figura conciliadora para vigilar el proceso de sustitución de Sánchez.",
      "noticias": [
       {
-       "titular": "El presidente del CIS dimite dos días después de Sánchez tras una catarata de polémicas por sobreestimar a la izquierda en sus encuestas",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-12-02/el-presidente-del-cis-dimite-dos-dias-despues-de-sanchez-tras-una-catarata-de-polemicas-por-sobreestimar-a-la-izquierda-en-sus-encuestas.html",
+       "titular": "Francina Armengol, una apaciguadora para la transición en el PSOE",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-03/francina-armengol-una-apaciguadora-para-la-transicion-en-el-psoe.html",
        "seccion": "Elecciones Generales"
+      },
+      {
+       "titular": "El PP promete llegar “hasta donde se pueda” contra Sánchez en pleno traspaso de poderes",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-03/el-pp-promete-llegar-hasta-donde-se-pueda-contra-sanchez-en-pleno-traspaso-de-poderes.html",
+       "seccion": "España"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Recuerda que su último barómetro daba nueve puntos de ventaja al PSOE y que seguirá en funciones.",
+     "enfoque": "Destaca el pacto de los barones para controlar la sucesión y evitar una guerra interna.",
      "noticias": [
       {
-       "titular": "El socialista José Félix Tezanos anuncia su dimisión como presidente del CIS 48 horas después del fracaso electoral de Pedro Sánchez",
-       "url": "https://www.elmundo.es/espana/2026/12/02/6b1000effc6c83ff7c8b45a1.html",
-       "seccion": "CIS"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Detalla la trayectoria de más de ocho años y medio al frente del organismo.",
-     "noticias": [
+       "titular": "Los barones del PSOE pactan controlar la sucesión de Sánchez para evitar una guerra interna",
+       "url": "https://www.elmundo.es/espana/2026/12/02/6b107483e9cf4a5e798b4575.html",
+       "seccion": "PSOE"
+      },
       {
-       "titular": "Tezanos presenta su dimisión como presidente del CIS",
-       "url": "https://www.abc.es/espana/tezanos-presenta-dimision-presidente-cis-20261202122447-nt.html",
-       "seccion": ""
+       "titular": "El informe que implica a Sánchez en las cloacas ejerce de pegamento en un PSOE dividido: \"Creíamos que la UCO era algo serio\"",
+       "url": "https://www.elmundo.es/espana/2026/12/02/6b1061df21efa0605b8b45bb.html",
+       "seccion": "Pedro Sánchez"
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Recoge la reacción del PP, que dice que quería echarlo, y el procedimiento de la carta de renuncia.",
+     "enfoque": "Señala que Armengol presidirá la gestora y que el comité federal no fijará aún la fecha del relevo.",
      "noticias": [
       {
-       "titular": "Tezanos dimite del CIS y el PP responde: “Una pena. Queríamos echarle nosotros”",
-       "url": "https://www.lavanguardia.com/politica/20261202/11698942/jose-felix-tezanos-cursa-carta-dimision-presidente-cis.html",
+       "titular": "Armengol presidirá la gestora que va a dirigir el PSOE con amplio consenso",
+       "url": "https://www.lavanguardia.com/politica/20261202/11699343/amplio-consenso-armengol-presida-gestora-dirigira-psoe.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "Page insta a cerrar la etapa de Sánchez: “El PSOE tiene ahora el reto de reencontrarse a sí mismo”",
+       "url": "https://www.lavanguardia.com/politica/20261202/11699101/page-insta-cerrar-etapa-sanchez-psoe-reto-reencontrarse.html",
        "seccion": "Política"
       }
      ]
@@ -126,115 +145,77 @@
    ]
   },
   {
-   "titulo": "Negociación PP-Vox y propuesta de 'remigración'",
-   "resumen": "Vox y el PP han iniciado contactos para un posible gobierno, con Vox pidiendo un acuerdo rápido y programático. Vox ha planteado la 'remigración' como exigencia, un término que se explica en varios diarios.",
+   "titulo": "Negociación PP y Vox",
+   "resumen": "PP y Vox preparan las negociaciones para un futuro Gobierno, con la discusión sobre la entrada de Vox en el Ejecutivo y el programa.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Presenta la 'remigración' como nueva exigencia de Vox al PP, vinculada a grupos ultras europeos.",
+     "enfoque": "Analiza por qué Feijóo quiere a Abascal en el Gobierno y las garantías que pide Vox.",
      "noticias": [
       {
-       "titular": "“Remigración”, la idea del supremacismo blanco convertida en nueva exigencia de Vox al PP",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-12-02/deportaciones-masivas-o-remigracion-la-consigna-del-supremacismo-blanco-convertida-en-nueva-exigencia-de-vox-al-pp.html",
-       "seccion": "Elecciones Generales"
+       "titular": "Abascal reclama tener visibilidad y autonomía para entrar en el Gobierno de Feijóo",
+       "url": "https://elpais.com/espana/2026-12-03/abascal-reclama-tener-visibilidad-y-autonomia-para-entrar-en-el-gobierno-de-feijoo.html",
+       "seccion": "España"
       },
       {
-       "titular": "Reacciones tras las elecciones generales 29N, en directo | Tellado, sobre el informe de la UCO: “No habrá amnistía para Pedro Sánchez”",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-12-02/resultados-y-reacciones-tras-las-elecciones-generales-29n-en-directo.html",
+       "titular": "Las claves de la negociación entre el PP y Vox: por qué a Feijóo le interesa tener a Abascal dentro del Gobierno",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-03/las-claves-de-la-negociacion-entre-el-pp-y-vox-por-que-a-feijoo-le-interesa-tener-a-abascal-dentro-del-gobierno.html",
        "seccion": "Elecciones Generales"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Destaca el optimismo de la portavoz de Vox y el aplazamiento de la decisión sobre entrar en Moncloa.",
-     "noticias": [
-      {
-       "titular": "Vox apuesta por una negociación \"rápida\" pero aplaza más esclarecer si entra en Moncloa: pide cerrar antes el programa",
-       "url": "https://www.elmundo.es/espana/2026/12/02/6b0ff09321efa0ba3a8b4577.html",
-       "seccion": "Vox"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Subraya que las negociaciones aún no han empezado y que se mantiene la discreción.",
+     "enfoque": "Informa de que ambos partidos prevén iniciar esta semana la negociación del programa de Gobierno.",
      "noticias": [
       {
-       "titular": "Vox confía en un acuerdo rápido, pero admite que las negociaciones aún no han comenzado",
-       "url": "https://www.abc.es/espana/vox-admite-negociaciones-comenzado-confia-acuerdo-rapido-20261202100936-nt.html",
+       "titular": "PP y Vox prevén iniciar la negociación del programa de Gobierno esta semana",
+       "url": "https://www.abc.es/espana/pp-vox-preven-arrancar-negociacion-programa-gobierno-20261203013913-nt.html",
        "seccion": ""
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Explica el concepto de remigración y el plan de incentivos presentado por su ideólogo.",
+     "enfoque": "Recoge que Vox quiere un pacto antes de fin de año y priorizar el programa antes que las responsabilidades de Gobierno.",
      "noticias": [
+      {
+       "titular": "Vox plantea un pacto de Gobierno con el PP antes de fin de año y apuesta por priorizar el programa",
+       "url": "https://www.lavanguardia.com/politica/20261202/11698823/vox-apuesta-negociaciones-rapidas-pp-da-prioridad-acuerdo-programatico.html",
+       "seccion": "Política"
+      },
       {
        "titular": "“Remigración”: la exigencia de Vox para deportar migrantes no adaptados a costumbres españolas",
        "url": "https://www.lavanguardia.com/politica/20261202/11699085/remigracion-exigencia-vox-deportar-migrantes-adaptados-costumbres-espanolas.html",
        "seccion": "Política"
-      },
-      {
-       "titular": "Vox apuesta por unas negociaciones “rápidas” con el PP y da prioridad a un acuerdo programático",
-       "url": "https://www.lavanguardia.com/politica/20261202/11698823/vox-apuesta-negociaciones-rapidas-pp-da-prioridad-acuerdo-programatico.html",
-       "seccion": "Política"
       }
      ]
     }
    ]
   },
   {
-   "titulo": "Imputación en la crisis de Ceuta y caso Zapatero",
-   "resumen": "La Fiscalía pide imputar a la secretaria de Estado de Seguridad, Aina Calvo, por la gestión de la entrada masiva en Ceuta. El juez Calama cita a Zapatero como investigado el 26 de febrero, igual que a su secretaria en el caso Plus Ultra.",
+   "titulo": "Fragata española y flota fantasma rusa",
+   "resumen": "Una fragata española aborda un buque sospechoso de pertenecer a la flota fantasma rusa, en el océano Índico según ABC y en el mar Arábigo según La Vanguardia.",
    "medios": [
     {
-     "medio": "elpais",
-     "enfoque": "Señala que la Fiscalía actúa un día después de la declaración del exdelegado del Gobierno en Ceuta.",
-     "noticias": [
-      {
-       "titular": "La Fiscalía pide la imputación de la ‘número dos’ de Marlaska por la gestión de la crisis migratoria de Ceuta",
-       "url": "https://elpais.com/espana/2026-12-02/la-fiscalia-pide-la-imputacion-de-la-numero-dos-de-marlaska-por-la-gestion-de-la-crisis-migratoria-de-ceuta.html",
-       "seccion": "España"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Recoge que el exdelegado afirmó que Calvo le ordenó reconocer la colaboración de Marruecos.",
-     "noticias": [
-      {
-       "titular": "La Fiscalía pide la imputación de la secretaria de Estado de Seguridad por la gestión del asalto a Ceuta",
-       "url": "https://www.elmundo.es/espana/2026/12/02/6b1023efe9cf4acf358b4584.html",
-       "seccion": ""
-      },
-      {
-       "titular": "El juez Calama cita a declarar a Zapatero como investigado para que dé explicaciones sobre las joyas y sobre sus negocios en Bolivia",
-       "url": "https://www.elmundo.es/espana/2026/12/02/6b0ffe9be9cf4af2608b457c.html",
-       "seccion": "Audiencia Nacional"
-      }
-     ]
-    },
-    {
      "medio": "abc",
-     "enfoque": "Destaca la citación de la secretaria de Zapatero, por primera vez como investigada.",
+     "enfoque": "Describe el abordaje como la primera interceptación de la UE de un buque de la flota fantasma rusa, con dron y helicóptero.",
      "noticias": [
       {
-       "titular": "El juez vuelve a citar a Zapatero y por primera vez a su secretaria, Gertrudis Alcázar",
-       "url": "https://www.abc.es/espana/juez-vuelve-citar-zapatero-primera-vez-secretaria-20261202122247-nt.html",
+       "titular": "Un abordaje español de película a un buque de la flota fantasma rusa: «Violaba el derecho marítimo internacional»",
+       "url": "https://www.abc.es/espana/abordaje-pelicula-buque-flota-fantasma-rusa-violaba-20261203013411-nt.html",
        "seccion": ""
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Se centra en las joyas guardadas en la caja fuerte de Zapatero como objeto de la citación.",
+     "enfoque": "Destaca que el petrolero navegaba sin carga, con 24 tripulantes y sin bandera.",
      "noticias": [
       {
-       "titular": "El juez cita a Zapatero para que declare por las joyas guardadas en su caja fuerte",
-       "url": "https://www.lavanguardia.com/politica/20261202/11698946/juez-cita-zapatero-declare-joyas-guardadas-caja-fuerte.html",
-       "seccion": "Política"
+       "titular": "Una fragata española aborda un petrolero de la 'flota fantasma' rusa en el mar Arábigo",
+       "url": "https://www.lavanguardia.com/internacional/20261202/11699160/fragata-espanola-aborda-petrolero-flota-fantasma-rusa-mar-arabigo.html",
+       "seccion": "Internacional"
       }
      ]
     }
@@ -245,220 +226,220 @@
   {
    "medio": "elpais",
    "nombre": "El País",
-   "resumen": "Pone el foco en la implicación de Sánchez en el caso Leire Díez y en la dimisión de Tezanos. Dedica también espacio a la reacción del PP y a la 'remigración' exigida por Vox.",
+   "resumen": "Prioriza la investigación judicial a Sánchez y sus implicaciones políticas, junto con la sucesión en el PSOE y la negociación entre PP y Vox. Incluye también varios temas de sociedad y ocio.",
    "noticias": [
     {
-     "titular": "La UCO pide al juez investigar la “relación” de Pedro Sánchez con la trama del ‘caso Leire Díez’",
-     "url": "https://elpais.com/espana/2026-12-02/la-uco-pide-al-juez-investigar-la-relacion-de-pedro-sanchez-con-la-trama-del-caso-leire-diez.html",
+     "titular": "Anticorrupción resolverá “en los próximos días” su informe sobre la imputación de Pedro Sánchez",
+     "url": "https://elpais.com/espana/2026-12-03/anticorrupcion-resolvera-en-los-proximos-dias-su-informe-sobre-la-imputacion-de-pedro-sanchez.html",
      "seccion": "España",
-     "resumen": "La UCO pide investigar la relación de Sánchez con la trama, y el juez pregunta a la Fiscalía si planteará su imputación ante el Supremo."
+     "resumen": "Anticorrupción preparará en pocos días su informe sobre la posible imputación de Sánchez, cuyo desenlace dependerá de su situación profesional, del aforamiento y de los tribunales."
     },
     {
-     "titular": "La Fiscalía pide la imputación de la ‘número dos’ de Marlaska por la gestión de la crisis migratoria de Ceuta",
-     "url": "https://elpais.com/espana/2026-12-02/la-fiscalia-pide-la-imputacion-de-la-numero-dos-de-marlaska-por-la-gestion-de-la-crisis-migratoria-de-ceuta.html",
+     "titular": "Las 22 sospechas que la UCO presenta y que Sánchez califica de “absolutamente falsas”: supuestas reuniones, mensajes de la trama y referencias al “one”",
+     "url": "https://elpais.com/espana/2026-12-03/las-22-sospechas-que-la-uco-presenta-y-que-sanchez-califica-de-absolutamente-falsas-supuestas-reuniones-mensajes-de-la-trama-y-referencias-al-one.html",
      "seccion": "España",
-     "resumen": "La Fiscalía pide imputar a la número dos de Marlaska por la gestión de la crisis de Ceuta, tras la declaración del exdelegado del Gobierno."
+     "resumen": "Detalla las 22 sospechas de la UCO contra Sánchez, que el presidente califica de falsas, y la petición al juez Pedraz de investigarle."
     },
     {
-     "titular": "El presidente del CIS dimite dos días después de Sánchez tras una catarata de polémicas por sobreestimar a la izquierda en sus encuestas",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-02/el-presidente-del-cis-dimite-dos-dias-despues-de-sanchez-tras-una-catarata-de-polemicas-por-sobreestimar-a-la-izquierda-en-sus-encuestas.html",
+     "titular": "La UCO sitúa a Santos Cerdán como el “nexo de unión” entre la presunta trama de Leire Díez y Pedro Sánchez",
+     "url": "https://elpais.com/espana/2026-12-03/la-uco-situa-a-santos-cerdan-como-el-nexo-de-union-entre-la-presunta-trama-de-leire-diez-y-pedro-sanchez.html",
+     "seccion": "España",
+     "resumen": "La UCO señala a Santos Cerdán como nexo entre la trama de Leire Díez y Sánchez, y recupera mensajes entre ambos que Cerdán había borrado."
+    },
+    {
+     "titular": "El PP promete llegar “hasta donde se pueda” contra Sánchez en pleno traspaso de poderes",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-03/el-pp-promete-llegar-hasta-donde-se-pueda-contra-sanchez-en-pleno-traspaso-de-poderes.html",
+     "seccion": "España",
+     "resumen": "El PP presiona a Sánchez para que renuncie al aforamiento en pleno relevo institucional, y el informe de la UCO condiciona ese proceso."
+    },
+    {
+     "titular": "Abascal reclama tener visibilidad y autonomía para entrar en el Gobierno de Feijóo",
+     "url": "https://elpais.com/espana/2026-12-03/abascal-reclama-tener-visibilidad-y-autonomia-para-entrar-en-el-gobierno-de-feijoo.html",
+     "seccion": "España",
+     "resumen": "Vox pide visibilidad y autonomía para entrar en un futuro Gobierno del PP y garantías frente a un socio mayoritario."
+    },
+    {
+     "titular": "Las claves de la negociación entre el PP y Vox: por qué a Feijóo le interesa tener a Abascal dentro del Gobierno",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-03/las-claves-de-la-negociacion-entre-el-pp-y-vox-por-que-a-feijoo-le-interesa-tener-a-abascal-dentro-del-gobierno.html",
      "seccion": "Elecciones Generales",
-     "resumen": "Tezanos dimite del CIS dos días después de Sánchez, tras las polémicas por sus sondeos y con un barómetro que daba ventaja al PSOE."
+     "resumen": "Analiza las claves de la negociación PP-Vox, el interés de Feijóo en Abascal en el Gobierno y las lecciones de acuerdos previos."
     },
     {
-     "titular": "Reacciones tras las elecciones generales 29N, en directo | Tellado, sobre el informe de la UCO: “No habrá amnistía para Pedro Sánchez”",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-02/resultados-y-reacciones-tras-las-elecciones-generales-29n-en-directo.html",
+     "titular": "Francina Armengol, una apaciguadora para la transición en el PSOE",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-03/francina-armengol-una-apaciguadora-para-la-transicion-en-el-psoe.html",
      "seccion": "Elecciones Generales",
-     "resumen": "Reacciones al 29N: Tellado descarta amnistía para Sánchez y Page propone elegir al nuevo líder del PSOE tras las autonómicas."
+     "resumen": "El PSOE busca en Francina Armengol una figura conciliadora para dirigir la transición y supervisar la sustitución de Sánchez."
     },
     {
-     "titular": "“Remigración”, la idea del supremacismo blanco convertida en nueva exigencia de Vox al PP",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-02/deportaciones-masivas-o-remigracion-la-consigna-del-supremacismo-blanco-convertida-en-nueva-exigencia-de-vox-al-pp.html",
-     "seccion": "Elecciones Generales",
-     "resumen": "Vox presiona al PP con la 'remigración', una consigna defendida por grupos ultras en España y Europa."
-    },
-    {
-     "titular": "¿Puede cambiar el voto de los residentes en el extranjero el resultado electoral? Los escaños que bailan a la espera del voto CERA",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-02/puede-cambiar-el-voto-de-los-residentes-en-el-extranjero-el-resultado-electoral-los-escanos-que-bailan-a-la-espera-del-voto-cera.html",
-     "seccion": "Elecciones Generales",
-     "resumen": "El voto CERA podría cambiar el reparto de hasta tres escaños en Almería, Cuenca y Asturias."
-    },
-    {
-     "titular": "Carles Puigdemont: “Ahora a Cataluña le conviene un gobierno de confrontación nacional”",
-     "url": "https://elpais.com/espana/2026-12-02/carles-puigdemont-ahora-a-cataluna-le-conviene-un-gobierno-de-confrontacion-nacional.html",
-     "seccion": "Carles Puigdemont",
-     "resumen": "Puigdemont reclama que el PSOE apoye la investidura de Feijóo y deja abierto su futuro político."
-    },
-    {
-     "titular": "Las confesiones de Ayuso en su libro sobre Amador y otros políticos: “Tuvo la mala fortuna de encontrarse conmigo”",
-     "url": "https://elpais.com/espana/madrid/2026-12-02/las-confesiones-de-ayuso-en-su-libro-sobre-amador-y-otros-politicos-del-pp-tuvo-la-mala-fortuna-de-encontrarse-conmigo.html",
-     "seccion": "Comunidad de Madrid",
-     "resumen": "Ayuso publica su libro 'Íntimo', con críticas a Casado y Almeida y una dura crítica a Sánchez."
+     "titular": "La mutación del empleo en tiempos de la IA: 16 millones menos de puestos de oficina y 30 millones más en sanidad y construcción",
+     "url": "https://elpais.com/economia/2026-12-03/la-mutacion-del-empleo-en-tiempos-de-la-ia-16-millones-menos-de-puestos-de-oficina-y-30-millones-mas-en-sanidad-y-construccion.html",
+     "seccion": "Economía",
+     "resumen": "El Foro Económico Mundial prevé una fuerte reestructuración laboral hasta 2032, con caída de empleos de oficina y aumento en sanidad y construcción."
     }
    ]
   },
   {
    "medio": "elmundo",
    "nombre": "El Mundo",
-   "resumen": "Prioriza la implicación de Sánchez en el caso Cloacas y la vía judicial que la rodea. Incluye también la causa contra Zapatero y la situación del PSOE tras la derrota.",
+   "resumen": "Pone el foco en el informe de la UCO sobre Sánchez y en la sucesión del PSOE, con atención a la política y la sociedad. Incluye también temas de Hacienda, Venezuela e Israel.",
    "noticias": [
     {
-     "titular": "La UCO implica a Sánchez en el caso Cloacas y le atribuye \"un papel relevante y de responsabilidad en su relación directa con la organización criminal\"",
-     "url": "https://www.elmundo.es/espana/2026/12/02/6b10149be9cf4a87318b45a5.html",
+     "titular": "La UCO recopila 22 indicios contra el presidente y pide al juez que se le investigue por liderar una \"organización criminal\"",
+     "url": "https://www.elmundo.es/espana/2026/12/02/6b105f46e9cf4a2b6f8b45ca.html",
      "seccion": "Pedro Sánchez",
-     "resumen": "La UCO ve un papel relevante de Sánchez en la relación con la organización del caso Cloacas; al estar aforado, el juez debería pedir al Supremo que lo investigue."
+     "resumen": "La UCO pide al juez investigar a Sánchez por presunto liderazgo de una organización criminal, con 22 indicios sobre maniobras para frenar investigaciones que le afectaban."
     },
     {
-     "titular": "El PP cree que el informe de la UCO \"explica el adelanto electoral\" y advierte de que \"no habrá amnistía ni indulto\" para Sánchez",
-     "url": "https://www.elmundo.es/espana/2026/12/02/6b1023f0fdddff2d188b45b5.html",
+     "titular": "El futuro judicial de Sánchez, condicionado por el aforamiento y los testimonios de Cerdán, la 'fontanera' del PSOE y Dolset",
+     "url": "https://www.elmundo.es/espana/2026/12/02/6b106063fdddff9f4b8b4582.html",
      "seccion": "Pedro Sánchez",
-     "resumen": "El PP asegura que el informe explica el adelanto electoral y que no habrá amnistía ni indulto para Sánchez."
+     "resumen": "El futuro judicial de Sánchez depende del aforamiento y de las declaraciones de Cerdán, la 'fontanera' del PSOE y Dolset, que también son clave para una posible imputación del partido."
     },
     {
-     "titular": "El juez Calama cita a declarar a Zapatero como investigado para que dé explicaciones sobre las joyas y sobre sus negocios en Bolivia",
-     "url": "https://www.elmundo.es/espana/2026/12/02/6b0ffe9be9cf4af2608b457c.html",
-     "seccion": "Audiencia Nacional",
-     "resumen": "El juez Calama cita a Zapatero como investigado el 26 de febrero por las joyas y sus negocios en Bolivia."
+     "titular": "El informe que implica a Sánchez en las cloacas ejerce de pegamento en un PSOE dividido: \"Creíamos que la UCO era algo serio\"",
+     "url": "https://www.elmundo.es/espana/2026/12/02/6b1061df21efa0605b8b45bb.html",
+     "seccion": "Pedro Sánchez",
+     "resumen": "El PSOE cierra filas con Sánchez, que se presenta como víctima de una investigación sin garantías, mientras el partido vive divisiones por la sucesión."
     },
     {
-     "titular": "La Fiscalía pide la imputación de la secretaria de Estado de Seguridad por la gestión del asalto a Ceuta",
-     "url": "https://www.elmundo.es/espana/2026/12/02/6b1023efe9cf4acf358b4584.html",
-     "seccion": "",
-     "resumen": "La Fiscalía pide imputar a la secretaria de Estado de Seguridad por la gestión de Ceuta, según el testimonio del exdelegado del Gobierno."
-    },
-    {
-     "titular": "El socialista José Félix Tezanos anuncia su dimisión como presidente del CIS 48 horas después del fracaso electoral de Pedro Sánchez",
-     "url": "https://www.elmundo.es/espana/2026/12/02/6b1000effc6c83ff7c8b45a1.html",
-     "seccion": "CIS",
-     "resumen": "Tezanos anuncia su dimisión del CIS tras el fracaso electoral del PSOE; su último barómetro daba nueve puntos de ventaja al PSOE."
-    },
-    {
-     "titular": "Marruecos favoreció el vuelco en Melilla para el PSOE con puertas abiertas en la frontera",
-     "url": "https://www.elmundo.es/espana/2026/12/01/6b0f1f76fc6c8311658b4598.html",
-     "seccion": "Elecciones Generales",
-     "resumen": "Marruecos habría facilitado el vuelco de Melilla a favor del PSOE, según el análisis del diario."
-    },
-    {
-     "titular": "Page augura que es \"probable\" que a Sánchez lo suceda una mujer y advierte a los que ya están \"levantando la mano\": \"Ojo, que puede haber amputaciones\"",
-     "url": "https://www.elmundo.es/espana/2026/12/02/6b0fdc24e9cf4a45178b45a3.html",
+     "titular": "Los barones del PSOE pactan controlar la sucesión de Sánchez para evitar una guerra interna",
+     "url": "https://www.elmundo.es/espana/2026/12/02/6b107483e9cf4a5e798b4575.html",
      "seccion": "PSOE",
-     "resumen": "Page prevé que el sucesor de Sánchez sea probablemente una mujer y critica a quienes ya aspiran al liderazgo."
+     "resumen": "Los barones del PSOE acuerdan controlar la sucesión y la composición de la gestora para evitar una guerra interna."
     },
     {
-     "titular": "Vox apuesta por una negociación \"rápida\" pero aplaza más esclarecer si entra en Moncloa: pide cerrar antes el programa",
-     "url": "https://www.elmundo.es/espana/2026/12/02/6b0ff09321efa0ba3a8b4577.html",
-     "seccion": "Vox",
-     "resumen": "Vox quiere una negociación rápida con el PP, pero aplaza decidir si entra en el Gobierno hasta cerrar el programa."
+     "titular": "El 29-N abre un nuevo escenario en Hacienda y los inspectores reclaman su plena independencia: \"No puede estar expuesta a la instrumentalización política, gobierne quien gobierne\"",
+     "url": "https://www.elmundo.es/economia/2026/12/03/6b101297e85eceb5408b45a8.html",
+     "seccion": "Artículos Daniela Saltos",
+     "resumen": "Los inspectores de Hacienda reclaman independencia y un Estatuto propio ante el nuevo escenario tras el 29-N."
+    },
+    {
+     "titular": "Bennett se opone a un Gobierno en minoría de Eisenkot que dependa del partido árabe Lista Conjunta",
+     "url": "https://www.elmundo.es/internacional/2026/12/02/6b109031e85ecee3578b459d.html",
+     "seccion": "Israel",
+     "resumen": "Bennett rechaza un Gobierno minoritario de Eisenkot que dependa de la Lista Conjunta árabe, lo que complica la formación de gobierno en Israel."
+    },
+    {
+     "titular": "El PP se volcará en Cataluña, clave para lograr la mayoría y la gran opción para expandirse",
+     "url": "https://www.elmundo.es/espana/2026/12/02/6b1062f4fdddffd34e8b459b.html",
+     "seccion": "PP",
+     "resumen": "El PP prevé volcarse en Cataluña, donde ha pasado a ser tercera fuerza con el 16,5% de los votos."
+    },
+    {
+     "titular": "Trump autoriza la ayuda militar estadounidense a Siria",
+     "url": "https://www.elmundo.es/internacional/2026/12/02/6b108b5ce9cf4a01708b457d.html",
+     "seccion": "Siria",
+     "resumen": "Trump autoriza ayuda militar estadounidense a Siria, en un paso más de normalización con Damasco."
     }
    ]
   },
   {
    "medio": "abc",
    "nombre": "ABC",
-   "resumen": "Combina la información política sobre Sánchez, Tezanos y la negociación de Vox con temas judiciales y de sociedad. Incluye también datos de empleo y sucesos.",
+   "resumen": "Combina la información sobre la imputación de Sánchez y la salida de Tezanos del CIS con temas económicos y de vivienda. Da espacio también a la negociación PP-Vox y a asuntos internacionales.",
    "noticias": [
     {
-     "titular": "La UCO pide investigar a Sánchez por su papel en la «organización criminal» de las cloacas",
-     "url": "https://www.abc.es/espana/uco-responsabilidad-directa-sanchez-cloacas-pide-juez-20261202135248-nt.html",
+     "titular": "Sánchez vio venir su imputación y «no caerá en el error de Ábalos»",
+     "url": "https://www.abc.es/espana/sanchez-dimitio-caer-error-abalos-20261202013959-nt.html",
      "seccion": "",
-     "resumen": "La UCO pide al juez de la Audiencia Nacional que investigue a Sánchez por su relación con las cloacas del PSOE."
+     "resumen": "Sánchez, según ABC, anticipaba su posible imputación y considera que su dimisión responde a que el plan de elecciones como contención no funcionó."
     },
     {
-     "titular": "Tezanos presenta su dimisión como presidente del CIS",
-     "url": "https://www.abc.es/espana/tezanos-presenta-dimision-presidente-cis-20261202122447-nt.html",
+     "titular": "Cerdán eliminó mensajes con Sánchez una semana antes del informe de la UCO que le llevó a prisión",
+     "url": "https://www.abc.es/espana/cerdan-elimino-mensajes-sanchez-semana-informe-uco-20261203014010-nt.html",
      "seccion": "",
-     "resumen": "Tezanos presenta su dimisión como presidente del CIS tras más de ocho años y medio al frente del organismo."
+     "resumen": "Cerdán borró un intercambio con Sánchez en Signal poco antes del informe de la UCO que motivó su ingreso en prisión."
     },
     {
-     "titular": "Vox confía en un acuerdo rápido, pero admite que las negociaciones aún no han comenzado",
-     "url": "https://www.abc.es/espana/vox-admite-negociaciones-comenzado-confia-acuerdo-rapido-20261202100936-nt.html",
+     "titular": "Las fuerzas de seguridad rastrean mensajes desde Marruecos para votar al PSOE en Melilla",
+     "url": "https://www.abc.es/espana/fuerzas-seguridad-rastrean-mensajes-marruecos-votar-psoe-20261203013849-nt.html",
      "seccion": "",
-     "resumen": "Vox confía en un acuerdo rápido con el PP, aunque las conversaciones todavía no han empezado."
+     "resumen": "Las fuerzas de seguridad investigan mensajes en redes desde Marruecos que animaban a votar al PSOE en Melilla."
     },
     {
-     "titular": "El Gobierno tendría que acreditar la urgencia e interés general de un indulto a García Ortiz",
-     "url": "https://www.abc.es/espana/gobierno-acreditar-urgencia-interes-general-eventual-indulto-20261202013126-nt.html",
+     "titular": "Los ocho polémicos años de Tezanos: tildó de «fanfarronería trumpista» las encuestas que daban mayoría a PP y Vox",
+     "url": "https://www.abc.es/espana/tezanos-sigue-pasos-sanchez-dimite-tras-ocho-20261203013902-nt.html",
      "seccion": "",
-     "resumen": "Se analiza si el Gobierno en funciones puede conceder un indulto a García Ortiz, con la urgencia e interés general como requisitos."
+     "resumen": "José Félix Tezanos deja la presidencia del CIS tras ocho años y medio de gestión criticada por su descrédito y sus pronósticos."
     },
     {
-     "titular": "España pierde 11.036 empleos en noviembre y el paro apenas cede en 4.234 personas",
-     "url": "https://www.abc.es/economia/espana-pierde-11036-empleos-noviembre-paro-apenas-20261202224846-nt.html",
+     "titular": "PP y Vox prevén iniciar la negociación del programa de Gobierno esta semana",
+     "url": "https://www.abc.es/espana/pp-vox-preven-arrancar-negociacion-programa-gobierno-20261203013913-nt.html",
      "seccion": "",
-     "resumen": "El paro sube en noviembre: se destruyen 11.036 empleos, menos que el año anterior, según los datos del mercado laboral."
+     "resumen": "PP y Vox preparan el inicio de la negociación del programa de Gobierno, con reuniones previstas esta semana."
     },
     {
-     "titular": "Un tren de Renfe arrolla a un camión en un paso a nivel en Zaragoza y muere la conductora",
-     "url": "https://www.abc.es/espana/aragon/muere-conductora-camion-arrollada-tren-paso-nivel-20261202111924-nt.html",
+     "titular": "El impuesto a la banca, los nuevos permisos laborales y las ayudas al transporte, en el aire",
+     "url": "https://www.abc.es/economia/impuesto-banca-permisos-laborales-ayudas-transporte-aire-20261203013418-nt.html",
      "seccion": "",
-     "resumen": "Muere la conductora de un camión en un paso a nivel de El Burgo de Ebro (Zaragoza) tras chocar con un tren de Renfe."
+     "resumen": "Las medidas económicas aprobadas por el Gobierno en la semana electoral, como el impuesto a la banca y los permisos laborales, quedan en el aire."
     },
     {
-     "titular": "Cuatro jóvenes muertos y trece heridos en el incendio de una planta baja en Sant Boi (Barcelona) en la que dormían doce personas",
-     "url": "https://www.abc.es/espana/cataluna/cuatro-muertos-heridos-incendio-vivienda-barcelona-20261202070715-nt.html",
+     "titular": "Un abordaje español de película a un buque de la flota fantasma rusa: «Violaba el derecho marítimo internacional»",
+     "url": "https://www.abc.es/espana/abordaje-pelicula-buque-flota-fantasma-rusa-violaba-20261203013411-nt.html",
      "seccion": "",
-     "resumen": "Cuatro jóvenes mueren y trece resultan heridos en un incendio en una planta baja de Sant Boi (Barcelona)."
+     "resumen": "Una fragata española intercepta en el océano Índico un buque sospechoso de pertenecer a la flota fantasma rusa."
     },
     {
-     "titular": "El juez vuelve a citar a Zapatero y por primera vez a su secretaria, Gertrudis Alcázar",
-     "url": "https://www.abc.es/espana/juez-vuelve-citar-zapatero-primera-vez-secretaria-20261202122247-nt.html",
+     "titular": "Vivienda a 327.000 euros, entrada de 70.000 e hipoteca a 1.150 al mes: la cara oculta del récord del metro cuadrado",
+     "url": "https://www.abc.es/economia/cuentas-corrientes/vivienda-327000-euros-entrada-70000-hipoteca-1150-20261203013245-nt.html",
      "seccion": "",
-     "resumen": "El juez cita a Zapatero como investigado el 26 de febrero y a su secretaria, Gertrudis Alcázar, por primera vez."
+     "resumen": "El precio del metro cuadrado de la vivienda supera los 3.000 euros en España, con un aumento del 12% en el último año."
     }
    ]
   },
   {
    "medio": "lavanguardia",
    "nombre": "La Vanguardia",
-   "resumen": "Se centra en la política catalana y estatal: el informe de la UCO, la reacción de Illa y el futuro del PSOE. Presta atención también a la memoria democrática y a sucesos en Cataluña.",
+   "resumen": "Abre con la UCO y Sánchez y sigue con el caso Leire, el relevo en el PSOE y la negociación entre PP y Vox. Incluye también la causa de Ceuta, el caso Zapatero y la fragata española en el Índico.",
    "noticias": [
     {
-     "titular": "La UCO apunta a la participación de Pedro Sánchez en la trama de Leire Díez",
-     "url": "https://www.lavanguardia.com/politica/20261202/11699098/uco-apunta-participacion-pedro-sanchez-trama-leire-diez.html",
+     "titular": "La UCO da el pistoletazo de salida para llevar a Sánchez ante los tribunales",
+     "url": "https://www.lavanguardia.com/politica/20261203/11699360/uco-da-pistoletazo-salida-llevar-sanchez-tribunales.html",
      "seccion": "Política",
-     "resumen": "La Guardia Civil recoge indicios de la participación de Sánchez en la trama para destruir procesos judiciales contra el PSOE."
+     "resumen": "Los agentes piden al juez abrir una investigación contra Sánchez, presidente en funciones, tras el informe de la UCO."
     },
     {
-     "titular": "Pedro Sánchez, en la diana de las causas judiciales que afectan al PSOE",
-     "url": "https://www.lavanguardia.com/politica/20261201/11697425/pedro-sanchez-diana-causas-judiciales-afectan-psoe.html",
+     "titular": "Todas las claves sobre el caso Leire",
+     "url": "https://www.lavanguardia.com/politica/20261202/11699140/todas-claves-sobre-caso-leire.html",
      "seccion": "Política",
-     "resumen": "La designación del próximo fiscal general del Estado será clave para el futuro judicial de Sánchez."
+     "resumen": "Repaso de las claves del caso Leire: presuntas maniobras contra jueces, fiscales y policías, y pesquisas sobre contratos públicos y cuentas del PSOE."
     },
     {
-     "titular": "Illa culpa a Junts por la caída de Sánchez y desoye la oferta de diálogo del PP catalán",
-     "url": "https://www.lavanguardia.com/politica/20261202/11698789/illa-culpa-junts-caida-sanchez-desoye-oferta-dialogo-pp-catalan.html",
+     "titular": "Sánchez niega las acusaciones de la UCO y critica haber sido investigado “sin garantía”",
+     "url": "https://www.lavanguardia.com/politica/20261202/11699322/sanchez-niega-acusaciones-uco-critica-haber-sido-investigado-ninguna-garantia-control.html",
      "seccion": "Política",
-     "resumen": "Illa atribuye a Junts la caída de Sánchez y rechaza la oferta de diálogo del PP catalán."
+     "resumen": "Sánchez niega las acusaciones y alerta del peligro de inferencias acusatorias basadas en hechos falsos o no contrastados."
     },
     {
-     "titular": "Armengol, la hábil negociadora que puede presidir la gestora del PSOE",
-     "url": "https://www.lavanguardia.com/politica/20261202/11698860/armengol-habil-negociadora-presidir-gestora-psoe.html",
+     "titular": "Armengol presidirá la gestora que va a dirigir el PSOE con amplio consenso",
+     "url": "https://www.lavanguardia.com/politica/20261202/11699343/amplio-consenso-armengol-presida-gestora-dirigira-psoe.html",
      "seccion": "Política",
-     "resumen": "Armengol medita si acepta presidir la gestora del PSOE, tras la propuesta de varias federaciones."
+     "resumen": "Armengol presidirá la gestora del PSOE con amplio consenso; el comité federal del sábado no fijará todavía la fecha del relevo."
     },
     {
-     "titular": "Page insta a cerrar la etapa de Sánchez: “El PSOE tiene ahora el reto de reencontrarse a sí mismo”",
-     "url": "https://www.lavanguardia.com/politica/20261202/11699101/page-insta-cerrar-etapa-sanchez-psoe-reto-reencontrarse.html",
+     "titular": "La causa de Ceuta alimenta las sospechas contra el Gobierno",
+     "url": "https://www.lavanguardia.com/politica/20261203/11699361/causa-ceuta-alimenta-sospechas-gobierno.html",
      "seccion": "Política",
-     "resumen": "Page pide cerrar la etapa de Sánchez y reconstruir el PSOE tras las elecciones."
+     "resumen": "La fiscalía pide imputar a la secretaria de Estado en la causa de Ceuta, que previsiblemente será citada por la jueza."
     },
     {
-     "titular": "Catalunya aprueba la ley que multa el enaltecimiento del franquismo",
-     "url": "https://www.lavanguardia.com/politica/20261202/11698935/catalunya-aprueba-amplia-mayoria-ley-multa-enaltecimiento-franquismo.html",
+     "titular": "Vox plantea un pacto de Gobierno con el PP antes de fin de año y apuesta por priorizar el programa",
+     "url": "https://www.lavanguardia.com/politica/20261202/11698823/vox-apuesta-negociaciones-rapidas-pp-da-prioridad-acuerdo-programatico.html",
      "seccion": "Política",
-     "resumen": "El Parlament aprueba una ley que multa el enaltecimiento del franquismo y ordena retirar el monumento de Tortosa."
+     "resumen": "Vox propone un pacto de Gobierno con el PP antes de fin de año y prioriza primero el programa de legislatura."
     },
     {
-     "titular": "Cuatro de los doce residentes en un piso de Sant Boi mueren en un incendio por un fallo eléctrico",
-     "url": "https://www.lavanguardia.com/local/baix-llobregat/20261202/11698660/cuatro-muertos-mas-10-heridos-incendio-piso-sant-boi-llobregat.html",
-     "seccion": "L'H y Baix Llobregat",
-     "resumen": "Cuatro de los doce residentes de un piso de Sant Boi mueren en un incendio originado por un fallo eléctrico."
+     "titular": "El juez cita a Zapatero para que declare por las joyas guardadas en su caja fuerte",
+     "url": "https://www.lavanguardia.com/politica/20261202/11698946/juez-cita-zapatero-declare-joyas-guardadas-caja-fuerte.html",
+     "seccion": "Política",
+     "resumen": "El juez cita a Zapatero como investigado el 26 de febrero por las joyas guardadas en su caja fuerte."
     },
     {
-     "titular": "EE.UU. se inquieta por la posible extensión de la guerra de Ucrania a Europa",
-     "url": "https://www.lavanguardia.com/internacional/20261202/11698798/ee-uu-inquieta-posible-extension-guerra-ucrania-europa.html",
+     "titular": "Una fragata española aborda un petrolero de la 'flota fantasma' rusa en el mar Arábigo",
+     "url": "https://www.lavanguardia.com/internacional/20261202/11699160/fragata-espanola-aborda-petrolero-flota-fantasma-rusa-mar-arabigo.html",
      "seccion": "Internacional",
-     "resumen": "EE.UU. se inquieta por la posible extensión de la guerra de Ucrania a Europa tras impactos de drones y misiles en países de la OTAN."
+     "resumen": "Una fragata española aborda en el mar Arábigo un petrolero de la flota fantasma rusa, sin carga y sin bandera."
     }
    ]
   }
