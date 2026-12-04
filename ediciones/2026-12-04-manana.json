@@ -1,0 +1,405 @@
+{
+ "fecha": "2026-12-04",
+ "franja": "mañana",
+ "generada": "2026-12-04T07:27+01:00",
+ "con_ia": true,
+ "resumen_dia": "PP y Vox avanzan en la negociación para formar el nuevo Gobierno, con Feijóo y Abascal reuniéndose y fijando un calendario de hasta cinco presupuestos para un pacto de legislatura. En paralelo, la Fiscalía pide escuchar a Santos Cerdán, Leire Díez y Dolset antes de decidir sobre la petición de la UCO contra Pedro Sánchez. También regresa a Venezuela Edmundo González tras dos años de exilio en Madrid.",
+ "temas_comunes": [
+  {
+   "titulo": "Negociación PP y Vox para el nuevo Gobierno",
+   "resumen": "Feijóo y Abascal han celebrado su primera reunión tras las elecciones generales del 29 de noviembre y negocian un pacto de legislatura. Un diario da por hecho que Vox entrará en el Ejecutivo.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Destaca el método: reuniones a puerta cerrada, mando único de comunicación y un proceso de cuatro a seis semanas.",
+     "noticias": [
+      {
+       "titular": "A puerta cerrada y a toda velocidad: el plan de PP y Vox para sellar la alianza antes de que surjan las grietas",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/a-puerta-cerrada-y-a-toda-velocidad-el-plan-de-pp-y-vox-para-sellar-la-coalicion-antes-de-que-surjan-las-grietas.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "El PP busca ‘su’ tecnócrata económico para lidiar con el ministerio que da la cara en Bruselas",
+       "url": "https://elpais.com/economia/2026-12-04/el-pp-busca-su-tecnocrata-economico-para-lidiar-con-el-ministerio-que-da-la-cara-en-bruselas.html",
+       "seccion": "Economía"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Recoge el calendario de hasta cinco presupuestos y las 'sintonías' expresadas por los dos líderes.",
+     "noticias": [
+      {
+       "titular": "El PP negociará con Vox hasta cinco presupuestos para un \"pacto de legislatura\"",
+       "url": "https://www.elmundo.es/espana/2026/12/03/6b11c2bee9cf4a72198b45a4.html",
+       "seccion": "Alberto Núñez Feijóo"
+      },
+      {
+       "titular": "Las claves de la negociación (no) secreta de PP y Vox: los fijos de Feijóo y Abascal en los \"equipos sin foco\"",
+       "url": "https://www.elmundo.es/espana/2026/12/03/6b11c108fdddff7b158b4586.html",
+       "seccion": "Alberto Núñez Feijóo"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Subraya que el PP da por hecho la entrada de Vox en el Gobierno y que el objetivo es un ejecutivo lo antes posible.",
+     "noticias": [
+      {
+       "titular": "El PP da por hecho que Vox entrará en el Gobierno",
+       "url": "https://www.lavanguardia.com/politica/20261204/11700321/pp-da-hecho-vox-entrara-gobierno.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "PP y Vox van a por todas",
+       "url": "https://www.lavanguardia.com/opinion/20261204/11700391/pp-vox-todas.html",
+       "seccion": "Opinión"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Petición de la UCO contra Pedro Sánchez",
+   "resumen": "La Fiscalía Anticorrupción pide escuchar antes a Santos Cerdán, Leire Díez y Dolset, lo que retrasa la decisión sobre la investigación al presidente en funciones.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Pone el foco en el horizonte judicial que se alarga para Sánchez y el PSOE y en la citación del juez Pedraz.",
+     "noticias": [
+      {
+       "titular": "La petición de Anticorrupción prolonga el horizonte judicial de Sánchez y del PSOE",
+       "url": "https://elpais.com/espana/2026-12-04/la-peticion-de-anticorrupcion-prolonga-el-horizonte-judicial-de-sanchez-y-del-psoe.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "La Fiscalía evita precipitaciones",
+       "url": "https://elpais.com/espana/2026-12-04/la-fiscalia-evita-precipitaciones.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Describe la decisión como una ralentización de la petición de la UCO.",
+     "noticias": [
+      {
+       "titular": "La Fiscalía pide escuchar a Cerdán antes de decidir sobre Sánchez",
+       "url": "https://www.lavanguardia.com/politica/20261204/11700410/fiscalia-pide-escuchar-cerdan-decidir-sobre-sanchez.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Regreso de Edmundo González a Venezuela",
+   "resumen": "El exdiputado y candidato opositor vuelve a Caracas tras más de dos años de exilio en Madrid, con recibimiento de seguidores.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Destaca la llegada al aeropuerto de Caracas y el recibimiento de María Corina Machado.",
+     "noticias": [
+      {
+       "titular": "Edmundo González Urrutia vuelve a Venezuela desde su exilio en España",
+       "url": "https://elpais.com/america/2026-12-04/edmundo-gonzalez-urrutia-vuelve-a-venezuela-desde-su-exilio-en-espana.html",
+       "seccion": "Ataque Estados Unidos a Venezuela"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Recoge el ambiente a bordo del avión y los aplausos del pasaje.",
+     "noticias": [
+      {
+       "titular": "A bordo del vuelo en el que Edmundo González volvió a Venezuela entre aplausos del pasaje: \"¡Allá va nuestro presidente, bienvenido a casa!\"",
+       "url": "https://www.elmundo.es/cronica/2026/12/03/6b11c968e85ece91508b45a0.html",
+       "seccion": "Venezuela"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Pone el acento en sus palabras de despedida y el compromiso con los venezolanos.",
+     "noticias": [
+      {
+       "titular": "Edmundo González deja el exilio en Madrid y vuelve con su familia a Caracas",
+       "url": "https://www.abc.es/internacional/edmundo-gonzalez-deja-exilio-madrid-vuelve-familia-20261204001954-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Informa del aterrizaje previsto en Caracas en la madrugada del viernes.",
+     "noticias": [
+      {
+       "titular": "Edmundo González regresa a Venezuela tras dos años de exilio en Madrid",
+       "url": "https://www.lavanguardia.com/internacional/20261203/11700313/edmundo-gonzalez-regresa-venezuela-dos-anos-exilio-madrid.html",
+       "seccion": "Internacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Vivienda: precios récord y expansión de la subida",
+   "resumen": "El precio del metro cuadrado supera los 3.000 euros de media en España y la subida de precios llega a ciudades pequeñas y medianas, según el Banco de España.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Señala que la crisis de precios se extiende a ciudades pequeñas y medianas, según alerta el Banco de España.",
+     "noticias": [
+      {
+       "titular": "De refugio a nuevos mercados calientes de la vivienda: la crisis de precios se expande a ciudades pequeñas y medianas",
+       "url": "https://www.elmundo.es/economia/vivienda/2026/12/04/6b116bf821efa0d66a8b458f.html",
+       "seccion": "economía"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Destaca el récord del metro cuadrado por encima de 3.000 euros y la cuota hipotecaria asociada.",
+     "noticias": [
+      {
+       "titular": "Vivienda a 327.000 euros, entrada de 70.000 e hipoteca a 1.150 al mes: el récord del metro cuadrado",
+       "url": "https://www.abc.es/economia/cuentas-corrientes/vivienda-327000-euros-entrada-70000-hipoteca-1150-20261203013245-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Amenaza de la IA a la criptografía",
+   "resumen": "Los avances de la inteligencia artificial en criptografía generan preocupación por la seguridad del cifrado de internet y de las criptomonedas.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Plantea el riesgo para los usuarios y la necesidad de sistemas más seguros, en texto de opinión y servicio.",
+     "noticias": [
+      {
+       "titular": "Cómo afecta a tu vida la amenaza de la IA a la criptografía tal y como la conocemos",
+       "url": "https://elpais.com/tecnologia/2026-12-04/como-afecta-a-tu-vida-la-amenaza-de-la-ia-a-la-criptografia-tal-y-como-la-conocemos.html",
+       "seccion": "Tecnología"
+      },
+      {
+       "titular": "Encriptados vulnerables",
+       "url": "https://elpais.com/opinion/2026-12-04/encriptados-vulnerables.html",
+       "seccion": "Opinión"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Centra el temor en el futuro del Bitcoin y las criptomonedas.",
+     "noticias": [
+      {
+       "titular": "Los avances en criptografía impulsados por la IA despiertan el temor a un \"día del Juicio Final\" para el Bitcoin",
+       "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/04/6b119c6ce4d4d8ea588b4586.html",
+       "seccion": "WSJ"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "medios": [
+  {
+   "medio": "elpais",
+   "nombre": "El País",
+   "resumen": "Prioriza la negociación PP-Vox y el proceso judicial que afecta a Sánchez, con un enfoque en el método y el seguimiento de las instituciones. Incluye también temas de sociedad y cultura.",
+   "noticias": [
+    {
+     "titular": "A puerta cerrada y a toda velocidad: el plan de PP y Vox para sellar la alianza antes de que surjan las grietas",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/a-puerta-cerrada-y-a-toda-velocidad-el-plan-de-pp-y-vox-para-sellar-la-coalicion-antes-de-que-surjan-las-grietas.html",
+     "seccion": "España",
+     "resumen": "PP y Vox pactarán un mando único de comunicación y no informarán de las reuniones, con un proceso previsto de cuatro a seis semanas."
+    },
+    {
+     "titular": "La petición de Anticorrupción prolonga el horizonte judicial de Sánchez y del PSOE",
+     "url": "https://elpais.com/espana/2026-12-04/la-peticion-de-anticorrupcion-prolonga-el-horizonte-judicial-de-sanchez-y-del-psoe.html",
+     "seccion": "España",
+     "resumen": "Anticorrupción prolonga el horizonte judicial de Sánchez y del PSOE, con citaciones de Díez, Dolset y Cerdán por parte del juez Pedraz."
+    },
+    {
+     "titular": "La Fiscalía evita precipitaciones",
+     "url": "https://elpais.com/espana/2026-12-04/la-fiscalia-evita-precipitaciones.html",
+     "seccion": "España",
+     "resumen": "La Fiscalía pide escuchar a Cerdán, Díez y Dolset antes de decidir sobre la petición contra Sánchez."
+    },
+    {
+     "titular": "Edmundo González Urrutia vuelve a Venezuela desde su exilio en España",
+     "url": "https://elpais.com/america/2026-12-04/edmundo-gonzalez-urrutia-vuelve-a-venezuela-desde-su-exilio-en-espana.html",
+     "seccion": "Ataque Estados Unidos a Venezuela",
+     "resumen": "Edmundo González llega al aeropuerto de Caracas y es recibido por María Corina Machado entre seguidores."
+    },
+    {
+     "titular": "El PP busca ‘su’ tecnócrata económico para lidiar con el ministerio que da la cara en Bruselas",
+     "url": "https://elpais.com/economia/2026-12-04/el-pp-busca-su-tecnocrata-economico-para-lidiar-con-el-ministerio-que-da-la-cara-en-bruselas.html",
+     "seccion": "Economía",
+     "resumen": "El PP busca un perfil técnico para Economía, con una polarización que reduce las opciones de candidatos ajenos al partido."
+    },
+    {
+     "titular": "Primeras dimisiones por “la caza de brujas” del Gobierno de Ayuso: tres jefes de estudios y 16 de departamento de dos institutos",
+     "url": "https://elpais.com/espana/madrid/2026-12-04/primeras-dimisiones-por-la-caza-de-brujas-de-ayuso-tres-jefes-de-estudios-y-16-de-departamento-de-dos-institutos.html",
+     "seccion": "Comunidad de Madrid",
+     "resumen": "Tres jefes de estudios y 16 docentes de departamento dimiten en dos institutos madrileños por las instrucciones de denuncia anónima sobre la huelga."
+    },
+    {
+     "titular": "La Policía identifica a las primeras menores víctimas en España de la red virtual ultraviolenta ‘The Com’",
+     "url": "https://elpais.com/sociedad/2026-12-04/la-policia-identifica-a-las-primeras-menores-victimas-en-espana-de-la-red-virtual-ultraviolenta-the-com.html",
+     "seccion": "Sociedad",
+     "resumen": "La Policía identifica a las primeras menores víctimas en España de 'The Com' y detiene a dos presuntos cabecillas en Madrid y Colombia."
+    }
+   ]
+  },
+  {
+   "medio": "elmundo",
+   "nombre": "El Mundo",
+   "resumen": "Pone el foco en la negociación PP-Vox y en las consecuencias del cambio de Gobierno en instituciones y embajadas. Añade temas económicos y de seguridad.",
+   "noticias": [
+    {
+     "titular": "El PP negociará con Vox hasta cinco presupuestos para un \"pacto de legislatura\"",
+     "url": "https://www.elmundo.es/espana/2026/12/03/6b11c2bee9cf4a72198b45a4.html",
+     "seccion": "Alberto Núñez Feijóo",
+     "resumen": "Feijóo y Abascal hablan de sintonía tras su primera reunión y el PP prevé hasta cinco presupuestos en el pacto de legislatura."
+    },
+    {
+     "titular": "Las claves de la negociación (no) secreta de PP y Vox: los fijos de Feijóo y Abascal en los \"equipos sin foco\"",
+     "url": "https://www.elmundo.es/espana/2026/12/03/6b11c108fdddff7b158b4586.html",
+     "seccion": "Alberto Núñez Feijóo",
+     "resumen": "Analiza las bases pactadas por ambos líderes y los precedentes autonómicos para anticipar el rumbo de la negociación."
+    },
+    {
+     "titular": "La patronal rebaja el choque con Vox por la inmigración y espera aplacar la tensión cuando se forme el futuro Gobierno: \"Están haciendo su papel\"",
+     "url": "https://www.elmundo.es/economia/2026/12/03/6b11722a21efa0d4138b45c0.html",
+     "seccion": "inmigración",
+     "resumen": "La patronal rebaja el choque con Vox por inmigración, aunque el arraigo es el principal punto de discrepancia."
+    },
+    {
+     "titular": "Los peones de Sánchez pierden el control total en el PSOE y afloran divisiones en las federaciones",
+     "url": "https://www.elmundo.es/espana/2026/12/03/6b11bd1a21efa08a2b8b4578.html",
+     "seccion": "PSOE",
+     "resumen": "Divisiones internas en federaciones clave del PSOE como Andalucía y la Comunidad Valenciana."
+    },
+    {
+     "titular": "De refugio a nuevos mercados calientes de la vivienda: la crisis de precios se expande a ciudades pequeñas y medianas",
+     "url": "https://www.elmundo.es/economia/vivienda/2026/12/04/6b116bf821efa0d66a8b458f.html",
+     "seccion": "economía",
+     "resumen": "La subida de precios de la vivienda llega a ciudades pequeñas y medianas, según alerta del Banco de España."
+    },
+    {
+     "titular": "Detenidos Alcasec y Anas Andaloussi, colaborador de 'El Hormiguero', por narcotráfico, blanqueo y organización criminal",
+     "url": "https://www.elmundo.es/espana/2026/12/04/6b119cccfdddff60658b45cb.html",
+     "seccion": "A fondo",
+     "resumen": "Detenidos el colaborador de 'El Hormiguero' Anas Andaloussi y otro joven por presunto blanqueo ligado al narcotráfico."
+    },
+    {
+     "titular": "Una maniobra \"excepcional\" para salvar el Med Emre y su cargamento contaminante de 8 millones de euros",
+     "url": "https://www.elmundo.es/espana/2026/12/04/6b11c43cfdddff6c2f8b45d3.html",
+     "seccion": "Murcia",
+     "resumen": "El buque Med Emre, con 7.000 toneladas de gasóleo, llega remolcado al puerto de Cartagena tras una maniobra excepcional."
+    }
+   ]
+  },
+  {
+   "medio": "abc",
+   "nombre": "ABC",
+   "resumen": "Destaca asuntos de vivienda, judiciales y de la RAE, con atención a la situación en Melilla tras las elecciones. Mantiene también información de cultura y deporte.",
+   "noticias": [
+    {
+     "titular": "Vivienda a 327.000 euros, entrada de 70.000 e hipoteca a 1.150 al mes: el récord del metro cuadrado",
+     "url": "https://www.abc.es/economia/cuentas-corrientes/vivienda-327000-euros-entrada-70000-hipoteca-1150-20261203013245-nt.html",
+     "seccion": "",
+     "resumen": "El precio del metro cuadrado supera los 3.000 euros en España, con subidas del 12% en el último año."
+    },
+    {
+     "titular": "Las necesidades laborales crecen un 3,4%: los sectores donde más difícil es encontrar trabajadores",
+     "url": "https://www.abc.es/economia/cuentas-corrientes/necesidades-laborales-espana-crecen-sectores-dificil-encontrar-20261204010810-nt.html",
+     "seccion": "",
+     "resumen": "La Seguridad Social publica un avance de necesidades laborales que crecen un 3,4%, con los sectores más difíciles de cubrir."
+    },
+    {
+     "titular": "Tezanos debe rendir cuentas de sus tropelías",
+     "url": "https://www.abc.es/opinion/editorial-tezanos-debe-rendir-cuentas-tropelias-20261203013742-nt.html",
+     "seccion": "",
+     "resumen": "Tezanos presenta su dimisión al frente del CIS tras el desajuste entre su barómetro y los resultados electorales."
+    },
+    {
+     "titular": "Melilla impugnará las elecciones por las sospechas del voto al PSOE",
+     "url": "https://www.abc.es/espana/melilla-avisa-junta-electoral-impugnara-elecciones-ciudad-20261204214710-nt.html",
+     "seccion": "",
+     "resumen": "Melilla preparará un recurso ante la Junta Electoral por supuestas irregularidades en mesas de mayoría musulmana."
+    },
+    {
+     "titular": "El Gobierno autónomo se plantea recurrir el voto de los receptores del ingreso mínimo residentes en Marruecos",
+     "url": "https://www.abc.es/espana/gobierno-melilla-plantea-recurrir-percepcion-ingreso-minimo-20261204012640-nt.html",
+     "seccion": "",
+     "resumen": "El Gobierno de Melilla estudia recurrir el voto de perceptores del ingreso mínimo residente en Nador."
+    },
+    {
+     "titular": "Edmundo González deja el exilio en Madrid y vuelve con su familia a Caracas",
+     "url": "https://www.abc.es/internacional/edmundo-gonzalez-deja-exilio-madrid-vuelve-familia-20261204001954-nt.html",
+     "seccion": "",
+     "resumen": "Edmundo González deja Madrid y regresa a Caracas tras más de dos años de exilio."
+    },
+    {
+     "titular": "Fumata negra en la RAE: Inés Fernández-Ordóñez y Juan Luis Cebrián se disputarán la dirección",
+     "url": "https://www.abc.es/cultura/fumata-negra-rae-elegir-director-dentro-semana-20261203193454-nt.html",
+     "seccion": "",
+     "resumen": "La primera votación para la dirección de la RAE queda sin ganador entre Fernández-Ordóñez y Cebrián."
+    }
+   ]
+  },
+  {
+   "medio": "lavanguardia",
+   "nombre": "La Vanguardia",
+   "resumen": "Prioriza la negociación del nuevo Gobierno y la política exterior, con atención a Cataluña. Incluye también economía y clima.",
+   "noticias": [
+    {
+     "titular": "El PP da por hecho que Vox entrará en el Gobierno",
+     "url": "https://www.lavanguardia.com/politica/20261204/11700321/pp-da-hecho-vox-entrara-gobierno.html",
+     "seccion": "Política",
+     "resumen": "El PP da por hecho que Vox entrará en el Gobierno y Feijóo y Abascal se reúnen para formar ejecutivo cuanto antes."
+    },
+    {
+     "titular": "El futuro Gobierno del PP enterrará el Tratado de Barcelona de amistad entre España y Francia",
+     "url": "https://www.lavanguardia.com/politica/20261203/11700076/tratado-barcelona-cae-legislatura-sanchez.html",
+     "seccion": "Política",
+     "resumen": "El futuro Gobierno del PP no reactivaría el Tratado de Barcelona con Francia y solo negociaría interconexiones."
+    },
+    {
+     "titular": "La Fiscalía pide escuchar a Cerdán antes de decidir sobre Sánchez",
+     "url": "https://www.lavanguardia.com/politica/20261204/11700410/fiscalia-pide-escuchar-cerdan-decidir-sobre-sanchez.html",
+     "seccion": "Política",
+     "resumen": "Anticorrupción pide escuchar a Cerdán antes de decidir sobre la petición de la UCO contra Sánchez."
+    },
+    {
+     "titular": "El Tribunal de Justicia de la UE avala la amnistía de Jové y Salvadó",
+     "url": "https://www.lavanguardia.com/politica/20261203/11700324/tribunal-justicia-ue-abre-puerta-amnistia-jove-salvado.html",
+     "seccion": "Política",
+     "resumen": "El TJUE avala la amnistía de Jové y Salvadó y rechaza las cuestiones planteadas por el TSJC."
+    },
+    {
+     "titular": "Edmundo González regresa a Venezuela tras dos años de exilio en Madrid",
+     "url": "https://www.lavanguardia.com/internacional/20261203/11700313/edmundo-gonzalez-regresa-venezuela-dos-anos-exilio-madrid.html",
+     "seccion": "Internacional",
+     "resumen": "Edmundo González aterrizará en Caracas tras dos años de exilio en Madrid."
+    },
+    {
+     "titular": "Dinamarca y los Países Bajos se acercan al ‘paraguas’ nuclear francés",
+     "url": "https://www.lavanguardia.com/internacional/20261204/11700289/dinamarca-paises-bajos-acercan-paraguas-nuclear-frances.html",
+     "seccion": "Internacional",
+     "resumen": "Dinamarca y Países Bajos se acercan al paraguas nuclear francés propuesto por Macron."
+    },
+    {
+     "titular": "España, el cuarto país de la UE con más pérdidas económicas por el clima extremo este año",
+     "url": "https://www.lavanguardia.com/natural/cambio-climatico/20261204/11700126/costo-bolsillo-europeos-verano-olas-calor-sequias-e-inundaciones.html",
+     "seccion": "Cambio climático",
+     "resumen": "España es el cuarto país de la UE con más pérdidas económicas por clima extremo en 2026."
+    }
+   ]
+  }
+ ]
+}

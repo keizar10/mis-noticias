@@ -1,290 +1,203 @@
 {
- "fecha": "2026-12-03",
- "franja": "tarde",
- "generada": "2026-12-03T19:32+01:00",
+ "fecha": "2026-12-04",
+ "franja": "mañana",
+ "generada": "2026-12-04T07:27+01:00",
  "con_ia": true,
- "resumen_dia": "La Fiscalía Anticorrupción pide declarar a Cerdán, Leire Díez y Dolset antes de decidir si eleva al Supremo la investigación sobre Pedro Sánchez, mientras el PSOE cierra filas con el presidente. PP y Vox inician las conversaciones para formar gobierno tras reunirse Feijóo y Abascal en Madrid. En Ceuta, la jueza imputa a la secretaria de Estado de Seguridad por la entrada masiva de julio. En Estados Unidos, el CEO de Nvidia admite posibles desvíos de chips a China ante el Congreso.",
+ "resumen_dia": "PP y Vox avanzan en la negociación para formar el nuevo Gobierno, con Feijóo y Abascal reuniéndose y fijando un calendario de hasta cinco presupuestos para un pacto de legislatura. En paralelo, la Fiscalía pide escuchar a Santos Cerdán, Leire Díez y Dolset antes de decidir sobre la petición de la UCO contra Pedro Sánchez. También regresa a Venezuela Edmundo González tras dos años de exilio en Madrid.",
  "temas_comunes": [
   {
-   "titulo": "Anticorrupción pide declaraciones antes de decidir sobre Sánchez",
-   "resumen": "La Fiscalía pide tomar declaración a Cerdán, Leire Díez y Dolset antes de decidir si se eleva al Supremo la investigación sobre el presidente del Gobierno en funciones. El caso parte del informe de la UCO sobre las cloacas del PSOE.",
+   "titulo": "Negociación PP y Vox para el nuevo Gobierno",
+   "resumen": "Feijóo y Abascal han celebrado su primera reunión tras las elecciones generales del 29 de noviembre y negocian un pacto de legislatura. Un diario da por hecho que Vox entrará en el Ejecutivo.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Subraya el criterio legal que exige base indiciaria suficiente y motivada para elevar la causa, y el único mensaje de Sánchez incluido en el informe de la UCO.",
+     "enfoque": "Destaca el método: reuniones a puerta cerrada, mando único de comunicación y un proceso de cuatro a seis semanas.",
      "noticias": [
       {
-       "titular": "La Fiscalía pide al juez Pedraz que declaren Leire Díez, Cerdán y Dolset antes de decidir sobre la investigación a Pedro Sánchez",
-       "url": "https://elpais.com/espana/2026-12-03/la-fiscalia-pide-al-juez-pedraz-que-declaren-leire-diez-cerdan-y-dolset-antes-de-decidir-sobre-pedro-sanchez.html",
+       "titular": "A puerta cerrada y a toda velocidad: el plan de PP y Vox para sellar la alianza antes de que surjan las grietas",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/a-puerta-cerrada-y-a-toda-velocidad-el-plan-de-pp-y-vox-para-sellar-la-coalicion-antes-de-que-surjan-las-grietas.html",
        "seccion": "España"
       },
       {
-       "titular": "El único mensaje que la UCO incluye de Sánchez hace referencia a un informe de 17 páginas de carácter político",
-       "url": "https://elpais.com/espana/2026-12-03/el-unico-mensaje-que-la-uco-incluye-de-sanchez-hace-referencia-a-un-informe-de-17-paginas-de-caracter-politico.html",
-       "seccion": "España"
+       "titular": "El PP busca ‘su’ tecnócrata económico para lidiar con el ministerio que da la cara en Bruselas",
+       "url": "https://elpais.com/economia/2026-12-04/el-pp-busca-su-tecnocrata-economico-para-lidiar-con-el-ministerio-que-da-la-cara-en-bruselas.html",
+       "seccion": "Economía"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Destaca la reacción del PSOE, que cierra filas con Sánchez, y la querella de Vox contra Sánchez y Bolaños.",
+     "enfoque": "Recoge el calendario de hasta cinco presupuestos y las 'sintonías' expresadas por los dos líderes.",
      "noticias": [
       {
-       "titular": "Anticorrupción pide tomar declaración a Cerdán, la 'fontanera' del PSOE y Dolset antes de decidir sobre Sánchez",
-       "url": "https://www.elmundo.es/espana/2026/12/03/6b115f05fdddffe8358b45a6.html",
-       "seccion": "Pedro Sánchez"
+       "titular": "El PP negociará con Vox hasta cinco presupuestos para un \"pacto de legislatura\"",
+       "url": "https://www.elmundo.es/espana/2026/12/03/6b11c2bee9cf4a72198b45a4.html",
+       "seccion": "Alberto Núñez Feijóo"
       },
       {
-       "titular": "El informe que implica a Sánchez en las cloacas ejerce de pegamento en un PSOE dividido: \"Creíamos que la UCO era algo serio\"",
-       "url": "https://www.elmundo.es/espana/2026/12/02/6b1061df21efa0605b8b45bb.html",
-       "seccion": "Pedro Sánchez"
+       "titular": "Las claves de la negociación (no) secreta de PP y Vox: los fijos de Feijóo y Abascal en los \"equipos sin foco\"",
+       "url": "https://www.elmundo.es/espana/2026/12/03/6b11c108fdddff7b158b4586.html",
+       "seccion": "Alberto Núñez Feijóo"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Subraya que el PP da por hecho la entrada de Vox en el Gobierno y que el objetivo es un ejecutivo lo antes posible.",
+     "noticias": [
+      {
+       "titular": "El PP da por hecho que Vox entrará en el Gobierno",
+       "url": "https://www.lavanguardia.com/politica/20261204/11700321/pp-da-hecho-vox-entrara-gobierno.html",
+       "seccion": "Política"
       },
       {
-       "titular": "Vox se querella contra Sánchez y Bolaños tras el informe de la UCO sobre el 'caso cloacas'",
-       "url": "https://www.elmundo.es/espana/2026/12/03/6b11500621efa074378b4580.html",
-       "seccion": "Tribunales"
+       "titular": "PP y Vox van a por todas",
+       "url": "https://www.lavanguardia.com/opinion/20261204/11700391/pp-vox-todas.html",
+       "seccion": "Opinión"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Petición de la UCO contra Pedro Sánchez",
+   "resumen": "La Fiscalía Anticorrupción pide escuchar antes a Santos Cerdán, Leire Díez y Dolset, lo que retrasa la decisión sobre la investigación al presidente en funciones.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Pone el foco en el horizonte judicial que se alarga para Sánchez y el PSOE y en la citación del juez Pedraz.",
+     "noticias": [
+      {
+       "titular": "La petición de Anticorrupción prolonga el horizonte judicial de Sánchez y del PSOE",
+       "url": "https://elpais.com/espana/2026-12-04/la-peticion-de-anticorrupcion-prolonga-el-horizonte-judicial-de-sanchez-y-del-psoe.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "La Fiscalía evita precipitaciones",
+       "url": "https://elpais.com/espana/2026-12-04/la-fiscalia-evita-precipitaciones.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Describe la decisión como una ralentización de la petición de la UCO.",
+     "noticias": [
+      {
+       "titular": "La Fiscalía pide escuchar a Cerdán antes de decidir sobre Sánchez",
+       "url": "https://www.lavanguardia.com/politica/20261204/11700410/fiscalia-pide-escuchar-cerdan-decidir-sobre-sanchez.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Regreso de Edmundo González a Venezuela",
+   "resumen": "El exdiputado y candidato opositor vuelve a Caracas tras más de dos años de exilio en Madrid, con recibimiento de seguidores.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Destaca la llegada al aeropuerto de Caracas y el recibimiento de María Corina Machado.",
+     "noticias": [
+      {
+       "titular": "Edmundo González Urrutia vuelve a Venezuela desde su exilio en España",
+       "url": "https://elpais.com/america/2026-12-04/edmundo-gonzalez-urrutia-vuelve-a-venezuela-desde-su-exilio-en-espana.html",
+       "seccion": "Ataque Estados Unidos a Venezuela"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Recoge el ambiente a bordo del avión y los aplausos del pasaje.",
+     "noticias": [
+      {
+       "titular": "A bordo del vuelo en el que Edmundo González volvió a Venezuela entre aplausos del pasaje: \"¡Allá va nuestro presidente, bienvenido a casa!\"",
+       "url": "https://www.elmundo.es/cronica/2026/12/03/6b11c968e85ece91508b45a0.html",
+       "seccion": "Venezuela"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Recoge que la Guardia Civil pidió la imputación y que la Fiscalía considera que aún no es momento de decidir.",
+     "enfoque": "Pone el acento en sus palabras de despedida y el compromiso con los venezolanos.",
      "noticias": [
       {
-       "titular": "Anticorrupción pide interrogar a Leire Díez, Dolset y Cerdán antes de decidir sobre la imputación de Sánchez",
-       "url": "https://www.abc.es/espana/anticorrupcion-pide-interrogar-leire-diez-dolset-cerdan-20261203134858-nt.html",
+       "titular": "Edmundo González deja el exilio en Madrid y vuelve con su familia a Caracas",
+       "url": "https://www.abc.es/internacional/edmundo-gonzalez-deja-exilio-madrid-vuelve-familia-20261204001954-nt.html",
        "seccion": ""
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Explica que la Fiscalía considera necesario practicar más diligencias antes de decidir sobre una investigación al presidente.",
+     "enfoque": "Informa del aterrizaje previsto en Caracas en la madrugada del viernes.",
      "noticias": [
       {
-       "titular": "Anticorrupción solicita la declaración de Cerdán, Díez y Dolset antes de decidir sobre Sánchez",
-       "url": "https://www.lavanguardia.com/politica/20261203/11699982/anticorrupcion-solicita-declaracion-cerdan-diez-dolset-decidir-sobre-sanchez.html",
-       "seccion": "Política"
+       "titular": "Edmundo González regresa a Venezuela tras dos años de exilio en Madrid",
+       "url": "https://www.lavanguardia.com/internacional/20261203/11700313/edmundo-gonzalez-regresa-venezuela-dos-anos-exilio-madrid.html",
+       "seccion": "Internacional"
       }
      ]
     }
    ]
   },
   {
-   "titulo": "Feijóo y Abascal inician negociación para gobernar",
-   "resumen": "Feijóo y Abascal se reunieron el miércoles en un hotel de Madrid para comenzar las conversaciones para formar gobierno. El PP quiere que Vox entre en el Ejecutivo.",
+   "titulo": "Vivienda: precios récord y expansión de la subida",
+   "resumen": "El precio del metro cuadrado supera los 3.000 euros de media en España y la subida de precios llega a ciudades pequeñas y medianas, según el Banco de España.",
    "medios": [
     {
-     "medio": "elpais",
-     "enfoque": "Indica que el PP quiere que Vox entre en el Gobierno.",
-     "noticias": [
-      {
-       "titular": "Feijóo y Abascal se reúnen para comenzar las negociaciones para formar gobierno",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-12-03/feijoo-y-abascal-se-reunen-presencialmente-para-arrancar-las-negociaciones.html",
-       "seccion": "Elecciones Generales"
-      }
-     ]
-    },
-    {
      "medio": "elmundo",
-     "enfoque": "Resalta que mantendrán las conversaciones en secreto y que la reunión marca el inicio oficial de la negociación.",
+     "enfoque": "Señala que la crisis de precios se extiende a ciudades pequeñas y medianas, según alerta el Banco de España.",
      "noticias": [
       {
-       "titular": "Feijóo y Abascal abren la negociación \"para la formación de un nuevo Gobierno estable lo más pronto posible\" y mantendrán las conversaciones en secreto",
-       "url": "https://www.elmundo.es/espana/2026/12/03/6b114028e4d4d8004f8b457b.html",
-       "seccion": "PP"
+       "titular": "De refugio a nuevos mercados calientes de la vivienda: la crisis de precios se expande a ciudades pequeñas y medianas",
+       "url": "https://www.elmundo.es/economia/vivienda/2026/12/04/6b116bf821efa0d66a8b458f.html",
+       "seccion": "economía"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Señala que ambos partidos acordaron un equipo negociador reducido para orientar las conversaciones.",
+     "enfoque": "Destaca el récord del metro cuadrado por encima de 3.000 euros y la cuota hipotecaria asociada.",
      "noticias": [
       {
-       "titular": "Feijóo y Abascal se reunieron el miércoles para «orientar» las negociaciones",
-       "url": "https://www.abc.es/espana/primer-contacto-ppvox-feijoo-abascal-reunieron-miercoles-20261203111528-nt.html",
+       "titular": "Vivienda a 327.000 euros, entrada de 70.000 e hipoteca a 1.150 al mes: el récord del metro cuadrado",
+       "url": "https://www.abc.es/economia/cuentas-corrientes/vivienda-327000-euros-entrada-70000-hipoteca-1150-20261203013245-nt.html",
        "seccion": ""
       }
      ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Recoge el objetivo de un Gobierno estable cuanto antes y el optimismo de ambos partidos ante un acuerdo rápido.",
-     "noticias": [
-      {
-       "titular": "Feijóo y Abascal se reúnen para “darle a España un Gobierno estable lo más pronto posible”",
-       "url": "https://www.lavanguardia.com/politica/20261203/11699781/feijoo-abascal-mantienen-reunion-presencial-iniciar-negociaciones.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "PP y Vox ven con optimismo un acuerdo rápido para el Gobierno",
-       "url": "https://www.lavanguardia.com/politica/20261203/11699344/pp-vox-ven-optimismo-acuerdo-rapido-gobierno.html",
-       "seccion": "Política"
-      }
-     ]
     }
    ]
   },
   {
-   "titulo": "Tribunal de Cuentas y la contabilidad de Vox",
-   "resumen": "El Tribunal de Cuentas no avala las cuentas de Vox por falta de colaboración o de información en la fiscalización de 2021 y 2022. El organismo advierte de posibles riesgos financieros por el trasvase de fondos a una fundación.",
+   "titulo": "Amenaza de la IA a la criptografía",
+   "resumen": "Los avances de la inteligencia artificial en criptografía generan preocupación por la seguridad del cifrado de internet y de las criptomonedas.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Pone el foco en el riesgo de descapitalización del partido por el trasvase de fondos a la fundación Disenso.",
+     "enfoque": "Plantea el riesgo para los usuarios y la necesidad de sistemas más seguros, en texto de opinión y servicio.",
      "noticias": [
       {
-       "titular": "El Tribunal de Cuentas rechaza avalar la contabilidad de Vox ante el incumplimiento de su deber de colaborar en la fiscalización",
-       "url": "https://elpais.com/espana/2026-12-03/el-tribunal-de-cuentas-rechaza-avalar-la-contabilidad-de-vox-no-se-ha-podido-obtener-evidencia-suficiente-para-expresar-una-opinion.html",
-       "seccion": "España"
+       "titular": "Cómo afecta a tu vida la amenaza de la IA a la criptografía tal y como la conocemos",
+       "url": "https://elpais.com/tecnologia/2026-12-04/como-afecta-a-tu-vida-la-amenaza-de-la-ia-a-la-criptografia-tal-y-como-la-conocemos.html",
+       "seccion": "Tecnología"
+      },
+      {
+       "titular": "Encriptados vulnerables",
+       "url": "https://elpais.com/opinion/2026-12-04/encriptados-vulnerables.html",
+       "seccion": "Opinión"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Recoge la cita del órgano sobre la falta de evidencia suficiente y la negativa de Vox a reconocer irregularidades.",
+     "enfoque": "Centra el temor en el futuro del Bitcoin y las criptomonedas.",
      "noticias": [
       {
-       "titular": "El Tribunal de Cuentas se niega a avalar la contabilidad de Vox: \"Se nos ha impedido obtener evidencia suficiente y adecuada\"",
-       "url": "https://www.elmundo.es/espana/2026/12/03/6b1172f5fdddffc64a8b45b2.html",
-       "seccion": "Artículos Carlos Segovia"
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Añade que las cuentas de IU, Más Madrid y Nueva Canarias tampoco reflejan adecuadamente su situación financiera.",
-     "noticias": [
-      {
-       "titular": "El Tribunal de Cuentas no valida la contabilidad de Vox porque no facilita toda la información",
-       "url": "https://www.lavanguardia.com/politica/20261203/11700182/tribunal-cuentas-evalua-resultados-vox-falta-datos.html",
-       "seccion": "Política"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Entrada masiva en Ceuta y responsabilidades judiciales",
-   "resumen": "La Audiencia Nacional imputa a la secretaria de Estado de Seguridad por la entrada masiva en Ceuta y la cita a declarar el 9 de diciembre. El Rey calificó lo ocurrido de atentado contra las fronteras en Bruselas.",
-   "medios": [
-    {
-     "medio": "elmundo",
-     "enfoque": "Recoge la imputación de Aina Calvo y las palabras del Rey en Bruselas sobre el atentado en Ceuta.",
-     "noticias": [
-      {
-       "titular": "La juez que investiga la entrada masiva en Ceuta imputa a la secretaria de Estado de Seguridad Aina Calvo y la cita a declarar el 9 de diciembre",
-       "url": "https://www.elmundo.es/espana/2026/12/03/6b117c05e4d4d8e46f8b45b5.html",
-       "seccion": "Audiencia Nacional"
-      },
-      {
-       "titular": "El Rey denuncia en Bruselas el \"gravísimo atentado\" que sufrió Ceuta con la entrada \"masiva\" de inmigrantes desde Marruecos",
-       "url": "https://www.elmundo.es/espana/2026/12/03/6b115c5be85ece7a238b459b.html",
-       "seccion": "Artículos Daniel Viaña"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Pone el acento en el discurso del Rey en el Comité Europeo de las Regiones y en la condición de Ceuta como miembro de pleno derecho.",
-     "noticias": [
-      {
-       "titular": "El Rey defiende en Bruselas la necesidad de protegerse tras el «gravísimo atentado contra nuestras fronteras»",
-       "url": "https://www.abc.es/espana/casa-real/rey-felipe-interviene-comite-europeo-regiones-20261203112656-nt.html",
-       "seccion": ""
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Destaca la imputación de la número dos de Interior y la declaración del exdelegado del Gobierno, que afirma no haber recibido alertas del CNI.",
-     "noticias": [
-      {
-       "titular": "La juez imputa a la número dos de Marlaska por la entrada masiva en Ceuta",
-       "url": "https://www.lavanguardia.com/politica/20261203/11700069/juez-imputa-numero-dos-marlaska-entrada-masiva-ceuta.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "El exdelegado del Gobierno en Ceuta: “El CNI no me ha alertado nunca de nada”",
-       "url": "https://www.lavanguardia.com/politica/20261203/11699976/perez-triano-exdelegado-gobierno-ceuta-cni-me-alertado-nunca.html",
-       "seccion": "Política"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Chips de Nvidia y exportaciones a China",
-   "resumen": "El CEO de Nvidia, Jensen Huang, comparece ante el Congreso y el Senado de Estados Unidos y admite que podrían haberse desviado chips avanzados a China. Trump respalda al directivo.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Incluye la entrevista con el congresista Ro Khanna, que critica que la Administración Trump priorizara el lucro frente a la seguridad nacional.",
-     "noticias": [
-      {
-       "titular": "La comparecencia de Jensen Huang en el Congreso de EE UU, en vivo | Concluye la audiencia pública del CEO de Nvidia tras más de tres horas",
-       "url": "https://elpais.com/us/2026-12-03/la-comparecencia-de-jensen-huang-en-el-congreso-de-ee-uu-en-vivo.html",
-       "seccion": "Estados Unidos"
-      },
-      {
-       "titular": "Ro Khanna, congresista que interrogó durante 11 horas a Jensen Huang: “La Administración de Trump primó el lucro a la seguridad nacional”",
-       "url": "https://elpais.com/us/2026-12-03/ro-khanna-congresista-que-interrogo-durante-11-horas-a-jensen-huang-la-administracion-de-trump-primo-el-lucro-a-la-seguridad-nacional.html",
-       "seccion": "Estados Unidos"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Subraya la presión de los senadores y la defensa de Trump, que lo compara con Babe Ruth.",
-     "noticias": [
-      {
-       "titular": "Los senadores acorralan a Jensen Huang por las exportaciones de chips a China y sus contradicciones",
-       "url": "https://www.elmundo.es/economia/2026/12/03/6b119fdde85ece6a568b4573.html",
-       "seccion": "Nvidia"
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Recoge que Huang niega que Trump le dijera que era accionista y que atribuye los desvíos a clientes de sus clientes.",
-     "noticias": [
-      {
-       "titular": "Jensen Huang asegura en el Senado que Trump nunca le dijo que era accionista de Nvidia",
-       "url": "https://www.lavanguardia.com/economia/20261203/11700154/jensen-huang-asegura-trump-nunca-le-dijo-accionista-nvidia.html",
-       "seccion": "Economía"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Riesgo de la IA para la criptografía",
-   "resumen": "Modelos de inteligencia artificial muestran capacidad para romper claves criptográficas que protegen buena parte de Internet. Las grandes tecnológicas piden migrar cuanto antes a cifrado poscuántico.",
-   "medios": [
-    {
-     "medio": "elmundo",
-     "enfoque": "Enfoca la alarma mundial que generan los últimos modelos de IA frente a la criptografía actual.",
-     "noticias": [
-      {
-       "titular": "La IA pone patas arriba la criptografía que cifra la mayoría de Internet y enciende una alarma mundial",
-       "url": "https://www.elmundo.es/economia/2026/12/03/6b11647821efa0d4138b45b9.html",
-       "seccion": "Inteligencia artificial"
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Destaca el llamamiento de las tecnológicas a migrar al cifrado poscuántico y la caída del bitcoin.",
-     "noticias": [
-      {
-       "titular": "Las grandes tecnológicas urgen a migrar hacia el cifrado poscuántico “lo antes posible”",
-       "url": "https://www.lavanguardia.com/vida/20261203/11699629/grandes-tecnologicas-urgen-inusual-comunicado-conjunto-migrar-cifrado-poscuantico-posible.html",
-       "seccion": "Sociedad"
-      },
-      {
-       "titular": "Bitcoin se desploma por las dudas sobre su seguridad frente a la IA",
-       "url": "https://www.lavanguardia.com/economia/20261203/11699924/bitcoin-desploma-dudas-seguridad-ia.html",
-       "seccion": "Economía"
+       "titular": "Los avances en criptografía impulsados por la IA despiertan el temor a un \"día del Juicio Final\" para el Bitcoin",
+       "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/04/6b119c6ce4d4d8ea588b4586.html",
+       "seccion": "WSJ"
       }
      ]
     }
@@ -295,220 +208,196 @@
   {
    "medio": "elpais",
    "nombre": "El País",
-   "resumen": "Prioriza la investigación judicial que afecta a Pedro Sánchez y la negociación para formar gobierno, con la UCO y la Fiscalía como ejes. También da espacio a Ceuta, Estados Unidos y a varias piezas de televisión y de ocio.",
+   "resumen": "Prioriza la negociación PP-Vox y el proceso judicial que afecta a Sánchez, con un enfoque en el método y el seguimiento de las instituciones. Incluye también temas de sociedad y cultura.",
    "noticias": [
     {
-     "titular": "La Fiscalía pide al juez Pedraz que declaren Leire Díez, Cerdán y Dolset antes de decidir sobre la investigación a Pedro Sánchez",
-     "url": "https://elpais.com/espana/2026-12-03/la-fiscalia-pide-al-juez-pedraz-que-declaren-leire-diez-cerdan-y-dolset-antes-de-decidir-sobre-pedro-sanchez.html",
+     "titular": "A puerta cerrada y a toda velocidad: el plan de PP y Vox para sellar la alianza antes de que surjan las grietas",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/a-puerta-cerrada-y-a-toda-velocidad-el-plan-de-pp-y-vox-para-sellar-la-coalicion-antes-de-que-surjan-las-grietas.html",
      "seccion": "España",
-     "resumen": "La Fiscalía Anticorrupción pide que declaren Leire Díez, Cerdán y Dolset antes de decidir si eleva al Supremo la investigación sobre Sánchez, y recuerda que hace falta base indiciaria suficiente y motivada."
+     "resumen": "PP y Vox pactarán un mando único de comunicación y no informarán de las reuniones, con un proceso previsto de cuatro a seis semanas."
     },
     {
-     "titular": "El único mensaje que la UCO incluye de Sánchez hace referencia a un informe de 17 páginas de carácter político",
-     "url": "https://elpais.com/espana/2026-12-03/el-unico-mensaje-que-la-uco-incluye-de-sanchez-hace-referencia-a-un-informe-de-17-paginas-de-caracter-politico.html",
+     "titular": "La petición de Anticorrupción prolonga el horizonte judicial de Sánchez y del PSOE",
+     "url": "https://elpais.com/espana/2026-12-04/la-peticion-de-anticorrupcion-prolonga-el-horizonte-judicial-de-sanchez-y-del-psoe.html",
      "seccion": "España",
-     "resumen": "El único mensaje de Sánchez incluido en el informe de la UCO remite a un documento político de 17 páginas que compartió con Cerdán, con referencias a presupuestos, Unión Europea y ministros."
+     "resumen": "Anticorrupción prolonga el horizonte judicial de Sánchez y del PSOE, con citaciones de Díez, Dolset y Cerdán por parte del juez Pedraz."
     },
     {
-     "titular": "Feijóo y Abascal se reúnen para comenzar las negociaciones para formar gobierno",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-03/feijoo-y-abascal-se-reunen-presencialmente-para-arrancar-las-negociaciones.html",
-     "seccion": "Elecciones Generales",
-     "resumen": "Feijóo y Abascal se reúnen en Madrid para iniciar la negociación de gobierno, con el PP interesado en que Vox entre en el Ejecutivo."
-    },
-    {
-     "titular": "Un juzgado rechaza la denuncia de Begoña Gómez contra el PP por su vídeo con IA en la campaña electoral",
-     "url": "https://elpais.com/espana/2026-12-03/un-juzgado-rechaza-la-denuncia-de-begona-gomez-contra-el-pp-por-su-video-con-ia-de-la-campana-electoral.html",
+     "titular": "La Fiscalía evita precipitaciones",
+     "url": "https://elpais.com/espana/2026-12-04/la-fiscalia-evita-precipitaciones.html",
      "seccion": "España",
-     "resumen": "Un juzgado rechaza la denuncia de Begoña Gómez contra el PP por un vídeo con IA, al considerar que no hay hostigamiento ni humillación."
+     "resumen": "La Fiscalía pide escuchar a Cerdán, Díez y Dolset antes de decidir sobre la petición contra Sánchez."
     },
     {
-     "titular": "El Tribunal de Cuentas rechaza avalar la contabilidad de Vox ante el incumplimiento de su deber de colaborar en la fiscalización",
-     "url": "https://elpais.com/espana/2026-12-03/el-tribunal-de-cuentas-rechaza-avalar-la-contabilidad-de-vox-no-se-ha-podido-obtener-evidencia-suficiente-para-expresar-una-opinion.html",
-     "seccion": "España",
-     "resumen": "El Tribunal de Cuentas no avala la contabilidad de Vox por falta de colaboración en la fiscalización de 2021 y 2022, y alerta del trasvase de fondos a la fundación Disenso."
+     "titular": "Edmundo González Urrutia vuelve a Venezuela desde su exilio en España",
+     "url": "https://elpais.com/america/2026-12-04/edmundo-gonzalez-urrutia-vuelve-a-venezuela-desde-su-exilio-en-espana.html",
+     "seccion": "Ataque Estados Unidos a Venezuela",
+     "resumen": "Edmundo González llega al aeropuerto de Caracas y es recibido por María Corina Machado entre seguidores."
     },
     {
-     "titular": "Ayuso redobla su semana de gloria y anuncia su intención de volver a presentarse como presidenta del PP de Madrid",
-     "url": "https://elpais.com/espana/madrid/2026-12-03/ayuso-redobla-su-semana-de-gloria-y-anuncia-su-intencion-de-volver-a-presentarse-como-presidenta-del-pp-de-madrid.html",
+     "titular": "El PP busca ‘su’ tecnócrata económico para lidiar con el ministerio que da la cara en Bruselas",
+     "url": "https://elpais.com/economia/2026-12-04/el-pp-busca-su-tecnocrata-economico-para-lidiar-con-el-ministerio-que-da-la-cara-en-bruselas.html",
+     "seccion": "Economía",
+     "resumen": "El PP busca un perfil técnico para Economía, con una polarización que reduce las opciones de candidatos ajenos al partido."
+    },
+    {
+     "titular": "Primeras dimisiones por “la caza de brujas” del Gobierno de Ayuso: tres jefes de estudios y 16 de departamento de dos institutos",
+     "url": "https://elpais.com/espana/madrid/2026-12-04/primeras-dimisiones-por-la-caza-de-brujas-de-ayuso-tres-jefes-de-estudios-y-16-de-departamento-de-dos-institutos.html",
      "seccion": "Comunidad de Madrid",
-     "resumen": "Ayuso anuncia que se presentará de nuevo a la presidencia del PP de Madrid."
+     "resumen": "Tres jefes de estudios y 16 docentes de departamento dimiten en dos institutos madrileños por las instrucciones de denuncia anónima sobre la huelga."
     },
     {
-     "titular": "Edmundo González vuelve a Venezuela de su exilio en España: “Regresamos con esperanzas”",
-     "url": "https://elpais.com/videos/2026-12-03/edmundo-gonzalez-vuelve-a-venezuela-de-su-exilio-en-espana-regresamos-con-esperanzas.html",
-     "seccion": "Venezuela",
-     "resumen": "Edmundo González regresa a Venezuela desde España, donde estaba asilado desde la crisis electoral de 2024."
-    },
-    {
-     "titular": "La comparecencia de Jensen Huang en el Congreso de EE UU, en vivo | Concluye la audiencia pública del CEO de Nvidia tras más de tres horas",
-     "url": "https://elpais.com/us/2026-12-03/la-comparecencia-de-jensen-huang-en-el-congreso-de-ee-uu-en-vivo.html",
-     "seccion": "Estados Unidos",
-     "resumen": "Jensen Huang, CEO de Nvidia, admite ante el Congreso de EE UU que podrían haberse desviado chips avanzados a China, mientras Trump lo respalda."
+     "titular": "La Policía identifica a las primeras menores víctimas en España de la red virtual ultraviolenta ‘The Com’",
+     "url": "https://elpais.com/sociedad/2026-12-04/la-policia-identifica-a-las-primeras-menores-victimas-en-espana-de-la-red-virtual-ultraviolenta-the-com.html",
+     "seccion": "Sociedad",
+     "resumen": "La Policía identifica a las primeras menores víctimas en España de 'The Com' y detiene a dos presuntos cabecillas en Madrid y Colombia."
     }
    ]
   },
   {
    "medio": "elmundo",
    "nombre": "El Mundo",
-   "resumen": "Pone el foco en el informe de la UCO sobre Sánchez y el 'caso cloacas', con la reacción del PSOE y la querella de Vox. También destaca la crisis de Ceuta y la negociación PP-Vox.",
+   "resumen": "Pone el foco en la negociación PP-Vox y en las consecuencias del cambio de Gobierno en instituciones y embajadas. Añade temas económicos y de seguridad.",
    "noticias": [
     {
-     "titular": "Anticorrupción pide tomar declaración a Cerdán, la 'fontanera' del PSOE y Dolset antes de decidir sobre Sánchez",
-     "url": "https://www.elmundo.es/espana/2026/12/03/6b115f05fdddffe8358b45a6.html",
-     "seccion": "Pedro Sánchez",
-     "resumen": "Anticorrupción pide tomar declaración a Cerdán, Leire Díez y Dolset antes de decidir sobre Sánchez, según su informe remitido al juez Pedraz."
+     "titular": "El PP negociará con Vox hasta cinco presupuestos para un \"pacto de legislatura\"",
+     "url": "https://www.elmundo.es/espana/2026/12/03/6b11c2bee9cf4a72198b45a4.html",
+     "seccion": "Alberto Núñez Feijóo",
+     "resumen": "Feijóo y Abascal hablan de sintonía tras su primera reunión y el PP prevé hasta cinco presupuestos en el pacto de legislatura."
     },
     {
-     "titular": "El informe que implica a Sánchez en las cloacas ejerce de pegamento en un PSOE dividido: \"Creíamos que la UCO era algo serio\"",
-     "url": "https://www.elmundo.es/espana/2026/12/02/6b1061df21efa0605b8b45bb.html",
-     "seccion": "Pedro Sánchez",
-     "resumen": "El PSOE cierra filas con Sánchez tras el informe de la UCO, mientras el presidente en funciones denuncia una investigación sin garantías."
+     "titular": "Las claves de la negociación (no) secreta de PP y Vox: los fijos de Feijóo y Abascal en los \"equipos sin foco\"",
+     "url": "https://www.elmundo.es/espana/2026/12/03/6b11c108fdddff7b158b4586.html",
+     "seccion": "Alberto Núñez Feijóo",
+     "resumen": "Analiza las bases pactadas por ambos líderes y los precedentes autonómicos para anticipar el rumbo de la negociación."
     },
     {
-     "titular": "Vox se querella contra Sánchez y Bolaños tras el informe de la UCO sobre el 'caso cloacas'",
-     "url": "https://www.elmundo.es/espana/2026/12/03/6b11500621efa074378b4580.html",
-     "seccion": "Tribunales",
-     "resumen": "Vox se querella en el Supremo contra Sánchez y Bolaños por presunta organización criminal y tráfico de influencias en el caso cloacas."
+     "titular": "La patronal rebaja el choque con Vox por la inmigración y espera aplacar la tensión cuando se forme el futuro Gobierno: \"Están haciendo su papel\"",
+     "url": "https://www.elmundo.es/economia/2026/12/03/6b11722a21efa0d4138b45c0.html",
+     "seccion": "inmigración",
+     "resumen": "La patronal rebaja el choque con Vox por inmigración, aunque el arraigo es el principal punto de discrepancia."
     },
     {
-     "titular": "Feijóo y Abascal abren la negociación \"para la formación de un nuevo Gobierno estable lo más pronto posible\" y mantendrán las conversaciones en secreto",
-     "url": "https://www.elmundo.es/espana/2026/12/03/6b114028e4d4d8004f8b457b.html",
-     "seccion": "PP",
-     "resumen": "Feijóo y Abascal inician la negociación para un nuevo gobierno en una reunión en un hotel madrileño, con los contactos mantenidos en secreto."
+     "titular": "Los peones de Sánchez pierden el control total en el PSOE y afloran divisiones en las federaciones",
+     "url": "https://www.elmundo.es/espana/2026/12/03/6b11bd1a21efa08a2b8b4578.html",
+     "seccion": "PSOE",
+     "resumen": "Divisiones internas en federaciones clave del PSOE como Andalucía y la Comunidad Valenciana."
     },
     {
-     "titular": "La juez que investiga la entrada masiva en Ceuta imputa a la secretaria de Estado de Seguridad Aina Calvo y la cita a declarar el 9 de diciembre",
-     "url": "https://www.elmundo.es/espana/2026/12/03/6b117c05e4d4d8e46f8b45b5.html",
-     "seccion": "Audiencia Nacional",
-     "resumen": "La jueza de la Audiencia Nacional imputa a la secretaria de Estado de Seguridad, Aina Calvo, por la entrada masiva en Ceuta, y la cita el 9 de diciembre."
+     "titular": "De refugio a nuevos mercados calientes de la vivienda: la crisis de precios se expande a ciudades pequeñas y medianas",
+     "url": "https://www.elmundo.es/economia/vivienda/2026/12/04/6b116bf821efa0d66a8b458f.html",
+     "seccion": "economía",
+     "resumen": "La subida de precios de la vivienda llega a ciudades pequeñas y medianas, según alerta del Banco de España."
     },
     {
-     "titular": "El Rey denuncia en Bruselas el \"gravísimo atentado\" que sufrió Ceuta con la entrada \"masiva\" de inmigrantes desde Marruecos",
-     "url": "https://www.elmundo.es/espana/2026/12/03/6b115c5be85ece7a238b459b.html",
-     "seccion": "Artículos Daniel Viaña",
-     "resumen": "El Rey denuncia en Bruselas el atentado contra Ceuta por la entrada masiva de inmigrantes desde Marruecos."
+     "titular": "Detenidos Alcasec y Anas Andaloussi, colaborador de 'El Hormiguero', por narcotráfico, blanqueo y organización criminal",
+     "url": "https://www.elmundo.es/espana/2026/12/04/6b119cccfdddff60658b45cb.html",
+     "seccion": "A fondo",
+     "resumen": "Detenidos el colaborador de 'El Hormiguero' Anas Andaloussi y otro joven por presunto blanqueo ligado al narcotráfico."
     },
     {
-     "titular": "El Tribunal de Cuentas se niega a avalar la contabilidad de Vox: \"Se nos ha impedido obtener evidencia suficiente y adecuada\"",
-     "url": "https://www.elmundo.es/espana/2026/12/03/6b1172f5fdddffc64a8b45b2.html",
-     "seccion": "Artículos Carlos Segovia",
-     "resumen": "El Tribunal de Cuentas se niega a avalar la contabilidad de Vox por no haber podido obtener evidencia suficiente; el partido niega irregularidades."
-    },
-    {
-     "titular": "La IA pone patas arriba la criptografía que cifra la mayoría de Internet y enciende una alarma mundial",
-     "url": "https://www.elmundo.es/economia/2026/12/03/6b11647821efa0d4138b45b9.html",
-     "seccion": "Inteligencia artificial",
-     "resumen": "La inteligencia artificial amenaza la criptografía que protege la mayor parte de Internet, lo que genera alarma a nivel mundial."
+     "titular": "Una maniobra \"excepcional\" para salvar el Med Emre y su cargamento contaminante de 8 millones de euros",
+     "url": "https://www.elmundo.es/espana/2026/12/04/6b11c43cfdddff6c2f8b45d3.html",
+     "seccion": "Murcia",
+     "resumen": "El buque Med Emre, con 7.000 toneladas de gasóleo, llega remolcado al puerto de Cartagena tras una maniobra excepcional."
     }
    ]
   },
   {
    "medio": "abc",
    "nombre": "ABC",
-   "resumen": "Destaca la investigación sobre Sánchez en el caso cloacas y la negociación del PP con Vox, junto con asuntos internacionales como la defensa europea y Ceuta. Incluye bastante contenido de sociedad y ocio.",
+   "resumen": "Destaca asuntos de vivienda, judiciales y de la RAE, con atención a la situación en Melilla tras las elecciones. Mantiene también información de cultura y deporte.",
    "noticias": [
     {
-     "titular": "Anticorrupción pide interrogar a Leire Díez, Dolset y Cerdán antes de decidir sobre la imputación de Sánchez",
-     "url": "https://www.abc.es/espana/anticorrupcion-pide-interrogar-leire-diez-dolset-cerdan-20261203134858-nt.html",
+     "titular": "Vivienda a 327.000 euros, entrada de 70.000 e hipoteca a 1.150 al mes: el récord del metro cuadrado",
+     "url": "https://www.abc.es/economia/cuentas-corrientes/vivienda-327000-euros-entrada-70000-hipoteca-1150-20261203013245-nt.html",
      "seccion": "",
-     "resumen": "Anticorrupción propone interrogar a Leire Díez, Dolset y Cerdán antes de decidir si pide al Supremo imputar a Sánchez, tras la petición de la Guardia Civil."
+     "resumen": "El precio del metro cuadrado supera los 3.000 euros en España, con subidas del 12% en el último año."
     },
     {
-     "titular": "Feijóo y Abascal se reunieron el miércoles para «orientar» las negociaciones",
-     "url": "https://www.abc.es/espana/primer-contacto-ppvox-feijoo-abascal-reunieron-miercoles-20261203111528-nt.html",
+     "titular": "Las necesidades laborales crecen un 3,4%: los sectores donde más difícil es encontrar trabajadores",
+     "url": "https://www.abc.es/economia/cuentas-corrientes/necesidades-laborales-espana-crecen-sectores-dificil-encontrar-20261204010810-nt.html",
      "seccion": "",
-     "resumen": "Feijóo y Abascal se reúnen en Madrid para orientar la negociación, con un equipo negociador reducido."
+     "resumen": "La Seguridad Social publica un avance de necesidades laborales que crecen un 3,4%, con los sectores más difíciles de cubrir."
     },
     {
-     "titular": "Dinamarca busca protección bajo el paraguas nuclear de Francia ante la amenaza rusa y las dudas sobre EE.UU.",
-     "url": "https://www.abc.es/internacional/dinamarca-busca-proteccion-bajo-paraguas-nuclear-francia-20261203172509-nt.html",
+     "titular": "Tezanos debe rendir cuentas de sus tropelías",
+     "url": "https://www.abc.es/opinion/editorial-tezanos-debe-rendir-cuentas-tropelias-20261203013742-nt.html",
      "seccion": "",
-     "resumen": "Dinamarca se suma a la iniciativa de disuasión nuclear liderada por Francia ante la amenaza rusa y las dudas sobre el compromiso de EE UU."
+     "resumen": "Tezanos presenta su dimisión al frente del CIS tras el desajuste entre su barómetro y los resultados electorales."
     },
     {
-     "titular": "El Rey defiende en Bruselas la necesidad de protegerse tras el «gravísimo atentado contra nuestras fronteras»",
-     "url": "https://www.abc.es/espana/casa-real/rey-felipe-interviene-comite-europeo-regiones-20261203112656-nt.html",
+     "titular": "Melilla impugnará las elecciones por las sospechas del voto al PSOE",
+     "url": "https://www.abc.es/espana/melilla-avisa-junta-electoral-impugnara-elecciones-ciudad-20261204214710-nt.html",
      "seccion": "",
-     "resumen": "El Rey defiende en Bruselas la protección de las fronteras tras lo que califica de atentado contra Ceuta, y el Comité de las Regiones hace miembro de pleno derecho a Ceuta."
+     "resumen": "Melilla preparará un recurso ante la Junta Electoral por supuestas irregularidades en mesas de mayoría musulmana."
     },
     {
-     "titular": "El Tribunal Europeo se lava las manos y no revisa el borrado de delitos a Chaves y Griñán en el caso ERE",
-     "url": "https://www.abc.es/espana/andalucia/tribunal-europeo-inadmisible-revisar-borrado-delitos-constitucional-20261203182026-nts.html",
+     "titular": "El Gobierno autónomo se plantea recurrir el voto de los receptores del ingreso mínimo residentes en Marruecos",
+     "url": "https://www.abc.es/espana/gobierno-melilla-plantea-recurrir-percepcion-ingreso-minimo-20261204012640-nt.html",
      "seccion": "",
-     "resumen": "El TJUE se declara incompetente y no revisa el borrado de delitos a Chaves y Griñán en el caso ERE, lo que deja firme la decisión del Constitucional."
+     "resumen": "El Gobierno de Melilla estudia recurrir el voto de perceptores del ingreso mínimo residente en Nador."
     },
     {
-     "titular": "Illa recibirá a Puigdemont la semana del 21 de diciembre en el Palau de la Generalitat",
-     "url": "https://www.abc.es/espana/cataluna/illa-recibira-puigdemont-semana-diciembre-palau-generalitat-20261203180734-nt.html",
+     "titular": "Edmundo González deja el exilio en Madrid y vuelve con su familia a Caracas",
+     "url": "https://www.abc.es/internacional/edmundo-gonzalez-deja-exilio-madrid-vuelve-familia-20261204001954-nt.html",
      "seccion": "",
-     "resumen": "Illa recibirá a Puigdemont en el Palau de la Generalitat a partir del 21 de diciembre, dos semanas después de su regreso a España."
+     "resumen": "Edmundo González deja Madrid y regresa a Caracas tras más de dos años de exilio."
     },
     {
-     "titular": "Cinco años de prisión para el 'estafador del amor' por gastarse los ahorros de una mujer con discapacidad a la que engatusó",
-     "url": "https://www.abc.es/espana/cataluna/cinco-anos-prision-estafador-amor-gastarse-ahorros-20261203181009-nt.html",
+     "titular": "Fumata negra en la RAE: Inés Fernández-Ordóñez y Juan Luis Cebrián se disputarán la dirección",
+     "url": "https://www.abc.es/cultura/fumata-negra-rae-elegir-director-dentro-semana-20261203193454-nt.html",
      "seccion": "",
-     "resumen": "La Audiencia de Barcelona condena de nuevo a Albert Cavallé, el 'estafador del amor', a cinco años de prisión por apropiarse de más de 70.000 euros de una mujer con discapacidad."
-    },
-    {
-     "titular": "El Vaticano pide a la Curia y al Opus Dei que faciliten las denuncias de abusos",
-     "url": "https://www.abc.es/sociedad/vaticano-pide-curia-opus-dei-faciliten-denuncias-20261203123304-nt.html",
-     "seccion": "",
-     "resumen": "El Vaticano pide a la Curia y al Opus Dei que faciliten las denuncias de abusos, según su informe anual de protección de menores."
+     "resumen": "La primera votación para la dirección de la RAE queda sin ganador entre Fernández-Ordóñez y Cebrián."
     }
    ]
   },
   {
    "medio": "lavanguardia",
    "nombre": "La Vanguardia",
-   "resumen": "Prioriza la negociación entre PP y Vox y sus consecuencias en las políticas de Gobierno, con enfoque en Cataluña y en economía. Mantiene también la investigación sobre Sánchez y el caso de Ceuta.",
+   "resumen": "Prioriza la negociación del nuevo Gobierno y la política exterior, con atención a Cataluña. Incluye también economía y clima.",
    "noticias": [
     {
-     "titular": "Feijóo y Abascal se reúnen para “darle a España un Gobierno estable lo más pronto posible”",
-     "url": "https://www.lavanguardia.com/politica/20261203/11699781/feijoo-abascal-mantienen-reunion-presencial-iniciar-negociaciones.html",
+     "titular": "El PP da por hecho que Vox entrará en el Gobierno",
+     "url": "https://www.lavanguardia.com/politica/20261204/11700321/pp-da-hecho-vox-entrara-gobierno.html",
      "seccion": "Política",
-     "resumen": "Feijóo y Abascal se reúnen para fijar las líneas de actuación con el objetivo de alcanzar un pacto de Gobierno estable."
-    },
-    {
-     "titular": "PP y Vox ven con optimismo un acuerdo rápido para el Gobierno",
-     "url": "https://www.lavanguardia.com/politica/20261203/11699344/pp-vox-ven-optimismo-acuerdo-rapido-gobierno.html",
-     "seccion": "Política",
-     "resumen": "PP y Vox son optimistas sobre un acuerdo rápido, aunque aún no han abierto la negociación formal, pese a contactos previos."
+     "resumen": "El PP da por hecho que Vox entrará en el Gobierno y Feijóo y Abascal se reúnen para formar ejecutivo cuanto antes."
     },
     {
      "titular": "El futuro Gobierno del PP enterrará el Tratado de Barcelona de amistad entre España y Francia",
      "url": "https://www.lavanguardia.com/politica/20261203/11700076/tratado-barcelona-cae-legislatura-sanchez.html",
      "seccion": "Política",
-     "resumen": "Un futuro Gobierno del PP dejaría sin efecto el Tratado de Barcelona con Francia, que ya fue tumbado en el Senado por la cláusula sobre invitados al Consejo de Ministros."
+     "resumen": "El futuro Gobierno del PP no reactivaría el Tratado de Barcelona con Francia y solo negociaría interconexiones."
     },
     {
-     "titular": "Anticorrupción solicita la declaración de Cerdán, Díez y Dolset antes de decidir sobre Sánchez",
-     "url": "https://www.lavanguardia.com/politica/20261203/11699982/anticorrupcion-solicita-declaracion-cerdan-diez-dolset-decidir-sobre-sanchez.html",
+     "titular": "La Fiscalía pide escuchar a Cerdán antes de decidir sobre Sánchez",
+     "url": "https://www.lavanguardia.com/politica/20261204/11700410/fiscalia-pide-escuchar-cerdan-decidir-sobre-sanchez.html",
      "seccion": "Política",
-     "resumen": "Anticorrupción pide declarar a Cerdán, Díez y Dolset antes de decidir si investiga a Sánchez, al considerar que faltan diligencias."
+     "resumen": "Anticorrupción pide escuchar a Cerdán antes de decidir sobre la petición de la UCO contra Sánchez."
     },
     {
-     "titular": "El Tribunal de Cuentas no valida la contabilidad de Vox porque no facilita toda la información",
-     "url": "https://www.lavanguardia.com/politica/20261203/11700182/tribunal-cuentas-evalua-resultados-vox-falta-datos.html",
+     "titular": "El Tribunal de Justicia de la UE avala la amnistía de Jové y Salvadó",
+     "url": "https://www.lavanguardia.com/politica/20261203/11700324/tribunal-justicia-ue-abre-puerta-amnistia-jove-salvado.html",
      "seccion": "Política",
-     "resumen": "El Tribunal de Cuentas no valida las cuentas de Vox por falta de información y también señala deficiencias en las de IU, Más Madrid y Nueva Canarias."
+     "resumen": "El TJUE avala la amnistía de Jové y Salvadó y rechaza las cuestiones planteadas por el TSJC."
     },
     {
-     "titular": "La juez imputa a la número dos de Marlaska por la entrada masiva en Ceuta",
-     "url": "https://www.lavanguardia.com/politica/20261203/11700069/juez-imputa-numero-dos-marlaska-entrada-masiva-ceuta.html",
-     "seccion": "Política",
-     "resumen": "La jueza imputa a la secretaria de Estado de Seguridad por la entrada masiva en Ceuta y la cita el 9 de diciembre por su posible participación en las decisiones."
+     "titular": "Edmundo González regresa a Venezuela tras dos años de exilio en Madrid",
+     "url": "https://www.lavanguardia.com/internacional/20261203/11700313/edmundo-gonzalez-regresa-venezuela-dos-anos-exilio-madrid.html",
+     "seccion": "Internacional",
+     "resumen": "Edmundo González aterrizará en Caracas tras dos años de exilio en Madrid."
     },
     {
-     "titular": "El exdelegado del Gobierno en Ceuta: “El CNI no me ha alertado nunca de nada”",
-     "url": "https://www.lavanguardia.com/politica/20261203/11699976/perez-triano-exdelegado-gobierno-ceuta-cni-me-alertado-nunca.html",
-     "seccion": "Política",
-     "resumen": "El exdelegado del Gobierno en Ceuta asegura a la jueza que pidió refuerzos, pero que no recibió ninguna alerta sobre la entrada masiva."
+     "titular": "Dinamarca y los Países Bajos se acercan al ‘paraguas’ nuclear francés",
+     "url": "https://www.lavanguardia.com/internacional/20261204/11700289/dinamarca-paises-bajos-acercan-paraguas-nuclear-frances.html",
+     "seccion": "Internacional",
+     "resumen": "Dinamarca y Países Bajos se acercan al paraguas nuclear francés propuesto por Macron."
     },
     {
-     "titular": "El Banco de España detecta una brecha creciente entre el precio de la vivienda y la renta de los hogares",
-     "url": "https://www.lavanguardia.com/economia/20261203/11699900/banco-espana-detecta-brecha-creciente-precio-vivienda-renta-hogares.html",
-     "seccion": "Economía",
-     "resumen": "El Banco de España alerta de la brecha creciente entre precio de la vivienda y renta de los hogares y pide concreción en las cuentas públicas."
+     "titular": "España, el cuarto país de la UE con más pérdidas económicas por el clima extremo este año",
+     "url": "https://www.lavanguardia.com/natural/cambio-climatico/20261204/11700126/costo-bolsillo-europeos-verano-olas-calor-sequias-e-inundaciones.html",
+     "seccion": "Cambio climático",
+     "resumen": "España es el cuarto país de la UE con más pérdidas económicas por clima extremo en 2026."
     }
    ]
   }
