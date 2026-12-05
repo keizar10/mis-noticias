@@ -1,0 +1,441 @@
+{
+ "fecha": "2026-12-05",
+ "franja": "tarde",
+ "generada": "2026-12-05T15:47+01:00",
+ "con_ia": true,
+ "resumen_dia": "El PSOE aprueba por unanimidad en su comité federal una gestora liderada por Armengol tras la dimisión de Pedro Sánchez como secretario general, y fija una oposición de \"pie en pared\". Tras las elecciones generales del 29N, el PP lidera el nuevo escenario y negocia con Vox; el PP pide al Gobierno en funciones neutralidad durante el traspaso de poderes. Los diarios también recogen el análisis del voto por municipios y en el exterior, y la sentencia que exime a la familia Pujol de corrupción.",
+ "temas_comunes": [
+  {
+   "titulo": "Gestora de Armengol y oposición del PSOE",
+   "resumen": "El comité federal del PSOE aprueba por unanimidad la gestora que dirigirá el partido tras la dimisión de Pedro Sánchez como secretario general. Armengol anuncia una oposición firme y una dirección interina hasta un futuro congreso.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Subraya la defensa del legado de Sánchez y el objetivo de no repetir las primarias fratricidas de 2017.",
+     "noticias": [
+      {
+       "titular": "El PSOE aprueba por unanimidad la gestora pilotada por Armengol: “Ahora más que nunca nos toca defender una democracia fuerte y robusta”",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/el-psoe-aprueba-por-unanimidad-la-gestora-pilotada-por-armengol-ahora-mas-que-nunca-nos-toca-defender-una-democracia-fuerte-y-robusta.html",
+       "seccion": "Elecciones Generales"
+      },
+      {
+       "titular": "Armengol espanta los fantasmas de la gestora de 2017",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/armengol-espanta-los-fantasmas-de-la-gestora-de-2017.html",
+       "seccion": "Elecciones Generales"
+      },
+      {
+       "titular": "Reacciones tras las elecciones generales 29N, en directo | El PP reclama al Gobierno en funciones “neutralidad institucional” en el traspaso de poderes",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/reacciones-tras-las-elecciones-generales-29n-en-directo.html",
+       "seccion": "Elecciones Generales"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca la petición de hacer oposición defendiendo el legado del Gobierno y el estado de ánimo interno del partido.",
+     "noticias": [
+      {
+       "titular": "Armengol asume el liderazgo del PSOE y pide hacer oposición \"defendiendo el legado\" del Gobierno de Sánchez \"sin dudas, sin miedo, con orgullo y con fuerza\"",
+       "url": "https://www.elmundo.es/espana/2026/12/05/6b13e94ee9cf4a05768b45a4.html",
+       "seccion": "PSOE"
+      },
+      {
+       "titular": "El PSOE arranca su terapia sin Sánchez: \"La gente está jodida. Hay 14 millones de votos a la derecha\"",
+       "url": "https://www.elmundo.es/espana/2026/12/04/6b12d271e4d4d8e9258b45be.html",
+       "seccion": "PSOE"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Recoge el anuncio de un muro de contención y la unidad proclamada por los barones.",
+     "noticias": [
+      {
+       "titular": "Armengol anticipa una oposición de «pie en pared»: «Seremos un muro de contención»",
+       "url": "https://www.abc.es/espana/armengol-anticipa-oposicion-pie-pared-muro-contencion-20261205122736-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Un desfile de barones socialistas presumen de «unidad, consenso y legado»",
+       "url": "https://www.abc.es/espana/desfile-barones-socialistas-ante-mar-periodistas-presumiendo-20261205120940-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Page defiende una «socialdemocracia no fanática» para recuperar la confianza",
+       "url": "https://www.abc.es/espana/castilla-la-mancha/page-defiende-socialdemocracia-fanatica-recuperar-confianza-20261205113853-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Centra el titular en el mensaje de 'pie en pared' y la nueva gestora, y en el próximo comité federal tras Navidad.",
+     "noticias": [
+      {
+       "titular": "Armengol inyecta esperanza al PSOE ante el PP y Vox: “Nos tendrán enfrente”",
+       "url": "https://www.lavanguardia.com/politica/20261205/11701674/armengol-inyecta-esperanza-psoe-pp-vox-tendran-enfrente-partir-cara.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "Última hora del Comité Federal del PSOE: Armengol asume el liderazgo provisional tras la dimisión de Sánchez, en directo",
+       "url": "https://www.lavanguardia.com/politica/20261205/11701614/comite-federal-psoe-directo-ultima-hora-reunion-marcara-camino-partido.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Traspaso de poderes y negociación PP-Vox",
+   "resumen": "El PP pide al Gobierno en funciones neutralidad y que no comprometa gasto ni nombramientos durante el relevo. Las conversaciones entre PP y Vox para formar Gobierno continúan.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Recoge la reclamación del PP de neutralidad institucional en directo sobre las reacciones tras los comicios.",
+     "noticias": [
+      {
+       "titular": "Reacciones tras las elecciones generales 29N, en directo | El PP reclama al Gobierno en funciones “neutralidad institucional” en el traspaso de poderes",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/reacciones-tras-las-elecciones-generales-29n-en-directo.html",
+       "seccion": "Elecciones Generales"
+      },
+      {
+       "titular": "La difícil aritmética de los recortes de gasto que prometen PP y Vox: “Es una fantasía presupuestaria”",
+       "url": "https://elpais.com/economia/2026-12-05/la-dificil-aritmetica-de-los-recortes-de-gasto-que-prometen-pp-y-vox-es-una-fantasia-presupuestaria.html",
+       "seccion": "Economía"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Informa de la petición del PP de no asumir gasto ni nombramientos y de los contactos de Marta Varela con el Ejecutivo.",
+     "noticias": [
+      {
+       "titular": "El PP pide al Gobierno en funciones que no comprometa gasto ni haga nombramientos durante el traspaso",
+       "url": "https://www.abc.es/espana/pp-pide-gobierno-funciones-comprometa-gasto-haga-20261205143146-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Borja Sémper, 50 años: «Desayuno tres tostadas integrales con queso, jamón, fruta y mucho café. A veces tomate triturado»",
+       "url": "https://www.abc.es/gente/borja-semper-anos-desayuno-tres-tostadas-integrales-20261205083000-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Señala el equipo de Feijóo pidiendo transparencia al Gobierno y el giro de España hacia la mayoría europea.",
+     "noticias": [
+      {
+       "titular": "El equipo de Feijóo conversa con el Gobierno para exigir neutralidad y transparencia para el traspaso de poder",
+       "url": "https://www.lavanguardia.com/politica/20261205/11701704/equipo-feijoo-contacta-gobierno-exigir-neutralidad-transparencia-traspaso.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "El fin de la excepción española",
+       "url": "https://www.lavanguardia.com/internacional/20261205/11700915/newsletter-europa-ue-espana-cambio-pp-feijoo-vox-abascal.html",
+       "seccion": "Internacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Análisis del resultado electoral del 29N",
+   "resumen": "Se publican análisis del voto por municipios y por sección censal, con el PP como fuerza más votada en la mayoría de localidades y Vox en ascenso.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Analiza la participación por sección censal y qué barrios se beneficiaron del aumento.",
+     "noticias": [
+      {
+       "titular": "La participación, calle a calle: ¿en qué barrio subió más y a quién benefició?",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/la-participacion-calle-a-calle-en-que-barrio-subio-mas-y-a-quien-beneficio.html",
+       "seccion": "Elecciones Generales"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Detalla el mapa municipal: el PSOE pierde más municipios, el PP lidera en más de la mitad y Vox avanza.",
+     "noticias": [
+      {
+       "titular": "Anatomía del 29-N: El PSOE es el partido que más municipios pierde, el PP lidera en más de la mitad y Vox se cuela entre los dos primeros en casi 1.150 localidades",
+       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/04/6b12bd7de4d4d88c348b4587.html",
+       "seccion": "Elecciones Generales"
+      },
+      {
+       "titular": "El voto de más de 14.000 emigrantes confirma el giro a la derecha en Asturias y cede al PSOE el escaño al que aspiraba el Frente Amplio",
+       "url": "https://www.elmundo.es/espana/2026/12/05/6b140a1fe4d4d88c348b45ad.html",
+       "seccion": "Artículos Iratxe Rojo"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Enfoca el debate en que el foco se desplaza a los perdedores de la elección.",
+     "noticias": [
+      {
+       "titular": "Cambio de marcha",
+       "url": "https://www.lavanguardia.com/politica/20261205/11701227/cambio-marcha.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Caso del estudiante catalán retenido por ICE",
+   "resumen": "El estudiante catalán detenido por el ICE en Estados Unidos regresa a Cataluña tras su arresto el 13 de noviembre.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Informa de su regreso a España en una breve nota.",
+     "noticias": [
+      {
+       "titular": "Regresa a España el estudiante catalán retenido por el ICE en Estados Unidos",
+       "url": "https://www.elmundo.es/cataluna/2026/12/05/6b141492e85eced9458b4598.html",
+       "seccion": "Artículos Cristina Rubio"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Confirma su llegada a Cataluña a través del conseller de Acción Exterior de la Generalitat.",
+     "noticias": [
+      {
+       "titular": "El estudiante catalán detenido por el ICE en Estados Unidos ya está en Catalunya",
+       "url": "https://www.lavanguardia.com/internacional/20261205/11701712/estudiante-catalan-detenido-ice-ee-uu-esta-catalunya.html",
+       "seccion": "Internacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Ejecución militar en Estados Unidos de Nidal Hasan",
+   "resumen": "El Ejército de EE UU prepara la ejecución de Nidal Hasan, autor del tiroteo de Fort Hood de 2009 con 13 muertos, en el primer fusilamiento militar desde la Segunda Guerra Mundial.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Resalta que sería la primera ejecución militar desde 1961 y el primer fusilamiento desde la Segunda Guerra Mundial.",
+     "noticias": [
+      {
+       "titular": "El Ejército de EE UU se prepara para ejecutar a Nidal Hasan en el primer fusilamiento militar desde la Segunda Guerra Mundial",
+       "url": "https://elpais.com/us/2026-12-05/nidal-hasan-el-primer-fusilamiento-militar-desde-la-segunda-guerra-mundial.html",
+       "seccion": "Estados Unidos"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Destaca el tiroteo de Fort Hood como el más mortífero en una base militar del país y el número de años transcurridos.",
+     "noticias": [
+      {
+       "titular": "El Ejército de EE.UU. se prepara para fusilar a un soldado suyo, el primero tras 65 años",
+       "url": "https://www.lavanguardia.com/internacional/20261205/11701685/ejercito-ee-uu-prepara-ejecutar-soldado-estadounidense-primero-65-anos.html",
+       "seccion": "Internacional"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "medios": [
+  {
+   "medio": "elpais",
+   "nombre": "El País",
+   "resumen": "Prioriza la gestora del PSOE, el relevo de Sánchez y el análisis de los resultados del 29N, con varias piezas de opinión sobre la izquierda y el PP. Mantiene también secciones de cultura, estilo de vida y sociedad.",
+   "noticias": [
+    {
+     "titular": "El PSOE aprueba por unanimidad la gestora pilotada por Armengol: “Ahora más que nunca nos toca defender una democracia fuerte y robusta”",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/el-psoe-aprueba-por-unanimidad-la-gestora-pilotada-por-armengol-ahora-mas-que-nunca-nos-toca-defender-una-democracia-fuerte-y-robusta.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "El comité federal socialista aprueba por unanimidad la gestora presidida por Armengol, que defiende el legado de Sánchez."
+    },
+    {
+     "titular": "Reacciones tras las elecciones generales 29N, en directo | El PP reclama al Gobierno en funciones “neutralidad institucional” en el traspaso de poderes",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/reacciones-tras-las-elecciones-generales-29n-en-directo.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "Seguimiento en directo de las reacciones tras el 29N: el PP pide neutralidad institucional al Gobierno en funciones y el PSOE aplaza la fecha del congreso."
+    },
+    {
+     "titular": "Armengol espanta los fantasmas de la gestora de 2017",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/armengol-espanta-los-fantasmas-de-la-gestora-de-2017.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "Análisis de la gestora con el objetivo de evitar una repetición de las primarias fratricidas de 2017."
+    },
+    {
+     "titular": "La participación, calle a calle: ¿en qué barrio subió más y a quién benefició?",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/la-participacion-calle-a-calle-en-que-barrio-subio-mas-y-a-quien-beneficio.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "Datos por sección censal que muestran que la participación subió también en zonas que ya eran altas y que la derecha se benefició más."
+    },
+    {
+     "titular": "La difícil aritmética de los recortes de gasto que prometen PP y Vox: “Es una fantasía presupuestaria”",
+     "url": "https://elpais.com/economia/2026-12-05/la-dificil-aritmetica-de-los-recortes-de-gasto-que-prometen-pp-y-vox-es-una-fantasia-presupuestaria.html",
+     "seccion": "Economía",
+     "resumen": "Expertos consultados consideran inviable una reducción ambiciosa del gasto público sin tocar pensiones o sanidad, como proponen PP y Vox."
+    },
+    {
+     "titular": "El alivio de Jordi Pujol ante una sentencia que exime a la familia de corrupción: “¿Así que estoy absuelto?”",
+     "url": "https://elpais.com/espana/catalunya/2026-12-05/el-alivio-de-jordi-pujol-ante-una-sentencia-que-exime-a-la-familia-de-corrupcion-asi-que-estoy-absuelto.html",
+     "seccion": "Cataluña",
+     "resumen": "La sentencia exime a la familia Pujol de corrupción y condena al primogénito por delitos fiscales."
+    },
+    {
+     "titular": "El Ejército de EE UU se prepara para ejecutar a Nidal Hasan en el primer fusilamiento militar desde la Segunda Guerra Mundial",
+     "url": "https://elpais.com/us/2026-12-05/nidal-hasan-el-primer-fusilamiento-militar-desde-la-segunda-guerra-mundial.html",
+     "seccion": "Estados Unidos",
+     "resumen": "El Ejército de EE UU prepara la ejecución de Nidal Hasan, la primera ejecución militar desde 1961."
+    }
+   ]
+  },
+  {
+   "medio": "elmundo",
+   "nombre": "El Mundo",
+   "resumen": "Pone el foco en el estado de ánimo del PSOE tras la derrota y en el mapa municipal del 29N. También recoge temas internacionales como el F-16 caído en Ormuz y el regreso de Edmundo González a Venezuela.",
+   "noticias": [
+    {
+     "titular": "Armengol asume el liderazgo del PSOE y pide hacer oposición \"defendiendo el legado\" del Gobierno de Sánchez \"sin dudas, sin miedo, con orgullo y con fuerza\"",
+     "url": "https://www.elmundo.es/espana/2026/12/05/6b13e94ee9cf4a05768b45a4.html",
+     "seccion": "PSOE",
+     "resumen": "Armengol asume el liderazgo del PSOE y reclama una oposición que defienda el legado del Gobierno de Sánchez."
+    },
+    {
+     "titular": "El PSOE arranca su terapia sin Sánchez: \"La gente está jodida. Hay 14 millones de votos a la derecha\"",
+     "url": "https://www.elmundo.es/espana/2026/12/04/6b12d271e4d4d8e9258b45be.html",
+     "seccion": "PSOE",
+     "resumen": "Fuentes socialistas describen tristeza y malestar interno tras la derrota del 29N."
+    },
+    {
+     "titular": "Anatomía del 29-N: El PSOE es el partido que más municipios pierde, el PP lidera en más de la mitad y Vox se cuela entre los dos primeros en casi 1.150 localidades",
+     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/04/6b12bd7de4d4d88c348b4587.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "Análisis municipal del 29N: el PSOE pierde más municipios, el PP lidera en más de la mitad y Vox entra entre los dos primeros en cerca de 1.150 localidades."
+    },
+    {
+     "titular": "El Tribunal de Cuentas cerfifica el \"deficiente control interno\" en los gastos del PSOE: \"En la totalidad de los justificantes no consta el nombre del directivo\"",
+     "url": "https://www.elmundo.es/espana/2026/12/04/6b12d54afc6c8317278b459e.html",
+     "seccion": "NLPremium",
+     "resumen": "El Tribunal de Cuentas detecta deficiencias de control interno en los gastos del PSOE durante la etapa de Ábalos y Cerdán."
+    },
+    {
+     "titular": "El retorno de Edmundo González Urrutia golpea al chavismo y robustece a la oposición democrática venezolana",
+     "url": "https://www.elmundo.es/internacional/2026/12/05/6b13061221efa0282b8b45a7.html",
+     "seccion": "Venezuela",
+     "resumen": "El regreso de Edmundo González Urrutia a Venezuela refuerza a la oposición democrática frente al chavismo."
+    },
+    {
+     "titular": "El misterio del F-16 de EEUU caído en Ormuz: ¿derribo, accidente, o 'fuego amigo'?",
+     "url": "https://www.elmundo.es/internacional/2026/12/05/6b13dac1e9cf4a91088b458b.html",
+     "seccion": "Estados Unidos",
+     "resumen": "Se investiga si la caída de un F-16 estadounidense en Ormuz se debió a un derribo, un accidente o fuego amigo."
+    },
+    {
+     "titular": "La ruta clandestina de los chips de Nvidia que acaban en China",
+     "url": "https://www.elmundo.es/internacional/2026/12/04/6b1144e7fc6c83c4748b45a2.html",
+     "seccion": "China",
+     "resumen": "Una red de centros de datos en el Sudeste Asiático habría facilitado a empresas chinas acceder a chips avanzados de Nvidia."
+    }
+   ]
+  },
+  {
+   "medio": "abc",
+   "nombre": "ABC",
+   "resumen": "Combina la información política sobre el PSOE y el PP con la agenda de los barones socialistas y las negociaciones del PP. Incluye también sucesos y contenidos de estilo de vida.",
+   "noticias": [
+    {
+     "titular": "Armengol anticipa una oposición de «pie en pared»: «Seremos un muro de contención»",
+     "url": "https://www.abc.es/espana/armengol-anticipa-oposicion-pie-pared-muro-contencion-20261205122736-nt.html",
+     "seccion": "",
+     "resumen": "Armengol anuncia que el PSOE será un muro de contención en la oposición tras la derrota del 29N y la dimisión de Sánchez."
+    },
+    {
+     "titular": "Un desfile de barones socialistas presumen de «unidad, consenso y legado»",
+     "url": "https://www.abc.es/espana/desfile-barones-socialistas-ante-mar-periodistas-presumiendo-20261205120940-nt.html",
+     "seccion": "",
+     "resumen": "Los barones socialistas reunidos en Ferraz expresan unidad y agradecen a Sánchez su legado."
+    },
+    {
+     "titular": "El PP pide al Gobierno en funciones que no comprometa gasto ni haga nombramientos durante el traspaso",
+     "url": "https://www.abc.es/espana/pp-pide-gobierno-funciones-comprometa-gasto-haga-20261205143146-nt.html",
+     "seccion": "",
+     "resumen": "El PP pide al Gobierno en funciones que no comprometa gasto ni haga nombramientos durante el traspaso de poder."
+    },
+    {
+     "titular": "Borja Sémper, 50 años: «Desayuno tres tostadas integrales con queso, jamón, fruta y mucho café. A veces tomate triturado»",
+     "url": "https://www.abc.es/gente/borja-semper-anos-desayuno-tres-tostadas-integrales-20261205083000-nt.html",
+     "seccion": "",
+     "resumen": "Borja Sémper aparece entre los nombres que suenan para ser ministro en el futuro Gobierno de PP y Vox."
+    },
+    {
+     "titular": "La sombra de Bolaños crece en las 'cloacas' del PSOE: la UCO ya apunta a su «participación» en la trama",
+     "url": "https://www.abc.es/espana/sombra-bolanos-crece-cloacas-psoe-uco-apunta-20261204014129-nt.html",
+     "seccion": "",
+     "resumen": "La UCO apunta a una posible participación de Bolaños en la trama de Leire Díez en el PSOE, según el sumario."
+    },
+    {
+     "titular": "El PP sopesa acudir a la vía penal con los indicios de compra de votos en Melilla",
+     "url": "https://www.abc.es/espana/pp-baraja-recurrir-via-penal-compra-voto-20261204012837-nt.html",
+     "seccion": "",
+     "resumen": "El PP de Melilla estudia una querella por presunta compra de votos durante las elecciones del 29N."
+    },
+    {
+     "titular": "Russell Brand presenta un recurso de apelación contra su condena",
+     "url": "https://www.abc.es/gente/russell-brand-presenta-recurso-apelacion-condena-20261205121729-nt.html",
+     "seccion": "",
+     "resumen": "Russell Brand recurre la condena de diez años y seis meses de prisión por violación y agresiones sexuales."
+    }
+   ]
+  },
+  {
+   "medio": "lavanguardia",
+   "nombre": "La Vanguardia",
+   "resumen": "Abre con la gestora socialista y el relevo en Ferraz, y dedica espacio a la transición del Gobierno y a asuntos catalanes. Mantiene también información internacional y de sociedad.",
+   "noticias": [
+    {
+     "titular": "Armengol inyecta esperanza al PSOE ante el PP y Vox: “Nos tendrán enfrente”",
+     "url": "https://www.lavanguardia.com/politica/20261205/11701674/armengol-inyecta-esperanza-psoe-pp-vox-tendran-enfrente-partir-cara.html",
+     "seccion": "Política",
+     "resumen": "Armengol fija el rumbo del PSOE en la oposición con el mensaje de 'pie en pared' tras la aprobación de la gestora."
+    },
+    {
+     "titular": "Última hora del Comité Federal del PSOE: Armengol asume el liderazgo provisional tras la dimisión de Sánchez, en directo",
+     "url": "https://www.lavanguardia.com/politica/20261205/11701614/comite-federal-psoe-directo-ultima-hora-reunion-marcara-camino-partido.html",
+     "seccion": "Política",
+     "resumen": "El PSOE prevé un nuevo comité federal tras Navidad para fijar la fecha del congreso extraordinario que elegirá sucesor de Sánchez."
+    },
+    {
+     "titular": "El equipo de Feijóo conversa con el Gobierno para exigir neutralidad y transparencia para el traspaso de poder",
+     "url": "https://www.lavanguardia.com/politica/20261205/11701704/equipo-feijoo-contacta-gobierno-exigir-neutralidad-transparencia-traspaso.html",
+     "seccion": "Política",
+     "resumen": "El equipo de Feijóo pide al Gobierno neutralidad y transparencia en el traspaso de poder."
+    },
+    {
+     "titular": "El fin de la excepción española",
+     "url": "https://www.lavanguardia.com/internacional/20261205/11700915/newsletter-europa-ue-espana-cambio-pp-feijoo-vox-abascal.html",
+     "seccion": "Internacional",
+     "resumen": "Análisis sobre el giro de España hacia la mayoría de países de la UE con un PP en el Gobierno, aunque el euroescepticismo de Vox puede generar tensiones."
+    },
+    {
+     "titular": "El estudiante catalán detenido por el ICE en Estados Unidos ya está en Catalunya",
+     "url": "https://www.lavanguardia.com/internacional/20261205/11701712/estudiante-catalan-detenido-ice-ee-uu-esta-catalunya.html",
+     "seccion": "Internacional",
+     "resumen": "El estudiante catalán detenido por el ICE ya está en Cataluña, según confirma el Gobierno catalán."
+    },
+    {
+     "titular": "El Ejército de EE.UU. se prepara para fusilar a un soldado suyo, el primero tras 65 años",
+     "url": "https://www.lavanguardia.com/internacional/20261205/11701685/ejercito-ee-uu-prepara-ejecutar-soldado-estadounidense-primero-65-anos.html",
+     "seccion": "Internacional",
+     "resumen": "El Ejército de EE UU se prepara para fusilar a un militar por el tiroteo de Fort Hood, el primero en 65 años."
+    },
+    {
+     "titular": "Colas en los controles de seguridad de El Prat en el segundo día de huelga",
+     "url": "https://www.lavanguardia.com/local/barcelona/20261205/11701648/continuan-colas-controles-seguridad-prat-segundo-dia-huelga-vigilantes.html",
+     "seccion": "Barcelona",
+     "resumen": "Colas en los controles de seguridad de El Prat durante la segunda jornada de huelga de los trabajadores."
+    }
+   ]
+  }
+ ]
+}

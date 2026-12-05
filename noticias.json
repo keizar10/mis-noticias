@@ -1,249 +1,239 @@
 {
  "fecha": "2026-12-05",
- "franja": "mañana",
- "generada": "2026-12-05T00:35+01:00",
+ "franja": "tarde",
+ "generada": "2026-12-05T15:47+01:00",
  "con_ia": true,
- "resumen_dia": "El PSOE ultima una gestora interina tras la salida de Pedro Sánchez, con Armengol al frente según La Vanguardia, y los cuatro diarios recogen el reparto de escaños tras el voto exterior del 29-N. Podemos convoca un congreso para marzo y Belarra deja la dirección. En lo internacional, la explosión en un centro nuclear ruso deja al menos cinco muertos y Bolton es condenado a seis meses de prisión en EEUU. Vox y PP negocian presupuestos y un acuerdo para la legislatura.",
+ "resumen_dia": "El PSOE aprueba por unanimidad en su comité federal una gestora liderada por Armengol tras la dimisión de Pedro Sánchez como secretario general, y fija una oposición de \"pie en pared\". Tras las elecciones generales del 29N, el PP lidera el nuevo escenario y negocia con Vox; el PP pide al Gobierno en funciones neutralidad durante el traspaso de poderes. Los diarios también recogen el análisis del voto por municipios y en el exterior, y la sentencia que exime a la familia Pujol de corrupción.",
  "temas_comunes": [
   {
-   "titulo": "Gestora interina del PSOE tras Sánchez",
-   "resumen": "El PSOE prepara una dirección provisional con cargos territoriales y figuras históricas del partido, que el comité federal debe ratificar. Según los diarios, la gestora tendrá entre 22 dirigentes y estará presidida por Armengol.",
+   "titulo": "Gestora de Armengol y oposición del PSOE",
+   "resumen": "El comité federal del PSOE aprueba por unanimidad la gestora que dirigirá el partido tras la dimisión de Pedro Sánchez como secretario general. Armengol anuncia una oposición firme y una dirección interina hasta un futuro congreso.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Subraya que los líderes territoriales proponen cargos de su confianza y cita a Adriana Lastra y Antonio Rodríguez Osuna.",
+     "enfoque": "Subraya la defensa del legado de Sánchez y el objetivo de no repetir las primarias fratricidas de 2017.",
      "noticias": [
       {
-       "titular": "Los líderes territoriales del PSOE proponen a cargos de su total confianza para la gestora que pilotará el partido",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/los-lideres-territoriales-del-psoe-proponen-a-cargos-de-su-total-confianza-para-la-gestora-que-pilotara-el-partido.html",
+       "titular": "El PSOE aprueba por unanimidad la gestora pilotada por Armengol: “Ahora más que nunca nos toca defender una democracia fuerte y robusta”",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/el-psoe-aprueba-por-unanimidad-la-gestora-pilotada-por-armengol-ahora-mas-que-nunca-nos-toca-defender-una-democracia-fuerte-y-robusta.html",
        "seccion": "Elecciones Generales"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Destaca la presencia de Lastra y la composición de 12 mujeres y 10 hombres.",
-     "noticias": [
-      {
-       "titular": "Adriana Lastra estará en la Gestora que pilotará la sucesión de Pedro Sánchez en el PSOE tras haberlo encumbrado como líder",
-       "url": "https://www.elmundo.es/espana/2026/12/04/6b128e8f21efa005248b45b4.html",
-       "seccion": "Pedro Sánchez"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Centra el foco en la delegada del Gobierno en Melilla, Sabrina Moh, y su papel en el voto de musulmanes.",
-     "noticias": [
-      {
-       "titular": "El PSOE mete en la gestora a la dirigente de Melilla que indujo el voto de musulmanes a su hermano",
-       "url": "https://www.abc.es/espana/psoe-mete-gestora-dirigente-melilla-indujo-voto-20261204113824-nt.html",
-       "seccion": ""
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Presenta la lista como gestora de 22 dirigentes con Armengol como presidenta y Torró como coordinadora.",
-     "noticias": [
-      {
-       "titular": "Los 22 dirigentes de la gestora del PSOE que liderará Armengol",
-       "url": "https://www.lavanguardia.com/politica/20261204/11700827/psoe-disena-gestora-unanimidad-total-territorios-pilotar-transicion.html",
-       "seccion": "Política"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Reparto de escaños por el voto exterior",
-   "resumen": "El voto de residentes en el extranjero modifica el reparto en Galicia y Asturias, donde el PSOE gana un escaño al BNG y Frente Amplio y PSOE se disputan un escaño por 122 votos. Vox mantiene sus escaños en Almería y Cuenca.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Indica que el PSOE arrebata a BNG su último escaño en A Coruña y que el voto exterior no altera a Vox.",
-     "noticias": [
-      {
-       "titular": "El Partido Socialista arrebata a BNG su último escaño en A Coruña tras el recuento del voto en el extranjero",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/el-voto-de-los-residentes-en-el-extranjero-no-mueve-el-resultado-electoral-de-vox-del-29-n.html",
-       "seccion": "Elecciones Generales"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Señala el escaño disputado en Asturias por 122 votos y la subida del PSOE a ocho diputados en Galicia.",
-     "noticias": [
-      {
-       "titular": "El PSOE logra otro escaño tras arrasar en el voto exterior",
-       "url": "https://www.elmundo.es/galicia/2026/12/04/6b1332e4e85eced9458b458c.html",
-       "seccion": "Política"
       },
       {
-       "titular": "El escaño que se disputan Frente Amplio y PSOE en Asturias por 122 votos, pendiente del recuento de más de 15.000 papeletas de votantes en el extranjero",
-       "url": "https://www.elmundo.es/espana/2026/12/04/6b12ed8321efa0683c8b45a5.html",
+       "titular": "Armengol espanta los fantasmas de la gestora de 2017",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/armengol-espanta-los-fantasmas-de-la-gestora-de-2017.html",
        "seccion": "Elecciones Generales"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Explica que el voto exterior puede cambiar escaños sin alterar el resultado global, con el caso de La Felguera.",
-     "noticias": [
+      },
       {
-       "titular": "Las provincias con un escaño en disputa: del voto CERA a La Felguera",
-       "url": "https://www.abc.es/espana/varios-escanos-disputa-recuento-voto-cera-felguera-20261204105840-nt.html",
-       "seccion": ""
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Resume el escaño ganado por el PSOE al BNG y la resistencia de Vox ante el PP en Almería.",
-     "noticias": [
-      {
-       "titular": "El PSOE quita un diputado al BNG con el voto exterior y Vox resiste ante el PP",
-       "url": "https://www.lavanguardia.com/politica/20261204/11701334/vox-conserva-escano-almeria-amenazaba-pp-voto-exterior.html",
-       "seccion": "Política"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Belarra deja la dirección de Podemos",
-   "resumen": "La secretaria general de Podemos anuncia que dejará el liderazgo y que el partido celebrará un congreso o asamblea extraordinaria en marzo. Tampoco será candidata a la Comunidad de Madrid.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Vincula la decisión con la debacle electoral del 29-N y la renuncia de Irene Montero.",
-     "noticias": [
-      {
-       "titular": "Belarra anuncia la convocatoria de una asamblea extraordinaria de Podemos en marzo y dejará la dirección",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/belarra-anuncia-la-convocatoria-de-una-asamblea-extraordinaria-de-podemos-en-marzo-y-dejara-la-direccion.html",
+       "titular": "Reacciones tras las elecciones generales 29N, en directo | El PP reclama al Gobierno en funciones “neutralidad institucional” en el traspaso de poderes",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/reacciones-tras-las-elecciones-generales-29n-en-directo.html",
        "seccion": "Elecciones Generales"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Recalca la convocatoria del congreso y que el nuevo liderazgo decidirá el enfoque futuro del partido.",
+     "enfoque": "Destaca la petición de hacer oposición defendiendo el legado del Gobierno y el estado de ánimo interno del partido.",
      "noticias": [
       {
-       "titular": "Belarra convoca para marzo un congreso de Podemos: dejará el liderazgo y no será candidata a la Comunidad de Madrid",
-       "url": "https://www.elmundo.es/espana/2026/12/04/6b12b1abe4d4d8b53f8b45bf.html",
-       "seccion": "Podemos"
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Subraya que abandonará el liderazgo una vez elegida la nueva dirección por la Asamblea Ciudadana.",
-     "noticias": [
+       "titular": "Armengol asume el liderazgo del PSOE y pide hacer oposición \"defendiendo el legado\" del Gobierno de Sánchez \"sin dudas, sin miedo, con orgullo y con fuerza\"",
+       "url": "https://www.elmundo.es/espana/2026/12/05/6b13e94ee9cf4a05768b45a4.html",
+       "seccion": "PSOE"
+      },
       {
-       "titular": "Belarra deja la dirección de Podemos y convoca un congreso para el mes de marzo",
-       "url": "https://www.lavanguardia.com/politica/20261204/11700994/belarra-deja-direccion-convoca-congreso-mes-marzo.html",
-       "seccion": "Política"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Explosión en centro nuclear ruso",
-   "resumen": "Una explosión en Sarov, ciudad vinculada al arsenal atómico, deja al menos cinco trabajadores muertos. Las autoridades rusas sostienen que la explosión se produjo en una zona de armas no nucleares.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Recoge la versión oficial de que el suceso ocurrió en una zona de armas no nucleares.",
-     "noticias": [
-      {
-       "titular": "Al menos cinco muertos tras una explosión accidental en un centro de investigación nuclear en Rusia",
-       "url": "https://elpais.com/internacional/2026-12-04/al-menos-cinco-muertos-por-un-incidente-serio-en-un-centro-de-investigacion-nuclear-en-rusia.html",
-       "seccion": "Guerra de Rusia en Ucrania"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Indica que el fuego se originó en trabajos programados y que no alcanzó material nuclear.",
-     "noticias": [
-      {
-       "titular": "Cinco trabajadores mueren en un incendio en la planta de armas nucleares más grande de Rusia",
-       "url": "https://www.elmundo.es/internacional/2026/12/04/6b128374fc6c8357328b4579.html",
-       "seccion": "Rusia"
+       "titular": "El PSOE arranca su terapia sin Sánchez: \"La gente está jodida. Hay 14 millones de votos a la derecha\"",
+       "url": "https://www.elmundo.es/espana/2026/12/04/6b12d271e4d4d8e9258b45be.html",
+       "seccion": "PSOE"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Destaca el paralelismo con Chernóbil y la afirmación de las autoridades sobre niveles normales de radiación.",
+     "enfoque": "Recoge el anuncio de un muro de contención y la unidad proclamada por los barones.",
      "noticias": [
       {
-       "titular": "Al menos cinco trabajadores mueren en una explosión en el principal centro de investigación nuclear de Rusia",
-       "url": "https://www.abc.es/internacional/cinco-muertos-incidente-centro-investigacion-nuclear-rusia-20261204101006-nt.html",
+       "titular": "Armengol anticipa una oposición de «pie en pared»: «Seremos un muro de contención»",
+       "url": "https://www.abc.es/espana/armengol-anticipa-oposicion-pie-pared-muro-contencion-20261205122736-nt.html",
        "seccion": ""
       },
       {
-       "titular": "Sarov, la «ciudad cerrada» que alberga uno de los centros nucleares más importantes de Rusia",
-       "url": "https://www.abc.es/internacional/sarov-ciudad-cerrada-alberga-centros-nucleares-importantes-20261204191915-nt.html",
+       "titular": "Un desfile de barones socialistas presumen de «unidad, consenso y legado»",
+       "url": "https://www.abc.es/espana/desfile-barones-socialistas-ante-mar-periodistas-presumiendo-20261205120940-nt.html",
        "seccion": ""
+      },
+      {
+       "titular": "Page defiende una «socialdemocracia no fanática» para recuperar la confianza",
+       "url": "https://www.abc.es/espana/castilla-la-mancha/page-defiende-socialdemocracia-fanatica-recuperar-confianza-20261205113853-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Centra el titular en el mensaje de 'pie en pared' y la nueva gestora, y en el próximo comité federal tras Navidad.",
+     "noticias": [
+      {
+       "titular": "Armengol inyecta esperanza al PSOE ante el PP y Vox: “Nos tendrán enfrente”",
+       "url": "https://www.lavanguardia.com/politica/20261205/11701674/armengol-inyecta-esperanza-psoe-pp-vox-tendran-enfrente-partir-cara.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "Última hora del Comité Federal del PSOE: Armengol asume el liderazgo provisional tras la dimisión de Sánchez, en directo",
+       "url": "https://www.lavanguardia.com/politica/20261205/11701614/comite-federal-psoe-directo-ultima-hora-reunion-marcara-camino-partido.html",
+       "seccion": "Política"
       }
      ]
     }
    ]
   },
   {
-   "titulo": "Condena a John Bolton",
-   "resumen": "Un tribunal federal de Maryland condena a seis meses de prisión al exasesor de Trump John Bolton por retener documentos clasificados.",
+   "titulo": "Traspaso de poderes y negociación PP-Vox",
+   "resumen": "El PP pide al Gobierno en funciones neutralidad y que no comprometa gasto ni nombramientos durante el relevo. Las conversaciones entre PP y Vox para formar Gobierno continúan.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Destaca la condena y su papel como figura crítica con el presidente Trump.",
+     "enfoque": "Recoge la reclamación del PP de neutralidad institucional en directo sobre las reacciones tras los comicios.",
      "noticias": [
       {
-       "titular": "John Bolton, exasesor de Trump, sentenciado a seis meses de prisión por retener ilegalmente documentos clasificados",
-       "url": "https://elpais.com/us/2026-12-04/john-bolton-exasesor-de-trump-sentenciado-a-seis-meses-de-prision-por-retener-ilegalmente-documentos-clasificados.html",
+       "titular": "Reacciones tras las elecciones generales 29N, en directo | El PP reclama al Gobierno en funciones “neutralidad institucional” en el traspaso de poderes",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/reacciones-tras-las-elecciones-generales-29n-en-directo.html",
+       "seccion": "Elecciones Generales"
+      },
+      {
+       "titular": "La difícil aritmética de los recortes de gasto que prometen PP y Vox: “Es una fantasía presupuestaria”",
+       "url": "https://elpais.com/economia/2026-12-05/la-dificil-aritmetica-de-los-recortes-de-gasto-que-prometen-pp-y-vox-es-una-fantasia-presupuestaria.html",
+       "seccion": "Economía"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Informa de la petición del PP de no asumir gasto ni nombramientos y de los contactos de Marta Varela con el Ejecutivo.",
+     "noticias": [
+      {
+       "titular": "El PP pide al Gobierno en funciones que no comprometa gasto ni haga nombramientos durante el traspaso",
+       "url": "https://www.abc.es/espana/pp-pide-gobierno-funciones-comprometa-gasto-haga-20261205143146-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Borja Sémper, 50 años: «Desayuno tres tostadas integrales con queso, jamón, fruta y mucho café. A veces tomate triturado»",
+       "url": "https://www.abc.es/gente/borja-semper-anos-desayuno-tres-tostadas-integrales-20261205083000-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Señala el equipo de Feijóo pidiendo transparencia al Gobierno y el giro de España hacia la mayoría europea.",
+     "noticias": [
+      {
+       "titular": "El equipo de Feijóo conversa con el Gobierno para exigir neutralidad y transparencia para el traspaso de poder",
+       "url": "https://www.lavanguardia.com/politica/20261205/11701704/equipo-feijoo-contacta-gobierno-exigir-neutralidad-transparencia-traspaso.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "El fin de la excepción española",
+       "url": "https://www.lavanguardia.com/internacional/20261205/11700915/newsletter-europa-ue-espana-cambio-pp-feijoo-vox-abascal.html",
+       "seccion": "Internacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Análisis del resultado electoral del 29N",
+   "resumen": "Se publican análisis del voto por municipios y por sección censal, con el PP como fuerza más votada en la mayoría de localidades y Vox en ascenso.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Analiza la participación por sección censal y qué barrios se beneficiaron del aumento.",
+     "noticias": [
+      {
+       "titular": "La participación, calle a calle: ¿en qué barrio subió más y a quién benefició?",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/la-participacion-calle-a-calle-en-que-barrio-subio-mas-y-a-quien-beneficio.html",
+       "seccion": "Elecciones Generales"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Detalla el mapa municipal: el PSOE pierde más municipios, el PP lidera en más de la mitad y Vox avanza.",
+     "noticias": [
+      {
+       "titular": "Anatomía del 29-N: El PSOE es el partido que más municipios pierde, el PP lidera en más de la mitad y Vox se cuela entre los dos primeros en casi 1.150 localidades",
+       "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/04/6b12bd7de4d4d88c348b4587.html",
+       "seccion": "Elecciones Generales"
+      },
+      {
+       "titular": "El voto de más de 14.000 emigrantes confirma el giro a la derecha en Asturias y cede al PSOE el escaño al que aspiraba el Frente Amplio",
+       "url": "https://www.elmundo.es/espana/2026/12/05/6b140a1fe4d4d88c348b45ad.html",
+       "seccion": "Artículos Iratxe Rojo"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Enfoca el debate en que el foco se desplaza a los perdedores de la elección.",
+     "noticias": [
+      {
+       "titular": "Cambio de marcha",
+       "url": "https://www.lavanguardia.com/politica/20261205/11701227/cambio-marcha.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Caso del estudiante catalán retenido por ICE",
+   "resumen": "El estudiante catalán detenido por el ICE en Estados Unidos regresa a Cataluña tras su arresto el 13 de noviembre.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Informa de su regreso a España en una breve nota.",
+     "noticias": [
+      {
+       "titular": "Regresa a España el estudiante catalán retenido por el ICE en Estados Unidos",
+       "url": "https://www.elmundo.es/cataluna/2026/12/05/6b141492e85eced9458b4598.html",
+       "seccion": "Artículos Cristina Rubio"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Confirma su llegada a Cataluña a través del conseller de Acción Exterior de la Generalitat.",
+     "noticias": [
+      {
+       "titular": "El estudiante catalán detenido por el ICE en Estados Unidos ya está en Catalunya",
+       "url": "https://www.lavanguardia.com/internacional/20261205/11701712/estudiante-catalan-detenido-ice-ee-uu-esta-catalunya.html",
+       "seccion": "Internacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Ejecución militar en Estados Unidos de Nidal Hasan",
+   "resumen": "El Ejército de EE UU prepara la ejecución de Nidal Hasan, autor del tiroteo de Fort Hood de 2009 con 13 muertos, en el primer fusilamiento militar desde la Segunda Guerra Mundial.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Resalta que sería la primera ejecución militar desde 1961 y el primer fusilamiento desde la Segunda Guerra Mundial.",
+     "noticias": [
+      {
+       "titular": "El Ejército de EE UU se prepara para ejecutar a Nidal Hasan en el primer fusilamiento militar desde la Segunda Guerra Mundial",
+       "url": "https://elpais.com/us/2026-12-05/nidal-hasan-el-primer-fusilamiento-militar-desde-la-segunda-guerra-mundial.html",
        "seccion": "Estados Unidos"
       }
      ]
     },
     {
-     "medio": "abc",
-     "enfoque": "Subraya que el libro escrito contra Trump y el acceso a secretos de seguridad nacional.",
-     "noticias": [
-      {
-       "titular": "John Bolton, antiguo asesor de Trump y hoy uno de sus mayores críticos, condenado a seis meses de cárcel",
-       "url": "https://www.abc.es/internacional/condenado-seis-meses-carcel-john-bolton-exasesor-20261204194157-nt.html",
-       "seccion": ""
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Vox y PP negocian presupuestos y gobierno",
-   "resumen": "PP y Vox negocian un acuerdo para aprobar los presupuestos de la legislatura, mientras Vox no ha decidido si entrará en el Gobierno.",
-   "medios": [
-    {
      "medio": "lavanguardia",
-     "enfoque": "Recoge las palabras de Buxadé sobre negociar medidas para cuatro años antes de decidir la entrada en el Gobierno.",
+     "enfoque": "Destaca el tiroteo de Fort Hood como el más mortífero en una base militar del país y el número de años transcurridos.",
      "noticias": [
       {
-       "titular": "PP y Vox negocian un acuerdo para aprobar todos los presupuestos de la legislatura",
-       "url": "https://www.lavanguardia.com/politica/20261204/11700765/pp-vox-negocian-acuerdo-aprobar-todos-presupuestos-legislatura.html",
-       "seccion": "Política"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Describe la cena de Feijóo con la cúpula del PP y la negociación secreta con Vox.",
-     "noticias": [
-      {
-       "titular": "Feijóo reúne a la cúpula de Génova en una cena para celebrar el 29-N y \"conjurarse\" de cara a la formación de Gobierno",
-       "url": "https://www.elmundo.es/espana/2026/12/04/6b12ad48e4d4d84e468b45d7.html",
-       "seccion": "PP"
+       "titular": "El Ejército de EE.UU. se prepara para fusilar a un soldado suyo, el primero tras 65 años",
+       "url": "https://www.lavanguardia.com/internacional/20261205/11701685/ejercito-ee-uu-prepara-ejecutar-soldado-estadounidense-primero-65-anos.html",
+       "seccion": "Internacional"
       }
      ]
     }
@@ -254,220 +244,196 @@
   {
    "medio": "elpais",
    "nombre": "El País",
-   "resumen": "Prioriza la política interna del PSOE y Podemos tras el 29-N, junto con la trama del hacker Alcasec y el caso de The Com. Incluye también contenidos de cultura y televisión en su portada.",
+   "resumen": "Prioriza la gestora del PSOE, el relevo de Sánchez y el análisis de los resultados del 29N, con varias piezas de opinión sobre la izquierda y el PP. Mantiene también secciones de cultura, estilo de vida y sociedad.",
    "noticias": [
     {
-     "titular": "Los líderes territoriales del PSOE proponen a cargos de su total confianza para la gestora que pilotará el partido",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/los-lideres-territoriales-del-psoe-proponen-a-cargos-de-su-total-confianza-para-la-gestora-que-pilotara-el-partido.html",
+     "titular": "El PSOE aprueba por unanimidad la gestora pilotada por Armengol: “Ahora más que nunca nos toca defender una democracia fuerte y robusta”",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/el-psoe-aprueba-por-unanimidad-la-gestora-pilotada-por-armengol-ahora-mas-que-nunca-nos-toca-defender-una-democracia-fuerte-y-robusta.html",
      "seccion": "Elecciones Generales",
-     "resumen": "Los líderes territoriales del PSOE proponen los nombres de la gestora que dirigirá el partido, que el comité federal votará este sábado."
+     "resumen": "El comité federal socialista aprueba por unanimidad la gestora presidida por Armengol, que defiende el legado de Sánchez."
     },
     {
-     "titular": "El Supremo rechaza la querella de Vox contra Sánchez y Bolaños por el informe de la UCO",
-     "url": "https://elpais.com/espana/2026-12-04/el-supremo-rechaza-la-querella-de-vox-contra-sanchez-y-bolanos-por-el-informe-de-la-uco.html",
-     "seccion": "España",
-     "resumen": "El Supremo rechaza la querella de Vox contra Sánchez y Bolaños por considerar que la denuncia solo transcribía parcialmente el informe de la UCO."
-    },
-    {
-     "titular": "Belarra anuncia la convocatoria de una asamblea extraordinaria de Podemos en marzo y dejará la dirección",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/belarra-anuncia-la-convocatoria-de-una-asamblea-extraordinaria-de-podemos-en-marzo-y-dejara-la-direccion.html",
+     "titular": "Reacciones tras las elecciones generales 29N, en directo | El PP reclama al Gobierno en funciones “neutralidad institucional” en el traspaso de poderes",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/reacciones-tras-las-elecciones-generales-29n-en-directo.html",
      "seccion": "Elecciones Generales",
-     "resumen": "Belarra dejará la dirección de Podemos y el partido celebrará una asamblea extraordinaria en marzo tras la derrota del 29-N."
+     "resumen": "Seguimiento en directo de las reacciones tras el 29N: el PP pide neutralidad institucional al Gobierno en funciones y el PSOE aplaza la fecha del congreso."
     },
     {
-     "titular": "Droga impregnada en folios, 28 intoxicados en celdas y un móvil en la cárcel: así operaba la red del ‘hacker’ Alcasec",
-     "url": "https://elpais.com/espana/2026-12-04/droga-impregnada-en-folios-28-intoxicados-en-celdas-y-un-movil-en-la-carcel-asi-operaba-la-red-del-hacker-alcasec.html",
-     "seccion": "España",
-     "resumen": "Detalla cómo la red de Alcasec usaba droga en papel y falsificaciones en prisión, con la implicación de un colaborador de El Hormiguero sin rol en la organización."
+     "titular": "Armengol espanta los fantasmas de la gestora de 2017",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/armengol-espanta-los-fantasmas-de-la-gestora-de-2017.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "Análisis de la gestora con el objetivo de evitar una repetición de las primarias fratricidas de 2017."
     },
     {
-     "titular": "La Policía identifica a las primeras menores víctimas en España de la red virtual ultraviolenta The Com",
-     "url": "https://elpais.com/sociedad/2026-12-04/la-policia-identifica-a-las-primeras-menores-victimas-en-espana-de-la-red-virtual-ultraviolenta-the-com.html",
-     "seccion": "Sociedad",
-     "resumen": "La Policía identifica a las primeras menores españolas víctimas de The Com y detiene en Madrid y Colombia a dos cabecillas de EsqueleSquad."
+     "titular": "La participación, calle a calle: ¿en qué barrio subió más y a quién benefició?",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/la-participacion-calle-a-calle-en-que-barrio-subio-mas-y-a-quien-beneficio.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "Datos por sección censal que muestran que la participación subió también en zonas que ya eran altas y que la derecha se benefició más."
     },
     {
-     "titular": "Al menos cinco muertos tras una explosión accidental en un centro de investigación nuclear en Rusia",
-     "url": "https://elpais.com/internacional/2026-12-04/al-menos-cinco-muertos-por-un-incidente-serio-en-un-centro-de-investigacion-nuclear-en-rusia.html",
-     "seccion": "Guerra de Rusia en Ucrania",
-     "resumen": "Al menos cinco muertos en una explosión en un centro de investigación nuclear de Sarov, según la versión oficial en una zona sin armas nucleares."
+     "titular": "La difícil aritmética de los recortes de gasto que prometen PP y Vox: “Es una fantasía presupuestaria”",
+     "url": "https://elpais.com/economia/2026-12-05/la-dificil-aritmetica-de-los-recortes-de-gasto-que-prometen-pp-y-vox-es-una-fantasia-presupuestaria.html",
+     "seccion": "Economía",
+     "resumen": "Expertos consultados consideran inviable una reducción ambiciosa del gasto público sin tocar pensiones o sanidad, como proponen PP y Vox."
     },
     {
-     "titular": "John Bolton, exasesor de Trump, sentenciado a seis meses de prisión por retener ilegalmente documentos clasificados",
-     "url": "https://elpais.com/us/2026-12-04/john-bolton-exasesor-de-trump-sentenciado-a-seis-meses-de-prision-por-retener-ilegalmente-documentos-clasificados.html",
+     "titular": "El alivio de Jordi Pujol ante una sentencia que exime a la familia de corrupción: “¿Así que estoy absuelto?”",
+     "url": "https://elpais.com/espana/catalunya/2026-12-05/el-alivio-de-jordi-pujol-ante-una-sentencia-que-exime-a-la-familia-de-corrupcion-asi-que-estoy-absuelto.html",
+     "seccion": "Cataluña",
+     "resumen": "La sentencia exime a la familia Pujol de corrupción y condena al primogénito por delitos fiscales."
+    },
+    {
+     "titular": "El Ejército de EE UU se prepara para ejecutar a Nidal Hasan en el primer fusilamiento militar desde la Segunda Guerra Mundial",
+     "url": "https://elpais.com/us/2026-12-05/nidal-hasan-el-primer-fusilamiento-militar-desde-la-segunda-guerra-mundial.html",
      "seccion": "Estados Unidos",
-     "resumen": "John Bolton es condenado a seis meses de prisión por retener documentos clasificados tras su ruptura pública con Trump."
-    },
-    {
-     "titular": "El Tribunal Supremo autoriza la ejecución por fusilamiento de Nidal Hasan, autor de la matanza de Fort Hood",
-     "url": "https://elpais.com/us/2026-12-04/el-tribunal-supremo-autoriza-la-ejecucion-por-fusilamiento-de-nidal-hasan-autor-de-la-matanza-de-fort-hood.html",
-     "seccion": "Estados Unidos",
-     "resumen": "El Supremo de EEUU autoriza el fusilamiento de Nidal Hasan, primera ejecución militar desde 1961, prevista para este sábado en Texas."
+     "resumen": "El Ejército de EE UU prepara la ejecución de Nidal Hasan, la primera ejecución militar desde 1961."
     }
    ]
   },
   {
    "medio": "elmundo",
    "nombre": "El Mundo",
-   "resumen": "Pone el foco en la gestora del PSOE, las consecuencias del 29-N en el PP y Vox y en la investigación del caso Alcasec. Mantiene temas de tecnología e internacional como Mercosur.",
+   "resumen": "Pone el foco en el estado de ánimo del PSOE tras la derrota y en el mapa municipal del 29N. También recoge temas internacionales como el F-16 caído en Ormuz y el regreso de Edmundo González a Venezuela.",
    "noticias": [
     {
-     "titular": "Adriana Lastra estará en la Gestora que pilotará la sucesión de Pedro Sánchez en el PSOE tras haberlo encumbrado como líder",
-     "url": "https://www.elmundo.es/espana/2026/12/04/6b128e8f21efa005248b45b4.html",
-     "seccion": "Pedro Sánchez",
-     "resumen": "Adriana Lastra forma parte de la gestora del PSOE, con 12 mujeres y 10 hombres en el órgano provisional."
+     "titular": "Armengol asume el liderazgo del PSOE y pide hacer oposición \"defendiendo el legado\" del Gobierno de Sánchez \"sin dudas, sin miedo, con orgullo y con fuerza\"",
+     "url": "https://www.elmundo.es/espana/2026/12/05/6b13e94ee9cf4a05768b45a4.html",
+     "seccion": "PSOE",
+     "resumen": "Armengol asume el liderazgo del PSOE y reclama una oposición que defienda el legado del Gobierno de Sánchez."
     },
     {
-     "titular": "La Audiencia Nacional considera \"incomprensible\" la versión de Zapatero sobre las joyas y rechaza el recurso que pedía consultar a Arabia Saudí",
-     "url": "https://www.elmundo.es/espana/2026/12/04/6b12df55fdddff0a198b457d.html",
-     "seccion": "Artículos Manuel Marraco",
-     "resumen": "La Audiencia Nacional rechaza diligencias pedidas en el caso Plus Ultra para verificar la versión de Zapatero sobre unas joyas."
+     "titular": "El PSOE arranca su terapia sin Sánchez: \"La gente está jodida. Hay 14 millones de votos a la derecha\"",
+     "url": "https://www.elmundo.es/espana/2026/12/04/6b12d271e4d4d8e9258b45be.html",
+     "seccion": "PSOE",
+     "resumen": "Fuentes socialistas describen tristeza y malestar interno tras la derrota del 29N."
     },
     {
-     "titular": "Feijóo reúne a la cúpula de Génova en una cena para celebrar el 29-N y \"conjurarse\" de cara a la formación de Gobierno",
-     "url": "https://www.elmundo.es/espana/2026/12/04/6b12ad48e4d4d84e468b45d7.html",
-     "seccion": "PP",
-     "resumen": "Feijóo reúne a la cúpula del PP tras el 29-N mientras el partido negocia en secreto con Vox la formación de Gobierno."
-    },
-    {
-     "titular": "Las 28 intoxicaciones en Estremera que destaparon la trama de Alcasec y su conexión con el experto en IA Anas Andaloussi",
-     "url": "https://www.elmundo.es/espana/2026/12/04/6b12ab0efdddffc3248b457c.html",
-     "seccion": "España",
-     "resumen": "Las 28 intoxicaciones en Estremera conectan con la trama de Alcasec y con el joven Anas Andaloussi, que queda en libertad tras su detención."
-    },
-    {
-     "titular": "El escaño que se disputan Frente Amplio y PSOE en Asturias por 122 votos, pendiente del recuento de más de 15.000 papeletas de votantes en el extranjero",
-     "url": "https://www.elmundo.es/espana/2026/12/04/6b12ed8321efa0683c8b45a5.html",
+     "titular": "Anatomía del 29-N: El PSOE es el partido que más municipios pierde, el PP lidera en más de la mitad y Vox se cuela entre los dos primeros en casi 1.150 localidades",
+     "url": "https://www.elmundo.es/elecciones/elecciones-generales/2026/12/04/6b12bd7de4d4d88c348b4587.html",
      "seccion": "Elecciones Generales",
-     "resumen": "El escaño disputado en Asturias entre Frente Amplio y PSOE se decidirá con el recuento del voto exterior, con 15.000 papeletas pendientes."
+     "resumen": "Análisis municipal del 29N: el PSOE pierde más municipios, el PP lidera en más de la mitad y Vox entra entre los dos primeros en cerca de 1.150 localidades."
     },
     {
-     "titular": "Cinco trabajadores mueren en un incendio en la planta de armas nucleares más grande de Rusia",
-     "url": "https://www.elmundo.es/internacional/2026/12/04/6b128374fc6c8357328b4579.html",
-     "seccion": "Rusia",
-     "resumen": "Cinco trabajadores mueren en un incendio en una planta de armamento convencional vinculada a la industria nuclear rusa."
+     "titular": "El Tribunal de Cuentas cerfifica el \"deficiente control interno\" en los gastos del PSOE: \"En la totalidad de los justificantes no consta el nombre del directivo\"",
+     "url": "https://www.elmundo.es/espana/2026/12/04/6b12d54afc6c8317278b459e.html",
+     "seccion": "NLPremium",
+     "resumen": "El Tribunal de Cuentas detecta deficiencias de control interno en los gastos del PSOE durante la etapa de Ábalos y Cerdán."
     },
     {
-     "titular": "Un séptimo cayuco eleva a 633 las personas migrantes llegadas a Canarias este viernes",
-     "url": "https://www.elmundo.es/espana/2026/12/04/6b131482e4d4d8586a8b4588.html",
-     "seccion": "inmigración",
-     "resumen": "Llegan 633 migrantes a Canarias en un día, tras la entrada de un séptimo cayuco."
+     "titular": "El retorno de Edmundo González Urrutia golpea al chavismo y robustece a la oposición democrática venezolana",
+     "url": "https://www.elmundo.es/internacional/2026/12/05/6b13061221efa0282b8b45a7.html",
+     "seccion": "Venezuela",
+     "resumen": "El regreso de Edmundo González Urrutia a Venezuela refuerza a la oposición democrática frente al chavismo."
     },
     {
-     "titular": "Mercosur amenaza con romperse con la pelea de Brasil y Argentina como fondo, aunque Milei asegura que cumplirá con la UE",
-     "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/04/6b130018e4d4d8a0378b456f.html",
-     "seccion": "",
-     "resumen": "Mercosur se enfrenta a una posible ruptura por el conflicto entre Brasil y Argentina, mientras Paraguay vive una crisis política."
+     "titular": "El misterio del F-16 de EEUU caído en Ormuz: ¿derribo, accidente, o 'fuego amigo'?",
+     "url": "https://www.elmundo.es/internacional/2026/12/05/6b13dac1e9cf4a91088b458b.html",
+     "seccion": "Estados Unidos",
+     "resumen": "Se investiga si la caída de un F-16 estadounidense en Ormuz se debió a un derribo, un accidente o fuego amigo."
+    },
+    {
+     "titular": "La ruta clandestina de los chips de Nvidia que acaban en China",
+     "url": "https://www.elmundo.es/internacional/2026/12/04/6b1144e7fc6c83c4748b45a2.html",
+     "seccion": "China",
+     "resumen": "Una red de centros de datos en el Sudeste Asiático habría facilitado a empresas chinas acceder a chips avanzados de Nvidia."
     }
    ]
   },
   {
    "medio": "abc",
    "nombre": "ABC",
-   "resumen": "Combina la política de la gestora del PSOE y el voto exterior con la actualidad internacional y temas de cultura y gastronomía. Dedica varias piezas a Rusia y a la trama de Alcasec.",
+   "resumen": "Combina la información política sobre el PSOE y el PP con la agenda de los barones socialistas y las negociaciones del PP. Incluye también sucesos y contenidos de estilo de vida.",
    "noticias": [
     {
-     "titular": "El PSOE mete en la gestora a la dirigente de Melilla que indujo el voto de musulmanes a su hermano",
-     "url": "https://www.abc.es/espana/psoe-mete-gestora-dirigente-melilla-indujo-voto-20261204113824-nt.html",
+     "titular": "Armengol anticipa una oposición de «pie en pared»: «Seremos un muro de contención»",
+     "url": "https://www.abc.es/espana/armengol-anticipa-oposicion-pie-pared-muro-contencion-20261205122736-nt.html",
      "seccion": "",
-     "resumen": "La gestora del PSOE incluye a la delegada del Gobierno en Melilla, Sabrina Moh, cuyo papel en el voto de musulmanes ocupa el titular."
+     "resumen": "Armengol anuncia que el PSOE será un muro de contención en la oposición tras la derrota del 29N y la dimisión de Sánchez."
     },
     {
-     "titular": "Abascal se ausentará del Día de la Constitución y evitará la imagen con Feijóo y Sánchez",
-     "url": "https://www.abc.es/espana/vox-regresa-institucionalidad-dia-constitucion-congreso-20261205203858-nt.html",
+     "titular": "Un desfile de barones socialistas presumen de «unidad, consenso y legado»",
+     "url": "https://www.abc.es/espana/desfile-barones-socialistas-ante-mar-periodistas-presumiendo-20261205120940-nt.html",
      "seccion": "",
-     "resumen": "Abascal no acudirá a los actos del Día de la Constitución junto a Feijóo y Sánchez, según la formación."
+     "resumen": "Los barones socialistas reunidos en Ferraz expresan unidad y agradecen a Sánchez su legado."
     },
     {
-     "titular": "Las provincias con un escaño en disputa: del voto CERA a La Felguera",
-     "url": "https://www.abc.es/espana/varios-escanos-disputa-recuento-voto-cera-felguera-20261204105840-nt.html",
+     "titular": "El PP pide al Gobierno en funciones que no comprometa gasto ni haga nombramientos durante el traspaso",
+     "url": "https://www.abc.es/espana/pp-pide-gobierno-funciones-comprometa-gasto-haga-20261205143146-nt.html",
      "seccion": "",
-     "resumen": "El voto exterior puede cambiar escaños concretos sin alterar el resultado de las elecciones, como en La Felguera."
+     "resumen": "El PP pide al Gobierno en funciones que no comprometa gasto ni haga nombramientos durante el traspaso de poder."
     },
     {
-     "titular": "John Bolton, antiguo asesor de Trump y hoy uno de sus mayores críticos, condenado a seis meses de cárcel",
-     "url": "https://www.abc.es/internacional/condenado-seis-meses-carcel-john-bolton-exasesor-20261204194157-nt.html",
+     "titular": "Borja Sémper, 50 años: «Desayuno tres tostadas integrales con queso, jamón, fruta y mucho café. A veces tomate triturado»",
+     "url": "https://www.abc.es/gente/borja-semper-anos-desayuno-tres-tostadas-integrales-20261205083000-nt.html",
      "seccion": "",
-     "resumen": "John Bolton, crítico de Trump, es condenado a seis meses de cárcel en Maryland por el manejo de información clasificada."
+     "resumen": "Borja Sémper aparece entre los nombres que suenan para ser ministro en el futuro Gobierno de PP y Vox."
     },
     {
-     "titular": "El Gobierno vasco aprueba el tercer grado para la exjefa de ETA Ainhoa Mujika, condenada a 1.320 años de prisión",
-     "url": "https://www.abc.es/espana/gobierno-vasco-aprueba-tercer-grado-exjefa-eta-20261204170425-nt.html",
+     "titular": "La sombra de Bolaños crece en las 'cloacas' del PSOE: la UCO ya apunta a su «participación» en la trama",
+     "url": "https://www.abc.es/espana/sombra-bolanos-crece-cloacas-psoe-uco-apunta-20261204014129-nt.html",
      "seccion": "",
-     "resumen": "El Gobierno vasco aprueba el tercer grado para Ainhoa Mujika, exjefa de ETA, que ya tenía salidas diarias de prisión."
+     "resumen": "La UCO apunta a una posible participación de Bolaños en la trama de Leire Díez en el PSOE, según el sumario."
     },
     {
-     "titular": "Al menos cinco trabajadores mueren en una explosión en el principal centro de investigación nuclear de Rusia",
-     "url": "https://www.abc.es/internacional/cinco-muertos-incidente-centro-investigacion-nuclear-rusia-20261204101006-nt.html",
+     "titular": "El PP sopesa acudir a la vía penal con los indicios de compra de votos en Melilla",
+     "url": "https://www.abc.es/espana/pp-baraja-recurrir-via-penal-compra-voto-20261204012837-nt.html",
      "seccion": "",
-     "resumen": "Al menos cinco trabajadores mueren en una explosión en el principal centro nuclear ruso, y las autoridades aseguran que la radiación es normal."
+     "resumen": "El PP de Melilla estudia una querella por presunta compra de votos durante las elecciones del 29N."
     },
     {
-     "titular": "Los cubanos se lanzan en masa a la costa norte de Artemisa para recoger mercancías de un buque hundido",
-     "url": "https://www.abc.es/internacional/cubanos-lanzan-masa-costa-norte-artemisa-recoger-20261204174352-nt.html",
+     "titular": "Russell Brand presenta un recurso de apelación contra su condena",
+     "url": "https://www.abc.es/gente/russell-brand-presenta-recurso-apelacion-condena-20261205121729-nt.html",
      "seccion": "",
-     "resumen": "Cientos de cubanos recogen mercancías arrastradas por el mar en Artemisa tras el hundimiento del buque Halima."
-    },
-    {
-     "titular": "Un exempleado de la NASA roba una rueda de un rover lunar e intenta venderlo por internet",
-     "url": "https://www.abc.es/ciencia/exempleado-nasa-roba-rueda-rover-lunar-intenta-20261204183433-nt.html",
-     "seccion": "",
-     "resumen": "Un exempleado de la NASA se declara culpable de robar una rueda de un rover lunar e intentar venderla por internet."
+     "resumen": "Russell Brand recurre la condena de diez años y seis meses de prisión por violación y agresiones sexuales."
     }
    ]
   },
   {
    "medio": "lavanguardia",
    "nombre": "La Vanguardia",
-   "resumen": "Prioriza la política nacional con el acuerdo PP-Vox y la gestora del PSOE, junto con sucesos y servicios en Cataluña como las colas en El Prat. Incluye también economía y asuntos internacionales.",
+   "resumen": "Abre con la gestora socialista y el relevo en Ferraz, y dedica espacio a la transición del Gobierno y a asuntos catalanes. Mantiene también información internacional y de sociedad.",
    "noticias": [
     {
-     "titular": "PP y Vox negocian un acuerdo para aprobar todos los presupuestos de la legislatura",
-     "url": "https://www.lavanguardia.com/politica/20261204/11700765/pp-vox-negocian-acuerdo-aprobar-todos-presupuestos-legislatura.html",
+     "titular": "Armengol inyecta esperanza al PSOE ante el PP y Vox: “Nos tendrán enfrente”",
+     "url": "https://www.lavanguardia.com/politica/20261205/11701674/armengol-inyecta-esperanza-psoe-pp-vox-tendran-enfrente-partir-cara.html",
      "seccion": "Política",
-     "resumen": "PP y Vox negocian aprobar todos los presupuestos de la legislatura, y Vox aún no ha decidido si entrará en el Gobierno."
+     "resumen": "Armengol fija el rumbo del PSOE en la oposición con el mensaje de 'pie en pared' tras la aprobación de la gestora."
     },
     {
-     "titular": "Los 22 dirigentes de la gestora del PSOE que liderará Armengol",
-     "url": "https://www.lavanguardia.com/politica/20261204/11700827/psoe-disena-gestora-unanimidad-total-territorios-pilotar-transicion.html",
+     "titular": "Última hora del Comité Federal del PSOE: Armengol asume el liderazgo provisional tras la dimisión de Sánchez, en directo",
+     "url": "https://www.lavanguardia.com/politica/20261205/11701614/comite-federal-psoe-directo-ultima-hora-reunion-marcara-camino-partido.html",
      "seccion": "Política",
-     "resumen": "La gestora del PSOE tendrá 22 dirigentes, con Armengol como presidenta y Torró como coordinadora hasta el congreso extraordinario."
+     "resumen": "El PSOE prevé un nuevo comité federal tras Navidad para fijar la fecha del congreso extraordinario que elegirá sucesor de Sánchez."
     },
     {
-     "titular": "El PSOE quita un diputado al BNG con el voto exterior y Vox resiste ante el PP",
-     "url": "https://www.lavanguardia.com/politica/20261204/11701334/vox-conserva-escano-almeria-amenazaba-pp-voto-exterior.html",
+     "titular": "El equipo de Feijóo conversa con el Gobierno para exigir neutralidad y transparencia para el traspaso de poder",
+     "url": "https://www.lavanguardia.com/politica/20261205/11701704/equipo-feijoo-contacta-gobierno-exigir-neutralidad-transparencia-traspaso.html",
      "seccion": "Política",
-     "resumen": "El PSOE gana un escaño al BNG con el voto exterior en A Coruña, mientras Vox mantiene sus escaños en Almería."
+     "resumen": "El equipo de Feijóo pide al Gobierno neutralidad y transparencia en el traspaso de poder."
     },
     {
-     "titular": "Belarra deja la dirección de Podemos y convoca un congreso para el mes de marzo",
-     "url": "https://www.lavanguardia.com/politica/20261204/11700994/belarra-deja-direccion-convoca-congreso-mes-marzo.html",
-     "seccion": "Política",
-     "resumen": "Belarra abandonará la dirección de Podemos una vez elegida la nueva dirección en un congreso previsto para marzo."
-    },
-    {
-     "titular": "Los pasajeros afectados por las colas en El Prat: “Llegaba hasta la entrada del edificio”",
-     "url": "https://www.lavanguardia.com/local/baix-llobregat/20261204/11701108/pasajeros-afectados-colas-prat-llegaba-entrada-edificio.html",
-     "seccion": "L'H y Baix Llobregat",
-     "resumen": "El aeropuerto de El Prat recupera la normalidad tras un colapso de colas a primera hora, en plena huelga de controles de seguridad."
-    },
-    {
-     "titular": "Un menor apuñalado durante una reyerta entre Trinitarios y Los 300 en Barcelona",
-     "url": "https://www.lavanguardia.com/sucesos/20261204/11701321/menor-apunalado-reyerta-trinitarios-300-sant-marti.html",
-     "seccion": "Sucesos",
-     "resumen": "Un menor de 16 años recibe varias puñaladas en una reyerta entre bandas juveniles en Barcelona y permanece estable."
-    },
-    {
-     "titular": "Prisión para 27 detenidos en un macrooperativo contra el narcotráfico en Catalunya y Madrid",
-     "url": "https://www.lavanguardia.com/sucesos/20261204/11701347/prision-27-detenidos-investigacion-trafico-drogas.html",
-     "seccion": "Sucesos",
-     "resumen": "Prisión para 27 detenidos en una operación contra el narcotráfico en Cataluña y Madrid por organización criminal."
-    },
-    {
-     "titular": "Cuarenta países acuerdan aumentar la presión sobre la ‘flota fantasma’ rusa",
-     "url": "https://www.lavanguardia.com/internacional/20261204/11701311/cuarenta-paises-acuerdan-aumentar-presion-sobre-flota-fantasma-rusa.html",
+     "titular": "El fin de la excepción española",
+     "url": "https://www.lavanguardia.com/internacional/20261205/11700915/newsletter-europa-ue-espana-cambio-pp-feijoo-vox-abascal.html",
      "seccion": "Internacional",
-     "resumen": "Cuarenta países acuerdan aumentar la presión y las sanciones sobre la flota fantasma rusa que financia la guerra en Ucrania."
+     "resumen": "Análisis sobre el giro de España hacia la mayoría de países de la UE con un PP en el Gobierno, aunque el euroescepticismo de Vox puede generar tensiones."
+    },
+    {
+     "titular": "El estudiante catalán detenido por el ICE en Estados Unidos ya está en Catalunya",
+     "url": "https://www.lavanguardia.com/internacional/20261205/11701712/estudiante-catalan-detenido-ice-ee-uu-esta-catalunya.html",
+     "seccion": "Internacional",
+     "resumen": "El estudiante catalán detenido por el ICE ya está en Cataluña, según confirma el Gobierno catalán."
+    },
+    {
+     "titular": "El Ejército de EE.UU. se prepara para fusilar a un soldado suyo, el primero tras 65 años",
+     "url": "https://www.lavanguardia.com/internacional/20261205/11701685/ejercito-ee-uu-prepara-ejecutar-soldado-estadounidense-primero-65-anos.html",
+     "seccion": "Internacional",
+     "resumen": "El Ejército de EE UU se prepara para fusilar a un militar por el tiroteo de Fort Hood, el primero en 65 años."
+    },
+    {
+     "titular": "Colas en los controles de seguridad de El Prat en el segundo día de huelga",
+     "url": "https://www.lavanguardia.com/local/barcelona/20261205/11701648/continuan-colas-controles-seguridad-prat-segundo-dia-huelga-vigilantes.html",
+     "seccion": "Barcelona",
+     "resumen": "Colas en los controles de seguridad de El Prat durante la segunda jornada de huelga de los trabajadores."
     }
    ]
   }
