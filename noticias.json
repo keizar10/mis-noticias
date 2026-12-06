@@ -1,228 +1,479 @@
 {
- "fecha": "2026-12-05",
+ "fecha": "2026-12-06",
  "franja": "tarde",
- "generada": "2026-12-05T23:53+01:00",
+ "generada": "2026-12-06T15:46+01:00",
  "con_ia": true,
- "resumen_dia": "El PSOE aprueba por unanimidad una gestora dirigida por Francina Armengol hasta la elección del relevo de Sánchez, mientras el PP pide neutralidad institucional al Gobierno en funciones durante la transición. Se ejecuta en Estados Unidos a Nidal Hasan, autor de la matanza de Fort Hood de 2009, en el primer fusilamiento militar desde la Segunda Guerra Mundial. China logra recoger muestras de un asteroide, y el Barça golea al Celta. En el ámbito económico, PP y Vox proponen recortes de gasto que los expertos consideran de difícil encaje.</resumen_dia>\n<parameter name=\"temas_comunes\">[{\"titulo\": \"Gestora del PSOE tras la salida de Sánchez\", \"resumen\": \"El Comité Federal del PSOE aprueba por unanimidad una gestora presidida por Francina Armengol que dirigirá el partido hasta elegir un relevo para Sánchez. Los barones piden más peso en la nueva etapa.\", \"medios\": [{\"medio\": \"elpais\", \"enfoque\": \"Destaca la unanimidad, el reconocimiento a Sánchez y la figura de Armengol como presidenta interina.\", \"ids\": [\"elpais-0\", \"elpais-2\"]}, {\"medio\": \"elmundo\", \"enfoque\": \"Subraya la demanda de las federaciones de más peso en el partido tras la etapa de Sánchez.\", \"ids\": [\"elmundo-2\"]}, {\"medio\": \"lavanguardia\", \"enfoque\": \"Recoge el mensaje de Armengol de oposición firme al PP y Vox y la postura de Illa sobre el legado de Sánchez.\", \"ids\": [\"lavanguardia-0\", \"lavanguardia-1\"]}]}, {\"titulo\": \"PP pide neutralidad en la transición del Gobierno\", \"resumen\": \"El PP reclama al Gobierno en funciones que no haga nombramientos ni tome decisiones sensibles. El Ejecutivo responde que garantizará una transición conforme a la ley.\", \"medios\": [{\"medio\": \"elpais\", \"enfoque\": \"Recoge la respuesta del Gobierno garantizando una transición conforme a la ley.\", \"ids\": [\"elpais-1\"]}, {\"medio\": \"lavanguardia\", \"enfoque\": \"Detalla que la directora de gabinete de Feijóo negocia con el Ejecutivo y pide información sobre varios ámbitos.\", \"ids\": [\"lavanguardia-2\"]}]}, {\"titulo\": \"Ejecución de Nidal Hasan en Estados Unidos\", \"resumen\": \"El Ejército estadounidense ejecuta por fusilamiento a Nidal Hasan, autor de la matanza de Fort Hood en 2009, tras rechazar el Supremo su último recurso. Es la primera ejecución militar de este tipo desde 1945 o 1961, según el medio.\", \"medios\": [{\"medio\": \"elpais\", \"enfoque\": \"Pone el foco en el rechazo del recurso y en el papel del secretario de Defensa, Pete Hegseth, que defendía retransmitir la ejecución.\", \"ids\": [\"elpais-5\", \"elpais-6\"]}, {\"medio\": \"elmundo\", \"enfoque\": \"Destaca que es la primera ejecución militar desde 1961 y la primera por pelotón desde 1945.\", \"ids\": [\"elmundo-10\"]}, {\"medio\": \"abc\", \"enfoque\": \"Subraya la recuperación del pelotón de fusilamiento, método que no se usaba desde la Segunda Guerra Mundial.\", \"ids\": [\"abc-8\"]}, {\"medio\": \"lavanguardia\", \"enfoque\": \"Presenta la ejecución como el primer fusilamiento militar desde la Segunda Guerra Mundial.\", \"ids\": [\"lavanguardia-5\"]}]}, {\"titulo\": \"Detención del líder de Revuelta\", \"resumen\": \"Pablo González Gasca, líder de Revuelta, la antigua rama juvenil de Vox, ha sido detenido en el aeropuerto de Madrid-Barajas por orden de un juzgado de Burgos. La organización no ha precisado los delitos que se le atribuyen.\", \"medios\": [{\"medio\": \"elpais\", \"enfoque\": \"Señala que la detención se ejecuta por orden de un juzgado de Burgos.\", \"ids\": [\"elpais-14\"]}, {\"medio\": \"elmundo\", \"enfoque\": \"Recoge el comunicado de la organización que denuncia el traslado a dependencias policiales sin detallar los delitos.\", \"ids\": [\"elmundo-7\"]}, {\"medio\": \"abc\", \"enfoque\": \"Recoge la versión de la asociación, que vincula la detención con su activismo y su defensa de la remigración.\", \"ids\": [\"abc-17\"]}]}, {\"titulo\": \"Oposición venezolana y campaña de María Corina Machado\", \"resumen\": \"María Corina Machado y Edmundo González realizan su primer acto público conjunto desde su regreso a Venezuela, con miles de simpatizantes. ABC informa de obstáculos a su campaña en Guanare.\", \"medios\": [{\"medio\": \"elmundo\", \"enfoque\": \"Destaca el acto religioso ante la Virgen de Coromoto como primer acto conjunto tras el regreso.\", \"ids\": [\"elmundo-8\"]}, {\"medio\": \"abc\", \"enfoque\": \"Señala el intento de sabotaje del chavismo, con cortes de luz e internet en Guanare, sin éxito según el diario.\", \"ids\": [\"abc-7\"]}]}, {\"titulo\": \"Ultraderecha europea y Vox\", \"resumen\": \"Giorgia Meloni reúne a Marine Le Pen y Santiago Abascal en el congreso de su partido en Roma, de cara a las elecciones italianas de 2027. Se analiza el efecto del crecimiento de Vox en la ultraderecha europea.\", \"medios\": [{\"medio\": \"elmundo\", \"enfoque\": \"Enmarca el acto como intento de exportar el modelo político de Meloni al resto de Europa.\", \"ids\": [\"elmundo-14\"]}, {\"medio\": \"abc\", \"enfoque\": \"Destaca el tendido de puentes a Abascal y Le Pen como parte de la precampaña de 2027.\", \"ids\": [\"abc-2\"]}, {\"medio\": \"elpais\", \"enfoque\": \"Vincula el avance de Vox con la normalización de Le Pen y la ultraderecha europea.\", \"ids\": [\"elpais-13\"]}]}, {\"titulo\": \"Irregularidades electorales en Melilla\", \"resumen\": \"Vox pide a la Junta Electoral que anule las elecciones del 29-N en varias mesas de Melilla, y el PP local estudia una vía penal por posible compra de votos.\", \"medios\": [{\"medio\": \"elmundo\", \"enfoque\": \"Recoge la petición de Vox de repetir la votación en al menos cinco mesas de barrios musulmanes.\", \"ids\": [\"elmundo-4\"]}, {\"medio\": \"abc\", \"enfoque\": \"Destaca que el PP de Melilla sopesa una querella por posible compra de votos.\", \"ids\": [\"abc-10\"]}]}, {\"titulo\": \"Misión china a un asteroide\", \"resumen\": \"La sonda china Tianwen-2 logra recoger muestras del asteroide 2016 HO3, también llamado cuasiluna Kamo'oalewa. De lograr regresar con éxito en 2027, China sería el tercer país en traer material de un asteroide.\", \"medios\": [{\"medio\": \"elpais\", \"enfoque\": \"Destaca el carácter de tercera nación en traer material si la sonda regresa en 2027.\", \"ids\": [\"elpais-8\"]}, {\"medio\": \"abc\", \"enfoque\": \"Subraya que China se suma al club de países que han recogido material de un asteroide, junto a EE UU y Japón.\", \"ids\": [\"abc-11\"]}]}, {\"titulo\": \"Barça golea al Celta\", \"resumen\": \"El FC Barcelona gana 4-1 al Celta en LaLiga con un doblete de Raphinha y queda a nueve puntos del Real Madrid.\", \"medios\": [{\"medio\": \"elpais\", \"enfoque\": \"Enfoca el partido como presión sobre el Real Madrid y recoge declaraciones de Gavi.\", \"ids\": [\"elpais-9\"]}, {\"medio\": \"elmundo\", \"enfoque\": \"Destaca el doblete de Raphinha y la rabia de Gavi tras el partido.\", \"ids\": [\"elmundo-6\"]}, {\"medio\": \"abc\", \"enfoque\": \"Lo resume con una columna de opinión centrada en otros aspectos del partido.\", \"ids\": [\"abc-0\"]}, {\"medio\": \"lavanguardia\", \"enfoque\": \"Recoge el resultado 4-1 y la distancia de nueve puntos con el Madrid.\", \"ids\": [\"lavanguardia-12\"]}]}]",
- "temas_comunes": [],
+ "resumen_dia": "Feijóo y Sánchez protagonizan el Día de la Constitución en el Congreso, con el relevo en la presidencia del Gobierno como telón de fondo. PP y Vox negocian un programa de Gobierno y buscan cerrarlo antes del 23 de diciembre, aunque La Vanguardia ve difícil una investidura antes del 6 de enero. Tras el 29-N, los diarios analizan el voto que dio la victoria a PP y Vox, y la UCO pide investigar a Sánchez en la causa de las llamadas cloacas del PSOE.",
+ "temas_comunes": [
+  {
+   "titulo": "Acto del Día de la Constitución y saludo Sánchez-Feijóo",
+   "resumen": "Feijóo llegó tarde al acto en el Congreso y Abascal no asistió. Sánchez se despidió reivindicando su legado y el saludo entre ambos dejó un 'nos vemos uno de estos días'.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Pone el foco en el saludo entre Sánchez y Feijóo y en la ausencia de la izquierda, que en gran parte no acudió al acto.",
+     "noticias": [
+      {
+       "titular": "Armengol apela al espíritu de 1977 para equipararlo al nuevo “cambio de ciclo” libre y legítimo",
+       "url": "https://elpais.com/espana/2026-12-06/armengol-apela-al-espiritu-de-1977-para-equipararlo-al-nuevo-cambio-de-ciclo-libre-y-legitimo.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "El momento del saludo entre Sánchez y Feijóo en el acto del Día de la Constitución",
+       "url": "https://elpais.com/videos/2026-12-06/el-momento-del-saludo-entre-sanchez-y-feijoo-en-el-acto-del-dia-de-la-constitucion.html",
+       "seccion": "Elecciones Generales"
+      },
+      {
+       "titular": "El Día de la Constitución, entre bambalinas: del saludo de Sánchez a Feijóo al avión del líder del PP que llegó tarde",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-06/el-dia-de-la-constitucion-entre-bambalinas-del-saludo-de-sanchez-a-feijoo-al-avion-del-lider-del-pp-que-llego-tarde.html",
+       "seccion": "Elecciones Generales"
+      },
+      {
+       "titular": "Mónica García a Díaz Ayuso tras el acto por el Día de la Constitución en el Congreso: “Nos vemos en mayo”",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-06/monica-garcia-a-diaz-ayuso-tras-el-acto-por-el-dia-de-la-constitucion-en-el-congreso-nos-vemos-en-mayo.html",
+       "seccion": "Elecciones Generales"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca el retraso de Feijóo por la cancelación de su vuelo desde A Coruña y el discurso de Sánchez sobre el país que deja.",
+     "noticias": [
+      {
+       "titular": "Feijóo aboga por un \"Gobierno de coalición consolidado\" que dé \"estabilidad\" a la nación y Sánchez se despide reivindicando el país que deja a su sucesor",
+       "url": "https://www.elmundo.es/espana/2026/12/06/6b152839e4d4d80f3d8b45a3.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Subraya el 'relevo' político visible en el acto y el discurso de despedida de Sánchez.",
+     "noticias": [
+      {
+       "titular": "Encuentro entre Sánchez y Feijóo en el Día de la Constitución: «Nos vemos uno de estos días»",
+       "url": "https://www.abc.es/espana/encuentro-sanchez-feijoo-dia-constitucion-vemos-dias-20261206124853-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Sánchez se despide del Congreso reivindicando su legado y anticipando un traspaso «ejemplar»",
+       "url": "https://www.abc.es/espana/sanchez-despide-congreso-reivindicando-legado-anticipando-traspaso-20261206124222-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Armengol felicita a PP y Vox en su último discurso y pide una «España plural»",
+       "url": "https://www.abc.es/espana/armengol-felicita-pp-vox-ultimo-discurso-pide-20261206122655-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Enfoca el retraso de Feijóo por la niebla y la ausencia de Abascal como inicio del nuevo ciclo político.",
+     "noticias": [
+      {
+       "titular": "Sánchez resalta que dejará a Feijóo una España “mucho mejor” de la que él recibió en el 2018",
+       "url": "https://www.lavanguardia.com/politica/20261206/11702161/sanchez-resalta-dejara-feijoo-espana-mejor-recibio-2018.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "El nuevo ciclo político empieza con Feijóo a destiempo y Abascal ausente",
+       "url": "https://www.lavanguardia.com/politica/20261206/11702160/celebracion-constitucion-congreso-sanchez-ausencias-feijoo-abascal-cambio-ciclo-politico.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Negociación PP-Vox y calendario de investidura",
+   "resumen": "PP y Vox han designado equipos para negociar un programa de Gobierno. El objetivo es tenerlo antes del 23 de diciembre, cuando se constituyen las Cortes.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Recoge que Vox investiría a Feijóo haya o no acuerdo, y que en el PP hay optimismo mientras en Vox se mantiene la cautela.",
+     "noticias": [
+      {
+       "titular": "PP y Vox quieren cerrar su acuerdo programático antes del 23 de diciembre",
+       "url": "https://www.elmundo.es/espana/2026/12/06/6b1562b5fc6c8323778b4577.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "Abascal decide investir a Feijóo haya o no un acuerdo con el PP",
+       "url": "https://www.elmundo.es/espana/2026/12/05/6b142982fdddff1b3a8b4584.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Sitúa el acuerdo programático como primera prueba de un pacto más amplio, con las presidencias de Congreso y Senado en juego.",
+     "noticias": [
+      {
+       "titular": "Feijóo prioriza la coalición con Vox y quiere cerrar el programa de Gobierno antes del 23 de diciembre",
+       "url": "https://www.abc.es/espana/feijoo-prioriza-coalicion-vox-asume-investidura-despues-20261206141923-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Los nombres que maneja el líder del PP para su Gobierno: núcleo duro y experiencia en gestión",
+       "url": "https://www.abc.es/espana/puzzle-feijoo-20261206011605-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Señala que Feijóo ve difícil una investidura antes del 6 de enero por el calendario y que mantiene discreción sobre la negociación.",
+     "noticias": [
+      {
+       "titular": "Feijóo defiende que una coalición “bien acordada” da “estabilidad” a un Gobierno",
+       "url": "https://www.lavanguardia.com/politica/20261206/11702141/contratiempo-avion-obliga-feijoo-llegar-retraso-dia-constitucion-congreso.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "Las lecciones ya aprendidas de PP y Vox",
+       "url": "https://www.lavanguardia.com/politica/20261206/11701783/lecciones-aprendidas-pp-vox.html",
+       "seccion": "Política"
+      }
+     ]
+    },
+    {
+     "medio": "elpais",
+     "enfoque": "Centra su análisis en el mensaje de estabilidad de una coalición y en la petición a Sánchez de no indultar al fiscal general.",
+     "noticias": [
+      {
+       "titular": "Feijóo: “Una coalición bien acordada da estabilidad a la nación”",
+       "url": "https://elpais.com/espana/2026-12-06/feijoo-una-coalicion-bien-acordada-da-estabilidad-a-la-nacion.html",
+       "seccion": "España"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Quién votó a PP y Vox en el 29-N",
+   "resumen": "Los diarios analizan el perfil del voto que dio la victoria a PP y Vox en las elecciones generales del 29 de noviembre.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Atribuye el avance de la derecha a abstencionistas y votantes de PSOE y Sumar que cambiaron de bloque, y a barrios humildes; también recoge el caso de Euskadi.",
+     "noticias": [
+      {
+       "titular": "¿Quién dio la victoria a PP y Vox? Barrios pobres, abstencionistas y fugados de la izquierda",
+       "url": "https://elpais.com/espana/2026-12-06/quien-dio-la-victoria-a-pp-y-vox-barrios-pobres-abstencionistas-y-fugas-de-la-izquierda.html",
+       "seccion": "Elecciones Generales"
+      },
+      {
+       "titular": "Euskadi, una excepción al avance de la derecha: “Hay miedo a Vox y a sus políticas”",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-06/euskadi-una-excepcion-al-avance-de-la-derecha-hay-miedo-a-vox-y-a-sus-politicas.html",
+       "seccion": "Elecciones Generales"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Pone el foco en el análisis de las encuestas del CIS tras el escrutinio.",
+     "noticias": [
+      {
+       "titular": "El CIS de Tezanos: anatomía de un desprestigio",
+       "url": "https://www.abc.es/espana/cis-tezanos-anatomia-desprestigio-20261206011550-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Recoge los pactos de PP y Vox en autonomías como antecedente del nuevo Gobierno.",
+     "noticias": [
+      {
+       "titular": "Las lecciones ya aprendidas de PP y Vox",
+       "url": "https://www.lavanguardia.com/politica/20261206/11701783/lecciones-aprendidas-pp-vox.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Causa de las cloacas del PSOE y UCO",
+   "resumen": "La UCO ha pedido al juez que investigue a Pedro Sánchez por su posible vinculación con la trama de las cloacas del PSOE, según los agentes por indicios.",
+   "medios": [
+    {
+     "medio": "abc",
+     "enfoque": "Titula con el informe de la UCO y su vinculación con Sánchez, con una columna de opinión sobre el asunto.",
+     "noticias": [
+      {
+       "titular": "Juan del Val habla claro sobre el informe de la UCO que vincula a Sánchez con las cloacas",
+       "url": "https://www.abc.es/recreo/juan-val-sobre-informe-uco-senala-pedro-20261206081500-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "elpais",
+     "enfoque": "Sitúa el informe de la UCO como argumento de Feijóo contra Sánchez y le pide no indultar al fiscal general.",
+     "noticias": [
+      {
+       "titular": "Feijóo: “Una coalición bien acordada da estabilidad a la nación”",
+       "url": "https://elpais.com/espana/2026-12-06/feijoo-una-coalicion-bien-acordada-da-estabilidad-a-la-nacion.html",
+       "seccion": "España"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Migración y cayucos desde África",
+   "resumen": "Se producen rescates de cayucos en aguas de El Hierro y se informa del origen de una embarcación en la que murieron más de 200 migrantes.",
+   "medios": [
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Traslada la mirada al pueblo senegalés de partida del cayuco con más de 200 muertos y al rescate de cuatro embarcaciones en El Hierro.",
+     "noticias": [
+      {
+       "titular": "Viaje al pueblo de Senegal desde el que partió el cayuco en el que ahogaron más de 200 migrantes",
+       "url": "https://www.lavanguardia.com/internacional/20261206/11701825/zarpan-ahogados.html",
+       "seccion": "Internacional"
+      },
+      {
+       "titular": "Rescatan a cuatro cayucos con más de 500 inmigrantes en aguas de El Hierro",
+       "url": "https://www.lavanguardia.com/vida/20261206/11702132/rescatan-cuatro-cayucos-mas-500-inmigrantes-aguas-hierro.html",
+       "seccion": "Sociedad"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Recoge la entrevista a Serrat sobre la inmigración, con la cuestión como preocupación principal de los españoles.",
+     "noticias": [
+      {
+       "titular": "Joan Manuel Serrat, sobre la inmigración: «Nadie deja su casa a no ser que lo empujen a irse»",
+       "url": "https://www.abc.es/play/television/noticias/joan-manuel-serrat-anos-sobre-inmigracion-espana-20261206091500-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "medios": [
   {
    "medio": "elpais",
    "nombre": "El País",
-   "resumen": "Prioriza la política nacional tras las elecciones, con el PSOE y el PP como ejes, y da peso a temas internacionales como la ejecución en EE.UU. y la ultraderecha europea. Incluye también economía y noticias de estilo de vida.",
+   "resumen": "Prioriza la lectura política del 29-N, con análisis del voto que dio la victoria a PP y Vox y el saludo entre Sánchez y Feijóo. Incluye también temas de cultura, ciencia y economía de carácter más de sección.",
    "noticias": [
     {
-     "titular": "El PSOE aprueba por unanimidad la gestora pilotada por Armengol: “Ahora más que nunca nos toca defender una democracia fuerte y robusta”",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/el-psoe-aprueba-por-unanimidad-la-gestora-pilotada-por-armengol-ahora-mas-que-nunca-nos-toca-defender-una-democracia-fuerte-y-robusta.html",
+     "titular": "¿Quién dio la victoria a PP y Vox? Barrios pobres, abstencionistas y fugados de la izquierda",
+     "url": "https://elpais.com/espana/2026-12-06/quien-dio-la-victoria-a-pp-y-vox-barrios-pobres-abstencionistas-y-fugas-de-la-izquierda.html",
      "seccion": "Elecciones Generales",
-     "resumen": "El PSOE aprueba la gestora liderada por Armengol, con Sánchez como referencia de su legado y sin votos en contra."
+     "resumen": "Análisis del voto que aupó a PP y Vox: crecimiento en barrios humildes y de izquierdas, con abstencionistas y votantes que cambiaron de bloque."
     },
     {
-     "titular": "El Gobierno garantiza una transición conforme a la ley tras la llamada del PP exigiendo “neutralidad institucional”",
-     "url": "https://elpais.com/espana/2026-12-05/el-pp-pide-al-psoe-que-no-adquiera-compromiso-de-gasto-ni-haga-nombramientos-en-la-transicion-de-gobierno.html",
+     "titular": "Feijóo: “Una coalición bien acordada da estabilidad a la nación”",
+     "url": "https://elpais.com/espana/2026-12-06/feijoo-una-coalicion-bien-acordada-da-estabilidad-a-la-nacion.html",
      "seccion": "España",
-     "resumen": "El Gobierno asegura que la transición será conforme a la ley, tras la exigencia del PP de neutralidad institucional."
+     "resumen": "Feijóo defiende que una coalición bien acordada aporta estabilidad y pide a Sánchez que no indulte al fiscal general, en medio del informe de la UCO."
+    },
+    {
+     "titular": "Sánchez garantiza un traspaso ejemplar y reivindica su legado: “A lo largo de estos años España ha mejorado”",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-06/sanchez-garantiza-un-traspaso-ejemplar-y-reivindica-su-legado-a-lo-largo-de-estos-anos-espana-ha-mejorado.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "Sánchez reaparece en el Congreso tras dejar la dirección del PSOE para defender su gestión y garantizar un traspaso ordenado."
+    },
+    {
+     "titular": "Mónica García a Díaz Ayuso tras el acto por el Día de la Constitución en el Congreso: “Nos vemos en mayo”",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-06/monica-garcia-a-diaz-ayuso-tras-el-acto-por-el-dia-de-la-constitucion-en-el-congreso-nos-vemos-en-mayo.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "La izquierda se ausenta en gran parte del acto de la Constitución tras la derrota electoral del 29-N."
+    },
+    {
+     "titular": "Euskadi, una excepción al avance de la derecha: “Hay miedo a Vox y a sus políticas”",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-06/euskadi-una-excepcion-al-avance-de-la-derecha-hay-miedo-a-vox-y-a-sus-politicas.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "Reportaje en Galdakao sobre el voto en Euskadi, donde la derecha avanza menos y predomina el rechazo a PP y Vox."
+    },
+    {
+     "titular": "Armengol apela al espíritu de 1977 para equipararlo al nuevo “cambio de ciclo” libre y legítimo",
+     "url": "https://elpais.com/espana/2026-12-06/armengol-apela-al-espiritu-de-1977-para-equipararlo-al-nuevo-cambio-de-ciclo-libre-y-legitimo.html",
+     "seccion": "España",
+     "resumen": "Armengol vincula el nuevo ciclo político con el espíritu de 1977; Feijóo llega tarde y Abascal no acude al acto."
+    },
+    {
+     "titular": "Las contradicciones de Jensen Huang en el Congreso y el Senado comprometen su futuro en Nvidia",
+     "url": "https://elpais.com/us/2026-12-06/las-contradicciones-de-jensen-huang-en-el-congreso-y-el-senado-comprometen-su-futuro-en-nvidia.html",
+     "seccion": "Estados Unidos",
+     "resumen": "Las contradicciones de Jensen Huang en el Congreso y el Senado ponen en duda su credibilidad al frente de Nvidia."
     },
     {
      "titular": "El ejército de Estados Unidos fusila a Nidal Hasan, autor de la matanza de Fort Hood en 2009",
      "url": "https://elpais.com/us/2026-12-05/el-ejercito-de-estados-unidos-fusila-a-nidal-hasan-autor-de-la-matanza-de-fort-hood-en-2009.html",
      "seccion": "Estados Unidos",
-     "resumen": "EE.UU. ejecuta a Nidal Hasan después de que el Supremo rechazara su último recurso."
-    },
-    {
-     "titular": "La difícil aritmética de los recortes de gasto que prometen PP y Vox: “Es una fantasía presupuestaria”",
-     "url": "https://elpais.com/economia/2026-12-05/la-dificil-aritmetica-de-los-recortes-de-gasto-que-prometen-pp-y-vox-es-una-fantasia-presupuestaria.html",
-     "seccion": "Economía",
-     "resumen": "Expertos consideran poco realista reducir gasto público sin tocar pensiones o sanidad, según las propuestas de PP y Vox."
-    },
-    {
-     "titular": "El avance de Vox en España apuntala la normalización de Le Pen y la ultraderecha europea",
-     "url": "https://elpais.com/internacional/2026-12-05/el-avance-de-vox-en-espana-apuntala-la-normalizacion-de-le-pen-y-la-ultraderecha-europea.html",
-     "seccion": "Francia",
-     "resumen": "El avance de Vox refuerza la posición de Le Pen y de la ultraderecha europea, que prepara cambios en la normativa de la UE."
-    },
-    {
-     "titular": "Santi Almarcha, el joven catalán detenido por el ICE, regresa a España",
-     "url": "https://elpais.com/us/migracion/2026-12-05/santi-almarcha-el-estudiante-catalan-detenido-por-el-ice-regresa-a-espana.html",
-     "seccion": "Estados Unidos",
-     "resumen": "Santi Almarcha, joven catalán detenido por el ICE, regresa a España tras más de 20 días de encierro."
-    },
-    {
-     "titular": "Detenido en el aeropuerto de Madrid el líder de Revuelta, la antigua rama juvenil de Vox",
-     "url": "https://elpais.com/espana/2026-12-05/detenido-en-el-aeropuerto-de-madrid-el-lider-de-revuelta-la-rama-juvenil-de-vox.html",
-     "seccion": "Vox",
-     "resumen": "Detención en Barajas del líder de Revuelta por orden de un juzgado de Burgos."
-    },
-    {
-     "titular": "Ione Belarra, la líder de Podemos fiel a Irene Montero",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-05/ione-belarra-la-lider-de-podemos-fiel-a-irene-montero.html",
-     "seccion": "Elecciones Generales",
-     "resumen": "Ione Belarra es reelegida al frente de Podemos para otros cinco años, en un perfil crítico con su gestión."
+     "resumen": "Estados Unidos ejecuta a Nidal Hasan tras rechazar el Supremo su último recurso."
     }
    ]
   },
   {
    "medio": "elmundo",
    "nombre": "El Mundo",
-   "resumen": "Pone el foco en el escrutinio del voto exterior y en el giro político en Asturias y Galicia tras el 29-N. Mantiene la atención en la gestora del PSOE y en la ejecución de Nidal Hasan.",
+   "resumen": "Pone el acento en la negociación PP-Vox y en las dudas sobre el calendario y el voto de Vox. Mantiene también la atención en Melilla y en la cuestión de Juan Carlos I.",
    "noticias": [
     {
-     "titular": "El PSOE arrasa con el voto exterior en feudos históricos del PP",
-     "url": "https://www.elmundo.es/espana/2026/12/05/6b144645fdddff140b8b4578.html",
+     "titular": "PP y Vox quieren cerrar su acuerdo programático antes del 23 de diciembre",
+     "url": "https://www.elmundo.es/espana/2026/12/06/6b1562b5fc6c8323778b4577.html",
      "seccion": "España",
-     "resumen": "El PSOE gana terreno en el voto exterior y el PP solo conserva el liderazgo en Galicia y Asturias en el escrutinio del CERA."
+     "resumen": "PP y Vox quieren cerrar un acuerdo programático antes del 23 de diciembre, con equipos ya trabajando en un texto sin reparto de cargos."
     },
     {
-     "titular": "Los barones quieren más peso en el nuevo PSOE post Sánchez tras sus años de concentración de poder",
-     "url": "https://www.elmundo.es/espana/2026/12/05/6b13d6b1fc6c83ce628b4596.html",
+     "titular": "Abascal decide investir a Feijóo haya o no un acuerdo con el PP",
+     "url": "https://www.elmundo.es/espana/2026/12/05/6b142982fdddff1b3a8b4584.html",
      "seccion": "España",
-     "resumen": "Los barones socialistas piden más peso en el PSOE tras la etapa de Sánchez y reactivar el debate interno."
+     "resumen": "Abascal investirá a Feijóo haya o no acuerdo, según el reportaje; en el PP hay optimismo y en Vox más cautela."
     },
     {
-     "titular": "EEUU fusila a Nidal Hasan, el responsable de la matanza de Fort Hood",
-     "url": "https://www.elmundo.es/internacional/2026/12/05/6b1468adfdddffc3248b459b.html",
-     "seccion": "Estados Unidos",
-     "resumen": "EE.UU. fusila a Nidal Hasan, primera ejecución militar desde 1961 y primera por pelotón desde 1945."
-    },
-    {
-     "titular": "Vox pide a la Junta Electoral anular las elecciones generales del 29-N en Melilla en mesas de barrios musulmanes",
-     "url": "https://www.elmundo.es/espana/2026/12/05/6b144b72e4d4d85b168b4585.html",
+     "titular": "Feijóo aboga por un \"Gobierno de coalición consolidado\" que dé \"estabilidad\" a la nación y Sánchez se despide reivindicando el país que deja a su sucesor",
+     "url": "https://www.elmundo.es/espana/2026/12/06/6b152839e4d4d80f3d8b45a3.html",
      "seccion": "España",
-     "resumen": "Vox pide anular la votación del 29-N en varias mesas de Melilla y repetirla en tres meses."
+     "resumen": "Feijóo llega tarde al Congreso por la cancelación de su vuelo y ambos líderes se saludan brevemente."
     },
     {
-     "titular": "Altavoz Necesario: anatomía de la cuenta de izquierdas que arrasa en Instagram con un bulo compartido 167.000 veces",
-     "url": "https://www.elmundo.es/cronica/2026/12/05/6b1309fce4d4d8dc7d8b459c.html",
-     "seccion": "Redes Sociales",
-     "resumen": "Análisis de una cuenta de izquierdas que difundió un bulo sobre una agresión frente a Vox la noche electoral, ya desmentido por sus autores."
+     "titular": "Feijóo pide que se investiguen las elecciones en Melilla: \"No es un resultado normal ni hubo participación normal\"",
+     "url": "https://www.elmundo.es/espana/2026/12/06/6b156dedfc6c83cc0c8b4581.html",
+     "seccion": "Alberto Núñez Feijóo",
+     "resumen": "Feijóo pide investigar las elecciones en Melilla tras la petición de Vox de anular resultados en mesas de barrios musulmanes."
     },
     {
-     "titular": "Meloni reúne a Le Pen y Abascal para exportar su modelo político al resto de Europa",
-     "url": "https://www.elmundo.es/internacional/2026/12/05/6b145e1bfc6c839f1e8b45bd.html",
-     "seccion": "Giorgia Meloni",
-     "resumen": "Meloni reúne a Le Pen y Abascal en el congreso de su partido, con la mirada puesta en 2027."
+     "titular": "Juan Carlos I, sin intención de vivir en España con el nuevo Gobierno",
+     "url": "https://www.elmundo.es/espana/2026/12/06/6b14297ffdddff9c178b45a5.html",
+     "seccion": "España",
+     "resumen": "Juan Carlos I no tiene intención de volver a vivir en España con el nuevo Gobierno, según la información."
     },
     {
-     "titular": "Una marea de fe desafía al chavismo ante la Virgen de Coromoto: \"Vamos en camino de la liberación de Venezuela\"",
-     "url": "https://www.elmundo.es/internacional/2026/12/05/6b144966fc6c839c248b4594.html",
-     "seccion": "María Corina Machado",
-     "resumen": "Machado y González celebran su primer acto conjunto desde su regreso a Venezuela, ante miles de peregrinos."
+     "titular": "En el mes final de los fondos, la Comisión Europea da ya el 100% a Italia y sopesa si España merece llegar al 60%",
+     "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/06/6b11aba0e9cf4a4b658b459c.html",
+     "seccion": "Artículos Carlos Segovia",
+     "resumen": "La Comisión Europea abona ya el 100% de los fondos a Italia y evalúa si España alcanza el 60% de su parte."
     },
     {
-     "titular": "La alerta cuántica golpea a las criptomonedas y hunde el valor del bitcoin al mínimo de dos años",
-     "url": "https://www.elmundo.es/economia/2026/12/05/6b13e6c0e85ecebe058b458b.html",
-     "seccion": "",
-     "resumen": "El bitcoin cae a un mínimo de dos años por el temor a que la computación cuántica pueda vulnerar su cifrado."
+     "titular": "Los diputados de Bennett se suman al partido de Eisenkot a la espera de la formación de su Gobierno",
+     "url": "https://www.elmundo.es/internacional/2026/12/06/6b152cece9cf4a2d7a8b4573.html",
+     "seccion": "Israel",
+     "resumen": "Eisenkot podría anunciar la formación de Gobierno en Israel antes del vencimiento del mandato, con diputados de Bennett sumándose a su partido."
+    },
+    {
+     "titular": "Baluchistán, la guerra olvidada que amenaza uno de los mayores yacimientos de oro y cobre del mundo",
+     "url": "https://www.elmundo.es/internacional/2026/12/06/6b15565521efa0042e8b4582.html",
+     "seccion": "Pakistán",
+     "resumen": "Un ataque contra una mina de capital canadiense en Baluchistán deja ocho muertos y reaviva la insurgencia separatista."
     }
    ]
   },
   {
    "medio": "abc",
    "nombre": "ABC",
-   "resumen": "Combina información política y de sucesos con una fuerte presencia de contenido de servicio, recetas y deportes. Destaca la ejecución en EE.UU., la campaña venezolana y las irregularidades electorales en Melilla.",
+   "resumen": "Destaca la investigación judicial sobre Sánchez y la gestión de Interior en Ceuta, junto con el relevo político y la negociación PP-Vox. Mantiene una sección amplia de deportes y temas de servicio.",
    "noticias": [
     {
-     "titular": "EE.UU. fusila al comandante que mató a 13 personas en una base militar",
-     "url": "https://www.abc.es/internacional/eeuu-fusila-comandante-mato-personas-base-militar-20261204202258-nt.html",
+     "titular": "Juan del Val habla claro sobre el informe de la UCO que vincula a Sánchez con las cloacas",
+     "url": "https://www.abc.es/recreo/juan-val-sobre-informe-uco-senala-pedro-20261206081500-nt.html",
      "seccion": "",
-     "resumen": "EE.UU. ejecuta por pelotón de fusilamiento a Nidal Hasan, método militar que no se empleaba desde la Segunda Guerra Mundial."
+     "resumen": "La UCO pide al juez que investigue a Sánchez por su posible vinculación con la trama de las cloacas del PSOE."
     },
     {
-     "titular": "El PP sopesa acudir a la vía penal con los indicios de compra de votos en Melilla",
-     "url": "https://www.abc.es/espana/pp-baraja-recurrir-via-penal-compra-voto-20261204012837-nt.html",
+     "titular": "La número dos de Interior defiende que actuó «con responsabilidad» en la invasión de Ceuta",
+     "url": "https://www.abc.es/espana/baleares/aina-calvo-defiende-actuo-responsabilidad-invasion-ceuta-20261206150527-nt.html",
      "seccion": "",
-     "resumen": "El PP de Melilla estudia una querella por posible compra de votos en las elecciones del 29N."
+     "resumen": "La secretaria de Estado de Seguridad, Aina Calvo, es citada como investigada por la gestión de la entrada masiva en Ceuta y defiende su actuación."
     },
     {
-     "titular": "El chavismo intenta sin éxito sabotear la campaña de María Corina Machado en Venezuela",
-     "url": "https://www.abc.es/internacional/grupos-chavistas-agreden-caravana-machado-peregrinacion-20261205173447-nt.html",
+     "titular": "Feijóo prioriza la coalición con Vox y quiere cerrar el programa de Gobierno antes del 23 de diciembre",
+     "url": "https://www.abc.es/espana/feijoo-prioriza-coalicion-vox-asume-investidura-despues-20261206141923-nt.html",
      "seccion": "",
-     "resumen": "Machado hace campaña en Guanare pese a cortes de luz e internet que, según el diario, buscaban obstaculizarla."
+     "resumen": "PP y Vox negocian un texto común para el programa de Gobierno, con el objetivo de cerrarlo antes del 23 de diciembre."
     },
     {
-     "titular": "Meloni empieza la precampaña de 2027 en Roma tendiendo puentes a Abascal y Le Pen",
-     "url": "https://www.abc.es/internacional/meloni-empieza-precampana-2027-roma-tendiendo-puentes-20261205212901-nt.html",
+     "titular": "Encuentro entre Sánchez y Feijóo en el Día de la Constitución: «Nos vemos uno de estos días»",
+     "url": "https://www.abc.es/espana/encuentro-sanchez-feijoo-dia-constitucion-vemos-dias-20261206124853-nt.html",
      "seccion": "",
-     "resumen": "Meloni presenta en Roma su estrategia para 2027 y tiende puentes a Abascal y Le Pen."
+     "resumen": "Sánchez y Feijóo se saludan en el Congreso en el Día de la Constitución, con el relevo como telón de fondo."
     },
     {
-     "titular": "China logra recoger por primera vez muestras de una 'cuasi-luna'",
-     "url": "https://www.abc.es/ciencia/china-logra-recoger-primera-vez-muestras-cuasiluna-20261205193722-nt.html",
+     "titular": "Sánchez se despide del Congreso reivindicando su legado y anticipando un traspaso «ejemplar»",
+     "url": "https://www.abc.es/espana/sanchez-despide-congreso-reivindicando-legado-anticipando-traspaso-20261206124222-nt.html",
      "seccion": "",
-     "resumen": "China recoge muestras de un asteroide y se une a EE UU y Japón en ese logro."
+     "resumen": "Sánchez comparece ante los medios y anticipa un traspaso ejemplar, reivindicando su legado."
     },
     {
-     "titular": "Melilla cuadruplica la media española de cobertura del IMV: el 30% de sus titulares son extranjeros",
-     "url": "https://www.abc.es/espana/melilla-cuadruplica-media-espanola-cobertura-imv-titulares-20261205190833-nt.html",
+     "titular": "El Gobierno pretende que el AVE Madrid-Andalucía opere en Navidad pero no forzará «nada»",
+     "url": "https://www.abc.es/espana/andalucia/gobierno-pretende-ave-madrid-andalucia-opere-navidad-20261206142519-nts.html",
      "seccion": "",
-     "resumen": "Melilla registra una cobertura del ingreso mínimo vital muy superior a la media nacional, con un 17,5% de su población."
+     "resumen": "El Gobierno en funciones busca reabrir el AVE Madrid-Andalucía antes de Navidad sin forzar la situación."
     },
     {
-     "titular": "Dos incendios en sendos edificios de Tetuán y Carabanchel obligan a desalojar a sus vecinos",
-     "url": "https://www.abc.es/espana/madrid/dos-incendios-sendos-edificios-tetuan-carabanchel-obligan-20261205191609-nt.html",
+     "titular": "Nueva diligencia clave: Adif examinará los vagones más dañados del Iryo",
+     "url": "https://www.abc.es/espana/andalucia/cordoba/nueva-diligencia-clave-accidente-adamuz-adif-examinara-20261206113950-nts.html",
      "seccion": "",
-     "resumen": "Dos incendios en Tetuán y Carabanchel obligan a desalojar a vecinos de sus viviendas."
+     "resumen": "Adif inspeccionará los vagones más dañados del Iryo en Adamuz tras la colisión con el Alvia que causó 46 muertos."
     },
     {
-     "titular": "Detienen al líder de Revuelta en el aeropuerto de Madrid-Barajas",
-     "url": "https://www.abc.es/espana/detienen-lider-revuelta-aeropuerto-madridbarajas-20261205174638-nt.html",
+     "titular": "Armengol felicita a PP y Vox en su último discurso y pide una «España plural»",
+     "url": "https://www.abc.es/espana/armengol-felicita-pp-vox-ultimo-discurso-pide-20261206122655-nt.html",
      "seccion": "",
-     "resumen": "Revuelta informa de la detención de su líder en Barajas y vincula el caso a su activismo."
+     "resumen": "Armengol pide una España plural en su último discurso del Día de la Constitución, con cambio de mayoría tras el 29N."
     }
    ]
   },
   {
    "medio": "lavanguardia",
    "nombre": "La Vanguardia",
-   "resumen": "Prioriza la política española con el foco en la transición del PSOE y el PP, y en la perspectiva catalana. Incluye también temas internacionales y sociales de ámbito catalán.",
+   "resumen": "Pone el foco en el calendario de investidura y en el nuevo ciclo político, con atención a la inmigración y a Francia. Incluye varias piezas de opinión y de análisis.",
    "noticias": [
     {
-     "titular": "Armengol inyecta esperanza al PSOE ante el PP y Vox: “Nos tendrán enfrente”",
-     "url": "https://www.lavanguardia.com/politica/20261205/11701674/armengol-inyecta-esperanza-psoe-pp-vox-tendran-enfrente-partir-cara.html",
+     "titular": "Feijóo defiende que una coalición “bien acordada” da “estabilidad” a un Gobierno",
+     "url": "https://www.lavanguardia.com/politica/20261206/11702141/contratiempo-avion-obliga-feijoo-llegar-retraso-dia-constitucion-congreso.html",
      "seccion": "Política",
-     "resumen": "Armengol presenta la gestora del PSOE y anuncia una postura de oposición firme ante PP y Vox."
+     "resumen": "Feijóo defiende que una coalición bien acordada da estabilidad y ve difícil la investidura antes del 6 de enero por el calendario."
     },
     {
-     "titular": "El equipo de Feijóo conversa con el Gobierno para exigir neutralidad para el traspaso de poder",
-     "url": "https://www.lavanguardia.com/politica/20261205/11701704/equipo-feijoo-contacta-gobierno-exigir-neutralidad-transparencia-traspaso.html",
+     "titular": "Sánchez resalta que dejará a Feijóo una España “mucho mejor” de la que él recibió en el 2018",
+     "url": "https://www.lavanguardia.com/politica/20261206/11702161/sanchez-resalta-dejara-feijoo-espana-mejor-recibio-2018.html",
      "seccion": "Política",
-     "resumen": "El equipo de Feijóo pide al Gobierno que los socialistas no comprometan al próximo Ejecutivo y solicita información."
+     "resumen": "Sánchez dice que deja a Feijóo una España mejor que la de 2018 y garantiza una transición ejemplar."
     },
     {
-     "titular": "Illa trata de preservar el legado de Sánchez en Catalunya en la nueva hoja de ruta del PSOE",
-     "url": "https://www.lavanguardia.com/politica/20261205/11701715/illa-trata-preservar-legado-sanchez-catalunya-nueva-hoja-ruta-psoe.html",
+     "titular": "El nuevo ciclo político empieza con Feijóo a destiempo y Abascal ausente",
+     "url": "https://www.lavanguardia.com/politica/20261206/11702160/celebracion-constitucion-congreso-sanchez-ausencias-feijoo-abascal-cambio-ciclo-politico.html",
      "seccion": "Política",
-     "resumen": "Illa reivindica el legado de Sánchez en Cataluña y defiende una España plural en la nueva hoja de ruta del PSOE."
+     "resumen": "Feijóo llega tarde por la niebla que impidió su vuelo desde Galicia y Abascal se ausenta del acto."
     },
     {
-     "titular": "El Ejército de EE.UU. ejecuta a Nidal Hasan en el primer fusilamiento militar desde la Segunda Guerra Mundial",
-     "url": "https://www.lavanguardia.com/internacional/20261205/11701822/ejercito-ee-uu-ejecuta-nidal-hasan-primer-peloton-fusilamiento-militar-segunda-guerra-mundial.html",
+     "titular": "Las lecciones ya aprendidas de PP y Vox",
+     "url": "https://www.lavanguardia.com/politica/20261206/11701783/lecciones-aprendidas-pp-vox.html",
+     "seccion": "Política",
+     "resumen": "Los pactos de PP y Vox en Extremadura, Aragón, Castilla y León y Andalucía se presentan como pistas sobre el nuevo Gobierno."
+    },
+    {
+     "titular": "Viaje al pueblo de Senegal desde el que partió el cayuco en el que ahogaron más de 200 migrantes",
+     "url": "https://www.lavanguardia.com/internacional/20261206/11701825/zarpan-ahogados.html",
      "seccion": "Internacional",
-     "resumen": "EE.UU. ejecuta a Nidal Hasan, el primer fusilamiento militar desde la Segunda Guerra Mundial."
+     "resumen": "Reportaje sobre Bargny, pueblo senegalés de donde partió un cayuco en el que murieron más de 200 migrantes."
     },
     {
-     "titular": "EE.UU. rescata al piloto de un avión que habría sido abatido cerca del estrecho de Ormuz",
-     "url": "https://www.lavanguardia.com/internacional/20261205/11701604/ee-uu-rescata-piloto-avion-estrellado-cerca-estrecho-ormuz.html",
+     "titular": "Rescatan a cuatro cayucos con más de 500 inmigrantes en aguas de El Hierro",
+     "url": "https://www.lavanguardia.com/vida/20261206/11702132/rescatan-cuatro-cayucos-mas-500-inmigrantes-aguas-hierro.html",
+     "seccion": "Sociedad",
+     "resumen": "Salvamento Marítimo rescata a cuatro cayucos con más de 500 personas en El Hierro y busca a 7 desaparecidos."
+    },
+    {
+     "titular": "Unos banquetes masivos de carácter identitario polarizan aún más Francia",
+     "url": "https://www.lavanguardia.com/internacional/20261206/11701792/banquetes-masivos-caracter-identitario-polarizan-aun-mas-francia.html",
      "seccion": "Internacional",
-     "resumen": "EE.UU. rescata al piloto de un avión que pudo ser derribado cerca del estrecho de Ormuz, versión que Irán atribuye a fuego amigo."
+     "resumen": "Banquetes identitarios en Francia generan polémica por su presunto vínculo con la ultraderecha y protestas violentas."
     },
     {
-     "titular": "El estudiante catalán detenido por el ICE en EE.UU. ya está en España",
-     "url": "https://www.lavanguardia.com/internacional/20261205/11701712/estudiante-catalan-detenido-ice-ee-uu-esta-catalunya.html",
+     "titular": "El riesgo de escalada en el Báltico por ataques ucranianos a barcos rusos alarma a Finlandia",
+     "url": "https://www.lavanguardia.com/internacional/20261206/11701785/riesgo-escalada-baltico-drones-ucrania-barcos-rusos-finlandia.html",
      "seccion": "Internacional",
-     "resumen": "El estudiante catalán detenido por el ICE ya ha aterrizado en Madrid, según su abogada."
-    },
-    {
-     "titular": "Llegan más cayucos a Canarias mientras en Senegal se celebra un funeral multitudinario",
-     "url": "https://www.lavanguardia.com/politica/20261205/11701748/llegan-mas-cayucos-canarias-senegal-celebra-funeral-multitudinario.html",
-     "seccion": "Política",
-     "resumen": "Llegan más cayucos a Canarias mientras el presidente de Senegal asiste a un funeral multitudinario y promete soluciones a la migración juvenil."
-    },
-    {
-     "titular": "Nueva jornada de colas en el aeropuerto de El Prat por la huelga de los vigilantes",
-     "url": "https://www.lavanguardia.com/local/barcelona/20261205/11701648/continuan-colas-controles-seguridad-prat-segundo-dia-huelga-vigilantes.html",
-     "seccion": "Barcelona",
-     "resumen": "Nueva jornada de colas en El Prat por la huelga de vigilantes que reclaman conciliación y desconexión digital."
+     "resumen": "Finlandia se alarma por el riesgo de escalada en el Báltico tras ataques ucranianos a barcos rusos."
     }
    ]
   }
