@@ -1,27 +1,142 @@
 {
  "fecha": "2026-12-06",
  "franja": "tarde",
- "generada": "2026-12-06T15:46+01:00",
+ "generada": "2026-12-06T23:59+01:00",
  "con_ia": true,
- "resumen_dia": "Feijóo y Sánchez protagonizan el Día de la Constitución en el Congreso, con el relevo en la presidencia del Gobierno como telón de fondo. PP y Vox negocian un programa de Gobierno y buscan cerrarlo antes del 23 de diciembre, aunque La Vanguardia ve difícil una investidura antes del 6 de enero. Tras el 29-N, los diarios analizan el voto que dio la victoria a PP y Vox, y la UCO pide investigar a Sánchez en la causa de las llamadas cloacas del PSOE.",
+ "resumen_dia": "Gadi Eisenkot anunció al presidente israelí la formación de un Gobierno en minoría que busca desbancar a Netanyahu, y la oposición del primer ministro en funciones pide a diputados rivales que voten en contra. En España, el PP y Vox negocian un acuerdo programático antes del 23 de diciembre mientras la investidura de Feijóo se retrasa a después de Reyes, y el acto por el Día de la Constitución estuvo marcado por las ausencias. Sito Miñanco fue detenido de nuevo en una operación con más de cinco toneladas de cocaína, y Le Pen propuso a Meloni una alianza de extrema derecha europea que incluye a España.",
  "temas_comunes": [
   {
-   "titulo": "Acto del Día de la Constitución y saludo Sánchez-Feijóo",
-   "resumen": "Feijóo llegó tarde al acto en el Congreso y Abascal no asistió. Sánchez se despidió reivindicando su legado y el saludo entre ambos dejó un 'nos vemos uno de estos días'.",
+   "titulo": "Eisenkot forma Gobierno en Israel y reta a Netanyahu",
+   "resumen": "Gadi Eisenkot comunicó al presidente Herzog la formación de un Gobierno de emergencia en minoría, con apoyo árabe para la investidura según El País, y con un acuerdo con ultraortodoxos según La Vanguardia. Netanyahu pide a diputados rivales que voten en contra.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Pone el foco en el saludo entre Sánchez y Feijóo y en la ausencia de la izquierda, que en gran parte no acudió al acto.",
+     "enfoque": "Destaca el apoyo árabe a la investidura y el mensaje de Netanyahu, que advierte de que la historia juzgará a quienes permitan gobernar a Eisenkot.",
+     "noticias": [
+      {
+       "titular": "Eisenkot anuncia un Gobierno en Israel para reemplazar a Netanyahu",
+       "url": "https://elpais.com/internacional/2026-12-06/eisenkot-anuncia-un-gobierno-en-israel-para-reemplazar-a-netanyahu.html",
+       "seccion": "Gadi Eisenkot​"
+      },
+      {
+       "titular": "El partido de Netanyahu asegura que “la historia juzgará” a quienes permitan gobernar a Eisenkot",
+       "url": "https://elpais.com/internacional/2026-12-06/el-partido-de-netanyahu-asegura-que-la-historia-juzgara-a-quienes-permitan-gobernar-a-eisenkot.html",
+       "seccion": "Benjamin Netanyahu"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Subraya que el Gobierno en minoría se decidirá en una votación parlamentaria ajustada en los próximos días.",
+     "noticias": [
+      {
+       "titular": "Eisenkot anuncia que ha formado Gobierno y abre la vía a una investidura sin Netanyahu",
+       "url": "https://www.elmundo.es/internacional/2026/12/06/6b15af0ce9cf4adc4d8b4572.html",
+       "seccion": "Israel"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Recoge la carta de Eisenkot a Herzog y el carácter de 'gobierno de emergencia' para desalojar a Netanyahu.",
+     "noticias": [
+      {
+       "titular": "Eisenkot forma un «gobierno de emergencia» en Israel para desalojar a Netanyahu",
+       "url": "https://www.abc.es/internacional/eisenkot-anuncia-formara-gobierno-israel-desalojar-netanyahu-20261206203241-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Pone el foco en el pacto con los ultraortodoxos para no depender de los partidos árabes.",
+     "noticias": [
+      {
+       "titular": "Eisenkot anuncia que ha formado gobierno y deja a Netanyahu al borde de la salida",
+       "url": "https://www.lavanguardia.com/internacional/20261206/11702275/eisenkot-apura-horas-desbancar-netanyahu.html",
+       "seccion": "Internacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "PP y Vox negocian acuerdo y calendario de investidura",
+   "resumen": "Feijóo busca una coalición con Vox y acordar el programa antes del 23 de diciembre; la investidura podría producirse después de Reyes. Sánchez, en funciones, prevé una transición ordenada.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Recoge el calendario de Feijóo, con programa antes del 23 de diciembre y posible investidura tras Reyes, y sus críticas a Sánchez por el informe de la UCO.",
+     "noticias": [
+      {
+       "titular": "Feijóo: “Una coalición bien acordada da estabilidad a la nación”",
+       "url": "https://elpais.com/espana/2026-12-06/feijoo-una-coalicion-bien-acordada-da-estabilidad-a-la-nacion.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "El calendario de Feijóo: acuerdo de programa con Vox antes del 23 de diciembre y posible investidura después de Reyes",
+       "url": "https://elpais.com/videos/2026-12-06/el-calendario-de-feijoo-acuerdo-de-programa-con-vox-antes-del-26-de-diciembre-y-posible-investidura-despues-de-reyes.html",
+       "seccion": "Alberto Núñez Feijóo"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Se centra en la elaboración del texto programático con Vox y en el legado que Feijóo se atribuye en su despedida.",
+     "noticias": [
+      {
+       "titular": "PP y Vox quieren cerrar su acuerdo programático antes del 23 de diciembre",
+       "url": "https://www.elmundo.es/espana/2026/12/06/6b1562b5fc6c8323778b4577.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "Feijóo cose una coalición que \"dé estabilidad\" y promete cumplir la Constitución \"de principio a fin\"",
+       "url": "https://www.elmundo.es/espana/2026/12/06/6b15982cfdddffc92d8b456f.html",
+       "seccion": "Artículos Marisa Cruz"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Analiza el núcleo de nombres del futuro Gobierno del PP, con énfasis en la experiencia en gestión.",
+     "noticias": [
+      {
+       "titular": "Los nombres que maneja el líder del PP para su Gobierno: núcleo duro y experiencia en gestión",
+       "url": "https://www.abc.es/espana/puzzle-feijoo-20261206011605-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Destaca la coalición 'bien acordada' con Vox y la dificultad de una investidura antes del 6 de enero.",
+     "noticias": [
+      {
+       "titular": "Feijóo apuesta por una coalición “bien acordada” con Vox para dar “estabilidad” al nuevo Gobierno",
+       "url": "https://www.lavanguardia.com/politica/20261206/11702141/contratiempo-avion-obliga-feijoo-llegar-retraso-dia-constitucion-congreso.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "Las lecciones ya aprendidas de PP y Vox",
+       "url": "https://www.lavanguardia.com/politica/20261206/11701783/lecciones-aprendidas-pp-vox.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Acto del Día de la Constitución y ausencias",
+   "resumen": "El acto en el Congreso por el 48 aniversario de la Constitución estuvo marcado por la llegada tardía de Feijóo y la ausencia de Abascal, y por la falta de la mayoría de la izquierda.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Describe la celebración con el retraso de Feijóo, la ausencia de Abascal y el saludo entre Sánchez y Feijóo.",
      "noticias": [
       {
        "titular": "Armengol apela al espíritu de 1977 para equipararlo al nuevo “cambio de ciclo” libre y legítimo",
        "url": "https://elpais.com/espana/2026-12-06/armengol-apela-al-espiritu-de-1977-para-equipararlo-al-nuevo-cambio-de-ciclo-libre-y-legitimo.html",
        "seccion": "España"
-      },
-      {
-       "titular": "El momento del saludo entre Sánchez y Feijóo en el acto del Día de la Constitución",
-       "url": "https://elpais.com/videos/2026-12-06/el-momento-del-saludo-entre-sanchez-y-feijoo-en-el-acto-del-dia-de-la-constitucion.html",
-       "seccion": "Elecciones Generales"
       },
       {
        "titular": "El Día de la Constitución, entre bambalinas: del saludo de Sánchez a Feijóo al avión del líder del PP que llegó tarde",
@@ -37,45 +152,24 @@
     },
     {
      "medio": "elmundo",
-     "enfoque": "Destaca el retraso de Feijóo por la cancelación de su vuelo desde A Coruña y el discurso de Sánchez sobre el país que deja.",
+     "enfoque": "Enfoca la fase 'hiperpolítica' que vive España tras las elecciones del 29-N.",
      "noticias": [
       {
-       "titular": "Feijóo aboga por un \"Gobierno de coalición consolidado\" que dé \"estabilidad\" a la nación y Sánchez se despide reivindicando el país que deja a su sucesor",
-       "url": "https://www.elmundo.es/espana/2026/12/06/6b152839e4d4d80f3d8b45a3.html",
-       "seccion": "España"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Subraya el 'relevo' político visible en el acto y el discurso de despedida de Sánchez.",
-     "noticias": [
-      {
-       "titular": "Encuentro entre Sánchez y Feijóo en el Día de la Constitución: «Nos vemos uno de estos días»",
-       "url": "https://www.abc.es/espana/encuentro-sanchez-feijoo-dia-constitucion-vemos-dias-20261206124853-nt.html",
-       "seccion": ""
+       "titular": "Por qué nuestro mundo 'hiperpolítico' engancha como una droga: \"España es un ejemplo de laboratorio de la nueva era\"",
+       "url": "https://www.elmundo.es/papel/historias/2026/12/05/6b12d572fc6c83e6068b45cc.html",
+       "seccion": "Elecciones Generales"
       },
       {
-       "titular": "Sánchez se despide del Congreso reivindicando su legado y anticipando un traspaso «ejemplar»",
-       "url": "https://www.abc.es/espana/sanchez-despide-congreso-reivindicando-legado-anticipando-traspaso-20261206124222-nt.html",
-       "seccion": ""
-      },
-      {
-       "titular": "Armengol felicita a PP y Vox en su último discurso y pide una «España plural»",
-       "url": "https://www.abc.es/espana/armengol-felicita-pp-vox-ultimo-discurso-pide-20261206122655-nt.html",
-       "seccion": ""
+       "titular": "El milagro del 6-D, cuando del Congreso desterró el insulto por primera vez en tres años",
+       "url": "https://www.elmundo.es/espana/2026/12/06/6b159d36e4d4d85b168b45b4.html",
+       "seccion": "Artículos Lucía Méndez"
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Enfoca el retraso de Feijóo por la niebla y la ausencia de Abascal como inicio del nuevo ciclo político.",
+     "enfoque": "Recoge el retraso de Feijóo por la niebla y la ausencia de Abascal.",
      "noticias": [
-      {
-       "titular": "Sánchez resalta que dejará a Feijóo una España “mucho mejor” de la que él recibió en el 2018",
-       "url": "https://www.lavanguardia.com/politica/20261206/11702161/sanchez-resalta-dejara-feijoo-espana-mejor-recibio-2018.html",
-       "seccion": "Política"
-      },
       {
        "titular": "El nuevo ciclo político empieza con Feijóo a destiempo y Abascal ausente",
        "url": "https://www.lavanguardia.com/politica/20261206/11702160/celebracion-constitucion-congreso-sanchez-ausencias-feijoo-abascal-cambio-ciclo-politico.html",
@@ -86,170 +180,89 @@
    ]
   },
   {
-   "titulo": "Negociación PP-Vox y calendario de investidura",
-   "resumen": "PP y Vox han designado equipos para negociar un programa de Gobierno. El objetivo es tenerlo antes del 23 de diciembre, cuando se constituyen las Cortes.",
+   "titulo": "Sito Miñanco detenido en macrooperación",
+   "resumen": "La Policía y el Servicio de Vigilancia Aduanera detuvieron de nuevo a Sito Miñanco y a una decena de personas en Galicia, con más de cinco toneladas de cocaína incautadas.",
    "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Recuerda la condena de 17 años dictada en septiembre por la Audiencia Nacional y que acudió a controlar la descarga.",
+     "noticias": [
+      {
+       "titular": "Detenido de nuevo Sito Miñanco en una macrooperación en Galicia por un alijo de más de cinco toneladas de cocaína",
+       "url": "https://elpais.com/espana/2026-12-06/detenido-de-nuevo-sito-minanco-en-una-macrooperacion-contra-el-narcotrafico-con-miles-de-kilos-de-cocaina-en-galicia.html",
+       "seccion": "España"
+      }
+     ]
+    },
     {
      "medio": "elmundo",
-     "enfoque": "Recoge que Vox investiría a Feijóo haya o no acuerdo, y que en el PP hay optimismo mientras en Vox se mantiene la cautela.",
+     "enfoque": "Subraya que fue arrestado mientras esperaba en libertad el recurso a su condena por la operación Mito.",
      "noticias": [
       {
-       "titular": "PP y Vox quieren cerrar su acuerdo programático antes del 23 de diciembre",
-       "url": "https://www.elmundo.es/espana/2026/12/06/6b1562b5fc6c8323778b4577.html",
-       "seccion": "España"
-      },
-      {
-       "titular": "Abascal decide investir a Feijóo haya o no un acuerdo con el PP",
-       "url": "https://www.elmundo.es/espana/2026/12/05/6b142982fdddff1b3a8b4584.html",
-       "seccion": "España"
+       "titular": "El histórico narcotraficante gallego Sito Miñanco vuelve a ser detenido en una macrooperación con más de cinco toneladas de cocaína incautadas",
+       "url": "https://www.elmundo.es/espana/2026/12/06/6b1595e5e85ece70318b45af.html",
+       "seccion": "Galicia"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Sitúa el acuerdo programático como primera prueba de un pacto más amplio, con las presidencias de Congreso y Senado en juego.",
+     "enfoque": "Sitúa la operación en Cambados y la incluye en la lucha contra el narcotráfico gallego.",
      "noticias": [
       {
-       "titular": "Feijóo prioriza la coalición con Vox y quiere cerrar el programa de Gobierno antes del 23 de diciembre",
-       "url": "https://www.abc.es/espana/feijoo-prioriza-coalicion-vox-asume-investidura-despues-20261206141923-nt.html",
-       "seccion": ""
-      },
-      {
-       "titular": "Los nombres que maneja el líder del PP para su Gobierno: núcleo duro y experiencia en gestión",
-       "url": "https://www.abc.es/espana/puzzle-feijoo-20261206011605-nt.html",
+       "titular": "Detienen a Sito Miñanco en una macrooperación contra el narcotráfico en Cambados (Pontevedra)",
+       "url": "https://www.abc.es/espana/galicia/detienen-sito-minanco-macrooperacion-narcotrafico-cambados-pontevedra-20261206181202-nt.html",
        "seccion": ""
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Señala que Feijóo ve difícil una investidura antes del 6 de enero por el calendario y que mantiene discreción sobre la negociación.",
+     "enfoque": "Da el dato de diez detenidos y cinco toneladas incautadas.",
      "noticias": [
       {
-       "titular": "Feijóo defiende que una coalición “bien acordada” da “estabilidad” a un Gobierno",
-       "url": "https://www.lavanguardia.com/politica/20261206/11702141/contratiempo-avion-obliga-feijoo-llegar-retraso-dia-constitucion-congreso.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "Las lecciones ya aprendidas de PP y Vox",
-       "url": "https://www.lavanguardia.com/politica/20261206/11701783/lecciones-aprendidas-pp-vox.html",
-       "seccion": "Política"
-      }
-     ]
-    },
-    {
-     "medio": "elpais",
-     "enfoque": "Centra su análisis en el mensaje de estabilidad de una coalición y en la petición a Sánchez de no indultar al fiscal general.",
-     "noticias": [
-      {
-       "titular": "Feijóo: “Una coalición bien acordada da estabilidad a la nación”",
-       "url": "https://elpais.com/espana/2026-12-06/feijoo-una-coalicion-bien-acordada-da-estabilidad-a-la-nacion.html",
-       "seccion": "España"
+       "titular": "Detenido Sito Miñanco en una operación contra el narcotráfico",
+       "url": "https://www.lavanguardia.com/local/galicia/20261206/11702256/detienen-conocido-narcotraficante-sito-minanco-macrooperacion-narcotrafico-cambados.html",
+       "seccion": "Galicia"
       }
      ]
     }
    ]
   },
   {
-   "titulo": "Quién votó a PP y Vox en el 29-N",
-   "resumen": "Los diarios analizan el perfil del voto que dio la victoria a PP y Vox en las elecciones generales del 29 de noviembre.",
+   "titulo": "Le Pen y Meloni impulsan alianza de extrema derecha",
+   "resumen": "Le Pen y Meloni acercaron posiciones en Roma y plantearon una alianza conservadora o de extrema derecha con España que buscaría cambiar el rumbo de la UE.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Atribuye el avance de la derecha a abstencionistas y votantes de PSOE y Sumar que cambiaron de bloque, y a barrios humildes; también recoge el caso de Euskadi.",
+     "enfoque": "Enfoca la alianza como minoría de bloqueo en la UE si ambas ganan sus elecciones.",
      "noticias": [
       {
-       "titular": "¿Quién dio la victoria a PP y Vox? Barrios pobres, abstencionistas y fugados de la izquierda",
-       "url": "https://elpais.com/espana/2026-12-06/quien-dio-la-victoria-a-pp-y-vox-barrios-pobres-abstencionistas-y-fugas-de-la-izquierda.html",
-       "seccion": "Elecciones Generales"
-      },
-      {
-       "titular": "Euskadi, una excepción al avance de la derecha: “Hay miedo a Vox y a sus políticas”",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-12-06/euskadi-una-excepcion-al-avance-de-la-derecha-hay-miedo-a-vox-y-a-sus-politicas.html",
-       "seccion": "Elecciones Generales"
+       "titular": "Le Pen se acerca a Meloni y plantea una alianza de la extrema derecha en Europa en la que ya incluye a España",
+       "url": "https://elpais.com/internacional/2026-12-06/le-pen-se-acerca-a-meloni-y-plantea-una-alianza-de-la-extrema-derecha-en-europa-en-la-que-ya-incluye-a-espana.html",
+       "seccion": "Italia"
       }
      ]
     },
     {
-     "medio": "abc",
-     "enfoque": "Pone el foco en el análisis de las encuestas del CIS tras el escrutinio.",
+     "medio": "elmundo",
+     "enfoque": "Se centra en la propuesta de un 'segundo Renacimiento' europeo basado en la soberanía nacional.",
      "noticias": [
       {
-       "titular": "El CIS de Tezanos: anatomía de un desprestigio",
-       "url": "https://www.abc.es/espana/cis-tezanos-anatomia-desprestigio-20261206011550-nt.html",
-       "seccion": ""
+       "titular": "Le Pen propone a Meloni una alianza conservadora entre Italia, Francia y España para \"cambiar el rumbo\" de la UE",
+       "url": "https://www.elmundo.es/internacional/2026/12/06/6b159780fdddff48568b458d.html",
+       "seccion": "Marine Le Pen"
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Recoge los pactos de PP y Vox en autonomías como antecedente del nuevo Gobierno.",
+     "enfoque": "Destaca la invitación a la fiesta de Meloni y la presencia de Abascal como socio de la propuesta.",
      "noticias": [
       {
-       "titular": "Las lecciones ya aprendidas de PP y Vox",
-       "url": "https://www.lavanguardia.com/politica/20261206/11701783/lecciones-aprendidas-pp-vox.html",
-       "seccion": "Política"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Causa de las cloacas del PSOE y UCO",
-   "resumen": "La UCO ha pedido al juez que investigue a Pedro Sánchez por su posible vinculación con la trama de las cloacas del PSOE, según los agentes por indicios.",
-   "medios": [
-    {
-     "medio": "abc",
-     "enfoque": "Titula con el informe de la UCO y su vinculación con Sánchez, con una columna de opinión sobre el asunto.",
-     "noticias": [
-      {
-       "titular": "Juan del Val habla claro sobre el informe de la UCO que vincula a Sánchez con las cloacas",
-       "url": "https://www.abc.es/recreo/juan-val-sobre-informe-uco-senala-pedro-20261206081500-nt.html",
-       "seccion": ""
-      }
-     ]
-    },
-    {
-     "medio": "elpais",
-     "enfoque": "Sitúa el informe de la UCO como argumento de Feijóo contra Sánchez y le pide no indultar al fiscal general.",
-     "noticias": [
-      {
-       "titular": "Feijóo: “Una coalición bien acordada da estabilidad a la nación”",
-       "url": "https://elpais.com/espana/2026-12-06/feijoo-una-coalicion-bien-acordada-da-estabilidad-a-la-nacion.html",
-       "seccion": "España"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Migración y cayucos desde África",
-   "resumen": "Se producen rescates de cayucos en aguas de El Hierro y se informa del origen de una embarcación en la que murieron más de 200 migrantes.",
-   "medios": [
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Traslada la mirada al pueblo senegalés de partida del cayuco con más de 200 muertos y al rescate de cuatro embarcaciones en El Hierro.",
-     "noticias": [
-      {
-       "titular": "Viaje al pueblo de Senegal desde el que partió el cayuco en el que ahogaron más de 200 migrantes",
-       "url": "https://www.lavanguardia.com/internacional/20261206/11701825/zarpan-ahogados.html",
+       "titular": "Le Pen invoca en Roma un Renacimiento europeo de la mano de Meloni y Abascal",
+       "url": "https://www.lavanguardia.com/internacional/20261206/11702187/le-pen-invoca-roma-renacimiento-europeo-mano-meloni-abascal.html",
        "seccion": "Internacional"
-      },
-      {
-       "titular": "Rescatan a cuatro cayucos con más de 500 inmigrantes en aguas de El Hierro",
-       "url": "https://www.lavanguardia.com/vida/20261206/11702132/rescatan-cuatro-cayucos-mas-500-inmigrantes-aguas-hierro.html",
-       "seccion": "Sociedad"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Recoge la entrevista a Serrat sobre la inmigración, con la cuestión como preocupación principal de los españoles.",
-     "noticias": [
-      {
-       "titular": "Joan Manuel Serrat, sobre la inmigración: «Nadie deja su casa a no ser que lo empujen a irse»",
-       "url": "https://www.abc.es/play/television/noticias/joan-manuel-serrat-anos-sobre-inmigracion-espana-20261206091500-nt.html",
-       "seccion": ""
       }
      ]
     }
@@ -260,220 +273,220 @@
   {
    "medio": "elpais",
    "nombre": "El País",
-   "resumen": "Prioriza la lectura política del 29-N, con análisis del voto que dio la victoria a PP y Vox y el saludo entre Sánchez y Feijóo. Incluye también temas de cultura, ciencia y economía de carácter más de sección.",
+   "resumen": "Prioriza la negociación política española y la crisis en Israel, con foco en la celebración constitucional y las tensiones entre PP y PSOE. Incluye también información internacional sobre Le Pen, Venezuela e Irán.",
    "noticias": [
     {
-     "titular": "¿Quién dio la victoria a PP y Vox? Barrios pobres, abstencionistas y fugados de la izquierda",
-     "url": "https://elpais.com/espana/2026-12-06/quien-dio-la-victoria-a-pp-y-vox-barrios-pobres-abstencionistas-y-fugas-de-la-izquierda.html",
-     "seccion": "Elecciones Generales",
-     "resumen": "Análisis del voto que aupó a PP y Vox: crecimiento en barrios humildes y de izquierdas, con abstencionistas y votantes que cambiaron de bloque."
+     "titular": "Eisenkot anuncia un Gobierno en Israel para reemplazar a Netanyahu",
+     "url": "https://elpais.com/internacional/2026-12-06/eisenkot-anuncia-un-gobierno-en-israel-para-reemplazar-a-netanyahu.html",
+     "seccion": "Gadi Eisenkot​",
+     "resumen": "Eisenkot comunica a Herzog la formación de un Gobierno en minoría de emergencia, que contaría con apoyo árabe para la investidura."
     },
     {
      "titular": "Feijóo: “Una coalición bien acordada da estabilidad a la nación”",
      "url": "https://elpais.com/espana/2026-12-06/feijoo-una-coalicion-bien-acordada-da-estabilidad-a-la-nacion.html",
      "seccion": "España",
-     "resumen": "Feijóo defiende que una coalición bien acordada aporta estabilidad y pide a Sánchez que no indulte al fiscal general, en medio del informe de la UCO."
+     "resumen": "Feijóo pide estabilidad con una coalición acordada y reclama a Sánchez que no indulte al fiscal general."
     },
     {
-     "titular": "Sánchez garantiza un traspaso ejemplar y reivindica su legado: “A lo largo de estos años España ha mejorado”",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-06/sanchez-garantiza-un-traspaso-ejemplar-y-reivindica-su-legado-a-lo-largo-de-estos-anos-espana-ha-mejorado.html",
-     "seccion": "Elecciones Generales",
-     "resumen": "Sánchez reaparece en el Congreso tras dejar la dirección del PSOE para defender su gestión y garantizar un traspaso ordenado."
+     "titular": "El calendario de Feijóo: acuerdo de programa con Vox antes del 23 de diciembre y posible investidura después de Reyes",
+     "url": "https://elpais.com/videos/2026-12-06/el-calendario-de-feijoo-acuerdo-de-programa-con-vox-antes-del-26-de-diciembre-y-posible-investidura-despues-de-reyes.html",
+     "seccion": "Alberto Núñez Feijóo",
+     "resumen": "El PP prevé cerrar el programa con Vox antes del 23 de diciembre y ve difícil la investidura antes del día seis."
     },
     {
-     "titular": "Mónica García a Díaz Ayuso tras el acto por el Día de la Constitución en el Congreso: “Nos vemos en mayo”",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-06/monica-garcia-a-diaz-ayuso-tras-el-acto-por-el-dia-de-la-constitucion-en-el-congreso-nos-vemos-en-mayo.html",
-     "seccion": "Elecciones Generales",
-     "resumen": "La izquierda se ausenta en gran parte del acto de la Constitución tras la derrota electoral del 29-N."
+     "titular": "El partido de Netanyahu asegura que “la historia juzgará” a quienes permitan gobernar a Eisenkot",
+     "url": "https://elpais.com/internacional/2026-12-06/el-partido-de-netanyahu-asegura-que-la-historia-juzgara-a-quienes-permitan-gobernar-a-eisenkot.html",
+     "seccion": "Benjamin Netanyahu",
+     "resumen": "El PP de Netanyahu advierte de que la historia juzgará a quienes permitan gobernar a Eisenkot y pide cambios de voto."
     },
     {
-     "titular": "Euskadi, una excepción al avance de la derecha: “Hay miedo a Vox y a sus políticas”",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-06/euskadi-una-excepcion-al-avance-de-la-derecha-hay-miedo-a-vox-y-a-sus-politicas.html",
-     "seccion": "Elecciones Generales",
-     "resumen": "Reportaje en Galdakao sobre el voto en Euskadi, donde la derecha avanza menos y predomina el rechazo a PP y Vox."
+     "titular": "Le Pen se acerca a Meloni y plantea una alianza de la extrema derecha en Europa en la que ya incluye a España",
+     "url": "https://elpais.com/internacional/2026-12-06/le-pen-se-acerca-a-meloni-y-plantea-una-alianza-de-la-extrema-derecha-en-europa-en-la-que-ya-incluye-a-espana.html",
+     "seccion": "Italia",
+     "resumen": "Le Pen y Meloni acercan posiciones y plantean una alianza de extrema derecha europea que incluiría a España."
+    },
+    {
+     "titular": "Detenido de nuevo Sito Miñanco en una macrooperación en Galicia por un alijo de más de cinco toneladas de cocaína",
+     "url": "https://elpais.com/espana/2026-12-06/detenido-de-nuevo-sito-minanco-en-una-macrooperacion-contra-el-narcotrafico-con-miles-de-kilos-de-cocaina-en-galicia.html",
+     "seccion": "España",
+     "resumen": "Sito Miñanco vuelve a ser detenido en Galicia por un alijo de más de cinco toneladas de cocaína."
     },
     {
      "titular": "Armengol apela al espíritu de 1977 para equipararlo al nuevo “cambio de ciclo” libre y legítimo",
      "url": "https://elpais.com/espana/2026-12-06/armengol-apela-al-espiritu-de-1977-para-equipararlo-al-nuevo-cambio-de-ciclo-libre-y-legitimo.html",
      "seccion": "España",
-     "resumen": "Armengol vincula el nuevo ciclo político con el espíritu de 1977; Feijóo llega tarde y Abascal no acude al acto."
+     "resumen": "Armengol vincula el cambio político actual con el espíritu de 1977 en el acto del aniversario constitucional."
     },
     {
-     "titular": "Las contradicciones de Jensen Huang en el Congreso y el Senado comprometen su futuro en Nvidia",
-     "url": "https://elpais.com/us/2026-12-06/las-contradicciones-de-jensen-huang-en-el-congreso-y-el-senado-comprometen-su-futuro-en-nvidia.html",
-     "seccion": "Estados Unidos",
-     "resumen": "Las contradicciones de Jensen Huang en el Congreso y el Senado ponen en duda su credibilidad al frente de Nvidia."
-    },
-    {
-     "titular": "El ejército de Estados Unidos fusila a Nidal Hasan, autor de la matanza de Fort Hood en 2009",
-     "url": "https://elpais.com/us/2026-12-05/el-ejercito-de-estados-unidos-fusila-a-nidal-hasan-autor-de-la-matanza-de-fort-hood-en-2009.html",
-     "seccion": "Estados Unidos",
-     "resumen": "Estados Unidos ejecuta a Nidal Hasan tras rechazar el Supremo su último recurso."
+     "titular": "Washington advierte a Machado contra cambios en los acuerdos petroleros con Venezuela",
+     "url": "https://elpais.com/america/2026-12-06/washington-advierte-a-machado-contra-cambios-en-los-acuerdos-petroleros-con-venezuela.html",
+     "seccion": "Ataque Estados Unidos a Venezuela",
+     "resumen": "Washington advierte a Machado sobre posibles cambios en los acuerdos petroleros con Venezuela."
     }
    ]
   },
   {
    "medio": "elmundo",
    "nombre": "El Mundo",
-   "resumen": "Pone el acento en la negociación PP-Vox y en las dudas sobre el calendario y el voto de Vox. Mantiene también la atención en Melilla y en la cuestión de Juan Carlos I.",
+   "resumen": "Pone el acento en la política española tras el 29-N y en el calendario de PP y Vox. Dedica también espacio a la política internacional y a casos de actualidad social.",
    "noticias": [
+    {
+     "titular": "Eisenkot anuncia que ha formado Gobierno y abre la vía a una investidura sin Netanyahu",
+     "url": "https://www.elmundo.es/internacional/2026/12/06/6b15af0ce9cf4adc4d8b4572.html",
+     "seccion": "Israel",
+     "resumen": "Eisenkot anuncia Gobierno en minoría y abre la vía a una investidura sin Netanyahu, con votación ajustada."
+    },
     {
      "titular": "PP y Vox quieren cerrar su acuerdo programático antes del 23 de diciembre",
      "url": "https://www.elmundo.es/espana/2026/12/06/6b1562b5fc6c8323778b4577.html",
      "seccion": "España",
-     "resumen": "PP y Vox quieren cerrar un acuerdo programático antes del 23 de diciembre, con equipos ya trabajando en un texto sin reparto de cargos."
+     "resumen": "PP y Vox buscan cerrar su acuerdo programático antes del 23 de diciembre, aún sin reparto de cargos."
     },
     {
-     "titular": "Abascal decide investir a Feijóo haya o no un acuerdo con el PP",
-     "url": "https://www.elmundo.es/espana/2026/12/05/6b142982fdddff1b3a8b4584.html",
+     "titular": "Feijóo cose una coalición que \"dé estabilidad\" y promete cumplir la Constitución \"de principio a fin\"",
+     "url": "https://www.elmundo.es/espana/2026/12/06/6b15982cfdddffc92d8b456f.html",
+     "seccion": "Artículos Marisa Cruz",
+     "resumen": "Feijóo anuncia una coalición que dé estabilidad y se despide de la presidencia en funciones defendiendo su legado."
+    },
+    {
+     "titular": "El histórico narcotraficante gallego Sito Miñanco vuelve a ser detenido en una macrooperación con más de cinco toneladas de cocaína incautadas",
+     "url": "https://www.elmundo.es/espana/2026/12/06/6b1595e5e85ece70318b45af.html",
+     "seccion": "Galicia",
+     "resumen": "Sito Miñanco es detenido con una decena de personas en A Guarda mientras esperaba el recurso a su condena."
+    },
+    {
+     "titular": "Washington habría advertido a Machado por los acuerdos petroleros y apostaría por retrasar las elecciones a 2028",
+     "url": "https://www.elmundo.es/internacional/2026/12/06/6b15da61e85ece1f648b4572.html",
+     "seccion": "Venezuela",
+     "resumen": "La Casa Blanca habría advertido a Machado sobre los acuerdos petroleros y se hablaría de retrasar elecciones a 2028."
+    },
+    {
+     "titular": "Le Pen propone a Meloni una alianza conservadora entre Italia, Francia y España para \"cambiar el rumbo\" de la UE",
+     "url": "https://www.elmundo.es/internacional/2026/12/06/6b159780fdddff48568b458d.html",
+     "seccion": "Marine Le Pen",
+     "resumen": "Le Pen propone a Meloni una alianza conservadora de Italia, Francia y España para cambiar el rumbo de la UE."
+    },
+    {
+     "titular": "El primer ministro británico dice que \"no confraternizará con Vox\" si entra en el Gobierno",
+     "url": "https://www.elmundo.es/espana/2026/12/06/6b1589a5e9cf4a552f8b456e.html",
      "seccion": "España",
-     "resumen": "Abascal investirá a Feijóo haya o no acuerdo, según el reportaje; en el PP hay optimismo y en Vox más cautela."
+     "resumen": "Burnham afirma que no confraternizará con Vox si entra en el Gobierno español y critica a la derecha radical."
     },
     {
-     "titular": "Feijóo aboga por un \"Gobierno de coalición consolidado\" que dé \"estabilidad\" a la nación y Sánchez se despide reivindicando el país que deja a su sucesor",
-     "url": "https://www.elmundo.es/espana/2026/12/06/6b152839e4d4d80f3d8b45a3.html",
-     "seccion": "España",
-     "resumen": "Feijóo llega tarde al Congreso por la cancelación de su vuelo y ambos líderes se saludan brevemente."
-    },
-    {
-     "titular": "Feijóo pide que se investiguen las elecciones en Melilla: \"No es un resultado normal ni hubo participación normal\"",
-     "url": "https://www.elmundo.es/espana/2026/12/06/6b156dedfc6c83cc0c8b4581.html",
-     "seccion": "Alberto Núñez Feijóo",
-     "resumen": "Feijóo pide investigar las elecciones en Melilla tras la petición de Vox de anular resultados en mesas de barrios musulmanes."
-    },
-    {
-     "titular": "Juan Carlos I, sin intención de vivir en España con el nuevo Gobierno",
-     "url": "https://www.elmundo.es/espana/2026/12/06/6b14297ffdddff9c178b45a5.html",
-     "seccion": "España",
-     "resumen": "Juan Carlos I no tiene intención de volver a vivir en España con el nuevo Gobierno, según la información."
-    },
-    {
-     "titular": "En el mes final de los fondos, la Comisión Europea da ya el 100% a Italia y sopesa si España merece llegar al 60%",
-     "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/06/6b11aba0e9cf4a4b658b459c.html",
-     "seccion": "Artículos Carlos Segovia",
-     "resumen": "La Comisión Europea abona ya el 100% de los fondos a Italia y evalúa si España alcanza el 60% de su parte."
-    },
-    {
-     "titular": "Los diputados de Bennett se suman al partido de Eisenkot a la espera de la formación de su Gobierno",
-     "url": "https://www.elmundo.es/internacional/2026/12/06/6b152cece9cf4a2d7a8b4573.html",
-     "seccion": "Israel",
-     "resumen": "Eisenkot podría anunciar la formación de Gobierno en Israel antes del vencimiento del mandato, con diputados de Bennett sumándose a su partido."
-    },
-    {
-     "titular": "Baluchistán, la guerra olvidada que amenaza uno de los mayores yacimientos de oro y cobre del mundo",
-     "url": "https://www.elmundo.es/internacional/2026/12/06/6b15565521efa0042e8b4582.html",
-     "seccion": "Pakistán",
-     "resumen": "Un ataque contra una mina de capital canadiense en Baluchistán deja ocho muertos y reaviva la insurgencia separatista."
+     "titular": "Por qué nuestro mundo 'hiperpolítico' engancha como una droga: \"España es un ejemplo de laboratorio de la nueva era\"",
+     "url": "https://www.elmundo.es/papel/historias/2026/12/05/6b12d572fc6c83e6068b45cc.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "Un análisis sobre la alta participación del 29-N y la demanda de contenido político en España."
     }
    ]
   },
   {
    "medio": "abc",
    "nombre": "ABC",
-   "resumen": "Destaca la investigación judicial sobre Sánchez y la gestión de Interior en Ceuta, junto con el relevo político y la negociación PP-Vox. Mantiene una sección amplia de deportes y temas de servicio.",
+   "resumen": "Combina la información política sobre el relevo en el PSOE y el nuevo Gobierno con amplios espacios de servicio, gastronomía y sucesos. Destaca además el análisis sobre el CIS y el resultado del Real Madrid.",
    "noticias": [
     {
-     "titular": "Juan del Val habla claro sobre el informe de la UCO que vincula a Sánchez con las cloacas",
-     "url": "https://www.abc.es/recreo/juan-val-sobre-informe-uco-senala-pedro-20261206081500-nt.html",
+     "titular": "Eisenkot forma un «gobierno de emergencia» en Israel para desalojar a Netanyahu",
+     "url": "https://www.abc.es/internacional/eisenkot-anuncia-formara-gobierno-israel-desalojar-netanyahu-20261206203241-nt.html",
      "seccion": "",
-     "resumen": "La UCO pide al juez que investigue a Sánchez por su posible vinculación con la trama de las cloacas del PSOE."
+     "resumen": "Eisenkot presenta a Herzog un Gobierno de emergencia para desalojar a Netanyahu, según el comunicado de su partido."
     },
     {
-     "titular": "La número dos de Interior defiende que actuó «con responsabilidad» en la invasión de Ceuta",
-     "url": "https://www.abc.es/espana/baleares/aina-calvo-defiende-actuo-responsabilidad-invasion-ceuta-20261206150527-nt.html",
+     "titular": "Los nombres que maneja el líder del PP para su Gobierno: núcleo duro y experiencia en gestión",
+     "url": "https://www.abc.es/espana/puzzle-feijoo-20261206011605-nt.html",
      "seccion": "",
-     "resumen": "La secretaria de Estado de Seguridad, Aina Calvo, es citada como investigada por la gestión de la entrada masiva en Ceuta y defiende su actuación."
+     "resumen": "Repaso a los nombres que barajaría Feijóo para su Gobierno, con énfasis en perfiles de gestión."
     },
     {
-     "titular": "Feijóo prioriza la coalición con Vox y quiere cerrar el programa de Gobierno antes del 23 de diciembre",
-     "url": "https://www.abc.es/espana/feijoo-prioriza-coalicion-vox-asume-investidura-despues-20261206141923-nt.html",
+     "titular": "Revilla, sobre el relevo de Sánchez en el PSOE: «No hay nadie para sustituirle»",
+     "url": "https://www.abc.es/play/television/noticias/revilla-relevo-pedro-sanchez-frente-psoe-problemas-liderazgo-nadie-20261206171602-nt.html",
      "seccion": "",
-     "resumen": "PP y Vox negocian un texto común para el programa de Gobierno, con el objetivo de cerrarlo antes del 23 de diciembre."
+     "resumen": "Revilla sostiene que no hay nadie para sustituir a Sánchez al frente del PSOE, tras la gestora presidida por Armengol."
     },
     {
-     "titular": "Encuentro entre Sánchez y Feijóo en el Día de la Constitución: «Nos vemos uno de estos días»",
-     "url": "https://www.abc.es/espana/encuentro-sanchez-feijoo-dia-constitucion-vemos-dias-20261206124853-nt.html",
+     "titular": "El CIS de Tezanos: anatomía de un desprestigio",
+     "url": "https://www.abc.es/espana/cis-tezanos-anatomia-desprestigio-20261206011550-nt.html",
      "seccion": "",
-     "resumen": "Sánchez y Feijóo se saludan en el Congreso en el Día de la Constitución, con el relevo como telón de fondo."
+     "resumen": "Análisis crítico del CIS de Tezanos tras el 29N y su pérdida de credibilidad."
     },
     {
-     "titular": "Sánchez se despide del Congreso reivindicando su legado y anticipando un traspaso «ejemplar»",
-     "url": "https://www.abc.es/espana/sanchez-despide-congreso-reivindicando-legado-anticipando-traspaso-20261206124222-nt.html",
+     "titular": "Detienen a Sito Miñanco en una macrooperación contra el narcotráfico en Cambados (Pontevedra)",
+     "url": "https://www.abc.es/espana/galicia/detienen-sito-minanco-macrooperacion-narcotrafico-cambados-pontevedra-20261206181202-nt.html",
      "seccion": "",
-     "resumen": "Sánchez comparece ante los medios y anticipa un traspaso ejemplar, reivindicando su legado."
+     "resumen": "Detenido Sito Miñanco en Cambados en una macrooperación contra el narcotráfico con otra docena de personas."
     },
     {
-     "titular": "El Gobierno pretende que el AVE Madrid-Andalucía opere en Navidad pero no forzará «nada»",
-     "url": "https://www.abc.es/espana/andalucia/gobierno-pretende-ave-madrid-andalucia-opere-navidad-20261206142519-nts.html",
+     "titular": "El Madrid rescata un insuficiente punto en San Mamés con un jugador menos",
+     "url": "https://www.abc.es/deportes/real-madrid/cronica-athletic-real-madrid-jornada-20261206113624-nt.html",
      "seccion": "",
-     "resumen": "El Gobierno en funciones busca reabrir el AVE Madrid-Andalucía antes de Navidad sin forzar la situación."
+     "resumen": "El Madrid empata en San Mamés con un jugador menos y queda a ocho puntos del Barça."
     },
     {
-     "titular": "Nueva diligencia clave: Adif examinará los vagones más dañados del Iryo",
-     "url": "https://www.abc.es/espana/andalucia/cordoba/nueva-diligencia-clave-accidente-adamuz-adif-examinara-20261206113950-nts.html",
+     "titular": "Jon Echeverría, acosado en su tierra y protegido en la Carlos III: «Ya no matan, pero la violencia sigue»",
+     "url": "https://www.abc.es/espana/jon-echeverria-vuelve-clase-convertido-heroe-pais-20261206011803-nt.html",
      "seccion": "",
-     "resumen": "Adif inspeccionará los vagones más dañados del Iryo en Adamuz tras la colisión con el Alvia que causó 46 muertos."
+     "resumen": "Entrevista sobre la violencia que persiste en el País Vasco tras el fin de ETA."
     },
     {
-     "titular": "Armengol felicita a PP y Vox en su último discurso y pide una «España plural»",
-     "url": "https://www.abc.es/espana/armengol-felicita-pp-vox-ultimo-discurso-pide-20261206122655-nt.html",
+     "titular": "España en la fase de clasificación de la Eurocopa 2028: grupos, partidos y rivales de la selección",
+     "url": "https://www.abc.es/deportes/futbol/eurocopa/espana-fase-clasificacion-eurocopa-2028-quedan-grupos-20261206193930-nt.html",
      "seccion": "",
-     "resumen": "Armengol pide una España plural en su último discurso del Día de la Constitución, con cambio de mayoría tras el 29N."
+     "resumen": "Sorteo de la fase de clasificación para la Eurocopa 2028 con España en el grupo de clasificación."
     }
    ]
   },
   {
    "medio": "lavanguardia",
    "nombre": "La Vanguardia",
-   "resumen": "Pone el foco en el calendario de investidura y en el nuevo ciclo político, con atención a la inmigración y a Francia. Incluye varias piezas de opinión y de análisis.",
+   "resumen": "Pone el foco en la política española con el nuevo ciclo, los pactos del PP con Vox y la proyección internacional de la extrema derecha. Incluye también temas de migración y seguridad en Barcelona.",
    "noticias": [
     {
-     "titular": "Feijóo defiende que una coalición “bien acordada” da “estabilidad” a un Gobierno",
+     "titular": "Feijóo apuesta por una coalición “bien acordada” con Vox para dar “estabilidad” al nuevo Gobierno",
      "url": "https://www.lavanguardia.com/politica/20261206/11702141/contratiempo-avion-obliga-feijoo-llegar-retraso-dia-constitucion-congreso.html",
      "seccion": "Política",
-     "resumen": "Feijóo defiende que una coalición bien acordada da estabilidad y ve difícil la investidura antes del 6 de enero por el calendario."
+     "resumen": "Feijóo prefiere una coalición con Vox para dar estabilidad y ve difícil la investidura antes del 6 de enero."
+    },
+    {
+     "titular": "Eisenkot anuncia que ha formado gobierno y deja a Netanyahu al borde de la salida",
+     "url": "https://www.lavanguardia.com/internacional/20261206/11702275/eisenkot-apura-horas-desbancar-netanyahu.html",
+     "seccion": "Internacional",
+     "resumen": "Eisenkot forma Gobierno tras alcanzar un acuerdo con ultraortodoxos que evita depender de los partidos árabes."
+    },
+    {
+     "titular": "Le Pen invoca en Roma un Renacimiento europeo de la mano de Meloni y Abascal",
+     "url": "https://www.lavanguardia.com/internacional/20261206/11702187/le-pen-invoca-roma-renacimiento-europeo-mano-meloni-abascal.html",
+     "seccion": "Internacional",
+     "resumen": "Le Pen propone en Roma una alianza entre Italia, Francia y España con Meloni y Abascal para cambiar el rumbo de la UE."
     },
     {
      "titular": "Sánchez resalta que dejará a Feijóo una España “mucho mejor” de la que él recibió en el 2018",
      "url": "https://www.lavanguardia.com/politica/20261206/11702161/sanchez-resalta-dejara-feijoo-espana-mejor-recibio-2018.html",
      "seccion": "Política",
-     "resumen": "Sánchez dice que deja a Feijóo una España mejor que la de 2018 y garantiza una transición ejemplar."
+     "resumen": "Sánchez garantiza una transición ejemplar y dice que dejará a Feijóo una España mejor que la de 2018."
     },
     {
      "titular": "El nuevo ciclo político empieza con Feijóo a destiempo y Abascal ausente",
      "url": "https://www.lavanguardia.com/politica/20261206/11702160/celebracion-constitucion-congreso-sanchez-ausencias-feijoo-abascal-cambio-ciclo-politico.html",
      "seccion": "Política",
-     "resumen": "Feijóo llega tarde por la niebla que impidió su vuelo desde Galicia y Abascal se ausenta del acto."
+     "resumen": "Feijóo llega tarde a la Constitución por la niebla y Abascal vuelve a ausentarse del acto."
     },
     {
-     "titular": "Las lecciones ya aprendidas de PP y Vox",
-     "url": "https://www.lavanguardia.com/politica/20261206/11701783/lecciones-aprendidas-pp-vox.html",
-     "seccion": "Política",
-     "resumen": "Los pactos de PP y Vox en Extremadura, Aragón, Castilla y León y Andalucía se presentan como pistas sobre el nuevo Gobierno."
+     "titular": "Detenido Sito Miñanco en una operación contra el narcotráfico",
+     "url": "https://www.lavanguardia.com/local/galicia/20261206/11702256/detienen-conocido-narcotraficante-sito-minanco-macrooperacion-narcotrafico-cambados.html",
+     "seccion": "Galicia",
+     "resumen": "Detenidas diez personas y 5 toneladas de cocaína incautadas en la operación contra Sito Miñanco."
+    },
+    {
+     "titular": "Israel mata al quinto jefe militar de Hamas en Gaza desde 2023",
+     "url": "https://www.lavanguardia.com/internacional/20261206/11702094/israel-afirma-haber-matado-jefe-militar-hamas-gaza.html",
+     "seccion": "Internacional",
+     "resumen": "Israel mata al quinto jefe militar de Hamas en Gaza desde 2023, con dos menores fallecidos en el mismo ataque."
     },
     {
      "titular": "Viaje al pueblo de Senegal desde el que partió el cayuco en el que ahogaron más de 200 migrantes",
      "url": "https://www.lavanguardia.com/internacional/20261206/11701825/zarpan-ahogados.html",
      "seccion": "Internacional",
-     "resumen": "Reportaje sobre Bargny, pueblo senegalés de donde partió un cayuco en el que murieron más de 200 migrantes."
-    },
-    {
-     "titular": "Rescatan a cuatro cayucos con más de 500 inmigrantes en aguas de El Hierro",
-     "url": "https://www.lavanguardia.com/vida/20261206/11702132/rescatan-cuatro-cayucos-mas-500-inmigrantes-aguas-hierro.html",
-     "seccion": "Sociedad",
-     "resumen": "Salvamento Marítimo rescata a cuatro cayucos con más de 500 personas en El Hierro y busca a 7 desaparecidos."
-    },
-    {
-     "titular": "Unos banquetes masivos de carácter identitario polarizan aún más Francia",
-     "url": "https://www.lavanguardia.com/internacional/20261206/11701792/banquetes-masivos-caracter-identitario-polarizan-aun-mas-francia.html",
-     "seccion": "Internacional",
-     "resumen": "Banquetes identitarios en Francia generan polémica por su presunto vínculo con la ultraderecha y protestas violentas."
-    },
-    {
-     "titular": "El riesgo de escalada en el Báltico por ataques ucranianos a barcos rusos alarma a Finlandia",
-     "url": "https://www.lavanguardia.com/internacional/20261206/11701785/riesgo-escalada-baltico-drones-ucrania-barcos-rusos-finlandia.html",
-     "seccion": "Internacional",
-     "resumen": "Finlandia se alarma por el riesgo de escalada en el Báltico tras ataques ucranianos a barcos rusos."
+     "resumen": "Reportaje sobre Bargny, pueblo senegalés del que partió el cayuco en el que murieron más de 200 migrantes."
     }
    ]
   }
