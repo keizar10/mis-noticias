@@ -1,102 +1,132 @@
 {
  "fecha": "2026-12-08",
- "franja": "mañana",
- "generada": "2026-12-08T06:29+01:00",
+ "franja": "tarde",
+ "generada": "2026-12-08T18:18+01:00",
  "con_ia": true,
- "resumen_dia": "La legislatura arranca con el foco en el reparto de fuerzas tras las elecciones generales del 29N, con el PP y Vox como ganadores y el PSOE en proceso de reorganización. Los cuatro diarios recogen también el caso Miñanco, la conducta del Gobierno en funciones ante el traspaso de poder y la amenaza de Trump de retirar tropas de Europa si no se aprueban los presupuestos federales. En economía destacan la candidatura de Hernández de Cos a la presidencia del BCE y el impuesto a la banca pendiente de convalidación.",
+ "resumen_dia": "La extrema derecha de AfD logra la presidencia de Sajonia-Anhalt tras romperse el cordón sanitario, un hecho que domina las portadas de los cuatro diarios. En España, el caso Miñanco, la investigación sobre las cloacas del PSOE y el tránsito del Gobierno en funciones centran buena parte de la agenda. En Estados Unidos, Alexandria Ocasio-Cortez anuncia su candidatura al Senado, y en Francia el Gobierno de Lecornu afronta una posible moción de censura para aprobar los presupuestos.",
  "temas_comunes": [
   {
-   "titulo": "Resultado del 29N y reparto del poder",
-   "resumen": "Tras las elecciones generales del 29 de noviembre, PP y Vox aparecen como ganadores. Los diarios analizan el futuro de los socios de izquierda, la reorganización del PSOE y la postura de Vox ante un eventual gobierno de coalición.",
+   "titulo": "AfD gobierna Sajonia-Anhalt tras romper el cordón sanitario",
+   "resumen": "La formación ultraderechista AfD obtiene la presidencia regional de Sajonia-Anhalt con el apoyo de varios diputados de otros partidos en votación secreta. El canciller Merz habla de un punto de inflexión para Alemania.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Analiza la regla de los gobiernos de coalición y cómo puede afectar a los socios júnior, con Vox como caso a observar.",
+     "enfoque": "Subraya que es el primer gobierno de extrema derecha en Alemania desde 1945 y recoge la reacción de estupor de los partidos.",
      "noticias": [
       {
-       "titular": "“El pez grande se come al chico”: la regla de los Gobiernos de coalición que ahora amenaza a Vox",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-12-08/el-pez-grande-se-come-al-chico-la-regla-de-los-gobiernos-de-coalicion-que-ahora-amenaza-a-vox.html",
-       "seccion": "Elecciones Generales"
+       "titular": "La extrema derecha llega al poder en Alemania por primera vez desde 1945 al obtener AfD la presidencia de Sajonia-Anhalt",
+       "url": "https://elpais.com/internacional/2026-12-08/la-extrema-derecha-alemana-pierde-la-primera-votacion-en-el-parlamento-para-elegir-al-presidente-de-sajonia-anhalt.html",
+       "seccion": "Alemania"
       },
       {
-       "titular": "La legislatura empieza sembrando desconfianza institucional",
-       "url": "https://elpais.com/espana/2026-12-08/la-legislatura-empieza-sembrando-desconfianza-institucional.html",
-       "seccion": "España"
-      },
-      {
-       "titular": "Manuel Chaves: “Los militantes no van a olvidar tan fácilmente la actitud de Felipe”",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-12-08/manuel-chaves-los-militantes-no-van-a-olvidar-tan-facilmente-la-actitud-de-felipe.html",
-       "seccion": "Elecciones Generales"
+       "titular": "Los partidos alemanes reciben con estupor al primer Gobierno de AfD: “Es el momento de la catástrofe”",
+       "url": "https://elpais.com/internacional/2026-12-08/los-partidos-alemanes-reciben-con-estupor-al-primer-gobierno-de-afd-es-el-momento-de-la-catastrofe.html",
+       "seccion": "Alemania"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Se centra en la transición de poder, con los ministerios preparando el traspaso y el PSOE debatiendo su nueva gestora.",
+     "enfoque": "Destaca la ruptura del cordón sanitario y el perfil de Ulrich Siegmund, con su imagen de moderación.",
      "noticias": [
       {
-       "titular": "Moncloa se resiste a descartar el indulto a García Ortiz: \"Lo vamos a mirar\"",
-       "url": "https://www.elmundo.es/espana/2026/12/07/6b16d38d21efa0696a8b4576.html",
-       "seccion": "PP"
+       "titular": "La ultraderechista AfD rompe el cordón sanitario y conquista su primer Gobierno regional en Alemania",
+       "url": "https://www.elmundo.es/internacional/2026/12/08/6b17cff9e9cf4a91588b456d.html",
+       "seccion": "Alemania"
       },
       {
-       "titular": "Jordi Sevilla: \"El PSOE ya no puede ser un enjambre de abejas girando en torno al puto amo\"",
-       "url": "https://www.elmundo.es/espana/2026/12/07/6b16d3d821efa04e2a8b4581.html",
-       "seccion": "PSOE"
+       "titular": "Ulrich Siegmund, el vendedor de aromas que ha llevado a la ultraderecha alemana al poder en Sajonia-Anhalt",
+       "url": "https://www.elmundo.es/internacional/2026/12/08/6b181e6cfc6c83da0d8b45a8.html",
+       "seccion": "Alemania"
       },
       {
-       "titular": "El final de la escapada de Marlaska, el ministro más longevo (y abrasado) de Sánchez",
-       "url": "https://www.elmundo.es/espana/2026/12/08/6b12d67dfc6c83aa778b457e.html",
-       "seccion": "Artículos Quico Alsedo"
+       "titular": "Merz advierte de un \"profundo punto de inflexión\" para Alemania tras la llegada de la AfD al poder en Sajonia-Anhalt",
+       "url": "https://www.elmundo.es/internacional/2026/12/08/6b180c57e4d4d88c618b4598.html",
+       "seccion": "Alemania"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Destaca el desgaste del Frente Amplio tras los resultados y el reto de las pensiones para el próximo Gobierno.",
+     "enfoque": "Establece un paralelismo histórico con el primer gobierno regional nazi de 1932 en el mismo estado.",
      "noticias": [
       {
-       "titular": "El Frente Amplio se resquebraja por las fugas de sus socios regionalistas",
-       "url": "https://www.abc.es/espana/frente-amplio-resquebraja-fugas-socios-regionalistas-20261207013636-nt.html",
-       "seccion": ""
-      },
-      {
-       "titular": "El reto de las pensiones: garantizar 10,6 millones de nóminas con un déficit superior a 60.000 millones",
-       "url": "https://www.abc.es/economia/reto-pensiones-garantizar-millones-nominas-deficit-superior-20261208213955-nt.html",
-       "seccion": ""
-      },
-      {
-       "titular": "Los deberes del próximo Ministerio del Interior: agresiones y profesión de riesgo",
-       "url": "https://www.abc.es/espana/deberes-proximo-ministerio-interior-agresiones-profesion-riesgo-20261208013614-nt.html",
+       "titular": "La derecha radical de AfD consigue su primer Gobierno regional en Alemania",
+       "url": "https://www.abc.es/internacional/fracasa-primera-votacion-investir-candidato-derecha-radical-20261208105512-nt.html",
        "seccion": ""
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Señala que PP y Vox ganaron con claridad y recoge la comisión conjunta para investigar el sistema electoral.",
+     "enfoque": "Pone el foco en los cinco diputados de otros partidos que respaldaron la investidura.",
      "noticias": [
       {
-       "titular": "PP y Vox dudan del sistema electoral y crearán una comisión para investigarlo",
-       "url": "https://www.lavanguardia.com/politica/20261208/11702963/pp-vox-dudan-sistema-electoral-crearan-comision-investigarlo.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "Levantar o pisar alfombras",
-       "url": "https://www.lavanguardia.com/opinion/20261208/11702962/levantar-pisar-alfombras.html",
-       "seccion": "Opinión"
+       "titular": "La ultraderecha logra el poder en un gobierno regional alemán por primera vez desde 1945",
+       "url": "https://www.lavanguardia.com/internacional/20261208/11703167/investidura-sajonia-anhalt-ultra-siegmund-rechazado-primera-votacion-voto.html",
+       "seccion": "Internacional"
       }
      ]
     }
    ]
   },
   {
-   "titulo": "Caso Miñanco",
-   "resumen": "El narcotraficante Sito Miñanco, condenado a 17 años de cárcel en una sentencia no firme, ha sido detenido de nuevo por un alijo de cinco toneladas de cocaína. La Audiencia Nacional rechazó su encarcelamiento provisional.",
+   "titulo": "Alexandria Ocasio-Cortez opta al Senado",
+   "resumen": "La congresista demócrata Alexandria Ocasio-Cortez anuncia que competirá por el Senado de Nueva York para suceder a Chuck Schumer y descarta la candidatura presidencial de 2028.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Recoge la decisión de la Audiencia Nacional de no enviarlo a prisión provisional pese a la petición de la Fiscalía.",
+     "enfoque": "Presenta el anuncio como un paso para sustituir al líder demócrata Chuck Schumer en la Cámara alta.",
+     "noticias": [
+      {
+       "titular": "Alexandria Ocasio-Cortez anuncia su candidatura al Senado y descarta presentarse a la presidencia",
+       "url": "https://elpais.com/us/2026-12-08/alexandria-ocasio-corte-anuncia-su-candidatura-al-senado-y-descarta-presentarse-a-la-casa-blanca.html",
+       "seccion": "Estados Unidos"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Relaciona la decisión con una mayor inclinación de las próximas presidenciales hacia un candidato centrista.",
+     "noticias": [
+      {
+       "titular": "Alexandria Ocasio-Cortez se postula para suceder al líder demócrata en el Senado y descarta la carrera presidencial",
+       "url": "https://www.elmundo.es/internacional/2026/12/08/6b18092afdddff813e8b457c.html",
+       "seccion": "Estados Unidos"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Señala que deja huérfana a la izquierda de su partido de cara a las presidenciales.",
+     "noticias": [
+      {
+       "titular": "Ocasio-Cortez se presenta al Senado y deja huérfana a la izquierda de EE.UU. para las presidenciales",
+       "url": "https://www.abc.es/internacional/democrata-alexandria-ocasiocortez-presentara-candidata-senado-eeuu-20261208145232-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Resalta su perfil progresista y el escaño de Nueva York que quedará libre.",
+     "noticias": [
+      {
+       "titular": "La progresista Alexandria Ocasio-Cortez anuncia que se presentará al Senado de EE.UU. en el 2028",
+       "url": "https://www.lavanguardia.com/internacional/20261208/11703254/progresista-alexandria-ocasio-cortez-anuncia-presentara-senado-ee-uu-2028.html",
+       "seccion": "Internacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Caso Miñanco: detención y declaración judicial",
+   "resumen": "Sito Miñanco y otras 13 personas detenidas en una operación antidroga en Galicia pasan a disposición judicial. La Audiencia Nacional rechaza enviarle a prisión provisional tras su última condena.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Recoge la decisión de la Audiencia Nacional de no decretar prisión provisional, al no existir las circunstancias necesarias, y que la condena no es firme.",
      "noticias": [
       {
        "titular": "La Audiencia Nacional denegó la petición de la Fiscalía de encarcelar a Miñanco tras su última condena a 17 años de cárcel",
@@ -107,19 +137,35 @@
     },
     {
      "medio": "elmundo",
-     "enfoque": "Repasa su trayectoria desde el contrabando de tabaco y explica que los beneficios penitenciarios y los retrasos judiciales le permitieron seguir delinquiendo.",
+     "enfoque": "Se centra en la macrooperación en Galicia, con más de 5.000 kilos de droga incautados, y en su previsión de no declarar.",
      "noticias": [
       {
-       "titular": "Sito Miñanco, de vuelta al narco tras recurrir su sentencia a 17 años de cárcel: \"No me arrepiento de nada\"",
-       "url": "https://www.elmundo.es/espana/2026/12/07/6b16f152fc6c8382248b4578.html",
+       "titular": "Sito Miñanco llega sonriente al juzgado de Cambados sin intención de declarar en una jornada en la que comparecen 13 detenidos",
+       "url": "https://www.elmundo.es/galicia/2026/12/08/6b17eb42e9cf4a92358b4572.html",
        "seccion": "Sito Miñanco"
       }
      ]
     },
     {
-     "medio": "lavanguardia",
-     "enfoque": "Pone el acento en los fallos de la lucha contra el crimen organizado que evidencia su arresto.",
+     "medio": "abc",
+     "enfoque": "Describe su llegada sonriente al juzgado de Cambados y la operación con otros 13 detenidos.",
      "noticias": [
+      {
+       "titular": "Sito Miñanco llega al juzgado sonriente antes de prestar declaración",
+       "url": "https://www.abc.es/espana/galicia/minanco-llega-juzgado-cambados-sonriente-saludando-allegados-20261208111204-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Enmarca el caso en los fallos de la lucha contra el crimen organizado y en la investigación de la descarga de seis toneladas de cocaína.",
+     "noticias": [
+      {
+       "titular": "Sito Miñanco pasa a disposición judicial",
+       "url": "https://www.lavanguardia.com/sucesos/20261208/11703188/sito-minanco-13-detenidos-operacion-cambados-pasan-disposicion-judicial.html",
+       "seccion": "Sucesos"
+      },
       {
        "titular": "Sito Miñanco, el narcotraficante que ni quiso dejarlo ni el sistema pudo acabar con él",
        "url": "https://www.lavanguardia.com/vida/20261207/11702857/sito-minanco-narcotraficante-quiso-dejarlo-sistema-pudo-acabar.html",
@@ -130,84 +176,83 @@
    ]
   },
   {
-   "titulo": "Trump, presupuestos y amenaza de cierre del Gobierno",
-   "resumen": "Trump vincula la negociación presupuestaria federal a la retirada de tropas de Europa y a la ayuda a Ucrania si se produce un cierre del Gobierno, con plazo el sábado.",
-   "medios": [
-    {
-     "medio": "elmundo",
-     "enfoque": "Destaca la advertencia de Trump a los demócratas y recuerda que sería el cuarto cierre desde su vuelta a la Casa Blanca.",
-     "noticias": [
-      {
-       "titular": "Trump chantajea a los Demócratas en la negociación presupuestaria: \"Si fuerzan un cierre del Gobierno, nos veremos obligados a retirar nuestras tropas, incluidas Ucrania y la OTAN\"",
-       "url": "https://www.elmundo.es/internacional/2026/12/07/6b170e4cfdddff15458b4573.html",
-       "seccion": "Estados Unidos"
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Presenta la amenaza como una condición ligada al cierre del Gobierno, con fecha límite fijada el sábado.",
-     "noticias": [
-      {
-       "titular": "Trump retirará tropas de Europa y cortará la ayuda a Ucrania si cierra el Gobierno",
-       "url": "https://www.lavanguardia.com/internacional/20261207/11702941/trump-dice-retirara-tropas-europa-otan-ucrania-asia-hay-cierre-gobierno.html",
-       "seccion": "Internacional"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Hernández de Cos y el BCE",
-   "resumen": "El exgobernador Hernández de Cos ha comparecido en el Parlamento Europeo para aspirar a la presidencia del BCE, con respaldo transversal de los grupos.",
+   "titulo": "Gobierno en funciones y pugna política en España",
+   "resumen": "El Gobierno en funciones afronta reclamaciones del PP y la Comunidad de Madrid sobre fondos europeos y planificación hidrológica. La UCO pide investigar la relación de Pedro Sánchez con las cloacas del PSOE.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Subraya que todos los grupos fueron amables en la comparecencia y recoge la valoración del propio candidato.",
+     "enfoque": "Sitúa en el PSOE la reflexión sobre su nuevo papel en la oposición, a través de declaraciones de Manuel Chaves.",
      "noticias": [
       {
-       "titular": "Cos supera con holgura su primer examen en la Eurocámara: “¿He sobrevivido?”",
-       "url": "https://elpais.com/economia/2026-12-08/cos-supera-con-holgura-su-primer-examen-en-la-eurocamara-he-sobrevivido.html",
-       "seccion": "Economía"
+       "titular": "Manuel Chaves: “Los militantes no van a olvidar tan fácilmente la actitud de Felipe”",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-08/manuel-chaves-los-militantes-no-van-a-olvidar-tan-facilmente-la-actitud-de-felipe.html",
+       "seccion": "Elecciones Generales"
       }
      ]
     },
     {
-     "medio": "lavanguardia",
-     "enfoque": "Subraya su compromiso de actuar con decisión para defender la estabilidad de precios.",
+     "medio": "elmundo",
+     "enfoque": "Recoge la exigencia del PP de conocer los beneficiarios de los fondos europeos del Plan de Recuperación.",
      "noticias": [
       {
-       "titular": "De Cos promete actuar con decisión desde el BCE para defender la estabilidad de precios",
-       "url": "https://www.lavanguardia.com/economia/20261207/11702621/cos-promete-actuar-decision-bce-defender-estabilidad-precios.html",
-       "seccion": "Economía"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Cambios políticos en Europa y Gobiernos afines a China",
-   "resumen": "La caída de Pedro Sánchez se suma a la salida de Orbán en Hungría y de Vucic en Serbia, según La Vanguardia. ABC describe la pérdida de peso de la socialdemocracia en la UE.",
-   "medios": [
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Enmarca la pérdida de aliados europeos de China en seis meses.",
-     "noticias": [
-      {
-       "titular": "China pierde en seis meses a sus tres mejores aliados en Europa",
-       "url": "https://www.lavanguardia.com/internacional/20261207/11702572/china-pierde-seis-meses-tres-mejores-aliados-europa.html",
-       "seccion": "Internacional"
+       "titular": "Feijóo exige a Sánchez los nombres de los 100 mayores agraciados con los Fondos UE y los importes recibidos",
+       "url": "https://www.elmundo.es/espana/2026/12/07/6b16d3ba21efa0cf278b4576.html",
+       "seccion": "PP"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Plantea el giro político europeo y la reducción de la socialdemocracia a tres gobiernos.",
+     "enfoque": "Destaca la petición de la UCO de investigar a Sánchez por las cloacas del PSOE y la respuesta crítica de Page.",
      "noticias": [
       {
-       "titular": "¿Por qué Europa vive un giro político que solo se ve una vez por generación?",
-       "url": "https://www.abc.es/internacional/pedro-rodriguez-europa-vive-giro-politico-solo-vez-generacion-20261208013947-nt.html",
+       "titular": "Page, sobre que la UCO pida investigar a Pedro Sánchez por las cloacas del PSOE: «En España es bastante posible que culpables queden libres»",
+       "url": "https://www.abc.es/play/television/noticias/page-sobre-uco-quiera-investigar-pedro-sanchez-20261208125529-nt.html",
        "seccion": ""
+      },
+      {
+       "titular": "Madrid exige al Gobierno en funciones de Sánchez que paralice la planificación hidrológica",
+       "url": "https://www.abc.es/espana/madrid/madrid-exige-gobierno-funciones-sanchez-paralice-planificacion-20261208161803-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Explica qué margen de maniobra tiene un gobierno en funciones.",
+     "noticias": [
+      {
+       "titular": "¿Qué puede hacer y qué no un gobierno en funciones?",
+       "url": "https://www.lavanguardia.com/politica/20261208/11703219/que-gobierno-funciones.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Presupuestos y moción de censura en Francia",
+   "resumen": "El primer ministro Lecornu aprueba los presupuestos por decreto y se expone a una moción de censura que la izquierda apoyará. Confía en el voto de la ultraderecha para sobrevivir.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Destaca el riesgo de caída del Gobierno y la dependencia del apoyo de Marine Le Pen.",
+     "noticias": [
+      {
+       "titular": "Lecornu recurre al decreto para aprobar los presupuestos y se arriesga a que una moción de censura tumbe el Gobierno",
+       "url": "https://elpais.com/internacional/2026-12-08/lecornu-recurre-al-decreto-para-aprobar-los-presupuestos-y-se-arriesga-a-que-una-mocion-de-censura-tumbe-el-gobierno.html",
+       "seccion": "Francia"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Enfoca el ascenso del liberal David Lisnard en sondeos frente a Marine Le Pen de cara a las presidenciales.",
+     "noticias": [
+      {
+       "titular": "El fulgurante ascenso del liberal David Lisnard, que ya supera a Marine Le Pen ante un posible duelo para El Elíseo",
+       "url": "https://www.elmundo.es/internacional/2026/12/08/6b17de9cfdddff49288b4571.html",
+       "seccion": "Francia"
       }
      ]
     }
@@ -218,214 +263,220 @@
   {
    "medio": "elpais",
    "nombre": "El País",
-   "resumen": "Pone el foco en la legislatura que empieza, con la desconfianza institucional y la dinámica de los gobiernos de coalición. Incluye también casos judiciales y la vivienda en Madrid.",
+   "resumen": "Prioriza la política alemana y española, con atención a la coalición en España y a la figura de Vox. Incluye también contenidos de sociedad y tendencias.",
    "noticias": [
+    {
+     "titular": "La extrema derecha llega al poder en Alemania por primera vez desde 1945 al obtener AfD la presidencia de Sajonia-Anhalt",
+     "url": "https://elpais.com/internacional/2026-12-08/la-extrema-derecha-alemana-pierde-la-primera-votacion-en-el-parlamento-para-elegir-al-presidente-de-sajonia-anhalt.html",
+     "seccion": "Alemania",
+     "resumen": "AfD obtiene la presidencia de Sajonia-Anhalt, primer gobierno de ultraderecha en Alemania desde 1945, al fallar el cordón sanitario de los demás partidos."
+    },
+    {
+     "titular": "Los partidos alemanes reciben con estupor al primer Gobierno de AfD: “Es el momento de la catástrofe”",
+     "url": "https://elpais.com/internacional/2026-12-08/los-partidos-alemanes-reciben-con-estupor-al-primer-gobierno-de-afd-es-el-momento-de-la-catastrofe.html",
+     "seccion": "Alemania",
+     "resumen": "Los partidos alemanes reaccionan con alarma y Merz describe la llegada de la extrema derecha al poder como un punto de inflexión."
+    },
+    {
+     "titular": "Lecornu recurre al decreto para aprobar los presupuestos y se arriesga a que una moción de censura tumbe el Gobierno",
+     "url": "https://elpais.com/internacional/2026-12-08/lecornu-recurre-al-decreto-para-aprobar-los-presupuestos-y-se-arriesga-a-que-una-mocion-de-censura-tumbe-el-gobierno.html",
+     "seccion": "Francia",
+     "resumen": "Lecornu aprueba los presupuestos por decreto y arriesga una moción de censura que la izquierda quiere impulsar; depende del apoyo de la ultraderecha."
+    },
+    {
+     "titular": "El Pentágono redacta una orden para retirar tropas de Europa si hay un cierre del Gobierno de EE UU a partir del sábado",
+     "url": "https://elpais.com/internacional/2026-12-08/el-pentagono-redacta-una-orden-para-retirar-tropas-de-europa-si-hay-un-cierre-del-gobierno-de-ee-uu-a-partir-del-sabado.html",
+     "seccion": "Donald Trump",
+     "resumen": "El Pentágono prepara una orden para retirar tropas de Europa y suspender ayuda a Ucrania si no hay acuerdo presupuestario en EE UU."
+    },
     {
      "titular": "“El pez grande se come al chico”: la regla de los Gobiernos de coalición que ahora amenaza a Vox",
      "url": "https://elpais.com/espana/elecciones-generales/2026-12-08/el-pez-grande-se-come-al-chico-la-regla-de-los-gobiernos-de-coalicion-que-ahora-amenaza-a-vox.html",
      "seccion": "Elecciones Generales",
-     "resumen": "Análisis de cómo los gobiernos de coalición suelen penalizar a los socios menores, con Vox como caso a vigilar tras las elecciones."
-    },
-    {
-     "titular": "La legislatura empieza sembrando desconfianza institucional",
-     "url": "https://elpais.com/espana/2026-12-08/la-legislatura-empieza-sembrando-desconfianza-institucional.html",
-     "seccion": "España",
-     "resumen": "Reflexión sobre el descrédito institucional con el que arranca la legislatura y su aprovechamiento por la antipolítica."
-    },
-    {
-     "titular": "Manuel Chaves: “Los militantes no van a olvidar tan fácilmente la actitud de Felipe”",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-08/manuel-chaves-los-militantes-no-van-a-olvidar-tan-facilmente-la-actitud-de-felipe.html",
-     "seccion": "Elecciones Generales",
-     "resumen": "Entrevista a Manuel Chaves sobre la adaptación del PSOE a la oposición tras la actitud de Felipe González."
+     "resumen": "Análisis sobre el riesgo que corre Vox al entrar en un gobierno de coalición, según la experiencia de socios minoritarios previos."
     },
     {
      "titular": "La Audiencia Nacional denegó la petición de la Fiscalía de encarcelar a Miñanco tras su última condena a 17 años de cárcel",
      "url": "https://elpais.com/espana/2026-12-08/la-audiencia-nacional-denego-la-peticion-de-la-fiscalia-de-encarcelar-a-minanco-tras-su-ultima-condena-a-17-anos-de-carcel.html",
      "seccion": "España",
-     "resumen": "La Audiencia Nacional rechaza enviar a prisión provisional a Miñanco, pese a la petición de la Fiscalía; la condena no es firme."
+     "resumen": "La Audiencia Nacional rechaza encarcelar a Miñanco pese a la petición fiscal; la condena de 17 años no es firme."
     },
     {
-     "titular": "La Cámara de Cuentas alerta de la “urgente” necesidad de vivienda protegida en Madrid y pide “medidas extraordinarias”",
-     "url": "https://elpais.com/espana/madrid/2026-12-08/la-camara-de-cuentas-alerta-de-la-urgente-necesidad-de-vivienda-protegida-en-madrid-y-pide-medidas-extraordinarias.html",
-     "seccion": "Vivienda",
-     "resumen": "La Cámara de Cuentas de Madrid reclama medidas extraordinarias de vivienda protegida ante la situación de hogares de renta media."
+     "titular": "Un juez en activo se lanza a pedir “firmas” contra Marlaska: “Es usted ya un hombre mayor, no le queda mucho tiempo de vida profesional”",
+     "url": "https://elpais.com/espana/2026-12-08/un-juez-en-activo-se-lanza-a-pedir-firmas-contra-marlaska-es-usted-ya-un-hombre-mayor-no-le-queda-mucha-tiempo-de-vida-profesional.html",
+     "seccion": "España",
+     "resumen": "Un juez en activo pide firmas contra Marlaska por su futura vuelta a la carrera judicial, con críticas del sindicato Jupol."
     },
     {
-     "titular": "Cos supera con holgura su primer examen en la Eurocámara: “¿He sobrevivido?”",
-     "url": "https://elpais.com/economia/2026-12-08/cos-supera-con-holgura-su-primer-examen-en-la-eurocamara-he-sobrevivido.html",
-     "seccion": "Economía",
-     "resumen": "Hernández de Cos supera su comparecencia en la Eurocámara, sin críticas relevantes de los grupos, en su camino a la presidencia del BCE."
-    },
-    {
-     "titular": "La vida bajo el asedio de los drones en el último 10% del Donbás en manos de Ucrania",
-     "url": "https://elpais.com/internacional/2026-12-08/la-vida-bajo-el-asedio-de-los-drones-en-el-ultimo-10-del-donbas-en-manos-de-ucrania.html",
-     "seccion": "Ucrania",
-     "resumen": "Crónica sobre la vida en las ciudades del Donbás bajo asedio de drones, en el frente del avance ruso."
-    },
-    {
-     "titular": "La extrema derecha de Alemania aspira a formar su primer Gobierno frente a un cordón sanitario roto",
-     "url": "https://elpais.com/internacional/2026-12-07/la-extrema-derecha-de-alemania-aspira-a-formar-su-primer-gobierno-frente-a-un-cordon-sanitario-roto.html",
-     "seccion": "Alemania",
-     "resumen": "AfD se somete a votación para presidir el land de Sajonia-Anhalt, lo que podría suponer su primer gobierno regional."
+     "titular": "Manuel Chaves: “Los militantes no van a olvidar tan fácilmente la actitud de Felipe”",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-08/manuel-chaves-los-militantes-no-van-a-olvidar-tan-facilmente-la-actitud-de-felipe.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "Manuel Chaves considera que el PSOE debe adaptarse con rapidez a ser partido de oposición y que los militantes no olvidarán la actitud de Felipe González."
     }
    ]
   },
   {
    "medio": "elmundo",
    "nombre": "El Mundo",
-   "resumen": "Prioriza la transición de poder hacia el PP, con el Gobierno en funciones preparando documentos y la reorganización del PSOE. Mantiene también temas judiciales y de cultura.",
+   "resumen": "Combina la política nacional, con la ofensiva del PP sobre fondos europeos y Cataluña, con la información internacional. Dedica espacio a la seguridad y el narcotráfico.",
    "noticias": [
+    {
+     "titular": "La ultraderechista AfD rompe el cordón sanitario y conquista su primer Gobierno regional en Alemania",
+     "url": "https://www.elmundo.es/internacional/2026/12/08/6b17cff9e9cf4a91588b456d.html",
+     "seccion": "Alemania",
+     "resumen": "AfD conquista su primer gobierno regional tras la votación secreta en la que al menos cinco diputados de otras formaciones la respaldaron."
+    },
+    {
+     "titular": "Merz advierte de un \"profundo punto de inflexión\" para Alemania tras la llegada de la AfD al poder en Sajonia-Anhalt",
+     "url": "https://www.elmundo.es/internacional/2026/12/08/6b180c57e4d4d88c618b4598.html",
+     "seccion": "Alemania",
+     "resumen": "Merz recuerda que los derechos fundamentales no dependen de mayorías parlamentarias tras la llegada de AfD al poder regional."
+    },
     {
      "titular": "Feijóo exige a Sánchez los nombres de los 100 mayores agraciados con los Fondos UE y los importes recibidos",
      "url": "https://www.elmundo.es/espana/2026/12/07/6b16d3ba21efa0cf278b4576.html",
      "seccion": "PP",
-     "resumen": "Feijóo pide al Gobierno en funciones las cuentas del Plan de Recuperación y la lista de beneficiarios de los fondos europeos."
+     "resumen": "El PP exige al Gobierno en funciones la lista de los grandes beneficiarios de los fondos europeos y el estado de los hitos del Plan de Recuperación."
     },
     {
-     "titular": "Moncloa se resiste a descartar el indulto a García Ortiz: \"Lo vamos a mirar\"",
-     "url": "https://www.elmundo.es/espana/2026/12/07/6b16d38d21efa0696a8b4576.html",
-     "seccion": "PP",
-     "resumen": "Moncloa no descarta el indulto a García Ortiz, mientras los ministerios preparan informes para el traspaso de poder."
+     "titular": "Crisis entre Tajani y Meloni a cuenta de su acercamiento a Le Pen",
+     "url": "https://www.elmundo.es/internacional/2026/12/08/6b182b31fdddff662e8b4579.html",
+     "seccion": "Italia",
+     "resumen": "Tajani critica el acercamiento de Meloni a Le Pen y advierte del riesgo para la cohesión de la UE."
     },
     {
-     "titular": "Jordi Sevilla: \"El PSOE ya no puede ser un enjambre de abejas girando en torno al puto amo\"",
-     "url": "https://www.elmundo.es/espana/2026/12/07/6b16d3d821efa04e2a8b4581.html",
-     "seccion": "PSOE",
-     "resumen": "Jordi Sevilla apoya la nueva gestora del PSOE y sostiene que el sanchismo ha quedado atrás."
+     "titular": "El fulgurante ascenso del liberal David Lisnard, que ya supera a Marine Le Pen ante un posible duelo para El Elíseo",
+     "url": "https://www.elmundo.es/internacional/2026/12/08/6b17de9cfdddff49288b4571.html",
+     "seccion": "Francia",
+     "resumen": "Un sondeo sitúa a David Lisnard por delante de Marine Le Pen en un hipotético duelo presidencial en Francia."
     },
     {
-     "titular": "El final de la escapada de Marlaska, el ministro más longevo (y abrasado) de Sánchez",
-     "url": "https://www.elmundo.es/espana/2026/12/08/6b12d67dfc6c83aa778b457e.html",
-     "seccion": "Artículos Quico Alsedo",
-     "resumen": "Balance de la etapa de Marlaska al frente de Interior, con reprobaciones y polémicas acumuladas."
+     "titular": "Francia deja atrás décadas de política energética y avanza la construcción de ocho reactores nucleares para garantizar su soberanía",
+     "url": "https://www.elmundo.es/economia/2026/12/08/6b182d71fdddff1e488b459f.html",
+     "seccion": "",
+     "resumen": "Macron obtiene el visto bueno inicial de Bruselas para construir ocho reactores nucleares sin aclarar la financiación."
     },
     {
-     "titular": "Sito Miñanco, de vuelta al narco tras recurrir su sentencia a 17 años de cárcel: \"No me arrepiento de nada\"",
-     "url": "https://www.elmundo.es/espana/2026/12/07/6b16f152fc6c8382248b4578.html",
+     "titular": "Sito Miñanco llega sonriente al juzgado de Cambados sin intención de declarar en una jornada en la que comparecen 13 detenidos",
+     "url": "https://www.elmundo.es/galicia/2026/12/08/6b17eb42e9cf4a92358b4572.html",
      "seccion": "Sito Miñanco",
-     "resumen": "Trayectoria de Miñanco y su nueva detención por un alijo de cocaína, pese a su condena a 17 años recurrida."
+     "resumen": "Miñanco acude al juzgado de Cambados con 13 detenidos más y, según TVE, no piensa declarar tras una macrooperación con más de 5.000 kilos de droga."
     },
     {
-     "titular": "Trump chantajea a los Demócratas en la negociación presupuestaria: \"Si fuerzan un cierre del Gobierno, nos veremos obligados a retirar nuestras tropas, incluidas Ucrania y la OTAN\"",
-     "url": "https://www.elmundo.es/internacional/2026/12/07/6b170e4cfdddff15458b4573.html",
-     "seccion": "Estados Unidos",
-     "resumen": "Trump condiciona la negociación presupuestaria a la retirada de tropas de Europa y a la ayuda a Ucrania en caso de cierre."
-    },
-    {
-     "titular": "Las dos vías de entrada laboral de inmigrantes que quiere cerrar Vox aportan casi 900.000 cotizantes a la Seguridad Social",
-     "url": "https://www.elmundo.es/economia/2026/12/08/6b12ac1ee4d4d8e4358b4582.html",
-     "seccion": "Artículos Cristina Alonso",
-     "resumen": "Vox propone suprimir el arraigo y las regularizaciones masivas; estas vías aportan casi 900.000 cotizantes."
-    },
-    {
-     "titular": "Dos años después de la caída de Asad, la recuperación en Siria sigue muy lejos",
-     "url": "https://www.elmundo.es/internacional/2026/12/08/6b12cb32e4d4d850428b4595.html",
-     "seccion": "Siria",
-     "resumen": "Dos años después de la caída de Asad, Siria afronta una recuperación lenta por la crisis económica y las incursiones israelíes."
+     "titular": "Guerra abierta del narco a los guardias civiles en Huelva incluso fuera de servicio: \"Sé quién eres y a qué te dedicas\"",
+     "url": "https://www.elmundo.es/andalucia/2026/12/08/6b1815f2fdddffc8398b456f.html",
+     "seccion": "Andalucía",
+     "resumen": "Violencia del narcotráfico contra guardias civiles en Huelva, con un intento de degollar a un agente de paisano."
     }
    ]
   },
   {
    "medio": "abc",
    "nombre": "ABC",
-   "resumen": "Combina política nacional, con el foco en el Frente Amplio y las pensiones, con temas internacionales y de sociedad. Dedica espacio también a la socialdemocracia europea.",
+   "resumen": "Abre con el primer gobierno regional de AfD y su precedente histórico, y mantiene la atención sobre la investigación a Sánchez por las cloacas del PSOE. Incluye también información de sociedad y cultura.",
    "noticias": [
     {
-     "titular": "El Frente Amplio se resquebraja por las fugas de sus socios regionalistas",
-     "url": "https://www.abc.es/espana/frente-amplio-resquebraja-fugas-socios-regionalistas-20261207013636-nt.html",
+     "titular": "La derecha radical de AfD consigue su primer Gobierno regional en Alemania",
+     "url": "https://www.abc.es/internacional/fracasa-primera-votacion-investir-candidato-derecha-radical-20261208105512-nt.html",
      "seccion": "",
-     "resumen": "El Frente Amplio sufre fugas de socios regionales tras los resultados del 29N y las tensiones internas del espacio."
+     "resumen": "AfD forma su primer gobierno regional en Alemania; el texto recuerda el precedente nazi de 1932 en Sajonia-Anhalt."
     },
     {
-     "titular": "El reto de las pensiones: garantizar 10,6 millones de nóminas con un déficit superior a 60.000 millones",
-     "url": "https://www.abc.es/economia/reto-pensiones-garantizar-millones-nominas-deficit-superior-20261208213955-nt.html",
+     "titular": "Ocasio-Cortez se presenta al Senado y deja huérfana a la izquierda de EE.UU. para las presidenciales",
+     "url": "https://www.abc.es/internacional/democrata-alexandria-ocasiocortez-presentara-candidata-senado-eeuu-20261208145232-nt.html",
      "seccion": "",
-     "resumen": "El sistema de pensiones afronta un déficit superior a 60.000 millones y el reto de las nóminas del baby boom."
+     "resumen": "Ocasio-Cortez se presenta al Senado y no optará a la presidencia en 2028, lo que deja a la izquierda demócrata sin su referente."
     },
     {
-     "titular": "¿Por qué Europa vive un giro político que solo se ve una vez por generación?",
-     "url": "https://www.abc.es/internacional/pedro-rodriguez-europa-vive-giro-politico-solo-vez-generacion-20261208013947-nt.html",
+     "titular": "Page, sobre que la UCO pida investigar a Pedro Sánchez por las cloacas del PSOE: «En España es bastante posible que culpables queden libres»",
+     "url": "https://www.abc.es/play/television/noticias/page-sobre-uco-quiera-investigar-pedro-sanchez-20261208125529-nt.html",
      "seccion": "",
-     "resumen": "La socialdemocracia en la UE queda reducida a tres gobiernos, con Dinamarca, Lituania y Malta."
+     "resumen": "La UCO pide al juez Pedraz investigar al presidente en funciones por las cloacas del PSOE, y Page critica la situación."
     },
     {
-     "titular": "El PSOE ganó en el barrio más peligroso de Ceuta donde alababan a la Delegada del Gobierno",
-     "url": "https://www.abc.es/espana/delegada-gobierno-melilla-fotografio-varios-delincuentes-mayor-20261208013655-nt.html",
+     "titular": "Madrid exige al Gobierno en funciones de Sánchez que paralice la planificación hidrológica",
+     "url": "https://www.abc.es/espana/madrid/madrid-exige-gobierno-funciones-sanchez-paralice-planificacion-20261208161803-nt.html",
      "seccion": "",
-     "resumen": "Análisis del voto en Melilla el 29N, con el PSOE ganando en los barrios periféricos con mayor población musulmana."
+     "resumen": "La Comunidad de Madrid rechaza que el Gobierno en funciones deje atada la política hidrológica de los próximos seis años."
     },
     {
-     "titular": "Los deberes del próximo Ministerio del Interior: agresiones y profesión de riesgo",
-     "url": "https://www.abc.es/espana/deberes-proximo-ministerio-interior-agresiones-profesion-riesgo-20261208013614-nt.html",
+     "titular": "Sito Miñanco llega al juzgado sonriente antes de prestar declaración",
+     "url": "https://www.abc.es/espana/galicia/minanco-llega-juzgado-cambados-sonriente-saludando-allegados-20261208111204-nt.html",
      "seccion": "",
-     "resumen": "Retos del próximo Ministerio del Interior en materia de agresiones a agentes y profesión de riesgo."
+     "resumen": "Sito Miñanco pasa a disposición judicial en Cambados junto a otras 13 personas detenidas en una operación antidroga."
+    },
+    {
+     "titular": "Un hombre acuchilla a su mujer e hijo de 9 años en su vivienda de Leganés",
+     "url": "https://www.abc.es/espana/madrid/hombre-acuchilla-mujer-hijo-anos-vivienda-leganes-20261208121352-nt.html",
+     "seccion": "",
+     "resumen": "Detenido un hombre por apuñalar a su mujer y a su hijo de nueve años en Leganés; ambos están graves pero fuera de peligro."
+    },
+    {
+     "titular": "Inglaterra castigará como violación el sexo de adultos con menores de 16 años aunque haya consentimiento",
+     "url": "https://www.abc.es/sociedad/inglaterra-gales-castigaran-violacion-relaciones-sexuales-adultos-20261208171607-nt.html",
+     "seccion": "",
+     "resumen": "Inglaterra y Gales tipificarán como violación el sexo con penetración con menores de 16 años aunque exista consentimiento, desde marzo del próximo año."
     },
     {
      "titular": "El odio a los cristianos prende entre el sionismo más radical a la sombra de Netanyahu",
      "url": "https://www.abc.es/internacional/odio-cristianos-prende-sionismo-radical-sombra-netanyahu-20261208014015-nt.html",
      "seccion": "",
-     "resumen": "Aumento de la violencia de colonos contra palestinos en Cisjordania, con tensiones en la región."
-    },
-    {
-     "titular": "Tres furgonetas llevaron votantes desde la frontera a cada colegio electoral melillense",
-     "url": "https://www.abc.es/espana/tres-furgonetas-trasladaban-votantes-residentes-marruecos-frontera-20261208013715-nt.html",
-     "seccion": "",
-     "resumen": "Denuncia del traslado de votantes desde Marruecos a los colegios electorales de Melilla durante el 29N."
+     "resumen": "Denuncia de la violencia de colonos radicales contra palestinos en Cisjordania y del clima de hostilidad hacia los cristianos."
     }
    ]
   },
   {
    "medio": "lavanguardia",
    "nombre": "La Vanguardia",
-   "resumen": "Abre con la política nacional y la comisión sobre el sistema electoral, seguida de temas económicos europeos y la amenaza de Trump. Destaca también el caso Miñanco y la caída de aliados de China.",
+   "resumen": "Prioriza la política internacional y los sucesos vinculados al narcotráfico en Cataluña y Galicia. Incluye también temas de sociedad y migración.",
    "noticias": [
     {
-     "titular": "PP y Vox dudan del sistema electoral y crearán una comisión para investigarlo",
-     "url": "https://www.lavanguardia.com/politica/20261208/11702963/pp-vox-dudan-sistema-electoral-crearan-comision-investigarlo.html",
-     "seccion": "Política",
-     "resumen": "PP y Vox crearán una comisión para investigar el sistema electoral, lo que los socialistas consideran de gran gravedad."
-    },
-    {
-     "titular": "El Gobierno confía en convalidar in extremis el impuesto a la banca",
-     "url": "https://www.lavanguardia.com/economia/20261207/11702286/gobierno-confia-convalidar-in-extremis-impuesto-banca.html",
-     "seccion": "Economía",
-     "resumen": "El Gobierno busca convalidar en extremis el impuesto a la banca, junto a permisos por duelo y límites al crédito al consumo."
-    },
-    {
-     "titular": "China pierde en seis meses a sus tres mejores aliados en Europa",
-     "url": "https://www.lavanguardia.com/internacional/20261207/11702572/china-pierde-seis-meses-tres-mejores-aliados-europa.html",
+     "titular": "La ultraderecha logra el poder en un gobierno regional alemán por primera vez desde 1945",
+     "url": "https://www.lavanguardia.com/internacional/20261208/11703167/investidura-sajonia-anhalt-ultra-siegmund-rechazado-primera-votacion-voto.html",
      "seccion": "Internacional",
-     "resumen": "La salida de Sánchez se suma a la de Orbán y Vucic, lo que deja a China sin tres de sus aliados europeos en seis meses."
+     "resumen": "La ultraderecha de AfD gobierna un land alemán tras la investidura de Siegmund, con el apoyo de cinco diputados de otros partidos."
     },
     {
-     "titular": "De Cos promete actuar con decisión desde el BCE para defender la estabilidad de precios",
-     "url": "https://www.lavanguardia.com/economia/20261207/11702621/cos-promete-actuar-decision-bce-defender-estabilidad-precios.html",
-     "seccion": "Economía",
-     "resumen": "De Cos asegura ante la Eurocámara que actuará con decisión por la estabilidad de precios en su camino al BCE."
+     "titular": "La progresista Alexandria Ocasio-Cortez anuncia que se presentará al Senado de EE.UU. en el 2028",
+     "url": "https://www.lavanguardia.com/internacional/20261208/11703254/progresista-alexandria-ocasio-cortez-anuncia-presentara-senado-ee-uu-2028.html",
+     "seccion": "Internacional",
+     "resumen": "Ocasio-Cortez concurrirá por el escaño senatorial de Nueva York que deja Chuck Schumer."
     },
     {
-     "titular": "Bruselas cambia las reglas sobre fusiones para favorecer la creación de grandes campeones europeos",
-     "url": "https://www.lavanguardia.com/economia/20261207/11702514/bruselas-cambia-reglas-sobre-fusiones-favorecer-grandes-campeones-europeos.html",
-     "seccion": "Economía",
-     "resumen": "Bruselas cambia criterios de fusiones para favorecer grandes grupos europeos, con innovación y transición verde como factores."
+     "titular": "El crimen de Bubito destapa cinco tramas de narcotráfico que operan en el puerto de Barcelona",
+     "url": "https://www.lavanguardia.com/sucesos/20261208/11702910/crimen-bubito-destapa-cinco-tramas-narcotrafico-operan-puerto-barcelona.html",
+     "seccion": "Sucesos",
+     "resumen": "La investigación por el crimen de Bubito saca a la luz cinco tramas de narcotráfico en el puerto de Barcelona y la detención de diez estibadores."
     },
     {
-     "titular": "El PIB de la eurozona se modera, con una Irlanda que de nuevo desvirtúa la cifra",
-     "url": "https://www.lavanguardia.com/economia/20261207/11702657/pib-eurozona-modera-irlanda-nuevo-desvirtua-cifra.html",
-     "seccion": "Economía",
-     "resumen": "La eurozona crece un 0,4% en el tercer trimestre y el empleo se estanca, con Irlanda distorsionando la cifra."
+     "titular": "Sito Miñanco pasa a disposición judicial",
+     "url": "https://www.lavanguardia.com/sucesos/20261208/11703188/sito-minanco-13-detenidos-operacion-cambados-pasan-disposicion-judicial.html",
+     "seccion": "Sucesos",
+     "resumen": "Miñanco pasa a disposición judicial en una causa centrada en la descarga de seis toneladas de cocaína."
     },
     {
      "titular": "Sito Miñanco, el narcotraficante que ni quiso dejarlo ni el sistema pudo acabar con él",
      "url": "https://www.lavanguardia.com/vida/20261207/11702857/sito-minanco-narcotraficante-quiso-dejarlo-sistema-pudo-acabar.html",
      "seccion": "Sociedad",
-     "resumen": "El arresto de Miñanco evidencia los fallos en la lucha contra el crimen organizado."
+     "resumen": "Repaso a la trayectoria de Miñanco, con cinco detenciones desde 1983, y a los fallos en la lucha contra el crimen organizado."
     },
     {
-     "titular": "Trump retirará tropas de Europa y cortará la ayuda a Ucrania si cierra el Gobierno",
-     "url": "https://www.lavanguardia.com/internacional/20261207/11702941/trump-dice-retirara-tropas-europa-otan-ucrania-asia-hay-cierre-gobierno.html",
+     "titular": "¿Qué puede hacer y qué no un gobierno en funciones?",
+     "url": "https://www.lavanguardia.com/politica/20261208/11703219/que-gobierno-funciones.html",
+     "seccion": "Política",
+     "resumen": "Explica el margen de actuación de un gobierno en funciones según la Constitución y la ley de 1997."
+    },
+    {
+     "titular": "A bordo del cayuco maldito: “Un poder nos impedía avanzar”",
+     "url": "https://www.lavanguardia.com/internacional/20261207/11702314/impedia-avanzar.html",
      "seccion": "Internacional",
-     "resumen": "Trump retirará tropas de Europa y cortará ayuda a Ucrania si no se aprueban los presupuestos federales antes del sábado."
+     "resumen": "Un superviviente relata el naufragio del cayuco de Bargny, que atribuye a un supuesto espíritu."
+    },
+    {
+     "titular": "Una negligencia llevó a niña a vivir hasta los tres años en una cárcel junto a delincuentes asesinas",
+     "url": "https://www.lavanguardia.com/vida/20261208/11703265/conmocion-irlanda-norte-nina-crio-tres-anos-carcel-delincuentes-violentas.html",
+     "seccion": "Sociedad",
+     "resumen": "Un tribunal de Irlanda del Norte constata que una niña vivió hasta los tres años en una cárcel, con efectos negativos en su desarrollo."
     }
    ]
   }
