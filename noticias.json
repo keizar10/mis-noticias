@@ -1,154 +1,157 @@
 {
- "fecha": "2026-12-07",
- "franja": "tarde",
- "generada": "2026-12-07T18:41+01:00",
+ "fecha": "2026-12-08",
+ "franja": "mañana",
+ "generada": "2026-12-08T06:29+01:00",
  "con_ia": true,
- "resumen_dia": "El PP y Vox acuerdan impulsar una comisión de investigación en el Congreso e impugnar ante la Junta Electoral Central el resultado de Melilla tras el 29-N, mientras Ferraz rechaza que se siembren dudas sobre el proceso. El PP entrega al Gobierno en funciones un documento con 93 exigencias para el traspaso de poderes, y la Moncloa responde que no atenderá peticiones ilegales. Marlaska renuncia a su acta de diputado y volverá a la carrera judicial. En el plano internacional, Eisenkot forma gobierno en Israel para reemplazar a Netanyahu y Hernández de Cos promete actuar con decisión desde el BCE.",
+ "resumen_dia": "La legislatura arranca con el foco en el reparto de fuerzas tras las elecciones generales del 29N, con el PP y Vox como ganadores y el PSOE en proceso de reorganización. Los cuatro diarios recogen también el caso Miñanco, la conducta del Gobierno en funciones ante el traspaso de poder y la amenaza de Trump de retirar tropas de Europa si no se aprueban los presupuestos federales. En economía destacan la candidatura de Hernández de Cos a la presidencia del BCE y el impuesto a la banca pendiente de convalidación.",
  "temas_comunes": [
   {
-   "titulo": "PP y Vox: comisión y impugnación en Melilla",
-   "resumen": "Ambos partidos pactan una comisión de investigación en el Congreso sobre las garantías electorales y la impugnación del resultado de Melilla ante la Junta Electoral Central. El PSOE rechaza que se siembren dudas sobre el proceso.",
+   "titulo": "Resultado del 29N y reparto del poder",
+   "resumen": "Tras las elecciones generales del 29 de noviembre, PP y Vox aparecen como ganadores. Los diarios analizan el futuro de los socios de izquierda, la reorganización del PSOE y la postura de Vox ante un eventual gobierno de coalición.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Subraya que PP y Vox cuestionan el sistema electoral tras su victoria del 29-N y que pactan impulsar la impugnación de forma coordinada.",
+     "enfoque": "Analiza la regla de los gobiernos de coalición y cómo puede afectar a los socios júnior, con Vox como caso a observar.",
      "noticias": [
       {
-       "titular": "El PP y Vox ponen en cuestión el sistema electoral tras su victoria del 29-N y pactan una comisión de investigación en el Congreso",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-y-vox-ponen-en-cuestion-el-sistema-electoral-tras-su-victoria-del-29-n-y-pactan-una-comision-de-investigacion-en-el-congreso.html",
+       "titular": "“El pez grande se come al chico”: la regla de los Gobiernos de coalición que ahora amenaza a Vox",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-08/el-pez-grande-se-come-al-chico-la-regla-de-los-gobiernos-de-coalicion-que-ahora-amenaza-a-vox.html",
+       "seccion": "Elecciones Generales"
+      },
+      {
+       "titular": "La legislatura empieza sembrando desconfianza institucional",
+       "url": "https://elpais.com/espana/2026-12-08/la-legislatura-empieza-sembrando-desconfianza-institucional.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "Manuel Chaves: “Los militantes no van a olvidar tan fácilmente la actitud de Felipe”",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-08/manuel-chaves-los-militantes-no-van-a-olvidar-tan-facilmente-la-actitud-de-felipe.html",
        "seccion": "Elecciones Generales"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Pone el foco en las supuestas irregularidades de la victoria del PSOE en Melilla y en la respuesta de Ferraz.",
+     "enfoque": "Se centra en la transición de poder, con los ministerios preparando el traspaso y el PSOE debatiendo su nueva gestora.",
      "noticias": [
       {
-       "titular": "PP y Vox impulsarán una Comisión de Investigación sobre las garantías del sistema electoral ante las \"irregularidades\" de la victoria del PSOE en Melilla",
-       "url": "https://www.elmundo.es/espana/2026/12/07/6b167b6de4d4d895318b457b.html",
+       "titular": "Moncloa se resiste a descartar el indulto a García Ortiz: \"Lo vamos a mirar\"",
+       "url": "https://www.elmundo.es/espana/2026/12/07/6b16d38d21efa0696a8b4576.html",
        "seccion": "PP"
       },
       {
-       "titular": "El ex senador del PP al que ya le robaron unas elecciones en Melilla: \"Aberchán es el califa de los musulmanes. Y su partido gobernará después de mayo\"",
-       "url": "https://www.elmundo.es/cronica/2026/12/07/6b12ee31fc6c83d9748b45ad.html",
-       "seccion": "Melilla"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Destaca la creación de la comisión por las sospechas en materia censal y el voto exterior (CERA).",
-     "noticias": [
-      {
-       "titular": "PP y Vox impugnarán el resultado de Melilla y crearán una Comisión de Investigación de las garantías electorales",
-       "url": "https://www.abc.es/espana/pp-vox-impugnaran-ante-jec-resultado-melilla-20261207102735-nt.html",
-       "seccion": ""
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Presenta el acuerdo de forma breve, centrado en la investigación del sistema y la impugnación.",
-     "noticias": [
-      {
-       "titular": "PP y Vox acuerdan investigar el sistema electoral e impugnar la votación en Melilla",
-       "url": "https://www.lavanguardia.com/politica/20261207/11702564/pp-vox-acuerdan-impulsar-investigacion-sobre-irregularidades-electorales-censo.html",
-       "seccion": "Política"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Exigencias del PP para el traspaso de poderes",
-   "resumen": "El PP ha remitido al Gobierno en funciones un documento con 93 exigencias para el traspaso de poderes. La Moncloa responde que no atenderá peticiones ilegales o insidiosas y que el traspaso será ejemplar.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Recoge que el PP exige conocer de antemano las decisiones del Consejo de Ministros en funciones y la advertencia de La Moncloa.",
-     "noticias": [
-      {
-       "titular": "El PP exige a Sánchez conocer de antemano las decisiones que llevará en funciones al Consejo de Ministros",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-exige-a-sanchez-conocer-de-antemano-las-decisiones-que-llevara-en-funciones-al-consejo-de-ministros.html",
-       "seccion": "Elecciones Generales"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Detalla contenidos concretos del documento, como no contratar, no tocar la SEPI, no indultar y entregar información presupuestaria.",
-     "noticias": [
-      {
-       "titular": "Las 93 exigencias de Feijóo a Sánchez para el traspaso de poderes: no tocar el Estado, no indultar y una radiografía total de las cuentas",
-       "url": "https://www.elmundo.es/espana/2026/12/06/6b159cebe4d4d803488b457c.html",
-       "seccion": "España"
+       "titular": "Jordi Sevilla: \"El PSOE ya no puede ser un enjambre de abejas girando en torno al puto amo\"",
+       "url": "https://www.elmundo.es/espana/2026/12/07/6b16d3d821efa04e2a8b4581.html",
+       "seccion": "PSOE"
       },
       {
-       "titular": "El Gobierno en funciones replica al PP que no aceptará exigencias \"ilegales o insidiosas\" y que hará un traspaso de poderes \"ejemplar\"",
-       "url": "https://www.elmundo.es/espana/2026/12/07/6b169801fc6c83ea768b456d.html",
-       "seccion": "Pedro Sánchez"
+       "titular": "El final de la escapada de Marlaska, el ministro más longevo (y abrasado) de Sánchez",
+       "url": "https://www.elmundo.es/espana/2026/12/08/6b12d67dfc6c83aa778b457e.html",
+       "seccion": "Artículos Quico Alsedo"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Publica el documento íntegro tras acusar a Moncloa de filtrarlo, con sus ocho bloques de exigencias.",
+     "enfoque": "Destaca el desgaste del Frente Amplio tras los resultados y el reto de las pensiones para el próximo Gobierno.",
      "noticias": [
       {
-       "titular": "El PP publica el documento íntegro con sus 93 exigencias para el traspaso de poderes tras acusar a Moncloa de filtrarlo",
-       "url": "https://www.abc.es/espana/pp-publica-documento-integro-exigencias-traspaso-poderes-20261207132008-nt.html",
+       "titular": "El Frente Amplio se resquebraja por las fugas de sus socios regionalistas",
+       "url": "https://www.abc.es/espana/frente-amplio-resquebraja-fugas-socios-regionalistas-20261207013636-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "El reto de las pensiones: garantizar 10,6 millones de nóminas con un déficit superior a 60.000 millones",
+       "url": "https://www.abc.es/economia/reto-pensiones-garantizar-millones-nominas-deficit-superior-20261208213955-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Los deberes del próximo Ministerio del Interior: agresiones y profesión de riesgo",
+       "url": "https://www.abc.es/espana/deberes-proximo-ministerio-interior-agresiones-profesion-riesgo-20261208013614-nt.html",
        "seccion": ""
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Enmarca la noticia en la respuesta del Gobierno, que rechaza atender peticiones ilegales.",
+     "enfoque": "Señala que PP y Vox ganaron con claridad y recoge la comisión conjunta para investigar el sistema electoral.",
      "noticias": [
       {
-       "titular": "El PP envía al Gobierno un documento con 93 exigencias para el traspaso de poder",
-       "url": "https://www.lavanguardia.com/politica/20261207/11702542/pp-envia-gobierno-documento-93-exigencias-traspaso.html",
+       "titular": "PP y Vox dudan del sistema electoral y crearán una comisión para investigarlo",
+       "url": "https://www.lavanguardia.com/politica/20261208/11702963/pp-vox-dudan-sistema-electoral-crearan-comision-investigarlo.html",
        "seccion": "Política"
+      },
+      {
+       "titular": "Levantar o pisar alfombras",
+       "url": "https://www.lavanguardia.com/opinion/20261208/11702962/levantar-pisar-alfombras.html",
+       "seccion": "Opinión"
       }
      ]
     }
    ]
   },
   {
-   "titulo": "Marlaska renuncia al acta de diputado",
-   "resumen": "El ministro del Interior, Fernando Grande-Marlaska, no recogerá su acta de diputado y volverá a la carrera judicial, adscrito dos años a la Presidencia del Tribunal Supremo antes de reincorporarse a la Audiencia Nacional.",
+   "titulo": "Caso Miñanco",
+   "resumen": "El narcotraficante Sito Miñanco, condenado a 17 años de cárcel en una sentencia no firme, ha sido detenido de nuevo por un alijo de cinco toneladas de cocaína. La Audiencia Nacional rechazó su encarcelamiento provisional.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Detalla el periodo de dos años adscrito a la Presidencia del Supremo sin ejercer funciones jurisdiccionales.",
+     "enfoque": "Recoge la decisión de la Audiencia Nacional de no enviarlo a prisión provisional pese a la petición de la Fiscalía.",
      "noticias": [
       {
-       "titular": "Marlaska renuncia a recoger el acta de diputado y volverá a la carrera judicial",
-       "url": "https://elpais.com/espana/2026-12-07/marlaska-renuncia-a-recoger-el-acta-de-diputado-y-volvera-a-la-carrera-judicial.html",
+       "titular": "La Audiencia Nacional denegó la petición de la Fiscalía de encarcelar a Miñanco tras su última condena a 17 años de cárcel",
+       "url": "https://elpais.com/espana/2026-12-08/la-audiencia-nacional-denego-la-peticion-de-la-fiscalia-de-encarcelar-a-minanco-tras-su-ultima-condena-a-17-anos-de-carcel.html",
        "seccion": "España"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Señala que concurrió como número cinco del PSOE por Madrid.",
+     "enfoque": "Repasa su trayectoria desde el contrabando de tabaco y explica que los beneficios penitenciarios y los retrasos judiciales le permitieron seguir delinquiendo.",
      "noticias": [
       {
-       "titular": "Marlaska no recogerá su acta de diputado y se incorporará al Tribunal Supremo",
-       "url": "https://www.elmundo.es/espana/2026/12/07/6b16a0f2e85eceb2488b4591.html",
-       "seccion": "Fernando Grande-Marlaska"
+       "titular": "Sito Miñanco, de vuelta al narco tras recurrir su sentencia a 17 años de cárcel: \"No me arrepiento de nada\"",
+       "url": "https://www.elmundo.es/espana/2026/12/07/6b16f152fc6c8382248b4578.html",
+       "seccion": "Sito Miñanco"
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Recuerda que el juez era ministro del Interior desde la llegada de Sánchez a la Moncloa en 2018.",
+     "enfoque": "Pone el acento en los fallos de la lucha contra el crimen organizado que evidencia su arresto.",
      "noticias": [
       {
-       "titular": "Marlaska no recogerá su acta de diputado y se incorporará al Tribunal Supremo",
-       "url": "https://www.lavanguardia.com/politica/20261207/11702704/marlaska-renuncia-acta-diputado-incorporara-tribunal-supremo.html",
-       "seccion": "Política"
+       "titular": "Sito Miñanco, el narcotraficante que ni quiso dejarlo ni el sistema pudo acabar con él",
+       "url": "https://www.lavanguardia.com/vida/20261207/11702857/sito-minanco-narcotraficante-quiso-dejarlo-sistema-pudo-acabar.html",
+       "seccion": "Sociedad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Trump, presupuestos y amenaza de cierre del Gobierno",
+   "resumen": "Trump vincula la negociación presupuestaria federal a la retirada de tropas de Europa y a la ayuda a Ucrania si se produce un cierre del Gobierno, con plazo el sábado.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca la advertencia de Trump a los demócratas y recuerda que sería el cuarto cierre desde su vuelta a la Casa Blanca.",
+     "noticias": [
+      {
+       "titular": "Trump chantajea a los Demócratas en la negociación presupuestaria: \"Si fuerzan un cierre del Gobierno, nos veremos obligados a retirar nuestras tropas, incluidas Ucrania y la OTAN\"",
+       "url": "https://www.elmundo.es/internacional/2026/12/07/6b170e4cfdddff15458b4573.html",
+       "seccion": "Estados Unidos"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Presenta la amenaza como una condición ligada al cierre del Gobierno, con fecha límite fijada el sábado.",
+     "noticias": [
+      {
+       "titular": "Trump retirará tropas de Europa y cortará la ayuda a Ucrania si cierra el Gobierno",
+       "url": "https://www.lavanguardia.com/internacional/20261207/11702941/trump-dice-retirara-tropas-europa-otan-ucrania-asia-hay-cierre-gobierno.html",
+       "seccion": "Internacional"
       }
      ]
     }
@@ -156,44 +159,22 @@
   },
   {
    "titulo": "Hernández de Cos y el BCE",
-   "resumen": "Pablo Hernández de Cos comparece ante el Parlamento Europeo como candidato a presidir el BCE y promete actuar con decisión si la situación lo requiere para garantizar la estabilidad de precios.",
+   "resumen": "El exgobernador Hernández de Cos ha comparecido en el Parlamento Europeo para aspirar a la presidencia del BCE, con respaldo transversal de los grupos.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Recoge su compromiso con el control de la inflación en un mundo volátil ante la Comisión de Economía.",
+     "enfoque": "Subraya que todos los grupos fueron amables en la comparecencia y recoge la valoración del propio candidato.",
      "noticias": [
       {
-       "titular": "Hernández de Cos se compromete con el control de la inflación: “En un mundo volátil, garantizar la estabilidad de precios es aún más importante”",
-       "url": "https://elpais.com/economia/2026-12-07/hernandez-de-cos-detalla-ante-el-parlamento-europeo-sus-prioridades-al-frente-del-bce.html",
+       "titular": "Cos supera con holgura su primer examen en la Eurocámara: “¿He sobrevivido?”",
+       "url": "https://elpais.com/economia/2026-12-08/cos-supera-con-holgura-su-primer-examen-en-la-eurocamara-he-sobrevivido.html",
        "seccion": "Economía"
       }
      ]
     },
     {
-     "medio": "elmundo",
-     "enfoque": "Describe una gestión de perfil halcón, con respaldo a la subida de tipos de Lagarde y crítica a la deuda pública.",
-     "noticias": [
-      {
-       "titular": "Así será la gestión de Hernández de Cos al frente del BCE: actuará \"con contundencia\" ante la inflación y ve \"crítico\" que los países rebajen su deuda pública",
-       "url": "https://www.elmundo.es/economia/2026/12/07/6b16c4a221efa01c1d8b4590.html",
-       "seccion": "Artículos Daniel Viaña"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Destaca la promesa de actuar con decisión si la situación lo requiere, interpretada como referencia a Draghi.",
-     "noticias": [
-      {
-       "titular": "Hernández de Cos promete «actuar con decisión» en el BCE «si la situación lo requiere»",
-       "url": "https://www.abc.es/economia/hernandez-cos-promete-actuar-decision-bce-situacion-20261207154018-nt.html",
-       "seccion": ""
-      }
-     ]
-    },
-    {
      "medio": "lavanguardia",
-     "enfoque": "Lo presenta como primera prueba en su camino hacia la presidencia del BCE.",
+     "enfoque": "Subraya su compromiso de actuar con decisión para defender la estabilidad de precios.",
      "noticias": [
       {
        "titular": "De Cos promete actuar con decisión desde el BCE para defender la estabilidad de precios",
@@ -205,44 +186,28 @@
    ]
   },
   {
-   "titulo": "Eisenkot forma gobierno en Israel",
-   "resumen": "Gadi Eisenkot anuncia la formación de un gobierno en minoría para reemplazar a Netanyahu, con apoyo árabe para la investidura según El País y con un acuerdo con ultraortodoxos según La Vanguardia.",
+   "titulo": "Cambios políticos en Europa y Gobiernos afines a China",
+   "resumen": "La caída de Pedro Sánchez se suma a la salida de Orbán en Hungría y de Vucic en Serbia, según La Vanguardia. ABC describe la pérdida de peso de la socialdemocracia en la UE.",
    "medios": [
     {
-     "medio": "elpais",
-     "enfoque": "Subraya el carácter de emergencia del Ejecutivo en minoría y el apoyo árabe para la investidura.",
-     "noticias": [
-      {
-       "titular": "Eisenkot anuncia un Gobierno en Israel para reemplazar a Netanyahu",
-       "url": "https://elpais.com/internacional/2026-12-06/eisenkot-anuncia-un-gobierno-en-israel-para-reemplazar-a-netanyahu.html",
-       "seccion": "Gadi Eisenkot​"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Recoge la acusación del ministro de Defensa Katz de apresurarse por un posible ataque a Irán y la réplica de Eisenkot.",
-     "noticias": [
-      {
-       "titular": "El ministro de Defensa israelí acusa a Eisenkot de \"apresurarse\" a la investidura de Gobierno para evitar un posible ataque en Irán",
-       "url": "https://www.elmundo.es/internacional/2026/12/07/6b16e02ee4d4d86e7f8b456d.html",
-       "seccion": "Israel"
-      }
-     ]
-    },
-    {
      "medio": "lavanguardia",
-     "enfoque": "Destaca el acuerdo con los ultraortodoxos para no depender de los partidos árabes y el efecto sobre Netanyahu.",
+     "enfoque": "Enmarca la pérdida de aliados europeos de China en seis meses.",
      "noticias": [
       {
-       "titular": "Eisenkot anuncia que ha formado gobierno y deja a Netanyahu al borde de la salida",
-       "url": "https://www.lavanguardia.com/internacional/20261206/11702275/eisenkot-apura-horas-desbancar-netanyahu.html",
+       "titular": "China pierde en seis meses a sus tres mejores aliados en Europa",
+       "url": "https://www.lavanguardia.com/internacional/20261207/11702572/china-pierde-seis-meses-tres-mejores-aliados-europa.html",
        "seccion": "Internacional"
-      },
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Plantea el giro político europeo y la reducción de la socialdemocracia a tres gobiernos.",
+     "noticias": [
       {
-       "titular": "Eisenkot se da más días para formar gobierno y busca ampliar sus apoyos",
-       "url": "https://www.lavanguardia.com/internacional/20261207/11702802/eisenkot-da-mas-dias-formar-gobierno-busca-ampliar-apoyos.html",
-       "seccion": "Internacional"
+       "titular": "¿Por qué Europa vive un giro político que solo se ve una vez por generación?",
+       "url": "https://www.abc.es/internacional/pedro-rodriguez-europa-vive-giro-politico-solo-vez-generacion-20261208013947-nt.html",
+       "seccion": ""
       }
      ]
     }
@@ -253,220 +218,214 @@
   {
    "medio": "elpais",
    "nombre": "El País",
-   "resumen": "Prioriza la actualidad política nacional, con el sistema electoral, la derechización del electorado y la salida de Marlaska. Incluye también casos judiciales y noticias económicas e internacionales.",
+   "resumen": "Pone el foco en la legislatura que empieza, con la desconfianza institucional y la dinámica de los gobiernos de coalición. Incluye también casos judiciales y la vivienda en Madrid.",
    "noticias": [
     {
-     "titular": "El PP exige a Sánchez conocer de antemano las decisiones que llevará en funciones al Consejo de Ministros",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-exige-a-sanchez-conocer-de-antemano-las-decisiones-que-llevara-en-funciones-al-consejo-de-ministros.html",
+     "titular": "“El pez grande se come al chico”: la regla de los Gobiernos de coalición que ahora amenaza a Vox",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-08/el-pez-grande-se-come-al-chico-la-regla-de-los-gobiernos-de-coalicion-que-ahora-amenaza-a-vox.html",
      "seccion": "Elecciones Generales",
-     "resumen": "El PP pide al Gobierno en funciones conocer de antemano las decisiones del Consejo de Ministros, y la Moncloa responde que no atenderá peticiones ilegales."
+     "resumen": "Análisis de cómo los gobiernos de coalición suelen penalizar a los socios menores, con Vox como caso a vigilar tras las elecciones."
     },
     {
-     "titular": "El PP y Vox ponen en cuestión el sistema electoral tras su victoria del 29-N y pactan una comisión de investigación en el Congreso",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-y-vox-ponen-en-cuestion-el-sistema-electoral-tras-su-victoria-del-29-n-y-pactan-una-comision-de-investigacion-en-el-congreso.html",
-     "seccion": "Elecciones Generales",
-     "resumen": "PP y Vox impulsan una comisión de investigación en el Congreso y la impugnación del resultado electoral de Melilla ante la Junta Electoral Central."
-    },
-    {
-     "titular": "Marlaska renuncia a recoger el acta de diputado y volverá a la carrera judicial",
-     "url": "https://elpais.com/espana/2026-12-07/marlaska-renuncia-a-recoger-el-acta-de-diputado-y-volvera-a-la-carrera-judicial.html",
+     "titular": "La legislatura empieza sembrando desconfianza institucional",
+     "url": "https://elpais.com/espana/2026-12-08/la-legislatura-empieza-sembrando-desconfianza-institucional.html",
      "seccion": "España",
-     "resumen": "Marlaska no recogerá su acta y volverá a la carrera judicial tras dos años adscrito a la Presidencia del Supremo sin funciones jurisdiccionales."
+     "resumen": "Reflexión sobre el descrédito institucional con el que arranca la legislatura y su aprovechamiento por la antipolítica."
     },
     {
-     "titular": "La derechización ideológica: así es el viraje silencioso que ha impulsado al PP y a Vox",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-07/la-derechizacion-ideologica-asi-es-el-viraje-silencioso-que-ha-impulsado-al-pp-y-a-vox.html",
+     "titular": "Manuel Chaves: “Los militantes no van a olvidar tan fácilmente la actitud de Felipe”",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-08/manuel-chaves-los-militantes-no-van-a-olvidar-tan-facilmente-la-actitud-de-felipe.html",
      "seccion": "Elecciones Generales",
-     "resumen": "Las encuestas muestran un desplazamiento hacia posiciones de derecha en asuntos clave, según análisis de un sociólogo."
+     "resumen": "Entrevista a Manuel Chaves sobre la adaptación del PSOE a la oposición tras la actitud de Felipe González."
     },
     {
-     "titular": "Eisenkot anuncia un Gobierno en Israel para reemplazar a Netanyahu",
-     "url": "https://elpais.com/internacional/2026-12-06/eisenkot-anuncia-un-gobierno-en-israel-para-reemplazar-a-netanyahu.html",
-     "seccion": "Gadi Eisenkot​",
-     "resumen": "Eisenkot anuncia un Gobierno en minoría de emergencia para sustituir a Netanyahu, con apoyo árabe para la investidura."
+     "titular": "La Audiencia Nacional denegó la petición de la Fiscalía de encarcelar a Miñanco tras su última condena a 17 años de cárcel",
+     "url": "https://elpais.com/espana/2026-12-08/la-audiencia-nacional-denego-la-peticion-de-la-fiscalia-de-encarcelar-a-minanco-tras-su-ultima-condena-a-17-anos-de-carcel.html",
+     "seccion": "España",
+     "resumen": "La Audiencia Nacional rechaza enviar a prisión provisional a Miñanco, pese a la petición de la Fiscalía; la condena no es firme."
     },
     {
-     "titular": "Hernández de Cos se compromete con el control de la inflación: “En un mundo volátil, garantizar la estabilidad de precios es aún más importante”",
-     "url": "https://elpais.com/economia/2026-12-07/hernandez-de-cos-detalla-ante-el-parlamento-europeo-sus-prioridades-al-frente-del-bce.html",
+     "titular": "La Cámara de Cuentas alerta de la “urgente” necesidad de vivienda protegida en Madrid y pide “medidas extraordinarias”",
+     "url": "https://elpais.com/espana/madrid/2026-12-08/la-camara-de-cuentas-alerta-de-la-urgente-necesidad-de-vivienda-protegida-en-madrid-y-pide-medidas-extraordinarias.html",
+     "seccion": "Vivienda",
+     "resumen": "La Cámara de Cuentas de Madrid reclama medidas extraordinarias de vivienda protegida ante la situación de hogares de renta media."
+    },
+    {
+     "titular": "Cos supera con holgura su primer examen en la Eurocámara: “¿He sobrevivido?”",
+     "url": "https://elpais.com/economia/2026-12-08/cos-supera-con-holgura-su-primer-examen-en-la-eurocamara-he-sobrevivido.html",
      "seccion": "Economía",
-     "resumen": "Hernández de Cos se compromete ante la Eurocámara a garantizar la estabilidad de precios en un contexto volátil."
+     "resumen": "Hernández de Cos supera su comparecencia en la Eurocámara, sin críticas relevantes de los grupos, en su camino a la presidencia del BCE."
     },
     {
-     "titular": "SpaceX y Tesla cancelan su fusión tras discrepar en las condiciones de la operación",
-     "url": "https://elpais.com/economia/2026-12-07/spacex-y-tesla-cancelan-su-fusion-tras-discrepar-en-las-condiciones-de-la-operacion.html",
-     "seccion": "Economía",
-     "resumen": "SpaceX y Tesla cancelan su fusión por discrepancias en la valoración de cada compañía; las acciones de Tesla caen en Wall Street."
+     "titular": "La vida bajo el asedio de los drones en el último 10% del Donbás en manos de Ucrania",
+     "url": "https://elpais.com/internacional/2026-12-08/la-vida-bajo-el-asedio-de-los-drones-en-el-ultimo-10-del-donbas-en-manos-de-ucrania.html",
+     "seccion": "Ucrania",
+     "resumen": "Crónica sobre la vida en las ciudades del Donbás bajo asedio de drones, en el frente del avance ruso."
     },
     {
      "titular": "La extrema derecha de Alemania aspira a formar su primer Gobierno frente a un cordón sanitario roto",
      "url": "https://elpais.com/internacional/2026-12-07/la-extrema-derecha-de-alemania-aspira-a-formar-su-primer-gobierno-frente-a-un-cordon-sanitario-roto.html",
      "seccion": "Alemania",
-     "resumen": "Ulrich Siegmund, de AfD, se somete a votación para presidir Sajonia-Anhalt, lo que podría suponer el primer gobierno de extrema derecha en Alemania."
+     "resumen": "AfD se somete a votación para presidir el land de Sajonia-Anhalt, lo que podría suponer su primer gobierno regional."
     }
    ]
   },
   {
    "medio": "elmundo",
    "nombre": "El Mundo",
-   "resumen": "Destaca la política nacional con el documento del PP, la comisión sobre Melilla y el CIS. Concede también espacio a la política internacional, con Ucrania, Israel e Irán.",
+   "resumen": "Prioriza la transición de poder hacia el PP, con el Gobierno en funciones preparando documentos y la reorganización del PSOE. Mantiene también temas judiciales y de cultura.",
    "noticias": [
     {
-     "titular": "Las 93 exigencias de Feijóo a Sánchez para el traspaso de poderes: no tocar el Estado, no indultar y una radiografía total de las cuentas",
-     "url": "https://www.elmundo.es/espana/2026/12/06/6b159cebe4d4d803488b457c.html",
-     "seccion": "España",
-     "resumen": "El PP reclama a Sánchez 93 exigencias para el traspaso de poderes, como no tocar la SEPI, no indultar y entregar información presupuestaria."
-    },
-    {
-     "titular": "PP y Vox impulsarán una Comisión de Investigación sobre las garantías del sistema electoral ante las \"irregularidades\" de la victoria del PSOE en Melilla",
-     "url": "https://www.elmundo.es/espana/2026/12/07/6b167b6de4d4d895318b457b.html",
+     "titular": "Feijóo exige a Sánchez los nombres de los 100 mayores agraciados con los Fondos UE y los importes recibidos",
+     "url": "https://www.elmundo.es/espana/2026/12/07/6b16d3ba21efa0cf278b4576.html",
      "seccion": "PP",
-     "resumen": "PP y Vox crean una comisión sobre las garantías electorales por las irregularidades atribuidas a Melilla; Ferraz rechaza sembrar dudas."
+     "resumen": "Feijóo pide al Gobierno en funciones las cuentas del Plan de Recuperación y la lista de beneficiarios de los fondos europeos."
     },
     {
-     "titular": "El Gobierno en funciones replica al PP que no aceptará exigencias \"ilegales o insidiosas\" y que hará un traspaso de poderes \"ejemplar\"",
-     "url": "https://www.elmundo.es/espana/2026/12/07/6b169801fc6c83ea768b456d.html",
-     "seccion": "Pedro Sánchez",
-     "resumen": "El Gobierno en funciones rechaza exigencias ilegales o insidiosas y prepara un traspaso de poderes que describe como ejemplar."
+     "titular": "Moncloa se resiste a descartar el indulto a García Ortiz: \"Lo vamos a mirar\"",
+     "url": "https://www.elmundo.es/espana/2026/12/07/6b16d38d21efa0696a8b4576.html",
+     "seccion": "PP",
+     "resumen": "Moncloa no descarta el indulto a García Ortiz, mientras los ministerios preparan informes para el traspaso de poder."
     },
     {
-     "titular": "Marlaska no recogerá su acta de diputado y se incorporará al Tribunal Supremo",
-     "url": "https://www.elmundo.es/espana/2026/12/07/6b16a0f2e85eceb2488b4591.html",
-     "seccion": "Fernando Grande-Marlaska",
-     "resumen": "Marlaska no recogerá su acta de diputado y se reincorporará al Tribunal Supremo."
+     "titular": "Jordi Sevilla: \"El PSOE ya no puede ser un enjambre de abejas girando en torno al puto amo\"",
+     "url": "https://www.elmundo.es/espana/2026/12/07/6b16d3d821efa04e2a8b4581.html",
+     "seccion": "PSOE",
+     "resumen": "Jordi Sevilla apoya la nueva gestora del PSOE y sostiene que el sanchismo ha quedado atrás."
     },
     {
-     "titular": "El final del Proyecto Tezanos, la realidad demoscópica paralela que acabó con el 29-N: \"Va a ser difícil escribir la historia de España con los datos del CIS\"",
-     "url": "https://www.elmundo.es/papel/historias/2026/12/06/6b143ec1e4d4d86f548b456e.html",
-     "seccion": "Artículos Juan Diego Madueño",
-     "resumen": "Juan Diego Madueño defiende su gestión al frente del CIS en el periodo final de Tezanos, con críticas de sociólogos sobre el uso del organismo."
+     "titular": "El final de la escapada de Marlaska, el ministro más longevo (y abrasado) de Sánchez",
+     "url": "https://www.elmundo.es/espana/2026/12/08/6b12d67dfc6c83aa778b457e.html",
+     "seccion": "Artículos Quico Alsedo",
+     "resumen": "Balance de la etapa de Marlaska al frente de Interior, con reprobaciones y polémicas acumuladas."
     },
     {
-     "titular": "El ministro de Defensa israelí acusa a Eisenkot de \"apresurarse\" a la investidura de Gobierno para evitar un posible ataque en Irán",
-     "url": "https://www.elmundo.es/internacional/2026/12/07/6b16e02ee4d4d86e7f8b456d.html",
-     "seccion": "Israel",
-     "resumen": "Katz acusa a Eisenkot de precipitar la investidura por un posible ataque a Irán; Eisenkot replica que la seguridad no se decidirá por motivos políticos."
+     "titular": "Sito Miñanco, de vuelta al narco tras recurrir su sentencia a 17 años de cárcel: \"No me arrepiento de nada\"",
+     "url": "https://www.elmundo.es/espana/2026/12/07/6b16f152fc6c8382248b4578.html",
+     "seccion": "Sito Miñanco",
+     "resumen": "Trayectoria de Miñanco y su nueva detención por un alijo de cocaína, pese a su condena a 17 años recurrida."
     },
     {
-     "titular": "Zelenski defiende que Ucrania quede bajo el 'paraguas nuclear' del Reino Unido y le advierte de que \"Rusia os odia\"",
-     "url": "https://www.elmundo.es/internacional/2026/12/07/6b169471fdddff87508b4585.html",
-     "seccion": "Ucrania",
-     "resumen": "Zelenski pide que Ucrania quede bajo el paraguas nuclear británico, y Londres anuncia más misiles de crucero para Kiev."
+     "titular": "Trump chantajea a los Demócratas en la negociación presupuestaria: \"Si fuerzan un cierre del Gobierno, nos veremos obligados a retirar nuestras tropas, incluidas Ucrania y la OTAN\"",
+     "url": "https://www.elmundo.es/internacional/2026/12/07/6b170e4cfdddff15458b4573.html",
+     "seccion": "Estados Unidos",
+     "resumen": "Trump condiciona la negociación presupuestaria a la retirada de tropas de Europa y a la ayuda a Ucrania en caso de cierre."
     },
     {
-     "titular": "Shirin Ebadi, Premio Nobel de la Paz: \"El gobierno de Irán es hoy más peligroso que el de Corea del Norte. Espero no tener que presenciar otro Hitler\"",
-     "url": "https://www.elmundo.es/la-lectura/2026/12/06/6b095cbae4d4d8fc078b459a.html",
-     "seccion": "Irán",
-     "resumen": "Shirin Ebadi, Nobel de la Paz, afirma que el régimen iraní es más peligroso que el norcoreano y apoya la intervención estadounidense."
+     "titular": "Las dos vías de entrada laboral de inmigrantes que quiere cerrar Vox aportan casi 900.000 cotizantes a la Seguridad Social",
+     "url": "https://www.elmundo.es/economia/2026/12/08/6b12ac1ee4d4d8e4358b4582.html",
+     "seccion": "Artículos Cristina Alonso",
+     "resumen": "Vox propone suprimir el arraigo y las regularizaciones masivas; estas vías aportan casi 900.000 cotizantes."
+    },
+    {
+     "titular": "Dos años después de la caída de Asad, la recuperación en Siria sigue muy lejos",
+     "url": "https://www.elmundo.es/internacional/2026/12/08/6b12cb32e4d4d850428b4595.html",
+     "seccion": "Siria",
+     "resumen": "Dos años después de la caída de Asad, Siria afronta una recuperación lenta por la crisis económica y las incursiones israelíes."
     }
    ]
   },
   {
    "medio": "abc",
    "nombre": "ABC",
-   "resumen": "Combina la política con noticias de sociedad y cultura, y dedica espacio a la información deportiva. Recoge el documento íntegro del PP y la comisión sobre Melilla.",
+   "resumen": "Combina política nacional, con el foco en el Frente Amplio y las pensiones, con temas internacionales y de sociedad. Dedica espacio también a la socialdemocracia europea.",
    "noticias": [
     {
-     "titular": "El PP publica el documento íntegro con sus 93 exigencias para el traspaso de poderes tras acusar a Moncloa de filtrarlo",
-     "url": "https://www.abc.es/espana/pp-publica-documento-integro-exigencias-traspaso-poderes-20261207132008-nt.html",
+     "titular": "El Frente Amplio se resquebraja por las fugas de sus socios regionalistas",
+     "url": "https://www.abc.es/espana/frente-amplio-resquebraja-fugas-socios-regionalistas-20261207013636-nt.html",
      "seccion": "",
-     "resumen": "El PP publica el texto íntegro de sus 93 exigencias para el traspaso de poderes, tras acusar a Moncloa de filtrarlo."
+     "resumen": "El Frente Amplio sufre fugas de socios regionales tras los resultados del 29N y las tensiones internas del espacio."
     },
     {
-     "titular": "PP y Vox impugnarán el resultado de Melilla y crearán una Comisión de Investigación de las garantías electorales",
-     "url": "https://www.abc.es/espana/pp-vox-impugnaran-ante-jec-resultado-melilla-20261207102735-nt.html",
+     "titular": "El reto de las pensiones: garantizar 10,6 millones de nóminas con un déficit superior a 60.000 millones",
+     "url": "https://www.abc.es/economia/reto-pensiones-garantizar-millones-nominas-deficit-superior-20261208213955-nt.html",
      "seccion": "",
-     "resumen": "PP y Vox impulsan una comisión sobre garantías electorales y la impugnación de Melilla, con foco en el voto exterior y el censo."
+     "resumen": "El sistema de pensiones afronta un déficit superior a 60.000 millones y el reto de las nóminas del baby boom."
     },
     {
-     "titular": "Juan Lobato, sobre el relevo de Sánchez: «El nuevo liderazgo va a ser mucho más coral»",
-     "url": "https://www.abc.es/play/television/noticias/juan-lobato-sobre-relevo-pedro-sanchez-frentre-20261207170046-nt.html",
+     "titular": "¿Por qué Europa vive un giro político que solo se ve una vez por generación?",
+     "url": "https://www.abc.es/internacional/pedro-rodriguez-europa-vive-giro-politico-solo-vez-generacion-20261208013947-nt.html",
      "seccion": "",
-     "resumen": "Juan Lobato habla del nuevo liderazgo del PSOE tras la dimisión de Sánchez como líder y su renuncia al acta."
+     "resumen": "La socialdemocracia en la UE queda reducida a tres gobiernos, con Dinamarca, Lituania y Malta."
     },
     {
-     "titular": "Hernández de Cos promete «actuar con decisión» en el BCE «si la situación lo requiere»",
-     "url": "https://www.abc.es/economia/hernandez-cos-promete-actuar-decision-bce-situacion-20261207154018-nt.html",
+     "titular": "El PSOE ganó en el barrio más peligroso de Ceuta donde alababan a la Delegada del Gobierno",
+     "url": "https://www.abc.es/espana/delegada-gobierno-melilla-fotografio-varios-delincuentes-mayor-20261208013655-nt.html",
      "seccion": "",
-     "resumen": "Hernández de Cos promete actuar con decisión en el BCE si la situación lo requiere, en su primera comparecencia ante la Eurocámara."
+     "resumen": "Análisis del voto en Melilla el 29N, con el PSOE ganando en los barrios periféricos con mayor población musulmana."
     },
     {
-     "titular": "Musk renuncia a fusionar Tesla y SpaceX tras fracasar las negociaciones",
-     "url": "https://www.abc.es/economia/tesla-spacex-cancelan-negociaciones-fusion-20261207132112-nt.html",
+     "titular": "Los deberes del próximo Ministerio del Interior: agresiones y profesión de riesgo",
+     "url": "https://www.abc.es/espana/deberes-proximo-ministerio-interior-agresiones-profesion-riesgo-20261208013614-nt.html",
      "seccion": "",
-     "resumen": "Musk da por concluidas las negociaciones de fusión entre Tesla y SpaceX sin acuerdo sobre sus valoraciones."
+     "resumen": "Retos del próximo Ministerio del Interior en materia de agresiones a agentes y profesión de riesgo."
     },
     {
-     "titular": "La felicitación navideña de los Reyes y sus hijas",
-     "url": "https://www.abc.es/espana/casa-real/felicitacion-navidena-reyes-hijas-serenidad-paz-abordar-20261207103600-nt.html",
+     "titular": "El odio a los cristianos prende entre el sionismo más radical a la sombra de Netanyahu",
+     "url": "https://www.abc.es/internacional/odio-cristianos-prende-sionismo-radical-sombra-netanyahu-20261208014015-nt.html",
      "seccion": "",
-     "resumen": "Los Reyes difunden su felicitación navideña con sus hijas, con el lema de servicio, compromiso y deber."
+     "resumen": "Aumento de la violencia de colonos contra palestinos en Cisjordania, con tensiones en la región."
     },
     {
-     "titular": "Fuga de médicos a Irlanda: «Cobro 5.000 euros al mes por la mitad de trabajo»",
-     "url": "https://www.abc.es/sociedad/irlanda-nueva-tentacion-medicos-espanoles-20261207011358-nt.html",
+     "titular": "Tres furgonetas llevaron votantes desde la frontera a cada colegio electoral melillense",
+     "url": "https://www.abc.es/espana/tres-furgonetas-trasladaban-votantes-residentes-marruecos-frontera-20261208013715-nt.html",
      "seccion": "",
-     "resumen": "Una médica de familia relata su marcha a Irlanda por mejores condiciones salariales, en un reportaje sobre la fuga de médicos."
-    },
-    {
-     "titular": "Francia dará ayudas a 100.000 estudiantes para frenar las protestas",
-     "url": "https://www.abc.es/internacional/francia-busca-frenar-protestas-60000-puestos-educacion-20261207180708-nt.html",
-     "seccion": "",
-     "resumen": "Francia destinará ayudas a 100.000 estudiantes para frenar las protestas que duran cuatro meses."
+     "resumen": "Denuncia del traslado de votantes desde Marruecos a los colegios electorales de Melilla durante el 29N."
     }
    ]
   },
   {
    "medio": "lavanguardia",
    "nombre": "La Vanguardia",
-   "resumen": "Prioriza la política nacional y la internacional, con foco en Israel, la UE y la inmigración. Dedica también atención a la economía europea y a la agenda legislativa del Gobierno.",
+   "resumen": "Abre con la política nacional y la comisión sobre el sistema electoral, seguida de temas económicos europeos y la amenaza de Trump. Destaca también el caso Miñanco y la caída de aliados de China.",
    "noticias": [
     {
-     "titular": "PP y Vox acuerdan investigar el sistema electoral e impugnar la votación en Melilla",
-     "url": "https://www.lavanguardia.com/politica/20261207/11702564/pp-vox-acuerdan-impulsar-investigacion-sobre-irregularidades-electorales-censo.html",
+     "titular": "PP y Vox dudan del sistema electoral y crearán una comisión para investigarlo",
+     "url": "https://www.lavanguardia.com/politica/20261208/11702963/pp-vox-dudan-sistema-electoral-crearan-comision-investigarlo.html",
      "seccion": "Política",
-     "resumen": "PP y Vox acuerdan investigar el sistema electoral e impugnar la votación de Melilla."
-    },
-    {
-     "titular": "El PP envía al Gobierno un documento con 93 exigencias para el traspaso de poder",
-     "url": "https://www.lavanguardia.com/politica/20261207/11702542/pp-envia-gobierno-documento-93-exigencias-traspaso.html",
-     "seccion": "Política",
-     "resumen": "El PP envía al Gobierno 93 exigencias para el traspaso de poder y la Moncloa rechaza atender peticiones ilegales."
+     "resumen": "PP y Vox crearán una comisión para investigar el sistema electoral, lo que los socialistas consideran de gran gravedad."
     },
     {
      "titular": "El Gobierno confía en convalidar in extremis el impuesto a la banca",
      "url": "https://www.lavanguardia.com/economia/20261207/11702286/gobierno-confia-convalidar-in-extremis-impuesto-banca.html",
      "seccion": "Economía",
-     "resumen": "El Gobierno busca convalidar en el último momento el impuesto a la banca, junto a permisos por duelo y límites al crédito al consumo."
-    },
-    {
-     "titular": "Eisenkot anuncia que ha formado gobierno y deja a Netanyahu al borde de la salida",
-     "url": "https://www.lavanguardia.com/internacional/20261206/11702275/eisenkot-apura-horas-desbancar-netanyahu.html",
-     "seccion": "Internacional",
-     "resumen": "Eisenkot anuncia gobierno en Israel tras un acuerdo con los ultraortodoxos, dejando a Netanyahu al borde de la salida."
+     "resumen": "El Gobierno busca convalidar en extremis el impuesto a la banca, junto a permisos por duelo y límites al crédito al consumo."
     },
     {
      "titular": "China pierde en seis meses a sus tres mejores aliados en Europa",
      "url": "https://www.lavanguardia.com/internacional/20261207/11702572/china-pierde-seis-meses-tres-mejores-aliados-europa.html",
      "seccion": "Internacional",
-     "resumen": "La caída de Sánchez se suma a la de Orbán y Vucic, lo que deja a China sin tres aliados clave en Europa en seis meses."
-    },
-    {
-     "titular": "Marlaska no recogerá su acta de diputado y se incorporará al Tribunal Supremo",
-     "url": "https://www.lavanguardia.com/politica/20261207/11702704/marlaska-renuncia-acta-diputado-incorporara-tribunal-supremo.html",
-     "seccion": "Política",
-     "resumen": "Marlaska no recogerá su acta y se incorporará al Tribunal Supremo; había sido ministro del Interior desde 2018."
+     "resumen": "La salida de Sánchez se suma a la de Orbán y Vucic, lo que deja a China sin tres de sus aliados europeos en seis meses."
     },
     {
      "titular": "De Cos promete actuar con decisión desde el BCE para defender la estabilidad de precios",
      "url": "https://www.lavanguardia.com/economia/20261207/11702621/cos-promete-actuar-decision-bce-defender-estabilidad-precios.html",
      "seccion": "Economía",
-     "resumen": "De Cos promete actuar con decisión desde el BCE para defender la estabilidad de precios ante la Eurocámara."
+     "resumen": "De Cos asegura ante la Eurocámara que actuará con decisión por la estabilidad de precios en su camino al BCE."
     },
     {
-     "titular": "Trump utiliza un acuerdo extrajudicial con TikTok para sufragar su salón de baile y arco del triunfo",
-     "url": "https://www.lavanguardia.com/internacional/20261207/11702749/trump-utiliza-acuerdo-extrajudicial-tiktok-sufragar-salon-baile-arco-triunfo.html",
+     "titular": "Bruselas cambia las reglas sobre fusiones para favorecer la creación de grandes campeones europeos",
+     "url": "https://www.lavanguardia.com/economia/20261207/11702514/bruselas-cambia-reglas-sobre-fusiones-favorecer-grandes-campeones-europeos.html",
+     "seccion": "Economía",
+     "resumen": "Bruselas cambia criterios de fusiones para favorecer grandes grupos europeos, con innovación y transición verde como factores."
+    },
+    {
+     "titular": "El PIB de la eurozona se modera, con una Irlanda que de nuevo desvirtúa la cifra",
+     "url": "https://www.lavanguardia.com/economia/20261207/11702657/pib-eurozona-modera-irlanda-nuevo-desvirtua-cifra.html",
+     "seccion": "Economía",
+     "resumen": "La eurozona crece un 0,4% en el tercer trimestre y el empleo se estanca, con Irlanda distorsionando la cifra."
+    },
+    {
+     "titular": "Sito Miñanco, el narcotraficante que ni quiso dejarlo ni el sistema pudo acabar con él",
+     "url": "https://www.lavanguardia.com/vida/20261207/11702857/sito-minanco-narcotraficante-quiso-dejarlo-sistema-pudo-acabar.html",
+     "seccion": "Sociedad",
+     "resumen": "El arresto de Miñanco evidencia los fallos en la lucha contra el crimen organizado."
+    },
+    {
+     "titular": "Trump retirará tropas de Europa y cortará la ayuda a Ucrania si cierra el Gobierno",
+     "url": "https://www.lavanguardia.com/internacional/20261207/11702941/trump-dice-retirara-tropas-europa-otan-ucrania-asia-hay-cierre-gobierno.html",
      "seccion": "Internacional",
-     "resumen": "Trump usa un acuerdo extrajudicial con TikTok para financiar su salón de baile y un arco del triunfo, según denuncian congresistas."
+     "resumen": "Trump retirará tropas de Europa y cortará ayuda a Ucrania si no se aprueban los presupuestos federales antes del sábado."
     }
    ]
   }
