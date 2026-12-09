@@ -1,5 +1,10 @@
 [
  {
+  "archivo": "ediciones/2026-12-09-manana.json",
+  "fecha": "2026-12-09",
+  "franja": "mañana"
+ },
+ {
   "archivo": "ediciones/2026-12-08-tarde.json",
   "fecha": "2026-12-08",
   "franja": "tarde"
@@ -143,10 +148,5 @@
   "archivo": "ediciones/2026-11-20-manana.json",
   "fecha": "2026-11-20",
   "franja": "mañana"
- },
- {
-  "archivo": "ediciones/2026-11-19-tarde.json",
-  "fecha": "2026-11-19",
-  "franja": "tarde"
  }
 ]

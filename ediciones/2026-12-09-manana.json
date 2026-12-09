@@ -1,0 +1,511 @@
+{
+ "fecha": "2026-12-09",
+ "franja": "mañana",
+ "generada": "2026-12-09T03:12+01:00",
+ "con_ia": true,
+ "resumen_dia": "La extrema derecha de AfD accede por primera vez desde 1945 a un gobierno regional alemán, al ser investido Ulrich Siegmund presidente de Sajonia-Anhalt tras romperse el cortafuegos. En España, el foco está en la política judicial y de partidos tras las elecciones generales del 29N, con el PSOE en la oposición, y en el narcotráfico tras la detención de Sito Miñanco. En el ámbito internacional, el Pentágono prepara la retirada de tropas de Europa si EE UU entra en cierre de Gobierno, y en Francia el Gobierno de Lecornu se arriesga a una moción de censura.",
+ "temas_comunes": [
+  {
+   "titulo": "AfD gobierna Sajonia-Anhalt tras romper el cortafuegos",
+   "resumen": "El candidato de AfD, Ulrich Siegmund, ha sido investido presidente de Sajonia-Anhalt con votos de diputados de otros partidos, lo que supone el primer gobierno de ultraderecha en un land desde 1945. Merz habla de un punto de inflexión para Alemania.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Subraya que el cordón sanitario ha fallado y la reacción de los partidos alemanes, con el canciller Merz hablando de un punto de inflexión; describe también el perfil moderado en las formas de Siegmund y su gabinete solo de hombres.",
+     "noticias": [
+      {
+       "titular": "La extrema derecha llega al poder en Alemania por primera vez desde 1945 al obtener AfD la presidencia de Sajonia-Anhalt",
+       "url": "https://elpais.com/internacional/2026-12-08/la-extrema-derecha-alemana-pierde-la-primera-votacion-en-el-parlamento-para-elegir-al-presidente-de-sajonia-anhalt.html",
+       "seccion": "Alemania"
+      },
+      {
+       "titular": "Los partidos alemanes reciben con estupor al primer Gobierno de AfD: “Es el momento de la catástrofe”",
+       "url": "https://elpais.com/internacional/2026-12-08/los-partidos-alemanes-reciben-con-estupor-al-primer-gobierno-de-afd-es-el-momento-de-la-catastrofe.html",
+       "seccion": "Alemania"
+      },
+      {
+       "titular": "El líder de la ultraderechista AfD envuelve una agenda radical en simpatía y cercanía",
+       "url": "https://elpais.com/internacional/2026-12-08/el-lider-de-la-ultraderechista-afd-envuelve-una-agenda-radical-en-simpatia-y-cercania.html",
+       "seccion": "Alemania"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Destaca el dato de que cinco diputados de otros partidos respaldaron la investidura, señalando la ruptura del cortafuegos.",
+     "noticias": [
+      {
+       "titular": "La ultraderecha logra el poder en un gobierno regional alemán por primera vez desde 1945",
+       "url": "https://www.lavanguardia.com/internacional/20261208/11703167/investidura-sajonia-anhalt-ultra-siegmund-rechazado-primera-votacion-voto.html",
+       "seccion": "Internacional"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Enfoca el fin del cortafuegos desde la memoria histórica alemana y el atractivo de las promesas de AfD entre parte del electorado.",
+     "noticias": [
+      {
+       "titular": "El fin del 'cortafuegos' en una Alemania donde pesa tanto el pasado",
+       "url": "https://www.elmundo.es/internacional/2026/12/08/6b183e9f21efa0e3038b4570.html",
+       "seccion": "Alemania"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Presenta el hecho como un terremoto político y explica que llega por cinco tránsfugas tras la victoria de AfD con el 44% en septiembre.",
+     "noticias": [
+      {
+       "titular": "Terremoto político en Alemania al llegar la derecha radical de AfD al poder por cinco tránsfugas",
+       "url": "https://www.abc.es/internacional/terremoto-politico-alemania-llegar-derecha-radical-afd-20261209005856-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Sito Miñanco y la lucha contra el narcotráfico",
+   "resumen": "El narcotraficante gallego Sito Miñanco y otros detenidos han sido enviados a prisión provisional por un alijo de más de cinco toneladas de cocaína. Se cuestiona el historial de detenciones del capo.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Informa de la prisión decretada por la jueza para Miñanco y otros doce detenidos, y de que el capo solo ha contestado a su defensa.",
+     "noticias": [
+      {
+       "titular": "La jueza envía a prisión a Sito Miñanco y otros 12 detenidos por un alijo de más de cinco toneladas de cocaína",
+       "url": "https://elpais.com/espana/2026-12-08/la-jueza-decreta-ingreso-en-prision-provisional-comunicada-y-sin-fianza-para-sito-minanco.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Combina la prisión provisional sin fianza con el perfil del capo y los fallos del sistema frente al crimen organizado, y añade la red de estibadores del puerto de Barcelona.",
+     "noticias": [
+      {
+       "titular": "Prisión provisional y sin fianza para Sito Miñanco",
+       "url": "https://www.lavanguardia.com/sucesos/20261208/11703188/sito-minanco-13-detenidos-operacion-cambados-pasan-disposicion-judicial.html",
+       "seccion": "Sucesos"
+      },
+      {
+       "titular": "Sito Miñanco, el narcotraficante que ni quiso dejarlo ni el sistema pudo acabar con él",
+       "url": "https://www.lavanguardia.com/vida/20261207/11702857/sito-minanco-narcotraficante-quiso-dejarlo-sistema-pudo-acabar.html",
+       "seccion": "Sociedad"
+      },
+      {
+       "titular": "El crimen de Bubito destapa cinco tramas de narcotráfico que operan en el puerto de Barcelona",
+       "url": "https://www.lavanguardia.com/sucesos/20261208/11702910/crimen-bubito-destapa-cinco-tramas-narcotrafico-operan-puerto-barcelona.html",
+       "seccion": "Sucesos"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Crimen de Defensa de mujer en Valencia y Barcelona",
+   "resumen": "Tres jóvenes han sido enviados a prisión por la muerte de un hombre que intentaba defender a una mujer agredida sexualmente. Los hechos se sitúan en la Comunidad Valenciana.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Destaca la prisión provisional para los tres detenidos y los delitos que se les imputan, incluido el de agresión sexual.",
+     "noticias": [
+      {
+       "titular": "Prisión provisional para los tres detenidos por la muerte de un hombre que trataba de defender a una mujer agredida",
+       "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-08/prision-provisional-para-los-tres-detenidos-por-la-muerte-de-un-hombre-en-valencia.html",
+       "seccion": "Comunidad Valenciana"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Pone el foco en la víctima mortal, José Vicente Ribas, y en el intento de retener a los agresores hasta la llegada de la policía.",
+     "noticias": [
+      {
+       "titular": "Prisión para los jóvenes que asesinaron a un varón por defender a una joven de una agresión sexual",
+       "url": "https://www.lavanguardia.com/vida/20261208/11703386/prision-jovenes-apunalaron-hombre-murio-defender-joven.html",
+       "seccion": "Sociedad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Muerte del dibujante Frank Miller",
+   "resumen": "Ha fallecido a los 69 años el autor de cómics Frank Miller, creador de obras como Sin City o 300.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Repasa su trayectoria y su influencia en el cómic, destacando sus mundos ultraviolentos y oscuros.",
+     "noticias": [
+      {
+       "titular": "Muere a los 69 años el genio del cómic Frank Miller, creador de ‘Batman: el regreso del caballero oscuro’, ‘Sin City’ o ‘300’",
+       "url": "https://elpais.com/cultura/2026-12-08/muere-a-los-69-anos-el-genio-del-comic-frank-miller-creador-de-batman-el-caballero-oscuro-regresa-sin-city-o-300.html",
+       "seccion": "Cultura"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Enumera sus títulos más destacados, entre ellos Batman: El regreso del Caballero Oscuro y Rōnin.",
+     "noticias": [
+      {
+       "titular": "Muere la leyenda del cómic Frank Miller a los 69 años",
+       "url": "https://www.lavanguardia.com/cultura/20261208/11703319/muere-leyenda-comic-frank-miller-69-anos.html",
+       "seccion": "Cultura"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Incluye un artículo de opinión sobre su obra y su formación generacional.",
+     "noticias": [
+      {
+       "titular": "Frank Miller: la apuesta por el heroísmo heavy",
+       "url": "https://www.abc.es/cultura/frank-miller-apuesta-heroismo-heavy-20261208195703-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Alexandria Ocasio-Cortez se postula al Senado",
+   "resumen": "La congresista demócrata anuncia su candidatura al Senado por Nueva York para 2028, con el escaño que dejará Chuck Schumer. Descarta la presidencia.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Subraya que parte con ventaja y que descarta la Casa Blanca.",
+     "noticias": [
+      {
+       "titular": "Alexandria Ocasio-Cortez anuncia su candidatura al Senado y descarta presentarse a la presidencia",
+       "url": "https://elpais.com/us/2026-12-08/alexandria-ocasio-corte-anuncia-su-candidatura-al-senado-y-descarta-presentarse-a-la-casa-blanca.html",
+       "seccion": "Estados Unidos"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "La presenta como progresista y destaca el escaño de Nueva York que deja Schumer.",
+     "noticias": [
+      {
+       "titular": "La progresista Alexandria Ocasio-Cortez anuncia que se presentará al Senado de EE.UU. en el 2028",
+       "url": "https://www.lavanguardia.com/internacional/20261208/11703254/progresista-alexandria-ocasio-cortez-anuncia-presentara-senado-ee-uu-2028.html",
+       "seccion": "Internacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Presión sobre el Gobierno de Trump por el presupuesto",
+   "resumen": "El Pentágono prepara una orden para retirar tropas de Europa y suspender ayuda a Ucrania si no hay acuerdo presupuestario en EE UU. En paralelo, la Fed podría subir tipos con Warsh al frente.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Destaca la orden del Pentágono lista para firma si el Congreso no aprueba presupuestos desde el sábado.",
+     "noticias": [
+      {
+       "titular": "El Pentágono redacta una orden para retirar tropas de Europa si hay un cierre del Gobierno de EE UU a partir del sábado",
+       "url": "https://elpais.com/internacional/2026-12-08/el-pentagono-redacta-una-orden-para-retirar-tropas-de-europa-si-hay-un-cierre-del-gobierno-de-ee-uu-a-partir-del-sabado.html",
+       "seccion": "Donald Trump"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Centra el foco en la tensión entre Trump y el presidente de la Fed, Warsh, ante una posible subida de tipos.",
+     "noticias": [
+      {
+       "titular": "Warsh pone a prueba la paciencia de Trump con una inminente subida de tipos",
+       "url": "https://www.elmundo.es/economia/2026/12/09/6b184e5bfdddffb16a8b4592.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Pulso político en Francia y en España tras el 29N",
+   "resumen": "El primer ministro francés Lecornu aprueba los presupuestos por decreto arriesgándose a una moción de censura. En España, el Gobierno está en funciones tras las elecciones generales del 29N y el PP negocia con Vox.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Recoge el apoyo de la ultraderecha de Le Pen a Lecornu y el riesgo de la moción de censura; también el relevo del PSOE en la oposición con Chaves.",
+     "noticias": [
+      {
+       "titular": "Lecornu recurre al decreto para aprobar los presupuestos y se arriesga a que una moción de censura tumbe el Gobierno",
+       "url": "https://elpais.com/internacional/2026-12-08/lecornu-recurre-al-decreto-para-aprobar-los-presupuestos-y-se-arriesga-a-que-una-mocion-de-censura-tumbe-el-gobierno.html",
+       "seccion": "Francia"
+      },
+      {
+       "titular": "Manuel Chaves: “Los militantes no van a olvidar tan fácilmente la actitud de Felipe”",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-08/manuel-chaves-los-militantes-no-van-a-olvidar-tan-facilmente-la-actitud-de-felipe.html",
+       "seccion": "Elecciones Generales"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Se centra en la negociación PP-Vox y en la posición de Moncloa ante las peticiones del PP sobre el traspaso de poderes.",
+     "noticias": [
+      {
+       "titular": "El 92% de los votantes de Vox pide entrar en el Gobierno del PP",
+       "url": "https://www.elmundo.es/espana/2026/12/08/6b185b93e9cf4aab558b457b.html",
+       "seccion": "NLPremium"
+      },
+      {
+       "titular": "Moncloa se planta ante las exigencias \"ilegales\" del PP: \"El traspaso de poderes se hará después de la investidura\"",
+       "url": "https://www.elmundo.es/espana/2026/12/08/6b185b81e9cf4a7c688b457c.html",
+       "seccion": "NLPremium"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Hace balance del legado del Gobierno saliente en la SEPI, la Fiscalía y el mercado laboral, y de la situación de interinidad.",
+     "noticias": [
+      {
+       "titular": "Peramato deja la Fiscalía blindada con afines al condenado Álvaro García Ortiz",
+       "url": "https://www.abc.es/espana/proximo-fiscal-general-heredara-cupula-blindada-peramato-20261209005732-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Sánchez deja a PP y Vox una SEPI agigantada, con un 130% más de deuda y 960 millones de pérdidas",
+       "url": "https://www.abc.es/economia/sanchez-deja-pp-vox-sepi-agigantada-130-20261209005521-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "La economía española crea más empleo fijo, pero con fecha de caducidad",
+       "url": "https://www.abc.es/economia/cuentas-corrientes/gobierno-deja-empleo-fijo-fecha-caducidad-20261209003840-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "medios": [
+  {
+   "medio": "elpais",
+   "nombre": "El País",
+   "resumen": "Pone el acento en la política europea y española, con la extrema derecha alemana y el choque judicial del ministro Marlaska como protagonistas. Mezcla política nacional, internacional y sucesos, incluyendo la detención de Miñanco y el caso de la psiquiatra belga.",
+   "noticias": [
+    {
+     "titular": "La extrema derecha llega al poder en Alemania por primera vez desde 1945 al obtener AfD la presidencia de Sajonia-Anhalt",
+     "url": "https://elpais.com/internacional/2026-12-08/la-extrema-derecha-alemana-pierde-la-primera-votacion-en-el-parlamento-para-elegir-al-presidente-de-sajonia-anhalt.html",
+     "seccion": "Alemania",
+     "resumen": "AfD logra la presidencia de Sajonia-Anhalt con Ulrich Siegmund al frente tras fallar el cordón sanitario."
+    },
+    {
+     "titular": "Los partidos alemanes reciben con estupor al primer Gobierno de AfD: “Es el momento de la catástrofe”",
+     "url": "https://elpais.com/internacional/2026-12-08/los-partidos-alemanes-reciben-con-estupor-al-primer-gobierno-de-afd-es-el-momento-de-la-catastrofe.html",
+     "seccion": "Alemania",
+     "resumen": "Los partidos alemanes reaccionan con alarma y Merz habla de un punto de inflexión."
+    },
+    {
+     "titular": "El Pentágono redacta una orden para retirar tropas de Europa si hay un cierre del Gobierno de EE UU a partir del sábado",
+     "url": "https://elpais.com/internacional/2026-12-08/el-pentagono-redacta-una-orden-para-retirar-tropas-de-europa-si-hay-un-cierre-del-gobierno-de-ee-uu-a-partir-del-sabado.html",
+     "seccion": "Donald Trump",
+     "resumen": "El Pentágono prepara una orden para retirar tropas de Europa y suspender ayuda a Ucrania si hay cierre del Gobierno de EE UU."
+    },
+    {
+     "titular": "Lecornu recurre al decreto para aprobar los presupuestos y se arriesga a que una moción de censura tumbe el Gobierno",
+     "url": "https://elpais.com/internacional/2026-12-08/lecornu-recurre-al-decreto-para-aprobar-los-presupuestos-y-se-arriesga-a-que-una-mocion-de-censura-tumbe-el-gobierno.html",
+     "seccion": "Francia",
+     "resumen": "Lecornu aprueba los presupuestos por decreto y depende de que la ultraderecha impida una moción de censura."
+    },
+    {
+     "titular": "Un juez en activo se lanza a pedir “firmas” contra Marlaska: “Es usted ya un hombre mayor, no le queda mucho tiempo de vida profesional”",
+     "url": "https://elpais.com/espana/2026-12-08/un-juez-en-activo-se-lanza-a-pedir-firmas-contra-marlaska-es-usted-ya-un-hombre-mayor-no-le-queda-mucha-tiempo-de-vida-profesional.html",
+     "seccion": "España",
+     "resumen": "Un juez en activo pide firmas contra Marlaska y el sindicato Jupol critica al ministro por su vuelta a la carrera judicial."
+    },
+    {
+     "titular": "La jueza envía a prisión a Sito Miñanco y otros 12 detenidos por un alijo de más de cinco toneladas de cocaína",
+     "url": "https://elpais.com/espana/2026-12-08/la-jueza-decreta-ingreso-en-prision-provisional-comunicada-y-sin-fianza-para-sito-minanco.html",
+     "seccion": "España",
+     "resumen": "Sito Miñanco y otros doce detenidos ingresan en prisión por un alijo de cinco toneladas de cocaína."
+    },
+    {
+     "titular": "Manuel Chaves: “Los militantes no van a olvidar tan fácilmente la actitud de Felipe”",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-08/manuel-chaves-los-militantes-no-van-a-olvidar-tan-facilmente-la-actitud-de-felipe.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "Chaves pide al PSOE adaptarse a la oposición y sostiene que los militantes no olvidarán la actitud de Sánchez."
+    },
+    {
+     "titular": "Alexandria Ocasio-Cortez anuncia su candidatura al Senado y descarta presentarse a la presidencia",
+     "url": "https://elpais.com/us/2026-12-08/alexandria-ocasio-corte-anuncia-su-candidatura-al-senado-y-descarta-presentarse-a-la-casa-blanca.html",
+     "seccion": "Estados Unidos",
+     "resumen": "AOC se presentará al Senado en 2028 y descarta la candidatura presidencial."
+    }
+   ]
+  },
+  {
+   "medio": "elmundo",
+   "nombre": "El Mundo",
+   "resumen": "Prioriza la política nacional, con la negociación entre PP y Vox y la relación con Moncloa como ejes. Incluye también temas económicos y de sociedad como el consumo navideño y las normas antipantallas.",
+   "noticias": [
+    {
+     "titular": "El 92% de los votantes de Vox pide entrar en el Gobierno del PP",
+     "url": "https://www.elmundo.es/espana/2026/12/08/6b185b93e9cf4aab558b457b.html",
+     "seccion": "NLPremium",
+     "resumen": "Una encuesta de votantes indica que la mayoría de Vox quiere entrar en el Gobierno del PP."
+    },
+    {
+     "titular": "Moncloa se planta ante las exigencias \"ilegales\" del PP: \"El traspaso de poderes se hará después de la investidura\"",
+     "url": "https://www.elmundo.es/espana/2026/12/08/6b185b81e9cf4a7c688b457c.html",
+     "seccion": "NLPremium",
+     "resumen": "Moncloa rechaza las exigencias del PP sobre el traspaso de poderes antes de la investidura."
+    },
+    {
+     "titular": "La UCO apunta a la \"doble pertenencia\" de Sánchez al PSOE y al Gobierno como clave para las 'cloacas'",
+     "url": "https://www.elmundo.es/espana/2026/12/09/6b13d692e85ece7d258b4578.html",
+     "seccion": "Tribunal Supremo",
+     "resumen": "La UCO sitúa en la doble pertenencia de Sánchez al PSOE y al Gobierno la clave de las 'cloacas'."
+    },
+    {
+     "titular": "Europa espera que \"sea más fácil trabajar\" con Feijóo y despide a Sánchez tras dilapidar su crédito: \"La cuestión del catalán generó malestar en muchas capitales\"",
+     "url": "https://www.elmundo.es/espana/2026/12/09/6b17efb9fdddff94318b4570.html",
+     "seccion": "Artículos Daniel Viaña",
+     "resumen": "Fuentes diplomáticas europeas esperan trabajar mejor con Feijóo y critican la gestión de Sánchez en la cuestión catalana."
+    },
+    {
+     "titular": "Warsh pone a prueba la paciencia de Trump con una inminente subida de tipos",
+     "url": "https://www.elmundo.es/economia/2026/12/09/6b184e5bfdddffb16a8b4592.html",
+     "seccion": "",
+     "resumen": "Trump critica a la Fed mientras Warsh se prepara para subir tipos, aunque mantiene su respaldo personal al elegido."
+    },
+    {
+     "titular": "El consumo cae un 3% a las puertas de la Navidad tras un año sostenido por el ahorro y los préstamos",
+     "url": "https://www.elmundo.es/economia/2026/12/08/6b17017721efa0026f8b4589.html",
+     "seccion": "NLPremium",
+     "resumen": "El consumo cae un 3% antes de Navidad según BBVA Research, por la pérdida de poder adquisitivo."
+    },
+    {
+     "titular": "Los accionistas ven \"problemático\" el sueldo de los primeros ejecutivos del Ibex que ascendió a 6,2 millones de euros de media en 2025",
+     "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/09/6b12a3c9e85ececa498b4574.html",
+     "seccion": "Bolsa",
+     "resumen": "La retribución media de los primeros ejecutivos del Ibex sube a 6,2 millones en 2025, y los accionistas la ven problemática."
+    },
+    {
+     "titular": "Viaje al corazón del rearme de Japón: la isla donde se prepara la próxima guerra del Pacífico",
+     "url": "https://www.elmundo.es/internacional/2026/12/08/6b1147c5e4d4d887668b45a6.html",
+     "seccion": "Japón",
+     "resumen": "Reportaje sobre el rearme japonés y la presencia militar en Okinawa frente a China."
+    }
+   ]
+  },
+  {
+   "medio": "abc",
+   "nombre": "ABC",
+   "resumen": "Da protagonismo al balance del Gobierno saliente tras las elecciones del 29N, con información sobre la SEPI, la Fiscalía y el PSOE. También recoge la situación de Plus Ultra y el giro de Puigdemont.",
+   "noticias": [
+    {
+     "titular": "Terremoto político en Alemania al llegar la derecha radical de AfD al poder por cinco tránsfugas",
+     "url": "https://www.abc.es/internacional/terremoto-politico-alemania-llegar-derecha-radical-afd-20261209005856-nt.html",
+     "seccion": "",
+     "resumen": "AfD llega al poder en Sajonia-Anhalt con cinco tránsfugas tras su victoria del 44% en septiembre."
+    },
+    {
+     "titular": "Sánchez deja a PP y Vox una SEPI agigantada, con un 130% más de deuda y 960 millones de pérdidas",
+     "url": "https://www.abc.es/economia/sanchez-deja-pp-vox-sepi-agigantada-130-20261209005521-nt.html",
+     "seccion": "",
+     "resumen": "La deuda de la SEPI se dispara un 130% y acumula pérdidas de 960 millones bajo el Gobierno de Sánchez."
+    },
+    {
+     "titular": "Peramato deja la Fiscalía blindada con afines al condenado Álvaro García Ortiz",
+     "url": "https://www.abc.es/espana/proximo-fiscal-general-heredara-cupula-blindada-peramato-20261209005732-nt.html",
+     "seccion": "",
+     "resumen": "La Fiscalía General podría quedar en manos de cargos afines a García Ortiz tras la disolución de las Cortes."
+    },
+    {
+     "titular": "Plus Ultra se encamina a quedar bajo control de la SEPI",
+     "url": "https://www.abc.es/economia/plus-ultra-encamina-quedar-bajo-control-sepi-20261209005502-nt.html",
+     "seccion": "",
+     "resumen": "Plus Ultra, en preconcurso, encamina su control hacia la SEPI con un ERE sobre la plantilla."
+    },
+    {
+     "titular": "Vivienda, Orriols y menos secesión: la Cataluña a la que vuelve Puigdemont",
+     "url": "https://www.abc.es/espana/cataluna/puigdemont-aterriza-cataluna-preocupada-vivienda-orriols-lider-20261209011406-nt.html",
+     "seccion": "",
+     "resumen": "Puigdemont regresa a Cataluña tras nueve años fugado y con la ley de Amnistía."
+    },
+    {
+     "titular": "La debacle electoral de Podemos les dificultará devolver el medio millón para financiar la campaña",
+     "url": "https://www.abc.es/espana/debacle-electoral-podemos-29n-dificultara-devolver-medio-20261209005817-nt.html",
+     "seccion": "",
+     "resumen": "Podemos afronta la devolución de 500.000 euros de microcréditos tras su debacle electoral."
+    },
+    {
+     "titular": "La economía española crea más empleo fijo, pero con fecha de caducidad",
+     "url": "https://www.abc.es/economia/cuentas-corrientes/gobierno-deja-empleo-fijo-fecha-caducidad-20261209003840-nt.html",
+     "seccion": "",
+     "resumen": "El mercado laboral crea más indefinidos, pero con contratos de duración cada vez más corta."
+    },
+    {
+     "titular": "Las políticas de Trump empujan la gestación subrogada hacia Colombia y Brasil",
+     "url": "https://www.abc.es/sociedad/trump-empuja-gestacion-subrogada-colombia-familias-temen-20261209010033-nt.html",
+     "seccion": "",
+     "resumen": "Las restricciones en EE UU empujan la gestación subrogada hacia Colombia y Brasil."
+    }
+   ]
+  },
+  {
+   "medio": "lavanguardia",
+   "nombre": "La Vanguardia",
+   "resumen": "Combina la información internacional sobre Alemania y la Navidad con sucesos de Barcelona y el deporte del Barça. Incluye una atención a la tecnología y a la seguridad de la IA.",
+   "noticias": [
+    {
+     "titular": "La ultraderecha logra el poder en un gobierno regional alemán por primera vez desde 1945",
+     "url": "https://www.lavanguardia.com/internacional/20261208/11703167/investidura-sajonia-anhalt-ultra-siegmund-rechazado-primera-votacion-voto.html",
+     "seccion": "Internacional",
+     "resumen": "Siegmund es investido con los votos de cinco diputados de otros partidos, rompiendo el cortafuegos a la extrema derecha."
+    },
+    {
+     "titular": "Microsoft: “la IA avanza más rápido que nuestra capacidad para garantizar la seguridad”",
+     "url": "https://www.lavanguardia.com/vida/20261208/11703359/microsoft-ia-avanza-mas-rapido-nuestra-capacidad-garantizar-seguridad.html",
+     "seccion": "Sociedad",
+     "resumen": "Microsoft alerta de que la IA avanza más rápido que la capacidad para garantizarla seguridad y propone medidas legislativas."
+    },
+    {
+     "titular": "El crimen de Bubito destapa cinco tramas de narcotráfico que operan en el puerto de Barcelona",
+     "url": "https://www.lavanguardia.com/sucesos/20261208/11702910/crimen-bubito-destapa-cinco-tramas-narcotrafico-operan-puerto-barcelona.html",
+     "seccion": "Sucesos",
+     "resumen": "El crimen de Bubito saca a la luz cinco tramas de narcotráfico en el puerto de Barcelona con diez estibadores detenidos."
+    },
+    {
+     "titular": "Prisión para los jóvenes que asesinaron a un varón por defender a una joven de una agresión sexual",
+     "url": "https://www.lavanguardia.com/vida/20261208/11703386/prision-jovenes-apunalaron-hombre-murio-defender-joven.html",
+     "seccion": "Sociedad",
+     "resumen": "Los jóvenes que mataron a un hombre que defendía a una camarera son condenados a prisión provisional."
+    },
+    {
+     "titular": "Prisión provisional y sin fianza para Sito Miñanco",
+     "url": "https://www.lavanguardia.com/sucesos/20261208/11703188/sito-minanco-13-detenidos-operacion-cambados-pasan-disposicion-judicial.html",
+     "seccion": "Sucesos",
+     "resumen": "Sito Miñanco y otros 13 detenidos en Cambados pasan a disposición judicial con prisión sin fianza para el capo."
+    },
+    {
+     "titular": "La progresista Alexandria Ocasio-Cortez anuncia que se presentará al Senado de EE.UU. en el 2028",
+     "url": "https://www.lavanguardia.com/internacional/20261208/11703254/progresista-alexandria-ocasio-cortez-anuncia-presentara-senado-ee-uu-2028.html",
+     "seccion": "Internacional",
+     "resumen": "AOC anuncia que competirá por el escaño de Schumer en Nueva York en 2028."
+    },
+    {
+     "titular": "Muere la leyenda del cómic Frank Miller a los 69 años",
+     "url": "https://www.lavanguardia.com/cultura/20261208/11703319/muere-leyenda-comic-frank-miller-69-anos.html",
+     "seccion": "Cultura",
+     "resumen": "Muere a los 69 años Frank Miller, autor de Batman: El regreso del Caballero Oscuro y Sin City."
+    },
+    {
+     "titular": "El Papa da la bienvenida a la Navidad con su visita a la Inmaculada en la plaza de España de Roma",
+     "url": "https://www.lavanguardia.com/internacional/20261208/11703399/papa-bienvenida-navidad-visita-inmaculada-plaza-espana-roma.html",
+     "seccion": "Internacional",
+     "resumen": "León XIV preside en Roma la visita a la Inmaculada y reza por los pueblos que sufren guerras y pobreza."
+    }
+   ]
+  }
+ ]
+}
