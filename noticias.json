@@ -1,276 +1,482 @@
 {
- "fecha": "2026-12-09",
- "franja": "tarde",
- "generada": "2026-12-09T20:31+01:00",
+ "fecha": "2026-12-10",
+ "franja": "mañana",
+ "generada": "2026-12-10T07:28+01:00",
  "con_ia": true,
- "resumen_dia": "La Junta Electoral Central y el Congreso tienen pendiente la entrega de credenciales a los nuevos diputados tras los recursos de Vox sobre el voto CERA, lo que amenaza el calendario para constituir las Cortes el 23 de diciembre. En paralelo, la fundación de Vox, Disenso, pide una coalición con el PP, y el PSOE inicia su etapa interina con la gestora y la primera reunión con Sánchez y Feijóo prevista para el lunes 14. En lo internacional, la Fed sube los tipos pese a las presiones de Trump y la ultraderecha alemana gana la presidencia de Sajonia-Anhalt. En justicia, el Supremo confirma la absolución de Dani Alves.</resumen_dia>\n<parameter name=\"temas_comunes\">[{\"titulo\":\"Recurso de Vox sobre el voto CERA\",\"resumen\":\"Vox ha recurrido el escrutinio del voto de residentes ausentes, lo que retrasa la entrega de credenciales a los diputados y la constitución de las Cortes prevista para el 23 de diciembre. La Junta Electoral Central deberá decidir tras recibir alegaciones.\",\"medios\":[{\"medio\":\"elpais\",\"enfoque\":\"Subraya que la Junta dará unos días para alegaciones y se reunirá el viernes para decidir.\",\"ids\":[\"elpais-1\"]},{\"medio\":\"elmundo\",\"enfoque\":\"Explica que Vox considera desproporcionado el aumento de papeletas del PSOE en el extranjero.\",\"ids\":[\"elmundo-2\"]},{\"medio\":\"abc\",\"enfoque\":\"Indica que el recurso se presentó en todas las provincias el 7 de diciembre por el incremento del voto al PSOE.\",\"ids\":[\"abc-3\"]},{\"medio\":\"lavanguardia\",\"enfoque\":\"Destaca que el bloqueo amenaza el calendario para constituir las Cortes el 23 de diciembre.\",\"ids\":[\"lavanguardia-1\"]}]},{\"titulo\":\"Vox y la posible coalición con el PP\",\"resumen\":\"La fundación de Vox, Disenso, publica un editorial que defiende una coalición de gobierno con el PP. El PP, según distintas fuentes, considera la entrada de Vox en el Consejo de Ministros.\",\"medios\":[{\"medio\":\"elpais\",\"enfoque\":\"Anticipa que Vox entrará en el Gobierno y recoge dudas sobre el encaje de Abascal.\",\"ids\":[\"elpais-0\"]},{\"medio\":\"elmundo\",\"enfoque\":\"Recoge la petición de ambición y de no anteponer el interés de partido.\",\"ids\":[\"elmundo-0\"]},{\"medio\":\"lavanguardia\",\"enfoque\":\"Recoge la expresión 'coalición bien entendida' y las líneas del editorial.\",\"ids\":[\"lavanguardia-0\"]},{\"titulo\":\"\",\"resumen\":\"\",\"medios\":[]}]},{\"titulo\":\"Relevo y calendario en el PSOE\",\"resumen\":\"La gestora del PSOE, presidida por Armengol, debate la fecha del congreso y el relevo de Sánchez. Sánchez y Feijóo se reunirán el lunes 14 para iniciar el traspaso de poderes.\",\"medios\":[{\"medio\":\"elpais\",\"enfoque\":\"Recoge la petición de Armengol de evitar el debate público sobre la fecha del congreso.\",\"ids\":[\"elpais-15\"]},{\"medio\":\"elmundo\",\"enfoque\":\"Incide en que el debate sobre la fecha 'está abierto' y se cerrará cuanto antes.\",\"ids\":[\"elmundo-4\",\"elmundo-1\"]},{\"medio\":\"abc\",\"enfoque\":\"Describe la primera reunión de la gestora como inicio de una nueva era y el cierre de filas frente a PP y Vox.\",\"ids\":[\"abc-8\"]},{\"medio\":\"lavanguardia\",\"enfoque\":\"Pone el foco en la primera reunión de la gestora sin designar portavoces ni fijar calendario, y en la reunión Sánchez-Feijóo.\",\"ids\":[\"lavanguardia-6\",\"lavanguardia-5\"]}]},{\"titulo\":\"Joyas de Zapatero e investigación de la UDEF\",\"resumen\":\"La UDEF sitúa en el Líbano la joyería que fabricó las joyas atribuidas a Zapatero, según un nuevo informe enviado al juez.\",\"medios\":[{\"medio\":\"elpais\",\"enfoque\":\"Señala la coincidencia de la insignia con una casa de subastas familiar que distribuye en varios países de Oriente Medio y el norte de África.\",\"ids\":[\"elpais-3\"]},{\"medio\":\"elmundo\",\"enfoque\":\"Destaca la localización de piezas con un sello similar en la casa Christie's.\",\"ids\":[\"elmundo-5\"]},{\"medio\":\"lavanguardia\",\"enfoque\":\"Subraya que la joyería está en el Líbano aunque tiene vendedores en varios países.\",\"ids\":[\"lavanguardia-3\"]}]},{\"titulo\":\"Reserva Federal sube los tipos\",\"resumen\":\"La Fed sube un cuarto de punto su tasa de referencia hasta el rango del 4% al 4,25%, pese a las presiones de Trump para bajarlos.\",\"medios\":[{\"medio\":\"elpais\",\"enfoque\":\"Destaca que la decisión se toma por unanimidad pese a las presiones de Trump.\",\"ids\":[\"elpais-12\"]},{\"medio\":\"elmundo\",\"enfoque\":\"Señala que la mayoría espera entre dos y tres subidas adicionales en 2027.\",\"ids\":[\"elmundo-11\"]},{\"medio\":\"abc\",\"enfoque\":\"Resalta que el banco central, presidido por Kevin Warsh, mantiene el cambio de rumbo iniciado en septiembre.\",\"ids\":[\"abc-11\"]}]},{\"titulo\":\"Alves absuelto por el Supremo\",\"resumen\":\"El Tribunal Supremo confirma la absolución de Dani Alves por la agresión sexual de 2022 y precisa que no implica que la denunciante mintiera.\",\"medios\":[{\"medio\":\"elpais\",\"enfoque\":\"Recoge la confirmación por falta de prueba suficiente y la comparecencia pública del jugador en el Camp Nou.\",\"ids\":[\"elpais-5\",\"elpais-6\"]},{\"medio\":\"elmundo\",\"enfoque\":\"Lo aborda desde la presunción de inocencia en una pieza de opinión.\",\"ids\":[\"elmundo-16\"]},{\"medio\":\"lavanguardia\",\"enfoque\":\"Pone el acento en que el alto tribunal desestima los recursos de Fiscalía y acusación.\",\"ids\":[\"lavanguardia-7\"]}]}]</parameter>\n<parameter name=\"medios\">[{\"medio\":\"elpais\",\"resumen\":\"Prioriza la política nacional, con Vox y el PP en el centro, y temas de corrupción como las joyas de Zapatero. Incluye también deportes y ocio con peso notable.\",\"noticias\":[{\"id\":\"elpais-1\",\"resumen\":\"Los recursos de Vox sobre el voto CERA paralizan la entrega de actas hasta que la Junta Electoral Central decida tras alegaciones.\"},{\"id\":\"elpais-0\",\"resumen\":\"La fundación de Vox anticipa su entrada en un gobierno de coalición con el PP, con dudas sobre el papel de Abascal.\"},{\"id\":\"elpais-3\",\"resumen\":\"La Policía vincula las joyas de Zapatero con una joyería libanesa y un informe de la UDEF apunta a una casa de subastas familiar.\"},{\"id\":\"elpais-13\",\"resumen\":\"Los populares europeos intentan frenar en la Eurocámara el acuerdo sobre Gibraltar, lo que pone en riesgo su ratificación.\"},{\"id\":\"elpais-15\",\"resumen\":\"El PSOE pide al PP que deje de cuestionar el sistema democrático y Armengol pide evitar el debate público sobre la fecha del congreso.\"},{\"id\":\"elpais-14\",\"resumen\":\"Urtasun renuncia a recoger su acta de diputado para dejar paso a nuevos liderazgos en la izquierda.\"},{\"id\":\"elpais-12\",\"resumen\":\"La Fed sube los tipos un cuarto de punto pese a las presiones de Trump.\"},{\"id\":\"elpais-2\",\"resumen\":\"Louzán se habría asignado un salario extra de 140.000 euros al margen de la Asamblea y del control federativo y del CSD.\"}]},{\"medio\":\"elmundo\",\"resumen\":\"Destaca la agenda política y la actualidad judicial sobre el PSOE y las joyas de Zapatero, junto con la tragedia de Adamuz. Mantiene una línea de opinión y servicio en varias piezas.\",\"noticias\":[{\"id\":\"elmundo-0\",\"resumen\":\"La fundación de Vox pide una coalición de gobierno con ambición y sin anteponer intereses de partido.\"},{\"id\":\"elmundo-2\",\"resumen\":\"El recurso de Vox sobre el voto exterior retrasa la entrega de credenciales a los diputados.\"},{\"id\":\"elmundo-1\",\"resumen\":\"Sánchez y Feijóo se reunirán el 14 de diciembre para iniciar el traspaso de poderes, seguido de un encuentro de equipos negociadores.\"},{\"id\":\"elmundo-6\",\"resumen\":\"El juez Pedraz investigará de forma autónoma las supuestas cloacas del PSOE, con 15 personas imputadas.\"},{\"id\":\"elmundo-5\",\"resumen\":\"La UDEF vincula las joyas de Zapatero con la joyería libanesa Tufenkjian a partir de piezas localizadas en Christie's.\"},{\"id\":\"elmundo-10\",\"resumen\":\"La caja negra del Alvia descarta fallos técnicos y sitúa la imposibilidad de evitar el choque con el Iryo en Adamuz.\"},{\"id\":\"elmundo-11\",\"resumen\":\"La Fed sube un cuarto de punto los tipos y la mayoría prevé entre dos y tres subidas más en 2027.\"},{\"id\":\"elmundo-8\",\"resumen\":\"Urtasun renuncia a ser diputado para dejar paso a nuevos liderazgos en la izquierda.\"}]},{\"medio\":\"abc\",\"resumen\":\"Pone el foco en la reacción de PSOE, PP y Vox ante el escrutinio y en la política internacional, con Venezuela y Alemania. Incluye secciones de gastronomía y de ciencia.\",\"noticias\":[{\"id\":\"abc-3\",\"resumen\":\"Vox ha recurrido el voto CERA en todas las provincias por el aumento considerado desproporcionado del voto al PSOE.\"},{\"id\":\"abc-8\",\"resumen\":\"El PSOE inicia su etapa interina con una primera reunión de la gestora en Ferraz y cierra filas frente a PP y Vox.\"},{\"id\":\"abc-12\",\"resumen\":\"El Parlamento Europeo aplaza la votación sobre el acuerdo de Gibraltar y la decisión queda para el futuro Gobierno.\"},{\"id\":\"abc-11\",\"resumen\":\"La Fed sube los tipos al rango del 4% al 4,25% pese a las presiones de la Casa Blanca.\"},{\"id\":\"abc-2\",\"resumen\":\"Rubio advierte a Delcy Rodríguez de que la transición democrática en Venezuela no puede demorarse indefinidamente.\"},{\"id\":\"abc-16\",\"resumen\":\"Merz comparece en el Bundestag tras la investidura de un presidente regional ultraderechista en Sajonia-Anhalt.\"},{\"id\":\"abc-14\",\"resumen\":\"El informe técnico del Alvia descarta anomalías y detalla el impacto con el Iryo en Adamuz.\"},{\"id\":\"abc-6\",\"resumen\":\"Podemos afronta la devolución de 500.000 euros de microcréditos tras su debacle electoral.\"}]},{\"medio\":\"lavanguardia\",\"resumen\":\"Combina la política nacional con la internacional, con especial atención a la ultraderecha en Alemania y a la reacción del Ejecutivo en funciones. Dedica espacio a sucesos y a tecnología.\",\"noticias\":[{\"id\":\"lavanguardia-1\",\"resumen\":\"El Congreso suspende la entrega de credenciales por los recursos de Vox, lo que pone en riesgo la constitución de las Cortes el 23 de diciembre.\"},{\"id\":\"lavanguardia-0\",\"resumen\":\"Disenso propone una coalición bien entendida entre Vox y el PP con líneas maestras para un gobierno conjunto.\"},{\"id\":\"lavanguardia-2\",\"resumen\":\"El PP plantea debatir desvincular nacionalidad y derecho a voto, mientras Vox pide revisar concesiones del DNI.\"},{\"id\":\"lavanguardia-5\",\"resumen\":\"Sánchez y Feijóo se reunirán el lunes para organizar el traspaso de poderes, en medio de reproches por las negociaciones con Vox.\"},{\"id\":\"lavanguardia-6\",\"resumen\":\"La gestora del PSOE no fija por ahora portavoces ni calendario del relevo de Sánchez.\"},{\"id\":\"lavanguardia-7\",\"resumen\":\"El Supremo desestima los recursos contra la absolución de Alves, sin afirmar que la denunciante mintiera.\"},{\"id\":\"lavanguardia-9\",\"resumen\":\"Ulrich Siegmund encabeza la llegada de la AfD a la presidencia de Sajonia-Anhalt tras romperse el cortafuegos.\"},{\"id\":\"lavanguardia-15\",\"resumen\":\"Eisenkot cierra un pacto con los ultraortodoxos que deja a Netanyahu cerca de salir del poder.\"}]}]</parameter>\n",
- "temas_comunes": [],
+ "resumen_dia": "La derecha del PP y Vox negocia el traspaso de poderes tras las elecciones generales, mientras Vox pone en duda la validez de parte del voto del exterior y bloquea credenciales de diputados. En Alemania, AfD gobierna Sajonia-Anhalt con apoyo decisivo de BSW tras el voto de cinco diputados, lo que abre una crisis en la coalición de Merz. Vox impulsa la idea de una alianza internacional con Le Pen y Meloni, mientras la Justicia avanza en causas sobre el PSOE y Puigdemont prepara su regreso a España.",
+ "temas_comunes": [
+  {
+   "titulo": "Negociación PP-Vox y traspaso de poderes",
+   "resumen": "PP y Vox negocian un posible gobierno de coalición y Moncloa y Génova acuerdan organizar el traspaso de poderes. Sánchez y Feijóo se reúnen el lunes, y el Congreso suspende la entrega de credenciales a los nuevos diputados por recursos de Vox.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Subraya la insistencia de PP y Vox en cuestionar resultados certificados, con una cita de Ayuso sobre supuestas trampas.",
+     "noticias": [
+      {
+       "titular": "El triunfo de la derecha no frena la agitación sobre un supuesto fraude electoral",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/el-triunfo-de-la-derecha-no-frena-la-agitacion-sobre-un-supuesto-fraude-electoral.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca la confianza en el traspaso de información de Moncloa y el avance de las negociaciones entre Génova y Bambú.",
+     "noticias": [
+      {
+       "titular": "El PP compartirá con Vox la información de Moncloa sobre el traspaso de poderes: \"Hay confianza\"",
+       "url": "https://www.elmundo.es/espana/2026/12/09/6b19a015e4d4d84c188b45b4.html",
+       "seccion": "PP"
+      },
+      {
+       "titular": "Vox redobla su ofensiva contra el voto del exterior y frena las credenciales a los diputados con un recurso a la JEC",
+       "url": "https://www.elmundo.es/espana/2026/12/09/6b19a086fdddff040c8b45a6.html",
+       "seccion": "Vox"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Señala que Vox apunta al Ministerio de Exteriores en la negociación con el PP.",
+     "noticias": [
+      {
+       "titular": "Vox apunta al Ministerio de Exteriores en plena negociación con el PP",
+       "url": "https://www.abc.es/espana/vox-apunta-ministerio-exteriores-plena-negociacion-pp-20261209011753-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Feijóo irá a Moncloa con dos exigencias: estado de las cuentas y Marruecos",
+       "url": "https://www.abc.es/espana/dos-grandes-exigencias-feijoo-sanchez-estado-real-20261210011835-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Enfoca el choque entre el Gobierno en funciones, que habla de traspaso ejemplar, y el PP, al que acusa de maniobra de distracción.",
+     "noticias": [
+      {
+       "titular": "Sánchez y Feijóo se reunirán el próximo lunes para empezar a organizar el traspaso de poderes",
+       "url": "https://www.lavanguardia.com/politica/20261209/11704003/sanchez-feijoo-reuniran-proximo-lunes-empezar-organizar-traspaso-poderes.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "El Congreso suspende la entrega de credenciales a los nuevos diputados por los recursos de Vox",
+       "url": "https://www.lavanguardia.com/politica/20261209/11703858/recursos-vox-voto-cera-paralizan-entrega-credenciales-diputados.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Vox y la alianza internacional con Le Pen y Meloni",
+   "resumen": "La fundación de Vox, Disenso, defiende proyectar en un futuro gobierno con el PP los vínculos internacionales del partido con Le Pen y Meloni.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Presenta el proyecto como un eje ultra París-Roma-Madrid para deconstruir la Europa comunitaria.",
+     "noticias": [
+      {
+       "titular": "Abascal quiere sumar el gobierno de Feijóo al futuro eje ultra París-Roma-Madrid",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/abascal-quiere-sumar-el-gobierno-de-feijoo-al-futuro-eje-ultra-paris-roma-madrid.html",
+       "seccion": "Elecciones Generales"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Recoge la propuesta de Disenso de proyectar la alianza en la coalición con Feijóo.",
+     "noticias": [
+      {
+       "titular": "La fundación Vox defiende proyectar una alianza con Le Pen y Meloni en su \"coalición\" con Feijóo",
+       "url": "https://www.elmundo.es/espana/2026/12/09/6b19b96921efa07d168b4592.html",
+       "seccion": "Vox"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Recoge el editorial de Disenso que pide una coalición bien entendida.",
+     "noticias": [
+      {
+       "titular": "La fundación de Vox pide una “coalición bien entendida” para formar gobierno con el PP",
+       "url": "https://www.lavanguardia.com/politica/20261209/11704222/fundacion-vox-pide-coalicion-entendida-formar-gobierno-pp.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "AfD en Sajonia-Anhalt y crisis en Alemania",
+   "resumen": "AfD llega al gobierno de Sajonia-Anhalt, el primer ejecutivo de extrema derecha desde 1945, tras los votos secretos de diputados que han abierto una crisis en la coalición de Merz.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Pone el foco en el papel del BSW y en la búsqueda de los cinco diputados que dieron el poder a la extrema derecha.",
+     "noticias": [
+      {
+       "titular": "Alemania busca a los cinco “traidores” que dieron el poder a la extrema derecha en Sajonia-Anhalt",
+       "url": "https://elpais.com/internacional/2026-12-10/alemania-busca-a-los-cinco-traidores-que-dieron-el-poder-a-la-extrema-derecha-en-sajonia-anhalt.html",
+       "seccion": "Alemania"
+      },
+      {
+       "titular": "BSW, el partido de izquierda radical que ha roto el cordón sanitario en Alemania",
+       "url": "https://elpais.com/internacional/2026-12-10/bsw-el-partido-de-izquierda-radical-que-ha-roto-el-cordon-sanitario-en-alemania.html",
+       "seccion": "Alemania"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Sitúa el conflicto en la coalición de Merz, con reproches entre CDU y SPD.",
+     "noticias": [
+      {
+       "titular": "Los votos secretos por AfD abren una crisis en la coalición de Merz: \"¿Qué ha hecho usted para evitar un resultado como este?\"",
+       "url": "https://www.elmundo.es/internacional/2026/12/09/6b19835ee4d4d80e108b458f.html",
+       "seccion": "Alemania"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Compara la situación con 1932 y se pregunta qué ofrece la extrema derecha en Europa.",
+     "noticias": [
+      {
+       "titular": "¿Qué está ofreciendo la extrema derecha para imponerse en Europa?",
+       "url": "https://www.abc.es/internacional/pedro-rodriguez-ofreciendo-extrema-derecha-imponerse-europa-20261210010904-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Pone el foco en Ulrich Siegmund, candidato de AfD que alcanza la presidencia regional.",
+     "noticias": [
+      {
+       "titular": "Ulrich Siegmund, el rostro de la ultraderecha alemana que ha llevado a la AfD a la presidencia de Sajonia-Anhalt",
+       "url": "https://www.lavanguardia.com/internacional/20261209/11703907/ulrich-siegmund-nuevo-rostro-ultraderecha-alemana-preside-sajonia-anhalt.html",
+       "seccion": "Internacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Causas judiciales y el PSOE",
+   "resumen": "La investigación sobre las llamadas cloacas del PSOE pasa a ser una causa independiente con 15 imputados, según recoge El Mundo. La Vanguardia informa de diligencias del CGPJ contra un juez que pidió apartar a Marlaska.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca que el juez Pedraz separa la investigación de las cloacas del caso Sepi.",
+     "noticias": [
+      {
+       "titular": "Las 'cloacas' del PSOE ya son una causa \"independiente\": 15 imputados en la órbita de Ferraz y la sospecha de \"cómo se financiaba\"",
+       "url": "https://www.elmundo.es/espana/2026/12/09/6b19a1a421efa020468b4579.html",
+       "seccion": "PSOE"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Incide en las diligencias del CGPJ contra el juez que pidió el veto a Marlaska y en la UDEF y las joyas de Zapatero.",
+     "noticias": [
+      {
+       "titular": "El CGPJ abre diligencias contra el juez que pidió que Marlaska no reingrese en la carrera judicial",
+       "url": "https://www.lavanguardia.com/politica/20261209/11704062/cgpj-abre-diligencias-juez-pidio-marlaska-reingrese-carrera-judicial.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "La UDEF sitúa en el Líbano al fabricante de las joyas de Rodríguez Zapatero",
+       "url": "https://www.lavanguardia.com/politica/20261209/11704328/udef-situa-localia-libano-fabricante-joyas-rodriguez-zapatero.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Absolución de Dani Alves y Camp Nou",
+   "resumen": "El Supremo confirma la absolución de Dani Alves, y el Barça cancela la cesión del Camp Nou para que el exfutbolista dé su versión.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Se centra en la decisión del club de retirar la cesión del Camp Nou.",
+     "noticias": [
+      {
+       "titular": "El Barça rectifica y comunica a Dani Alves que no le cederá el Camp Nou para dar su versión tras ser absuelto de agresión sexual",
+       "url": "https://elpais.com/sociedad/2026-12-09/el-barca-cede-el-camp-nou-para-que-dani-alves-se-explique-tras-ser-absuelto-de-agresion-sexual.html",
+       "seccion": "Sociedad"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Recoge la confirmación judicial y que el Supremo precisa que no implica que la denunciante mintiera.",
+     "noticias": [
+      {
+       "titular": "El Barça da marcha atrás y no cederá el Camp Nou a Dani Alves para su reaparición pública",
+       "url": "https://www.lavanguardia.com/vida/20261210/11704656/barca-da-marcha-cedera-camp-nou-dani-alves-reaparicion-publica.html",
+       "seccion": "Sociedad"
+      },
+      {
+       "titular": "El Supremo confirma la absolución de Alves y precisa que no implica que la denunciante mintiera",
+       "url": "https://www.lavanguardia.com/sucesos/20261209/11703899/supremo-confirma-absolucion-dani-alves-agresion-sexual.html",
+       "seccion": "Sucesos"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Puigdemont y su regreso a España",
+   "resumen": "Puigdemont regresará a España en 48 horas con escolta de los Mossos. La Vanguardia recoge su despedida de Bélgica.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Subraya la ausencia del PSC y de Orriols en los actos y la foto con Junqueras.",
+     "noticias": [
+      {
+       "titular": "48 horas para el regreso de Puigdemont a España: plante de Orriols y el Govern del PSC, foto con Junqueras y escolta de los Mossos",
+       "url": "https://www.elmundo.es/cataluna/2026/12/10/6b19b812e9cf4a91588b45c4.html",
+       "seccion": "Carles Puigdemont"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Destaca el documental proyectado en Bélgica y su mensaje de seguir defendiendo lo mismo.",
+     "noticias": [
+      {
+       "titular": "Puigdemont se despide de Bélgica con la accidentada proyección de un documental",
+       "url": "https://www.lavanguardia.com/politica/20261209/11704430/puigdemont-despide-belgica-accidentada-proyeccion-documental.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "medios": [
   {
    "medio": "elpais",
    "nombre": "El País",
-   "resumen": "",
+   "resumen": "Prioriza la agitación en torno a los resultados electorales y la alianza europea de Vox, junto a la extrema derecha alemana y el papel del BSW. Mantiene también peso en temas de sociedad, deportes y cultura.",
    "noticias": [
     {
-     "titular": "La fundación de Abascal anticipa que Vox entrará en el Gobierno de coalición con el PP",
-     "url": "https://elpais.com/espana/2026-12-09/la-fundacion-de-abascal-anticipa-que-vox-entrara-en-el-gobierno-de-coalicion-con-el-pp.html",
+     "titular": "El triunfo de la derecha no frena la agitación sobre un supuesto fraude electoral",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/el-triunfo-de-la-derecha-no-frena-la-agitacion-sobre-un-supuesto-fraude-electoral.html",
      "seccion": "España",
-     "resumen": ""
+     "resumen": "PP y Vox siguen cuestionando resultados certificados por las juntas electorales; Ayuso afirma que hubo muchas trampas sin aportar pruebas."
     },
     {
-     "titular": "Los recursos de Vox sobre el voto CERA retrasan la entrega de actas de diputados hasta que la Junta Electoral Central resuelva",
-     "url": "https://elpais.com/espana/2026-12-09/los-recursos-de-vox-sobre-el-voto-cera-paralizan-la-entrega-de-actas-de-diputados-hasta-que-la-junta-electoral-central-resuelva.html",
-     "seccion": "España",
-     "resumen": ""
+     "titular": "Abascal quiere sumar el gobierno de Feijóo al futuro eje ultra París-Roma-Madrid",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/abascal-quiere-sumar-el-gobierno-de-feijoo-al-futuro-eje-ultra-paris-roma-madrid.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "Abascal plantea sumar al futuro gobierno de Feijóo una alianza con Le Pen y Meloni para reformular la UE como unión de Estados soberanos."
     },
     {
-     "titular": "Rafael Louzán se asignó un salario a espaldas de la Asamblea del fútbol: 140.000 euros extra que han escapado al control federativo y del CSD",
-     "url": "https://elpais.com/deportes/futbol/2026-12-09/rafael-louzan-se-asigno-un-salario-a-espaldas-de-la-asamblea-del-futbol-140000-euros-extra-que-han-escapado-al-control-federativo-y-del-csd.html",
-     "seccion": "Fútbol",
-     "resumen": ""
+     "titular": "BSW, el partido de izquierda radical que ha roto el cordón sanitario en Alemania",
+     "url": "https://elpais.com/internacional/2026-12-10/bsw-el-partido-de-izquierda-radical-que-ha-roto-el-cordon-sanitario-en-alemania.html",
+     "seccion": "Alemania",
+     "resumen": "BSW rompe el cordón sanitario al permitir con sus votos que AfD gobierne Sajonia-Anhalt, el primer gobierno de extrema derecha desde 1945."
     },
     {
-     "titular": "La Policía informa al juez de que las joyas de Zapatero son de una joyería de Líbano",
-     "url": "https://elpais.com/espana/2026-12-09/la-policia-informa-al-juez-de-que-las-joyas-del-zapatero-son-de-una-joyeria-del-libano.html",
-     "seccion": "España",
-     "resumen": ""
+     "titular": "Alemania busca a los cinco “traidores” que dieron el poder a la extrema derecha en Sajonia-Anhalt",
+     "url": "https://elpais.com/internacional/2026-12-10/alemania-busca-a-los-cinco-traidores-que-dieron-el-poder-a-la-extrema-derecha-en-sajonia-anhalt.html",
+     "seccion": "Alemania",
+     "resumen": "Berlín investiga qué diputados de la CDU habrían votado con AfD en la elección que dio el poder a la extrema derecha regional."
     },
     {
-     "titular": "Ayuso presenta ‘Íntimo’: “No soy una gran escritora, como verán. Este es un libro de aventuras”",
-     "url": "https://elpais.com/espana/madrid/2026-12-09/ayuso-presenta-intimo-no-soy-una-gran-escritora-como-veran-este-es-un-libro-de-aventuras.html",
-     "seccion": "Comunidad de Madrid",
-     "resumen": ""
+     "titular": "¿Votaron los barrios de izquierda por PP y Vox? Lo explicamos calle a calle",
+     "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-10/fugados-abstencionistas-y-jovenes-quien-voto-a-la-derecha.html",
+     "seccion": "Podcast",
+     "resumen": "Podcast que analiza calle a calle qué barrios cambiaron su voto y su relación con la renta."
     },
     {
-     "titular": "El Supremo confirma la absolución de Dani Alves de la violación a una joven en 2022 por falta de prueba “suficiente”",
-     "url": "https://elpais.com/sociedad/2026-12-09/el-supremo-confirma-la-absolucion-de-dani-alves-de-un-delito-de-agresion-sexual.html",
-     "seccion": "Sociedad",
-     "resumen": ""
-    },
-    {
-     "titular": "El Barça cede el Camp Nou para que Dani Alves se explique tras ser absuelto de agresión sexual",
+     "titular": "El Barça rectifica y comunica a Dani Alves que no le cederá el Camp Nou para dar su versión tras ser absuelto de agresión sexual",
      "url": "https://elpais.com/sociedad/2026-12-09/el-barca-cede-el-camp-nou-para-que-dani-alves-se-explique-tras-ser-absuelto-de-agresion-sexual.html",
      "seccion": "Sociedad",
-     "resumen": ""
+     "resumen": "El Barça cancela la cesión del Camp Nou a Dani Alves para su comparecencia tras su absolución."
     },
     {
-     "titular": "El icónico vestido de la venganza de Diana de Gales se subasta por un precio récord de 5,3 millones de euros",
-     "url": "https://elpais.com/gente/2026-12-09/el-iconico-vestido-de-la-venganza-de-diana-de-gales-se-subasta-por-un-precio-record-de-53-millones-de-euros.html",
-     "seccion": "Gente",
-     "resumen": ""
+     "titular": "La nómina de Louzán como presidente de la empresa Novanet: 7.514,90 euros netos al mes de sobresueldo",
+     "url": "https://elpais.com/deportes/futbol/2026-12-11/la-nomina-de-louzan-como-presidente-de-la-empresa-novanet-751490-euros-netos-al-mes-de-sobresueldo.html",
+     "seccion": "Deportes",
+     "resumen": "Se detalla el sueldo de 7.514,90 euros netos mensuales de Louzán por presidir Novanet hasta el 2 de diciembre."
     },
     {
-     "titular": "‘Off Campus’ y ‘Más que rivales’: las 10 series más buscadas del año y dónde verlas",
-     "url": "https://elpais.com/television/series/2026-12-09/off-campus-y-mas-que-rivales-las-10-series-mas-buscadas-del-ano-y-donde-verlas.html",
-     "seccion": "Televisión",
-     "resumen": ""
-    },
-    {
-     "titular": "Grison cuenta el miedo que ha pasado su familia por la fama: “Han estado dos años llamando a mi mujer y a mi suegro”",
-     "url": "https://elpais.com/television/2026-12-09/grison-cuenta-el-miedo-que-ha-pasado-su-familia-por-la-fama-han-estado-dos-anos-llamando-a-mi-mujer-y-a-mi-suegro.html",
-     "seccion": "Televisión",
-     "resumen": ""
+     "titular": "Polémica tras relajar Vox los controles por tuberculosis bovina en Castilla y León: “Es como si mi mecánico me pasara la ITV”",
+     "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-10/polemica-tras-relajar-vox-los-controles-por-tuberculosis-bovina-en-castilla-y-leon-es-como-si-mi-mecanico-me-pasara-la-itv.html",
+     "seccion": "Medio ambiente",
+     "resumen": "Vox relaja los controles de tuberculosis bovina en Castilla y León al permitir que veterinarios privados realicen inspecciones."
     }
    ]
   },
   {
    "medio": "elmundo",
    "nombre": "El Mundo",
-   "resumen": "",
+   "resumen": "Pone el foco en la política nacional, con el traspaso de poderes, la ofensiva de Vox contra el voto exterior y las causas judiciales del PSOE. Incluye también la crisis de la coalición de Merz y el regreso de Puigdemont.",
    "noticias": [
     {
-     "titular": "La fundación de Vox apuesta por una \"coalición\" para gobernar España: pide \"ambición\" y no \"anteponer el egoísmo de partido\"",
-     "url": "https://www.elmundo.es/espana/2026/12/09/6b1946f0fc6c83795c8b45a7.html",
-     "seccion": "Vox",
-     "resumen": ""
-    },
-    {
-     "titular": "Sánchez y Feijóo se reunirán el lunes 14 en La Moncloa para \"empezar a trabajar\" en el traspaso de poderes",
-     "url": "https://www.elmundo.es/espana/2026/12/09/6b194af6e85ece10308b457b.html",
-     "seccion": "Pedro Sánchez",
-     "resumen": ""
-    },
-    {
-     "titular": "El recurso de Vox por el escrutinio del voto CERA en toda España retrasa la entrega de las credenciales a diputados",
-     "url": "https://www.elmundo.es/espana/2026/12/09/6b193cd8fc6c8319438b4593.html",
-     "seccion": "Vox",
-     "resumen": ""
-    },
-    {
-     "titular": "Araneses y orgullosos españoles, viaje al valle catalán en el que gana el PP en secreto: \"Hay mucho votante, pero no es fácil llenar una lista\"",
-     "url": "https://www.elmundo.es/cronica/2026/12/09/6b131de5e4d4d8f1038b45eb.html",
-     "seccion": "Francia",
-     "resumen": ""
-    },
-    {
-     "titular": "Óscar López insiste en que el relevo de Sánchez debe ser \"cuanto antes\" y Armengol le replica: \"Pido que las posiciones que tomemos mayoritariamente sean las que defendamos\"",
-     "url": "https://www.elmundo.es/espana/2026/12/09/6b194cf1fc6c83926e8b4595.html",
+     "titular": "Las 'cloacas' del PSOE ya son una causa \"independiente\": 15 imputados en la órbita de Ferraz y la sospecha de \"cómo se financiaba\"",
+     "url": "https://www.elmundo.es/espana/2026/12/09/6b19a1a421efa020468b4579.html",
      "seccion": "PSOE",
-     "resumen": ""
+     "resumen": "El juez Pedraz separa las cloacas del PSOE del caso Sepi y eleva a 15 los imputados en esa causa independiente."
     },
     {
-     "titular": "La Udef vincula las joyas de Zapatero a la joyería libanesa Tufenkjian",
-     "url": "https://www.elmundo.es/espana/2026/12/09/6b198c66e4d4d8c14d8b45bc.html",
-     "seccion": "",
-     "resumen": ""
+     "titular": "Vox redobla su ofensiva contra el voto del exterior y frena las credenciales a los diputados con un recurso a la JEC",
+     "url": "https://www.elmundo.es/espana/2026/12/09/6b19a086fdddff040c8b45a6.html",
+     "seccion": "Vox",
+     "resumen": "Vox recurre ante la JEC las credenciales de diputados de voto exterior, y la Junta prevé rechazar las quejas la próxima semana."
     },
     {
-     "titular": "Pedraz acuerda investigar de forma autónoma las 'cloacas' del PSOE y constarán como imputadas 15 personas",
-     "url": "https://www.elmundo.es/espana/2026/12/09/6b193de3e9cf4a5b1d8b457e.html",
-     "seccion": "Artículos Silvia Lorenzo",
-     "resumen": ""
+     "titular": "El PP compartirá con Vox la información de Moncloa sobre el traspaso de poderes: \"Hay confianza\"",
+     "url": "https://www.elmundo.es/espana/2026/12/09/6b19a015e4d4d84c188b45b4.html",
+     "seccion": "PP",
+     "resumen": "PP compartirá con Vox información de Moncloa sobre el traspaso de poderes, en medio de negociaciones que avanzan."
     },
     {
-     "titular": "La resaca de vodka adulterado que mató la fiesta en el paraíso de los mochileros del Sudeste Asiático",
-     "url": "https://www.elmundo.es/cronica/2026/12/08/6b118b76fdddff08058b45c3.html",
-     "seccion": "Asia",
-     "resumen": ""
+     "titular": "Los votos secretos por AfD abren una crisis en la coalición de Merz: \"¿Qué ha hecho usted para evitar un resultado como este?\"",
+     "url": "https://www.elmundo.es/internacional/2026/12/09/6b19835ee4d4d80e108b458f.html",
+     "seccion": "Alemania",
+     "resumen": "Los votos secretos de AfD en Sajonia-Anhalt provocan reproches entre SPD y CDU, con Merz cuestionando el liderazgo de Klingbeil."
     },
     {
-     "titular": "El ministro Urtasun renuncia a ser diputado para dejar que otras personas lideren la nueva etapa que se abre en la izquierda",
-     "url": "https://www.elmundo.es/espana/2026/12/09/6b1998d4e4d4d804758b45a2.html",
-     "seccion": "Ernest Urtasun",
-     "resumen": ""
+     "titular": "La fundación Vox defiende proyectar una alianza con Le Pen y Meloni en su \"coalición\" con Feijóo",
+     "url": "https://www.elmundo.es/espana/2026/12/09/6b19b96921efa07d168b4592.html",
+     "seccion": "Vox",
+     "resumen": "La fundación de Vox propone que la alianza con Le Pen y Meloni se traslade al futuro gobierno de coalición con Feijóo."
     },
     {
-     "titular": "El regreso de Carles Puigdemont comienza con polémica: acusa al cine Kinepolis de \"boicot\" a su despedida en Bélgica",
-     "url": "https://www.elmundo.es/cataluna/2026/12/09/6b198ce8e4d4d895658b4570.html",
-     "seccion": "Artículos Gerard Melgar",
-     "resumen": ""
+     "titular": "48 horas para el regreso de Puigdemont a España: plante de Orriols y el Govern del PSC, foto con Junqueras y escolta de los Mossos",
+     "url": "https://www.elmundo.es/cataluna/2026/12/10/6b19b812e9cf4a91588b45c4.html",
+     "seccion": "Carles Puigdemont",
+     "resumen": "Puigdemont volverá a España en 48 horas con escolta de los Mossos, sin presencia de PSC ni de Orriols en sus actos."
+    },
+    {
+     "titular": "María González Veracruz, la primera 'tapada' para la sucesión de Sánchez con el aval de Óscar López",
+     "url": "https://www.elmundo.es/espana/2026/12/09/6b19b3d1fc6c8333088b4573.html",
+     "seccion": "PSOE",
+     "resumen": "María González Veracruz suena como posible sucesora de Sánchez al frente del PSOE, según fuentes internas."
+    },
+    {
+     "titular": "España se aleja de converger con la UE en renta real per cápita tras una década perdida: la distancia es mayor ahora que en 2016",
+     "url": "https://www.elmundo.es/economia/2026/12/10/6b1995dbe85ece23778b4572.html",
+     "seccion": "Artículos Carlos Segovia",
+     "resumen": "Eurostat sitúa a España más lejos de la media europea en renta per cápita que en 2016."
     }
    ]
   },
   {
    "medio": "abc",
    "nombre": "ABC",
-   "resumen": "",
+   "resumen": "Combina información política sobre la negociación PP-Vox y el Gobierno con temas de cultura, historia y sucesos. Dedica espacio a la extrema derecha europea y a asuntos internacionales.",
    "noticias": [
     {
-     "titular": "Hambre emocional: reconocerla y qué hacer",
-     "url": "https://www.abc.es/recetasderechupete/hambre-emocional-como-reconocerla-y-que-hacer-cuando-comemos-por-estres/180099/",
+     "titular": "Vox apunta al Ministerio de Exteriores en plena negociación con el PP",
+     "url": "https://www.abc.es/espana/vox-apunta-ministerio-exteriores-plena-negociacion-pp-20261209011753-nt.html",
      "seccion": "",
-     "resumen": ""
+     "resumen": "Vox pone en el punto de mira el Ministerio de Exteriores en plena negociación silenciosa con el PP."
     },
     {
-     "titular": "Coques de sagí: pastitas tradicionales de manteca con limón y anís",
-     "url": "https://www.abc.es/recetasderechupete/coques-de-sagi-pastitas-tradicionales-de-manteca-con-limon-y-anis/179918/",
+     "titular": "Feijóo irá a Moncloa con dos exigencias: estado de las cuentas y Marruecos",
+     "url": "https://www.abc.es/espana/dos-grandes-exigencias-feijoo-sanchez-estado-real-20261210011835-nt.html",
      "seccion": "",
-     "resumen": ""
+     "resumen": "Feijóo acudirá a Moncloa con exigencias sobre el estado de las cuentas públicas y sobre Marruecos."
     },
     {
-     "titular": "Rubio advierte a Delcy Rodríguez de que la transición democrática de Venezuela «no puede esperar eternamente»",
-     "url": "https://www.abc.es/internacional/rubio-advierte-delcy-transicion-democratica-puede-esperar-20261209200325-nt.html",
+     "titular": "El Gobierno maniobra para borrar un agujero de cerca de mil millones de las cuentas de RTVE",
+     "url": "https://www.abc.es/economia/gobierno-maniobra-borrar-agujero-cerca-1000-millones-20261210204431-nt.html",
      "seccion": "",
-     "resumen": ""
+     "resumen": "El Gobierno en funciones busca cubrir un desfase de cerca de mil millones en las cuentas de RTVE antes de dejar el poder."
     },
     {
-     "titular": "Vox recurre el voto CERA en todas las provincias tras el aumento «desproporcionado» a favor del PSOE",
-     "url": "https://www.abc.es/espana/vox-recurre-actas-voto-cera-provincias-junta-20261209115647-nt.html",
+     "titular": "La RFEF defiende el segundo sueldo de 140.000 euros de Louzán: «No existe ninguna norma que lo prohíba»",
+     "url": "https://www.abc.es/deportes/futbol/rfef-defiende-segundo-sueldo-140000-euros-louzan-20261209185551-nt.html",
      "seccion": "",
-     "resumen": ""
+     "resumen": "La RFEF defiende que el sueldo de 140.000 euros de Louzán en Novanet no infringe ninguna norma."
     },
     {
-     "titular": "Ayuso denuncia al delegado del Gobierno en Ceuta por los traslados de menores",
-     "url": "https://www.abc.es/espana/madrid/madrid-denuncia-delegado-gobierno-ceuta-delito-prevaricacion-20261209111647-nt.html",
+     "titular": "¿Qué está ofreciendo la extrema derecha para imponerse en Europa?",
+     "url": "https://www.abc.es/internacional/pedro-rodriguez-ofreciendo-extrema-derecha-imponerse-europa-20261210010904-nt.html",
      "seccion": "",
-     "resumen": ""
+     "resumen": "Análisis sobre la llegada de AfD al gobierno de Sajonia-Anhalt y la comparación con el ascenso nazi de 1932."
     },
     {
-     "titular": "Gambas al ajillo, paso a paso",
-     "url": "https://www.abc.es/recetasderechupete/gambas-al-ajillo/19825/",
+     "titular": "Muñoz Machado, ocho años al frente de la RAE: misión cumplida",
+     "url": "https://www.abc.es/cultura/ocho-anos-munoz-machado-frente-rae-mision-20261204011137-nt.html",
      "seccion": "",
-     "resumen": ""
+     "resumen": "Balance de los ocho años de Muñoz Machado al frente de la RAE, que según sus partidarios dejó la institución más influyente."
     },
     {
-     "titular": "La debacle de Podemos les dificultará devolver el medio millón para financiar la campaña",
-     "url": "https://www.abc.es/espana/debacle-electoral-podemos-29n-dificultara-devolver-medio-20261209005817-nt.html",
+     "titular": "El 'vestido de la venganza' de Diana de Gales supera todos los récords y se vende por 5,3 millones de euros",
+     "url": "https://www.abc.es/gente/vendido-vestido-venganza-diana-gales-millones-euros-20261209174921-nt.html",
      "seccion": "",
-     "resumen": ""
+     "resumen": "El vestido de Diana de Gales se vende en subasta en Nueva York por 5,8 millones de dólares, por encima de lo previsto."
     },
     {
-     "titular": "La unidad de la lengua española, una cuestión de Estado",
-     "url": "https://www.abc.es/cultura/unidad-lengua-espanola-cuestion-estado-20261209195454-nt.html",
+     "titular": "Aciertos y errores de un libertario en busca de la reelección",
+     "url": "https://www.abc.es/internacional/tres-anos-javier-milei-casa-rosada-aciertos-20261210010937-nt.html",
      "seccion": "",
-     "resumen": ""
-    },
-    {
-     "titular": "El PSOE activa el 'modo oposición' acusando a PP y Vox de «enfangar» cuestionando el sistema",
-     "url": "https://www.abc.es/espana/psoe-pone-modo-oposicion-acusando-pp-vox-20261209145948-nt.html",
-     "seccion": "",
-     "resumen": ""
-    },
-    {
-     "titular": "Urtasun no recogerá su acta de diputado tras el batacazo de Frente Amplio",
-     "url": "https://www.abc.es/espana/urtasun-paso-atras-renuncia-acta-tras-batacazo-20261209190945-nt.html",
-     "seccion": "",
-     "resumen": ""
+     "resumen": "Balance del tercer aniversario de Milei al frente del Gobierno argentino, con aciertos y errores en la economía."
     }
    ]
   },
   {
    "medio": "lavanguardia",
    "nombre": "La Vanguardia",
-   "resumen": "",
+   "resumen": "Da prioridad a la política española, con el traspaso de poderes, las credenciales bloqueadas y Gibraltar. Incluye también la extrema derecha europea y noticias internacionales como la Reserva Federal y Colombia.",
    "noticias": [
-    {
-     "titular": "La fundación de Vox pide una “coalición bien entendida” para formar gobierno con el PP",
-     "url": "https://www.lavanguardia.com/politica/20261209/11704222/fundacion-vox-pide-coalicion-entendida-formar-gobierno-pp.html",
-     "seccion": "Política",
-     "resumen": ""
-    },
     {
      "titular": "El Congreso suspende la entrega de credenciales a los nuevos diputados por los recursos de Vox",
      "url": "https://www.lavanguardia.com/politica/20261209/11703858/recursos-vox-voto-cera-paralizan-entrega-credenciales-diputados.html",
      "seccion": "Política",
-     "resumen": ""
-    },
-    {
-     "titular": "El PP apuesta por abrir una reflexión sobre desvincular nacionalidad española y derecho a voto",
-     "url": "https://www.lavanguardia.com/politica/20261209/11704071/pp-apuesta-abrir-reflexion-sobre-desvincular-nacionalidad-espanola-derecho-voto.html",
-     "seccion": "Política",
-     "resumen": ""
-    },
-    {
-     "titular": "La UDEF sitúa en el Líbano al fabricante de las joyas de Rodríguez Zapatero",
-     "url": "https://www.lavanguardia.com/politica/20261209/11704328/udef-situa-localia-libano-fabricante-joyas-rodriguez-zapatero.html",
-     "seccion": "Política",
-     "resumen": ""
-    },
-    {
-     "titular": "El CGPJ abre diligencias contra el juez que pidió que Marlaska no reingrese en la carrera judicial",
-     "url": "https://www.lavanguardia.com/politica/20261209/11704062/cgpj-abre-diligencias-juez-pidio-marlaska-reingrese-carrera-judicial.html",
-     "seccion": "Política",
-     "resumen": ""
+     "resumen": "El Congreso paraliza la entrega de credenciales por recursos de Vox, lo que amenaza el calendario de constitución de las Cortes."
     },
     {
      "titular": "Sánchez y Feijóo se reunirán el próximo lunes para empezar a organizar el traspaso de poderes",
      "url": "https://www.lavanguardia.com/politica/20261209/11704003/sanchez-feijoo-reuniran-proximo-lunes-empezar-organizar-traspaso-poderes.html",
      "seccion": "Política",
-     "resumen": ""
+     "resumen": "Sánchez y Feijóo se reúnen el lunes para organizar el traspaso; el Gobierno en funciones acusa al PP de distraer con sus exigencias."
     },
     {
-     "titular": "Armengol carga contra el PP en su debut al frente del PSOE: “No supieron perder y no saben ganar”",
-     "url": "https://www.lavanguardia.com/politica/20261209/11704116/armengol-carga-pp-debut-frente-psoe-supieron-perder-ganar.html",
+     "titular": "La fundación de Vox pide una “coalición bien entendida” para formar gobierno con el PP",
+     "url": "https://www.lavanguardia.com/politica/20261209/11704222/fundacion-vox-pide-coalicion-entendida-formar-gobierno-pp.html",
      "seccion": "Política",
-     "resumen": ""
+     "resumen": "La fundación de Vox pide una coalición bien entendida con el PP, según un editorial de Disenso."
     },
     {
-     "titular": "El TS precisa que la absolución de Alves no implica que la denunciante mintiera",
-     "url": "https://www.lavanguardia.com/sucesos/20261209/11703899/supremo-confirma-absolucion-dani-alves-agresion-sexual.html",
-     "seccion": "Sucesos",
-     "resumen": ""
+     "titular": "El PP apuesta por abrir una reflexión sobre desvincular nacionalidad española y derecho a voto",
+     "url": "https://www.lavanguardia.com/politica/20261209/11704071/pp-apuesta-abrir-reflexion-sobre-desvincular-nacionalidad-espanola-derecho-voto.html",
+     "seccion": "Política",
+     "resumen": "El PP propone estudiar desvincular nacionalidad y derecho a voto, mientras Vox quiere revisar concesiones de DNI por posible fraude de ley."
     },
     {
-     "titular": "La ultraderecha alemana celebra la ruptura del cortafuegos y piensa ya en el próximo Gobierno federal",
-     "url": "https://www.lavanguardia.com/internacional/20261209/11704037/alemania-afd-ultraderecha-sajonia-anhalt-weidel-gobierno-federal-cortafuegos.html",
-     "seccion": "Internacional",
-     "resumen": ""
+     "titular": "El PP consigue apoyos en Bruselas para aplazar la ratificación del acuerdo sobre Gibraltar",
+     "url": "https://www.lavanguardia.com/politica/20261209/11704386/pp-consigue-apoyos-bruselas-aplazar-ratificacion-acuerdo-sobre-gibraltar.html",
+     "seccion": "Política",
+     "resumen": "El PP logra apoyos en Bruselas para aplazar la ratificación del acuerdo sobre Gibraltar y dar margen al futuro gobierno."
+    },
+    {
+     "titular": "La Reserva Federal desoye las presiones de Trump y sube los tipos de interés",
+     "url": "https://www.lavanguardia.com/economia/20261209/11704415/reserva-federal-desoye-presiones-trump-sube-tipos-interes.html",
+     "seccion": "Economía",
+     "resumen": "La Reserva Federal sube los tipos de interés pese a las presiones de Trump para bajarlos."
     },
     {
      "titular": "Ulrich Siegmund, el rostro de la ultraderecha alemana que ha llevado a la AfD a la presidencia de Sajonia-Anhalt",
      "url": "https://www.lavanguardia.com/internacional/20261209/11703907/ulrich-siegmund-nuevo-rostro-ultraderecha-alemana-preside-sajonia-anhalt.html",
      "seccion": "Internacional",
-     "resumen": ""
+     "resumen": "Ulrich Siegmund, candidato de AfD, accede a la presidencia de Sajonia-Anhalt tras romperse el cortafuegos a la extrema derecha."
+    },
+    {
+     "titular": "El presidente colombiano denuncia haber sufrido un intento de atentado con dron en Pasto",
+     "url": "https://www.lavanguardia.com/internacional/20261209/11704460/presidente-colombiano-denuncia-haber-sufrido-intento-atentado-dron-pasto.html",
+     "seccion": "Internacional",
+     "resumen": "El presidente colombiano denuncia un intento de atentado con dron contra su helicóptero en Pasto, con una mujer fallecida."
     }
    ]
   }
