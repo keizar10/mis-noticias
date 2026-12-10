@@ -1,163 +1,69 @@
 {
  "fecha": "2026-12-10",
- "franja": "mañana",
- "generada": "2026-12-10T07:28+01:00",
+ "franja": "tarde",
+ "generada": "2026-12-10T22:30+01:00",
  "con_ia": true,
- "resumen_dia": "La derecha del PP y Vox negocia el traspaso de poderes tras las elecciones generales, mientras Vox pone en duda la validez de parte del voto del exterior y bloquea credenciales de diputados. En Alemania, AfD gobierna Sajonia-Anhalt con apoyo decisivo de BSW tras el voto de cinco diputados, lo que abre una crisis en la coalición de Merz. Vox impulsa la idea de una alianza internacional con Le Pen y Meloni, mientras la Justicia avanza en causas sobre el PSOE y Puigdemont prepara su regreso a España.",
+ "resumen_dia": "El Parlamento israelí invistió a Gadi Eisenkot como primer ministro con 58 votos a favor y 50 en contra, desbancando a Netanyahu, aunque gobernará en minoría. En España, el Gobierno en funciones logró aplazar a enero la cumbre europea del presupuesto de la UE, mientras PP y Vox avanzan en su negociación. La Audiencia Nacional citó a declarar a Santos Cerdán, Leire Díez y Pérez Dolset en el caso de las cloacas del PSOE, y el Supremo ratificó la absolución de Dani Alves. Inés Fernández-Ordóñez se convirtió en la primera mujer al frente de la RAE.",
  "temas_comunes": [
   {
-   "titulo": "Negociación PP-Vox y traspaso de poderes",
-   "resumen": "PP y Vox negocian un posible gobierno de coalición y Moncloa y Génova acuerdan organizar el traspaso de poderes. Sánchez y Feijóo se reúnen el lunes, y el Congreso suspende la entrega de credenciales a los nuevos diputados por recursos de Vox.",
+   "titulo": "Investidura de Eisenkot como primer ministro de Israel",
+   "resumen": "El Parlamento israelí aprobó la investidura de Gadi Eisenkot por 58 votos a favor y 50 en contra, en sustitución de Benjamin Netanyahu. El nuevo Gobierno tendrá carácter minoritario.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Subraya la insistencia de PP y Vox en cuestionar resultados certificados, con una cita de Ayuso sobre supuestas trampas.",
+     "enfoque": "Destaca el perfil del general Eisenkot, con más bagaje militar que político, y su intención de 'sanar' el país.",
      "noticias": [
       {
-       "titular": "El triunfo de la derecha no frena la agitación sobre un supuesto fraude electoral",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/el-triunfo-de-la-derecha-no-frena-la-agitacion-sobre-un-supuesto-fraude-electoral.html",
-       "seccion": "España"
+       "titular": "Eisenkot logra la investidura como primer ministro de Israel y desbanca a Netanyahu",
+       "url": "https://elpais.com/internacional/2026-12-10/eisenkot-logra-la-investidura-como-primer-ministro-de-israel-y-desbanca-a-netanyahu.html",
+       "seccion": "Israel"
+      },
+      {
+       "titular": "Gadi Eisenkot, un general pragmático para reconducir Israel",
+       "url": "https://elpais.com/internacional/2026-12-10/gadi-eisenkot-un-general-pragmatico-para-reconducir-israel.html",
+       "seccion": "Gadi Eisenkot​"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Destaca la confianza en el traspaso de información de Moncloa y el avance de las negociaciones entre Génova y Bambú.",
+     "enfoque": "Recoge las palabras del nuevo premier sobre cambiar el rumbo del país y su perfil personal, marcado por la muerte de su hijo en la guerra.",
      "noticias": [
       {
-       "titular": "El PP compartirá con Vox la información de Moncloa sobre el traspaso de poderes: \"Hay confianza\"",
-       "url": "https://www.elmundo.es/espana/2026/12/09/6b19a015e4d4d84c188b45b4.html",
-       "seccion": "PP"
+       "titular": "Gadi Eisenkot se convierte en el nuevo primer ministro de Israel en lugar de Benjamin Netanyahu",
+       "url": "https://www.elmundo.es/internacional/2026/12/10/6b1ad0cafc6c8338608b45a3.html",
+       "seccion": "Israel"
       },
       {
-       "titular": "Vox redobla su ofensiva contra el voto del exterior y frena las credenciales a los diputados con un recurso a la JEC",
-       "url": "https://www.elmundo.es/espana/2026/12/09/6b19a086fdddff040c8b45a6.html",
-       "seccion": "Vox"
+       "titular": "Gadi Eisenkot, el nuevo primer ministro de Israel: estratega, sosegado y tenaz",
+       "url": "https://www.elmundo.es/internacional/2026/12/10/6b1adc60e85ecedd488b458e.html",
+       "seccion": "Israel"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Señala que Vox apunta al Ministerio de Exteriores en la negociación con el PP.",
+     "enfoque": "Subraya el apoyo de los partidos árabes, la abstención de la Lista Árabe Conjunta y el clima de interrupciones en el pleno.",
      "noticias": [
       {
-       "titular": "Vox apunta al Ministerio de Exteriores en plena negociación con el PP",
-       "url": "https://www.abc.es/espana/vox-apunta-ministerio-exteriores-plena-negociacion-pp-20261209011753-nt.html",
-       "seccion": ""
-      },
-      {
-       "titular": "Feijóo irá a Moncloa con dos exigencias: estado de las cuentas y Marruecos",
-       "url": "https://www.abc.es/espana/dos-grandes-exigencias-feijoo-sanchez-estado-real-20261210011835-nt.html",
+       "titular": "Eisenkot pone fin a la era Netanyahu con el apoyo de los partidos árabes",
+       "url": "https://www.abc.es/internacional/gadi-eisenkot-desbanca-netanyahu-nuevo-primer-ministro-20261210211826-nt.html",
        "seccion": ""
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Enfoca el choque entre el Gobierno en funciones, que habla de traspaso ejemplar, y el PP, al que acusa de maniobra de distracción.",
+     "enfoque": "Pone el foco en el resultado ajustado y en que es el decimoquinto primer ministro del país.",
      "noticias": [
       {
-       "titular": "Sánchez y Feijóo se reunirán el próximo lunes para empezar a organizar el traspaso de poderes",
-       "url": "https://www.lavanguardia.com/politica/20261209/11704003/sanchez-feijoo-reuniran-proximo-lunes-empezar-organizar-traspaso-poderes.html",
-       "seccion": "Política"
+       "titular": "Eisenkot, nuevo primer ministro israelí por la mínima",
+       "url": "https://www.lavanguardia.com/internacional/20261210/11705198/eisenkot-nuevo-primer-ministro-israeli-minima.html",
+       "seccion": "Internacional"
       },
       {
-       "titular": "El Congreso suspende la entrega de credenciales a los nuevos diputados por los recursos de Vox",
-       "url": "https://www.lavanguardia.com/politica/20261209/11703858/recursos-vox-voto-cera-paralizan-entrega-credenciales-diputados.html",
-       "seccion": "Política"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Vox y la alianza internacional con Le Pen y Meloni",
-   "resumen": "La fundación de Vox, Disenso, defiende proyectar en un futuro gobierno con el PP los vínculos internacionales del partido con Le Pen y Meloni.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Presenta el proyecto como un eje ultra París-Roma-Madrid para deconstruir la Europa comunitaria.",
-     "noticias": [
-      {
-       "titular": "Abascal quiere sumar el gobierno de Feijóo al futuro eje ultra París-Roma-Madrid",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/abascal-quiere-sumar-el-gobierno-de-feijoo-al-futuro-eje-ultra-paris-roma-madrid.html",
-       "seccion": "Elecciones Generales"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Recoge la propuesta de Disenso de proyectar la alianza en la coalición con Feijóo.",
-     "noticias": [
-      {
-       "titular": "La fundación Vox defiende proyectar una alianza con Le Pen y Meloni en su \"coalición\" con Feijóo",
-       "url": "https://www.elmundo.es/espana/2026/12/09/6b19b96921efa07d168b4592.html",
-       "seccion": "Vox"
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Recoge el editorial de Disenso que pide una coalición bien entendida.",
-     "noticias": [
-      {
-       "titular": "La fundación de Vox pide una “coalición bien entendida” para formar gobierno con el PP",
-       "url": "https://www.lavanguardia.com/politica/20261209/11704222/fundacion-vox-pide-coalicion-entendida-formar-gobierno-pp.html",
-       "seccion": "Política"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "AfD en Sajonia-Anhalt y crisis en Alemania",
-   "resumen": "AfD llega al gobierno de Sajonia-Anhalt, el primer ejecutivo de extrema derecha desde 1945, tras los votos secretos de diputados que han abierto una crisis en la coalición de Merz.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Pone el foco en el papel del BSW y en la búsqueda de los cinco diputados que dieron el poder a la extrema derecha.",
-     "noticias": [
-      {
-       "titular": "Alemania busca a los cinco “traidores” que dieron el poder a la extrema derecha en Sajonia-Anhalt",
-       "url": "https://elpais.com/internacional/2026-12-10/alemania-busca-a-los-cinco-traidores-que-dieron-el-poder-a-la-extrema-derecha-en-sajonia-anhalt.html",
-       "seccion": "Alemania"
-      },
-      {
-       "titular": "BSW, el partido de izquierda radical que ha roto el cordón sanitario en Alemania",
-       "url": "https://elpais.com/internacional/2026-12-10/bsw-el-partido-de-izquierda-radical-que-ha-roto-el-cordon-sanitario-en-alemania.html",
-       "seccion": "Alemania"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Sitúa el conflicto en la coalición de Merz, con reproches entre CDU y SPD.",
-     "noticias": [
-      {
-       "titular": "Los votos secretos por AfD abren una crisis en la coalición de Merz: \"¿Qué ha hecho usted para evitar un resultado como este?\"",
-       "url": "https://www.elmundo.es/internacional/2026/12/09/6b19835ee4d4d80e108b458f.html",
-       "seccion": "Alemania"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Compara la situación con 1932 y se pregunta qué ofrece la extrema derecha en Europa.",
-     "noticias": [
-      {
-       "titular": "¿Qué está ofreciendo la extrema derecha para imponerse en Europa?",
-       "url": "https://www.abc.es/internacional/pedro-rodriguez-ofreciendo-extrema-derecha-imponerse-europa-20261210010904-nt.html",
-       "seccion": ""
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Pone el foco en Ulrich Siegmund, candidato de AfD que alcanza la presidencia regional.",
-     "noticias": [
-      {
-       "titular": "Ulrich Siegmund, el rostro de la ultraderecha alemana que ha llevado a la AfD a la presidencia de Sajonia-Anhalt",
-       "url": "https://www.lavanguardia.com/internacional/20261209/11703907/ulrich-siegmund-nuevo-rostro-ultraderecha-alemana-preside-sajonia-anhalt.html",
+       "titular": "Gadi Eisenkot, el general que ha destronado a Netanyahu",
+       "url": "https://www.lavanguardia.com/internacional/20261210/11704894/gadi-eisenkot-general-destronar-netanyahu.html",
        "seccion": "Internacional"
       }
      ]
@@ -165,94 +71,285 @@
    ]
   },
   {
-   "titulo": "Causas judiciales y el PSOE",
-   "resumen": "La investigación sobre las llamadas cloacas del PSOE pasa a ser una causa independiente con 15 imputados, según recoge El Mundo. La Vanguardia informa de diligencias del CGPJ contra un juez que pidió apartar a Marlaska.",
-   "medios": [
-    {
-     "medio": "elmundo",
-     "enfoque": "Destaca que el juez Pedraz separa la investigación de las cloacas del caso Sepi.",
-     "noticias": [
-      {
-       "titular": "Las 'cloacas' del PSOE ya son una causa \"independiente\": 15 imputados en la órbita de Ferraz y la sospecha de \"cómo se financiaba\"",
-       "url": "https://www.elmundo.es/espana/2026/12/09/6b19a1a421efa020468b4579.html",
-       "seccion": "PSOE"
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Incide en las diligencias del CGPJ contra el juez que pidió el veto a Marlaska y en la UDEF y las joyas de Zapatero.",
-     "noticias": [
-      {
-       "titular": "El CGPJ abre diligencias contra el juez que pidió que Marlaska no reingrese en la carrera judicial",
-       "url": "https://www.lavanguardia.com/politica/20261209/11704062/cgpj-abre-diligencias-juez-pidio-marlaska-reingrese-carrera-judicial.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "La UDEF sitúa en el Líbano al fabricante de las joyas de Rodríguez Zapatero",
-       "url": "https://www.lavanguardia.com/politica/20261209/11704328/udef-situa-localia-libano-fabricante-joyas-rodriguez-zapatero.html",
-       "seccion": "Política"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Absolución de Dani Alves y Camp Nou",
-   "resumen": "El Supremo confirma la absolución de Dani Alves, y el Barça cancela la cesión del Camp Nou para que el exfutbolista dé su versión.",
+   "titulo": "Aplazamiento a enero de la cumbre del presupuesto europeo",
+   "resumen": "El presidente del Consejo Europeo, Antonio Costa, aceptó la petición de Pedro Sánchez de retrasar a enero la cumbre sobre el presupuesto de la UE, para que la negociación la lleve Feijóo como futuro presidente del Gobierno.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Se centra en la decisión del club de retirar la cesión del Camp Nou.",
+     "enfoque": "Presenta el aplazamiento como una decisión que deja en manos de Feijóo la discusión del presupuesto.",
      "noticias": [
       {
-       "titular": "El Barça rectifica y comunica a Dani Alves que no le cederá el Camp Nou para dar su versión tras ser absuelto de agresión sexual",
-       "url": "https://elpais.com/sociedad/2026-12-09/el-barca-cede-el-camp-nou-para-que-dani-alves-se-explique-tras-ser-absuelto-de-agresion-sexual.html",
-       "seccion": "Sociedad"
+       "titular": "Sánchez logra aplazar a enero la negociación del presupuesto europeo",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/sanchez-logra-aplazar-a-enero-la-negociacion-del-presupuesto-europeo.html",
+       "seccion": "Elecciones Generales"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Se centra en que Costa lo aceptó tras una carta de Sánchez y en la contradicción del presidente en funciones respecto a cumbres anteriores.",
+     "noticias": [
+      {
+       "titular": "Costa acepta la petición de Sánchez y retrasa a enero el Consejo Europeo que decide el presupuesto de la UE para que pueda acudir Feijóo ya como presidente",
+       "url": "https://www.elmundo.es/espana/2026/12/10/6b1a95f021efa09b5c8b457e.html",
+       "seccion": "Artículos Raúl Piña"
+      },
+      {
+       "titular": "La excusa de Sánchez para no votar el reparto presupuestario europeo: alega que no puede ir en funciones tras haber acudido así a cuatro cumbres en el pasado",
+       "url": "https://www.elmundo.es/espana/2026/12/10/6b1afe9421efa067168b456d.html",
+       "seccion": "Artículos Carlos Segovia"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Destaca el estupor y las críticas en Bruselas ante un aplazamiento que califica de gesto extraordinario.",
+     "noticias": [
+      {
+       "titular": "Estupor y críticas en Bruselas por la maniobra de Sánchez",
+       "url": "https://www.abc.es/espana/estupor-criticas-bruselas-maniobra-sanchez-20261210183517-nt.html",
+       "seccion": ""
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Recoge la confirmación judicial y que el Supremo precisa que no implica que la denunciante mintiera.",
+     "enfoque": "Señala la sorpresa del resto de países y la justificación de Sánchez de garantizar un traspaso de poder ejemplar.",
      "noticias": [
       {
-       "titular": "El Barça da marcha atrás y no cederá el Camp Nou a Dani Alves para su reaparición pública",
-       "url": "https://www.lavanguardia.com/vida/20261210/11704656/barca-da-marcha-cedera-camp-nou-dani-alves-reaparicion-publica.html",
-       "seccion": "Sociedad"
+       "titular": "Costa aplaza la cumbre europea del presupuesto a petición de Sánchez hasta enero",
+       "url": "https://www.lavanguardia.com/politica/20261210/11705030/costa-cancela-cumbre-dedicada-presupuesto-europeo-peticion-sanchez.html",
+       "seccion": "Política"
       },
       {
-       "titular": "El Supremo confirma la absolución de Alves y precisa que no implica que la denunciante mintiera",
-       "url": "https://www.lavanguardia.com/sucesos/20261209/11703899/supremo-confirma-absolucion-dani-alves-agresion-sexual.html",
-       "seccion": "Sucesos"
+       "titular": "Sánchez pide aplazar a enero la cumbre europea: “España ya tendrá un nuevo gobierno”",
+       "url": "https://www.lavanguardia.com/politica/20261210/11705026/sanchez-pide-aplazar-enero-cumbre-europea-espana-tendra-nuevo-gobierno.html",
+       "seccion": "Política"
       }
      ]
     }
    ]
   },
   {
-   "titulo": "Puigdemont y su regreso a España",
-   "resumen": "Puigdemont regresará a España en 48 horas con escolta de los Mossos. La Vanguardia recoge su despedida de Bélgica.",
+   "titulo": "Negociación PP y Vox y derogación de leyes",
+   "resumen": "PP y Vox mantienen la negociación para un acuerdo de Gobierno y han celebrado reuniones presenciales. El PP confirma que derogará las leyes de Amnistía y de Memoria Democrática.",
    "medios": [
     {
-     "medio": "elmundo",
-     "enfoque": "Subraya la ausencia del PSC y de Orriols en los actos y la foto con Junqueras.",
+     "medio": "elpais",
+     "enfoque": "Subraya la confirmación de la derogación de las leyes de memoria y amnistía y la previsión de cerrar el acuerdo con Vox el 23 de diciembre.",
      "noticias": [
       {
-       "titular": "48 horas para el regreso de Puigdemont a España: plante de Orriols y el Govern del PSC, foto con Junqueras y escolta de los Mossos",
-       "url": "https://www.elmundo.es/cataluna/2026/12/10/6b19b812e9cf4a91588b45c4.html",
-       "seccion": "Carles Puigdemont"
+       "titular": "El PP confirma que derogará la ley de memoria democrática y la de amnistía",
+       "url": "https://elpais.com/espana/2026-12-10/el-pp-apuesta-a-que-el-23-de-diciembre-ya-habra-acuerdo-con-vox.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca el ánimo de entendimiento y las primeras reuniones presenciales, sin hablar aún de ministerios.",
+     "noticias": [
+      {
+       "titular": "PP y Vox confirman las primeras reuniones presenciales una semana después del arranque de la negociación: \"El ánimo de entendimiento es total\"",
+       "url": "https://www.elmundo.es/espana/2026/12/10/6b1addfffc6c8379328b45a9.html",
+       "seccion": "Vox"
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Destaca el documental proyectado en Bélgica y su mensaje de seguir defendiendo lo mismo.",
+     "enfoque": "Recoge el compromiso popular de derogar ambas leyes y la aplicación ya hecha de la amnistía en el procés.",
      "noticias": [
       {
-       "titular": "Puigdemont se despide de Bélgica con la accidentada proyección de un documental",
-       "url": "https://www.lavanguardia.com/politica/20261209/11704430/puigdemont-despide-belgica-accidentada-proyeccion-documental.html",
+       "titular": "El PP mantiene su compromiso de derogar la ley de Amnistía y la ley de Memoria Democrática",
+       "url": "https://www.lavanguardia.com/politica/20261210/11704932/pp-mantiene-compromiso-derogar-ley-amnistia-ley-memoria-democratica.html",
        "seccion": "Política"
+      },
+      {
+       "titular": "PP y Vox avanzan en la “línea correcta” y ya se celebran reuniones entre negociadores en Bruselas",
+       "url": "https://www.lavanguardia.com/politica/20261210/11704833/vox-sacude-presion-entrar-gobierno-mantiene-prioridad-acuerdo-cambiar-espana.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Caso Alves: absolución ratificada por el Supremo",
+   "resumen": "El Tribunal Supremo ratificó la absolución de Dani Alves en el caso de agresión sexual. La abogada de la denunciante anunció que estudia recurrir ante el Constitucional.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Recoge la reacción de la abogada de la denunciante, que afirma que las mujeres no callarán, y la celebración de Alves.",
+     "noticias": [
+      {
+       "titular": "La abogada de la mujer que denunció a Dani Alves, tras la sentencia del Supremo: “Las mujeres no callarán”",
+       "url": "https://elpais.com/sociedad/2026-12-10/dani-alves-celebra-que-se-ha-hecho-justicia-y-denuncia-un-proceso-judicial-muy-duro.html",
+       "seccion": "Sociedad"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Se centra en la posibilidad de que la denunciante recurra la absolución ante el Constitucional.",
+     "noticias": [
+      {
+       "titular": "La denunciante de Alves se plantea recurrir su absolución ante el Constitucional",
+       "url": "https://www.abc.es/deportes/denunciante-alves-plantea-recurrir-absolucion-ante-constitucional-20261210174855-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Destaca la cancelación de la rueda de prensa de Alves y el anuncio de la denunciante de romper su silencio.",
+     "noticias": [
+      {
+       "titular": "Dani Alves cancela la rueda de prensa y emite un escueto comunicado: “Se ha hecho justicia”",
+       "url": "https://www.lavanguardia.com/vida/20261210/11705102/dani-alves-celebra-absolucion-escueto-comunicado-hecho-justicia.html",
+       "seccion": "Sociedad"
+      },
+      {
+       "titular": "La denunciante de Alves romperá su silencio: “Cuando se encuentre mejor, explicará todo por lo que ha pasado”",
+       "url": "https://www.lavanguardia.com/vida/20261210/11705211/denunciante-alves-rompera-silencio-encuentre-mejor-explicara-pasado.html",
+       "seccion": "Sociedad"
+      },
+      {
+       "titular": "De la llamada de Alves a Laporta al no del Barça tras una lluvia de quejas",
+       "url": "https://www.lavanguardia.com/vida/20261210/11705298/cronologia-llamada-alves-laporta-barca-lluvia-quejas-peticion-uso-auditori-1899-camp-nou.html",
+       "seccion": "Sociedad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Caso cloacas del PSOE en la Audiencia Nacional",
+   "resumen": "El juez Santiago Pedraz citó a declarar como investigados a Santos Cerdán, Leire Díez y Javier Pérez Dolset y se planteará si pide al Supremo investigar a Sánchez. El juez advierte al PSOE de desobediencia si no entrega documentación.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca que el juez respalda a la UCO y recuerda su obligación de informar de indicios contra Sánchez.",
+     "noticias": [
+      {
+       "titular": "Pedraz respalda a la UCO en el 'caso Cloacas' y recuerda que tenía la \"obligación\" de informar de los indicios contra Pedro Sánchez",
+       "url": "https://www.elmundo.es/espana/2026/12/10/6b1a9c02fc6c8333088b459d.html",
+       "seccion": "Artículos Silvia Lorenzo"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Enfatiza las fechas de las citaciones y la advertencia de desobediencia grave al PSOE.",
+     "noticias": [
+      {
+       "titular": "El juez cita a Cerdán, Leire y Dolset y advierte al PSOE de desobediencia grave si no entrega la documentación que pide",
+       "url": "https://www.abc.es/espana/juez-cita-cerdan-leire-dolset-advierte-psoe-20261210132702-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Caída de Sito Miñanco",
+   "resumen": "La Policía Nacional detuvo de nuevo al narcotraficante Sito Miñanco tras un año de vigilancia, en una operación en la que se intervinieron cerca de cinco toneladas y media de cocaína según El Mundo.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Presenta un relato de la operación en alta mar y sus métodos, con un documental asociado.",
+     "noticias": [
+      {
+       "titular": "Así cayó Sito Miñanco: el viejo capo intentó huir lanzándose al mar y descargó su rabia a cabezazos",
+       "url": "https://elpais.com/espana/2026-12-10/asi-cayo-sito-minanco-el-viejo-capo-intento-huir-lanzandose-al-mar-y-descargo-su-rabia-a-cabezazos.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "Documental | ‘Odisea en alta mar’, la operación que permitió la segunda detención de Sito Miñanco por tráfico de cocaína en aguas internacionales",
+       "url": "https://elpais.com/videos/2026-12-10/documental-asi-fue-la-primera-detencion-de-sito-minanco-por-trafico-de-cocaina.html",
+       "seccion": "Narcotraficantes"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca el dato de cinco toneladas y media de cocaína, las conexiones con los Balcanes y el intento de fuga a nado.",
+     "noticias": [
+      {
+       "titular": "Así cayó Sito Miñanco con cinco toneladas y media de cocaína: un año de vigilancia, conexiones con los Balcanes y un intento de fuga a nado por el Miño",
+       "url": "https://www.elmundo.es/espana/2026/12/10/6b1a8dc621efa0da648b457f.html",
+       "seccion": "Policía Nacional"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Se centra en el intento de huida a nado y la intervención en una nave de La Guardia con 177 fardos.",
+     "noticias": [
+      {
+       "titular": "Sito Miñanco, en plena huida a nado: «Dejadme disfrutar de mis últimos momentos de libertad»",
+       "url": "https://www.abc.es/espana/galicia/sito-minanco-plena-huida-nado-policia-dejadme-20261210132241-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Inés Fernández-Ordóñez, primera directora de la RAE",
+   "resumen": "La filóloga Inés Fernández-Ordóñez fue elegida directora de la Real Academia Española, imponiéndose al periodista Juan Luis Cebrián. Es la primera mujer en dirigir la institución.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Destaca el valor simbólico de la elección y su trayectoria en dialectología.",
+     "noticias": [
+      {
+       "titular": "Inés Fernández-Ordóñez hace historia y se convierte en la primera directora de la RAE: “Soy consciente del valor simbólico de esta elección”",
+       "url": "https://elpais.com/cultura/2026-12-10/ines-fernandez-ordonez-hace-historia-y-se-convierte-en-la-primera-directora-de-la-rae.html",
+       "seccion": "Cultura"
+      },
+      {
+       "titular": "Inés Fernández-Ordóñez, la filóloga que escuchó a los pueblos",
+       "url": "https://elpais.com/cultura/2026-12-10/ines-fernandez-ordonez-la-filologa-que-escucho-a-los-pueblos.html",
+       "seccion": "Cultura"
+      },
+      {
+       "titular": "Inés Fernández-Ordóñez, compromiso con la historia de la lengua española",
+       "url": "https://elpais.com/cultura/2026-12-10/ines-fernandez-ordonez-compromiso-con-la-historia-de-la-lengua-espanola.html",
+       "seccion": "Cultura"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Recoge sus declaraciones sobre el buen trabajo de la Academia y el carácter histórico de la elección.",
+     "noticias": [
+      {
+       "titular": "Inés Fernández-Ordóñez, primera directora de la RAE en tres siglos de historia: \"La Academia está haciendo bien sus deberes\"",
+       "url": "https://www.elmundo.es/papel/2026/12/10/6b1a9cc1fdddff68678b459d.html",
+       "seccion": "Artículos Luis Alemany"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Subraya el contexto histórico, con casi medio siglo desde la entrada de Carmen Conde y 313 años de historia.",
+     "noticias": [
+      {
+       "titular": "Inés Fernández-Ordóñez se convierte en la primera mujer en dirigir la RAE",
+       "url": "https://www.abc.es/cultura/ines-fernandezordonez-convierte-primera-mujer-dirigir-rae-20261210160040-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Señala que se impuso por mayoría absoluta.",
+     "noticias": [
+      {
+       "titular": "Inés Fernández-Ordóñez hace historia al convertirse en la primera directora de la RAE",
+       "url": "https://www.lavanguardia.com/cultura/20261210/11705135/ines-fernandez-ordonez-historia-convertirse-primera-directora-rae.html",
+       "seccion": "Cultura"
       }
      ]
     }
@@ -263,220 +360,220 @@
   {
    "medio": "elpais",
    "nombre": "El País",
-   "resumen": "Prioriza la agitación en torno a los resultados electorales y la alianza europea de Vox, junto a la extrema derecha alemana y el papel del BSW. Mantiene también peso en temas de sociedad, deportes y cultura.",
+   "resumen": "Prioriza la investidura de Eisenkot y la elección de Inés Fernández-Ordóñez en la RAE, con varios textos de perfil. Incluye también el caso Alves, la política nacional y la operación contra Sito Miñanco.",
    "noticias": [
     {
-     "titular": "El triunfo de la derecha no frena la agitación sobre un supuesto fraude electoral",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/el-triunfo-de-la-derecha-no-frena-la-agitacion-sobre-un-supuesto-fraude-electoral.html",
-     "seccion": "España",
-     "resumen": "PP y Vox siguen cuestionando resultados certificados por las juntas electorales; Ayuso afirma que hubo muchas trampas sin aportar pruebas."
+     "titular": "Eisenkot logra la investidura como primer ministro de Israel y desbanca a Netanyahu",
+     "url": "https://elpais.com/internacional/2026-12-10/eisenkot-logra-la-investidura-como-primer-ministro-de-israel-y-desbanca-a-netanyahu.html",
+     "seccion": "Israel",
+     "resumen": "El Parlamento israelí invistió a Eisenkot con 58 votos a favor y 50 en contra, y gobernará en minoría."
     },
     {
-     "titular": "Abascal quiere sumar el gobierno de Feijóo al futuro eje ultra París-Roma-Madrid",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/abascal-quiere-sumar-el-gobierno-de-feijoo-al-futuro-eje-ultra-paris-roma-madrid.html",
+     "titular": "Inés Fernández-Ordóñez hace historia y se convierte en la primera directora de la RAE: “Soy consciente del valor simbólico de esta elección”",
+     "url": "https://elpais.com/cultura/2026-12-10/ines-fernandez-ordonez-hace-historia-y-se-convierte-en-la-primera-directora-de-la-rae.html",
+     "seccion": "Cultura",
+     "resumen": "Fernández-Ordóñez, filóloga y académica desde 2011, es la primera mujer al frente de la RAE tras imponerse a Cebrián."
+    },
+    {
+     "titular": "Sánchez logra aplazar a enero la negociación del presupuesto europeo",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/sanchez-logra-aplazar-a-enero-la-negociacion-del-presupuesto-europeo.html",
      "seccion": "Elecciones Generales",
-     "resumen": "Abascal plantea sumar al futuro gobierno de Feijóo una alianza con Le Pen y Meloni para reformular la UE como unión de Estados soberanos."
+     "resumen": "Costa aceptó aplazar a enero la negociación del presupuesto europeo, que pasará a manos de Feijóo."
     },
     {
-     "titular": "BSW, el partido de izquierda radical que ha roto el cordón sanitario en Alemania",
-     "url": "https://elpais.com/internacional/2026-12-10/bsw-el-partido-de-izquierda-radical-que-ha-roto-el-cordon-sanitario-en-alemania.html",
-     "seccion": "Alemania",
-     "resumen": "BSW rompe el cordón sanitario al permitir con sus votos que AfD gobierne Sajonia-Anhalt, el primer gobierno de extrema derecha desde 1945."
+     "titular": "El PP confirma que derogará la ley de memoria democrática y la de amnistía",
+     "url": "https://elpais.com/espana/2026-12-10/el-pp-apuesta-a-que-el-23-de-diciembre-ya-habra-acuerdo-con-vox.html",
+     "seccion": "España",
+     "resumen": "El PP confirma que derogará la ley de memoria democrática y la de amnistía, y prevé cerrar el acuerdo con Vox antes de Navidad."
     },
     {
-     "titular": "Alemania busca a los cinco “traidores” que dieron el poder a la extrema derecha en Sajonia-Anhalt",
-     "url": "https://elpais.com/internacional/2026-12-10/alemania-busca-a-los-cinco-traidores-que-dieron-el-poder-a-la-extrema-derecha-en-sajonia-anhalt.html",
-     "seccion": "Alemania",
-     "resumen": "Berlín investiga qué diputados de la CDU habrían votado con AfD en la elección que dio el poder a la extrema derecha regional."
+     "titular": "Gadi Eisenkot, un general pragmático para reconducir Israel",
+     "url": "https://elpais.com/internacional/2026-12-10/gadi-eisenkot-un-general-pragmatico-para-reconducir-israel.html",
+     "seccion": "Gadi Eisenkot​",
+     "resumen": "Perfil de Eisenkot: llega al poder con más experiencia militar que política y con la promesa de sanar el país."
     },
     {
-     "titular": "¿Votaron los barrios de izquierda por PP y Vox? Lo explicamos calle a calle",
-     "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-10/fugados-abstencionistas-y-jovenes-quien-voto-a-la-derecha.html",
-     "seccion": "Podcast",
-     "resumen": "Podcast que analiza calle a calle qué barrios cambiaron su voto y su relación con la renta."
-    },
-    {
-     "titular": "El Barça rectifica y comunica a Dani Alves que no le cederá el Camp Nou para dar su versión tras ser absuelto de agresión sexual",
-     "url": "https://elpais.com/sociedad/2026-12-09/el-barca-cede-el-camp-nou-para-que-dani-alves-se-explique-tras-ser-absuelto-de-agresion-sexual.html",
+     "titular": "La abogada de la mujer que denunció a Dani Alves, tras la sentencia del Supremo: “Las mujeres no callarán”",
+     "url": "https://elpais.com/sociedad/2026-12-10/dani-alves-celebra-que-se-ha-hecho-justicia-y-denuncia-un-proceso-judicial-muy-duro.html",
      "seccion": "Sociedad",
-     "resumen": "El Barça cancela la cesión del Camp Nou a Dani Alves para su comparecencia tras su absolución."
+     "resumen": "La abogada de la denunciante afirma que las mujeres no callarán tras ratificarse la absolución de Dani Alves."
     },
     {
-     "titular": "La nómina de Louzán como presidente de la empresa Novanet: 7.514,90 euros netos al mes de sobresueldo",
-     "url": "https://elpais.com/deportes/futbol/2026-12-11/la-nomina-de-louzan-como-presidente-de-la-empresa-novanet-751490-euros-netos-al-mes-de-sobresueldo.html",
-     "seccion": "Deportes",
-     "resumen": "Se detalla el sueldo de 7.514,90 euros netos mensuales de Louzán por presidir Novanet hasta el 2 de diciembre."
+     "titular": "Así cayó Sito Miñanco: el viejo capo intentó huir lanzándose al mar y descargó su rabia a cabezazos",
+     "url": "https://elpais.com/espana/2026-12-10/asi-cayo-sito-minanco-el-viejo-capo-intento-huir-lanzandose-al-mar-y-descargo-su-rabia-a-cabezazos.html",
+     "seccion": "España",
+     "resumen": "Relato de la caída de Sito Miñanco tras un año de vigilancia y su intento de huida al mar."
     },
     {
-     "titular": "Polémica tras relajar Vox los controles por tuberculosis bovina en Castilla y León: “Es como si mi mecánico me pasara la ITV”",
-     "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-10/polemica-tras-relajar-vox-los-controles-por-tuberculosis-bovina-en-castilla-y-leon-es-como-si-mi-mecanico-me-pasara-la-itv.html",
-     "seccion": "Medio ambiente",
-     "resumen": "Vox relaja los controles de tuberculosis bovina en Castilla y León al permitir que veterinarios privados realicen inspecciones."
+     "titular": "Vox pide a Ayuso que aplique la prioridad nacional y ella advierte: “Ahora que van a gobernar nos van a demostrar si es tan fácil”",
+     "url": "https://elpais.com/espana/madrid/2026-12-10/ayuso-vuelve-a-la-asamblea-de-madrid-tras-cuestionar-la-limpieza-de-las-elecciones-y-oponerse-a-recibir-menores-de-ceuta.html",
+     "seccion": "Comunidad de Madrid",
+     "resumen": "Vox pide a Ayuso aplicar la prioridad nacional en los servicios públicos madrileños; la presidenta responde que se verá si es viable."
     }
    ]
   },
   {
    "medio": "elmundo",
    "nombre": "El Mundo",
-   "resumen": "Pone el foco en la política nacional, con el traspaso de poderes, la ofensiva de Vox contra el voto exterior y las causas judiciales del PSOE. Incluye también la crisis de la coalición de Merz y el regreso de Puigdemont.",
+   "resumen": "Pone el foco en la política nacional, con la negociación PP-Vox, la cumbre europea y el caso de las cloacas del PSOE. Incluye también noticias de inmigración y de Ceuta.",
    "noticias": [
     {
-     "titular": "Las 'cloacas' del PSOE ya son una causa \"independiente\": 15 imputados en la órbita de Ferraz y la sospecha de \"cómo se financiaba\"",
-     "url": "https://www.elmundo.es/espana/2026/12/09/6b19a1a421efa020468b4579.html",
-     "seccion": "PSOE",
-     "resumen": "El juez Pedraz separa las cloacas del PSOE del caso Sepi y eleva a 15 los imputados en esa causa independiente."
+     "titular": "Gadi Eisenkot se convierte en el nuevo primer ministro de Israel en lugar de Benjamin Netanyahu",
+     "url": "https://www.elmundo.es/internacional/2026/12/10/6b1ad0cafc6c8338608b45a3.html",
+     "seccion": "Israel",
+     "resumen": "Eisenkot asume la jefatura del Gobierno israelí y anuncia que su prioridad es cambiar el rumbo y apaciguar tensiones."
     },
     {
-     "titular": "Vox redobla su ofensiva contra el voto del exterior y frena las credenciales a los diputados con un recurso a la JEC",
-     "url": "https://www.elmundo.es/espana/2026/12/09/6b19a086fdddff040c8b45a6.html",
+     "titular": "Pedraz respalda a la UCO en el 'caso Cloacas' y recuerda que tenía la \"obligación\" de informar de los indicios contra Pedro Sánchez",
+     "url": "https://www.elmundo.es/espana/2026/12/10/6b1a9c02fc6c8333088b459d.html",
+     "seccion": "Artículos Silvia Lorenzo",
+     "resumen": "El juez Pedraz respalda a la UCO y cita a declarar a Cerdán, Leire Díez y Pérez Dolset antes de decidir sobre Sánchez."
+    },
+    {
+     "titular": "La Policía ve como hipótesis más probable que \"una parte del Gobierno marroquí\" participara en la crisis migratoria de Ceuta",
+     "url": "https://www.elmundo.es/espana/2026/12/10/6b1a723cfc6c8323068b459f.html",
+     "seccion": "Artículos Manuel Marraco",
+     "resumen": "Un informe policial considera más probable que una parte del Gobierno marroquí participara en la crisis migratoria de Ceuta."
+    },
+    {
+     "titular": "Costa acepta la petición de Sánchez y retrasa a enero el Consejo Europeo que decide el presupuesto de la UE para que pueda acudir Feijóo ya como presidente",
+     "url": "https://www.elmundo.es/espana/2026/12/10/6b1a95f021efa09b5c8b457e.html",
+     "seccion": "Artículos Raúl Piña",
+     "resumen": "Costa acepta el aplazamiento a enero de la cumbre presupuestaria europea que había pedido Sánchez por carta."
+    },
+    {
+     "titular": "La prioridad nacional tensa las costuras de la nueva relación entre Ayuso y Vox: \"No deberíamos hacer las cosas de esta manera\"",
+     "url": "https://www.elmundo.es/madrid/2026/12/10/6b1a745bfc6c8390728b457f.html",
+     "seccion": "Artículos Vicente Coll",
+     "resumen": "Ayuso y Vox discrepan sobre la prioridad nacional en el acceso a ayudas y servicios de la Comunidad de Madrid."
+    },
+    {
+     "titular": "PP y Vox confirman las primeras reuniones presenciales una semana después del arranque de la negociación: \"El ánimo de entendimiento es total\"",
+     "url": "https://www.elmundo.es/espana/2026/12/10/6b1addfffc6c8379328b45a9.html",
      "seccion": "Vox",
-     "resumen": "Vox recurre ante la JEC las credenciales de diputados de voto exterior, y la Junta prevé rechazar las quejas la próxima semana."
+     "resumen": "PP y Vox celebran sus primeras reuniones presenciales y avanzan en el programa sin hablar aún de ministerios."
     },
     {
-     "titular": "El PP compartirá con Vox la información de Moncloa sobre el traspaso de poderes: \"Hay confianza\"",
-     "url": "https://www.elmundo.es/espana/2026/12/09/6b19a015e4d4d84c188b45b4.html",
-     "seccion": "PP",
-     "resumen": "PP compartirá con Vox información de Moncloa sobre el traspaso de poderes, en medio de negociaciones que avanzan."
+     "titular": "Así cayó Sito Miñanco con cinco toneladas y media de cocaína: un año de vigilancia, conexiones con los Balcanes y un intento de fuga a nado por el Miño",
+     "url": "https://www.elmundo.es/espana/2026/12/10/6b1a8dc621efa0da648b457f.html",
+     "seccion": "Policía Nacional",
+     "resumen": "Operación de la Policía Nacional que detuvo a Sito Miñanco con cinco toneladas y media de cocaína."
     },
     {
-     "titular": "Los votos secretos por AfD abren una crisis en la coalición de Merz: \"¿Qué ha hecho usted para evitar un resultado como este?\"",
-     "url": "https://www.elmundo.es/internacional/2026/12/09/6b19835ee4d4d80e108b458f.html",
-     "seccion": "Alemania",
-     "resumen": "Los votos secretos de AfD en Sajonia-Anhalt provocan reproches entre SPD y CDU, con Merz cuestionando el liderazgo de Klingbeil."
-    },
-    {
-     "titular": "La fundación Vox defiende proyectar una alianza con Le Pen y Meloni en su \"coalición\" con Feijóo",
-     "url": "https://www.elmundo.es/espana/2026/12/09/6b19b96921efa07d168b4592.html",
-     "seccion": "Vox",
-     "resumen": "La fundación de Vox propone que la alianza con Le Pen y Meloni se traslade al futuro gobierno de coalición con Feijóo."
-    },
-    {
-     "titular": "48 horas para el regreso de Puigdemont a España: plante de Orriols y el Govern del PSC, foto con Junqueras y escolta de los Mossos",
-     "url": "https://www.elmundo.es/cataluna/2026/12/10/6b19b812e9cf4a91588b45c4.html",
-     "seccion": "Carles Puigdemont",
-     "resumen": "Puigdemont volverá a España en 48 horas con escolta de los Mossos, sin presencia de PSC ni de Orriols en sus actos."
-    },
-    {
-     "titular": "María González Veracruz, la primera 'tapada' para la sucesión de Sánchez con el aval de Óscar López",
-     "url": "https://www.elmundo.es/espana/2026/12/09/6b19b3d1fc6c8333088b4573.html",
-     "seccion": "PSOE",
-     "resumen": "María González Veracruz suena como posible sucesora de Sánchez al frente del PSOE, según fuentes internas."
-    },
-    {
-     "titular": "España se aleja de converger con la UE en renta real per cápita tras una década perdida: la distancia es mayor ahora que en 2016",
-     "url": "https://www.elmundo.es/economia/2026/12/10/6b1995dbe85ece23778b4572.html",
-     "seccion": "Artículos Carlos Segovia",
-     "resumen": "Eurostat sitúa a España más lejos de la media europea en renta per cápita que en 2016."
+     "titular": "Un informe del SJM alerta de que los Centros de Internamiento de Extranjeros se utilizan para gestionar la expulsión de personas con arraigo en España",
+     "url": "https://www.elmundo.es/espana/2026/12/10/6b1aca76e9cf4a94458b45ae.html",
+     "seccion": "inmigración",
+     "resumen": "Informe del Servicio Jesuita a Migrantes que critica el uso de los CIE para expulsar a personas con arraigo."
     }
    ]
   },
   {
    "medio": "abc",
    "nombre": "ABC",
-   "resumen": "Combina información política sobre la negociación PP-Vox y el Gobierno con temas de cultura, historia y sucesos. Dedica espacio a la extrema derecha europea y a asuntos internacionales.",
+   "resumen": "Combina información política y judicial con secciones de estilo de vida y recetas navideñas. Destaca la investidura israelí, el caso de las cloacas y la RAE.",
    "noticias": [
     {
-     "titular": "Vox apunta al Ministerio de Exteriores en plena negociación con el PP",
-     "url": "https://www.abc.es/espana/vox-apunta-ministerio-exteriores-plena-negociacion-pp-20261209011753-nt.html",
+     "titular": "Eisenkot pone fin a la era Netanyahu con el apoyo de los partidos árabes",
+     "url": "https://www.abc.es/internacional/gadi-eisenkot-desbanca-netanyahu-nuevo-primer-ministro-20261210211826-nt.html",
      "seccion": "",
-     "resumen": "Vox pone en el punto de mira el Ministerio de Exteriores en plena negociación silenciosa con el PP."
+     "resumen": "Eisenkot gana la investidura con 58 votos, con apoyo de partidos árabes y una sesión marcada por interrupciones."
     },
     {
-     "titular": "Feijóo irá a Moncloa con dos exigencias: estado de las cuentas y Marruecos",
-     "url": "https://www.abc.es/espana/dos-grandes-exigencias-feijoo-sanchez-estado-real-20261210011835-nt.html",
+     "titular": "El juez cita a Cerdán, Leire y Dolset y advierte al PSOE de desobediencia grave si no entrega la documentación que pide",
+     "url": "https://www.abc.es/espana/juez-cita-cerdan-leire-dolset-advierte-psoe-20261210132702-nt.html",
      "seccion": "",
-     "resumen": "Feijóo acudirá a Moncloa con exigencias sobre el estado de las cuentas públicas y sobre Marruecos."
+     "resumen": "Pedraz cita a declarar entre el 13 y el 20 de enero a Cerdán, Leire Díez y Pérez Dolset y advierte al PSOE de desobediencia si no entrega documentos."
     },
     {
-     "titular": "El Gobierno maniobra para borrar un agujero de cerca de mil millones de las cuentas de RTVE",
-     "url": "https://www.abc.es/economia/gobierno-maniobra-borrar-agujero-cerca-1000-millones-20261210204431-nt.html",
+     "titular": "Estupor y críticas en Bruselas por la maniobra de Sánchez",
+     "url": "https://www.abc.es/espana/estupor-criticas-bruselas-maniobra-sanchez-20261210183517-nt.html",
      "seccion": "",
-     "resumen": "El Gobierno en funciones busca cubrir un desfase de cerca de mil millones en las cuentas de RTVE antes de dejar el poder."
+     "resumen": "Bruselas recibe con sorpresa y críticas el aplazamiento de la cumbre de presupuestos de la UE pedido por Sánchez."
     },
     {
-     "titular": "La RFEF defiende el segundo sueldo de 140.000 euros de Louzán: «No existe ninguna norma que lo prohíba»",
-     "url": "https://www.abc.es/deportes/futbol/rfef-defiende-segundo-sueldo-140000-euros-louzan-20261209185551-nt.html",
+     "titular": "Inés Fernández-Ordóñez se convierte en la primera mujer en dirigir la RAE",
+     "url": "https://www.abc.es/cultura/ines-fernandezordonez-convierte-primera-mujer-dirigir-rae-20261210160040-nt.html",
      "seccion": "",
-     "resumen": "La RFEF defiende que el sueldo de 140.000 euros de Louzán en Novanet no infringe ninguna norma."
+     "resumen": "Inés Fernández-Ordóñez se convierte en la primera mujer en dirigir la RAE, tras 313 años de historia."
     },
     {
-     "titular": "¿Qué está ofreciendo la extrema derecha para imponerse en Europa?",
-     "url": "https://www.abc.es/internacional/pedro-rodriguez-ofreciendo-extrema-derecha-imponerse-europa-20261210010904-nt.html",
+     "titular": "Republicanos y demócratas señalan a España por discriminar a empresas de EE.UU. con la tasa Google",
+     "url": "https://www.abc.es/internacional/republicanos-democratas-senalan-espana-discriminar-empresas-eeuu-20261209212801-nt.html",
      "seccion": "",
-     "resumen": "Análisis sobre la llegada de AfD al gobierno de Sajonia-Anhalt y la comparación con el ascenso nazi de 1932."
+     "resumen": "27 congresistas de EE.UU. piden a la UE retirar la tasa a las tecnológicas, señalando a España entre los países afectados."
     },
     {
-     "titular": "Muñoz Machado, ocho años al frente de la RAE: misión cumplida",
-     "url": "https://www.abc.es/cultura/ocho-anos-munoz-machado-frente-rae-mision-20261204011137-nt.html",
+     "titular": "Esperanza Aguirre: «Feijóo debe deflactar el IRPF el primer día, y bajar Patrimonio, Donaciones y Sucesiones, el primer año»",
+     "url": "https://www.abc.es/economia/esperanza-aguirre-feijoo-debe-deflactar-irpf-primer-20261210165320-nt.html",
      "seccion": "",
-     "resumen": "Balance de los ocho años de Muñoz Machado al frente de la RAE, que según sus partidarios dejó la institución más influyente."
+     "resumen": "Aguirre pide a Feijóo rebajar el IRPF y los impuestos de patrimonio, donaciones y sucesiones al inicio de su mandato."
     },
     {
-     "titular": "El 'vestido de la venganza' de Diana de Gales supera todos los récords y se vende por 5,3 millones de euros",
-     "url": "https://www.abc.es/gente/vendido-vestido-venganza-diana-gales-millones-euros-20261209174921-nt.html",
+     "titular": "Sito Miñanco, en plena huida a nado: «Dejadme disfrutar de mis últimos momentos de libertad»",
+     "url": "https://www.abc.es/espana/galicia/sito-minanco-plena-huida-nado-policia-dejadme-20261210132241-nt.html",
      "seccion": "",
-     "resumen": "El vestido de Diana de Gales se vende en subasta en Nueva York por 5,8 millones de dólares, por encima de lo previsto."
+     "resumen": "Miñanco intentó huir a nado tras ser sorprendido en una nave de La Guardia con 177 fardos de cocaína."
     },
     {
-     "titular": "Aciertos y errores de un libertario en busca de la reelección",
-     "url": "https://www.abc.es/internacional/tres-anos-javier-milei-casa-rosada-aciertos-20261210010937-nt.html",
+     "titular": "La denunciante de Alves se plantea recurrir su absolución ante el Constitucional",
+     "url": "https://www.abc.es/deportes/denunciante-alves-plantea-recurrir-absolucion-ante-constitucional-20261210174855-nt.html",
      "seccion": "",
-     "resumen": "Balance del tercer aniversario de Milei al frente del Gobierno argentino, con aciertos y errores en la economía."
+     "resumen": "La abogada de la denunciante de Alves no descarta recurrir la absolución ante el Constitucional."
     }
    ]
   },
   {
    "medio": "lavanguardia",
    "nombre": "La Vanguardia",
-   "resumen": "Da prioridad a la política española, con el traspaso de poderes, las credenciales bloqueadas y Gibraltar. Incluye también la extrema derecha europea y noticias internacionales como la Reserva Federal y Colombia.",
+   "resumen": "Prioriza la política nacional e internacional, con la investidura israelí, la cumbre europea y la negociación PP-Vox. Incluye también el caso Alves y la aprobación del euro digital.",
    "noticias": [
     {
-     "titular": "El Congreso suspende la entrega de credenciales a los nuevos diputados por los recursos de Vox",
-     "url": "https://www.lavanguardia.com/politica/20261209/11703858/recursos-vox-voto-cera-paralizan-entrega-credenciales-diputados.html",
-     "seccion": "Política",
-     "resumen": "El Congreso paraliza la entrega de credenciales por recursos de Vox, lo que amenaza el calendario de constitución de las Cortes."
+     "titular": "Eisenkot, nuevo primer ministro israelí por la mínima",
+     "url": "https://www.lavanguardia.com/internacional/20261210/11705198/eisenkot-nuevo-primer-ministro-israeli-minima.html",
+     "seccion": "Internacional",
+     "resumen": "El Parlamento israelí aprueba a Eisenkot por 58 votos a favor, 50 en contra y 12 abstenciones, poniendo fin a la era Netanyahu."
     },
     {
-     "titular": "Sánchez y Feijóo se reunirán el próximo lunes para empezar a organizar el traspaso de poderes",
-     "url": "https://www.lavanguardia.com/politica/20261209/11704003/sanchez-feijoo-reuniran-proximo-lunes-empezar-organizar-traspaso-poderes.html",
+     "titular": "Costa aplaza la cumbre europea del presupuesto a petición de Sánchez hasta enero",
+     "url": "https://www.lavanguardia.com/politica/20261210/11705030/costa-cancela-cumbre-dedicada-presupuesto-europeo-peticion-sanchez.html",
      "seccion": "Política",
-     "resumen": "Sánchez y Feijóo se reúnen el lunes para organizar el traspaso; el Gobierno en funciones acusa al PP de distraer con sus exigencias."
+     "resumen": "Costa aplaza a mediados de enero la cumbre europea del presupuesto a petición de Sánchez, sorprendiendo a otros países."
     },
     {
-     "titular": "La fundación de Vox pide una “coalición bien entendida” para formar gobierno con el PP",
-     "url": "https://www.lavanguardia.com/politica/20261209/11704222/fundacion-vox-pide-coalicion-entendida-formar-gobierno-pp.html",
+     "titular": "El PP mantiene su compromiso de derogar la ley de Amnistía y la ley de Memoria Democrática",
+     "url": "https://www.lavanguardia.com/politica/20261210/11704932/pp-mantiene-compromiso-derogar-ley-amnistia-ley-memoria-democratica.html",
      "seccion": "Política",
-     "resumen": "La fundación de Vox pide una coalición bien entendida con el PP, según un editorial de Disenso."
+     "resumen": "El PP mantiene que derogará las leyes de Amnistía y de Memoria Democrática, aunque la amnistía ya se aplicó a los procesados del procés."
     },
     {
-     "titular": "El PP apuesta por abrir una reflexión sobre desvincular nacionalidad española y derecho a voto",
-     "url": "https://www.lavanguardia.com/politica/20261209/11704071/pp-apuesta-abrir-reflexion-sobre-desvincular-nacionalidad-espanola-derecho-voto.html",
+     "titular": "PP y Vox avanzan en la “línea correcta” y ya se celebran reuniones entre negociadores en Bruselas",
+     "url": "https://www.lavanguardia.com/politica/20261210/11704833/vox-sacude-presion-entrar-gobierno-mantiene-prioridad-acuerdo-cambiar-espana.html",
      "seccion": "Política",
-     "resumen": "El PP propone estudiar desvincular nacionalidad y derecho a voto, mientras Vox quiere revisar concesiones de DNI por posible fraude de ley."
+     "resumen": "PP y Vox avanzan en la línea correcta y ya tienen reuniones entre negociadores, con un ánimo de entendimiento total."
     },
     {
-     "titular": "El PP consigue apoyos en Bruselas para aplazar la ratificación del acuerdo sobre Gibraltar",
-     "url": "https://www.lavanguardia.com/politica/20261209/11704386/pp-consigue-apoyos-bruselas-aplazar-ratificacion-acuerdo-sobre-gibraltar.html",
-     "seccion": "Política",
-     "resumen": "El PP logra apoyos en Bruselas para aplazar la ratificación del acuerdo sobre Gibraltar y dar margen al futuro gobierno."
-    },
-    {
-     "titular": "La Reserva Federal desoye las presiones de Trump y sube los tipos de interés",
-     "url": "https://www.lavanguardia.com/economia/20261209/11704415/reserva-federal-desoye-presiones-trump-sube-tipos-interes.html",
+     "titular": "La UE da luz verde al euro digital y allana el camino para que entre en vigor en el 2029",
+     "url": "https://www.lavanguardia.com/economia/20261210/11704740/ue-da-luz-verde-euro-digital-allana-camino-vigor-2029.html",
      "seccion": "Economía",
-     "resumen": "La Reserva Federal sube los tipos de interés pese a las presiones de Trump para bajarlos."
+     "resumen": "El Parlamento Europeo y el Consejo de la UE acuerdan avanzar hacia el euro digital, previsto para 2029."
     },
     {
-     "titular": "Ulrich Siegmund, el rostro de la ultraderecha alemana que ha llevado a la AfD a la presidencia de Sajonia-Anhalt",
-     "url": "https://www.lavanguardia.com/internacional/20261209/11703907/ulrich-siegmund-nuevo-rostro-ultraderecha-alemana-preside-sajonia-anhalt.html",
-     "seccion": "Internacional",
-     "resumen": "Ulrich Siegmund, candidato de AfD, accede a la presidencia de Sajonia-Anhalt tras romperse el cortafuegos a la extrema derecha."
+     "titular": "El TSJC aplica la amnistía a Jové y Salvadó y cierra las causas judiciales del 'procés'",
+     "url": "https://www.lavanguardia.com/politica/20261210/11704981/tsjc-aplica-amnistia-organizadores-1-aval-justicia-europea.html",
+     "seccion": "Política",
+     "resumen": "El TSJC aplica la amnistía a Jové y Salvadó y cierra las causas judiciales del procés."
     },
     {
-     "titular": "El presidente colombiano denuncia haber sufrido un intento de atentado con dron en Pasto",
-     "url": "https://www.lavanguardia.com/internacional/20261209/11704460/presidente-colombiano-denuncia-haber-sufrido-intento-atentado-dron-pasto.html",
-     "seccion": "Internacional",
-     "resumen": "El presidente colombiano denuncia un intento de atentado con dron contra su helicóptero en Pasto, con una mujer fallecida."
+     "titular": "La fiscalía da por buena la sentencia contra los Pujol y no recurrirá ante el Tribunal Supremo",
+     "url": "https://www.lavanguardia.com/politica/20261210/11705236/fiscalia-da-buena-sentencia-pujol-recurrira-tribunal-supremo.html",
+     "seccion": "Política",
+     "resumen": "La Fiscalía no recurrirá ante el Supremo la sentencia contra los Pujol, con 16 años de cárcel para Jordi Pujol Ferrusola."
+    },
+    {
+     "titular": "De la llamada de Alves a Laporta al no del Barça tras una lluvia de quejas",
+     "url": "https://www.lavanguardia.com/vida/20261210/11705298/cronologia-llamada-alves-laporta-barca-lluvia-quejas-peticion-uso-auditori-1899-camp-nou.html",
+     "seccion": "Sociedad",
+     "resumen": "El Barça frena la comparecencia pública de Alves para evitar una crisis reputacional."
     }
    ]
   }
