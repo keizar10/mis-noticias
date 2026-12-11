@@ -1,0 +1,449 @@
+{
+ "fecha": "2026-12-11",
+ "franja": "mañana",
+ "generada": "2026-12-11T09:16+01:00",
+ "con_ia": true,
+ "resumen_dia": "Las negociaciones entre PP y Vox avanzan en el plano programático, mientras Israel tiene nuevo primer ministro, Gadi Eisenkot, tras la caída de Netanyahu. En lo nacional, el PSOE busca relevo en su grupo parlamentario y se trata el traspaso de poderes entre Sánchez y Feijóo, con el aplazamiento de un Consejo Europeo. Además, el sistema público de salud ha gastado más en Ozempic y el Gobierno de Milei ha expulsado de Argentina al secretario general del PCE.",
+ "temas_comunes": [
+  {
+   "titulo": "Negociación PP y Vox para gobernar",
+   "resumen": "PP y Vox avanzan en la negociación de un acuerdo de Gobierno, con economía e inmigración como ejes programáticos y sin reparto de cargos aún. Ambos han recurrido el voto exterior y el escrutinio en Melilla.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Subraya la presión de Abascal para marcar perfil y el reproche a los acuerdos del PP con los socialistas en Bruselas; también cuestiona el recurso por fraude electoral.",
+     "noticias": [
+      {
+       "titular": "PP y Vox avanzan en la negociación mientras Abascal presiona para marcar perfil",
+       "url": "https://elpais.com/espana/2026-12-11/pp-y-vox-avanzan-en-la-negociacion-mientras-abascal-presiona-para-marcar-perfil.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "¿Qué ganan PP y VOX insistiendo en el fraude electoral?",
+       "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-11/que-ganan-pp-y-vox-insistiendo-en-el-fraude-electoral.html",
+       "seccion": "Podcast"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca el acuerdo 'total' en una Ley de Concordia que blindará la apertura de fosas y equiparará a todas las víctimas.",
+     "noticias": [
+      {
+       "titular": "PP y Vox blindarán la apertura de fosas en una nueva Ley de Concordia: \"Basta ya de bandos\"",
+       "url": "https://www.elmundo.es/espana/2026/12/10/6b1ae7a2fdddff381e8b459e.html",
+       "seccion": "NLPremium"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Enfoca el avance programático y la ausencia de conversaciones sobre cargos, citando que las reuniones van 'en la línea correcta'.",
+     "noticias": [
+      {
+       "titular": "PP y Vox avanzan en el ámbito programático con economía e inmigración como claves pero sin hablar aún de cargos",
+       "url": "https://www.lavanguardia.com/politica/20261211/11705400/pp-vox-avanzan-ambito-programatico-economia-e-inmigracion-claves-hablar-aun-cargos.html",
+       "seccion": "Política"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Recoge los 132 escaños del PP y los 52 de Vox como base para la investidura de Feijóo, con una entrevista sobre inmigración.",
+     "noticias": [
+      {
+       "titular": "Jon Echeverría, sobre la inmigración: «No puede ser que entres ilegalmente a un país y que eso se recompense»",
+       "url": "https://www.abc.es/play/television/noticias/jon-echeverria-sobre-propuesta-vox-pp-solucionar-20261211053000-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Eisenkot se convierte en primer ministro de Israel",
+   "resumen": "El Parlamento israelí eligió a Gadi Eisenkot como primer ministro con 58 votos a favor, 50 en contra y 12 abstenciones, poniendo fin a la etapa de Netanyahu. El nuevo Gobierno promete frenar la violencia de los colonos en Cisjordania.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Presenta a Eisenkot como un general pragmático con más bagaje militar que político, y una opinión que valora la posibilidad de rendir cuentas por la etapa de Netanyahu.",
+     "noticias": [
+      {
+       "titular": "Gadi Eisenkot, un general pragmático para reconducir Israel",
+       "url": "https://elpais.com/internacional/2026-12-10/gadi-eisenkot-un-general-pragmatico-para-reconducir-israel.html",
+       "seccion": "Gadi Eisenkot​"
+      },
+      {
+       "titular": "La caída de Netanyahu",
+       "url": "https://elpais.com/opinion/2026-12-10/la-caida-de-netanyahu.html",
+       "seccion": "Opinión"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Subraya el perfil de Eisenkot, la muerte de su hijo en la guerra como motivación y el balance de Netanyahu, con un Israel polarizado.",
+     "noticias": [
+      {
+       "titular": "Netanyahu deja un Israel polarizado y marcado por el trauma del 7-O",
+       "url": "https://www.elmundo.es/internacional/2026/12/10/6b1ac810e85ece23778b459f.html",
+       "seccion": "Israel"
+      },
+      {
+       "titular": "Gadi Eisenkot, el nuevo primer ministro de Israel: estratega, sosegado y tenaz",
+       "url": "https://www.elmundo.es/internacional/2026/12/10/6b1adc60e85ecedd488b458e.html",
+       "seccion": "Israel"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Recoge la votación parlamentaria, la reacción europea y las líneas de su Gobierno sobre Gaza y Cisjordania.",
+     "noticias": [
+      {
+       "titular": "Eisenkot acaba con la era de Netanyahu en Israel",
+       "url": "https://www.lavanguardia.com/internacional/20261210/11705198/eisenkot-nuevo-primer-ministro-israeli-minima.html",
+       "seccion": "Internacional"
+      },
+      {
+       "titular": "De Zelenski a Macron: Europa felicita a Eisenkot tras derrotar a Netanyahu en Israel",
+       "url": "https://www.lavanguardia.com/internacional/20261210/11705461/zelenski-macron-europa-felicita-eisenkot-derrotar-netanyahu-israel.html",
+       "seccion": "Internacional"
+      },
+      {
+       "titular": "Gadi Eisenkot, el general que ha destronado a Netanyahu",
+       "url": "https://www.lavanguardia.com/internacional/20261210/11704894/gadi-eisenkot-general-destronar-netanyahu.html",
+       "seccion": "Internacional"
+      },
+      {
+       "titular": "El nuevo Gobierno israelí promete frenar la violencia de los colonos en Cisjordania",
+       "url": "https://www.lavanguardia.com/internacional/20261211/11705157/nuevo-gobierno-israeli-promete-frenar-violencia-colonos-cisjordania.html",
+       "seccion": "Internacional"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Destaca el estilo militar y la reserva de Eisenkot, y su postura de no permitir un Estado palestino.",
+     "noticias": [
+      {
+       "titular": "Lo que se espera de Eisenkot: recuperar el apoyo internacional sin permitir un Estado palestino",
+       "url": "https://www.abc.es/internacional/espera-eisenkot-recuperar-apoyo-internacional-permitir-estado-20261211013422-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Traspaso de poderes y Consejo Europeo",
+   "resumen": "Sánchez ha conseguido aplazar el Consejo Europeo sobre el presupuesto de la UE, previsto a una semana vista, y el nuevo Gobierno se anticipa a principios de enero. La Eurocámara, por su parte, excluye a Marruecos de las ayudas industriales 'made in Europe'.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Pone el foco en la tensión entre Sánchez y Feijóo y en el estreno difícil del nuevo jefe del Ejecutivo en Europa, con cita de Sánchez sobre el voto.",
+     "noticias": [
+      {
+       "titular": "La última maniobra de Sánchez en Bruselas para regalarle a Feijóo una cumbre endiablada: \"¿No sabía hasta ahora que no podría votar? Es malo para Europa\"",
+       "url": "https://www.elmundo.es/espana/2026/12/10/6b1ab8b1e85ece337e8b4590.html",
+       "seccion": "NLPremium"
+      },
+      {
+       "titular": "Sánchez y Feijóo tensan al máximo el traspaso de poderes pero anticipan un gobierno a principios de enero",
+       "url": "https://www.elmundo.es/espana/2026/12/10/6b1ae7c2fdddff205b8b457e.html",
+       "seccion": "NLPremium"
+      },
+      {
+       "titular": "La Eurocámara pacta excluir a Marruecos de la protección industrial \"made in Europe\" en un varapalo tras la crisis de Ceuta",
+       "url": "https://www.elmundo.es/economia/2026/12/10/6b1adbfd21efa07d168b45b4.html",
+       "seccion": "NLPremium"
+      }
+     ]
+    },
+    {
+     "medio": "elpais",
+     "enfoque": "Recoge en opinión que el cambio de Gobierno exige una política exterior ligada a la fortaleza de la UE.",
+     "noticias": [
+      {
+       "titular": "La política exterior y el Gobierno que viene",
+       "url": "https://elpais.com/opinion/2026-12-11/la-politica-exterior-y-el-gobierno-que-viene.html",
+       "seccion": "Opinión"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Enrique Santiago expulsado de Argentina",
+   "resumen": "El secretario general del PCE denuncia que el Gobierno argentino le ha expulsado del país por entrar como turista, tras una reunión con el Grupo de Puebla.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Lo presenta como una denuncia de deportación por parte del Gobierno de Milei, recordando su cargo anterior como secretario de Estado.",
+     "noticias": [
+      {
+       "titular": "El secretario general del Partido Comunista de España, Enrique Santiago, denuncia que el Gobierno de Milei le ha deportado de Argentina",
+       "url": "https://www.elmundo.es/espana/2026/12/11/6b1b9f91fc6c83e5018b45a8.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Destaca su versión de haber entrado como falso turista y la grabación desde el vuelo de regreso.",
+     "noticias": [
+      {
+       "titular": "Enrique Santiago denuncia que le han expulsado de Argentina por entrar como «falso turista»",
+       "url": "https://www.abc.es/espana/enrique-santiago-denuncia-expulsado-argentina-entrar-falso-20261211084344-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Accidente de helicóptero en Nueva York",
+   "resumen": "La Junta Nacional de Seguridad en el Transporte atribuye el accidente de helicóptero en Nueva York, en el que murió una familia española, a un choque con un ganso, y pide reforzar las certificaciones.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca la conclusión de la investigación y la petición de actualizar certificaciones.",
+     "noticias": [
+      {
+       "titular": "La investigación concluye que un ganso causó el accidente de helicóptero en el que murió una familia española en Nueva York",
+       "url": "https://www.elmundo.es/internacional/2026/12/11/6b1ba23021efa03b418b4592.html",
+       "seccion": "internacional"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Señala a la FAA como destinataria de la recomendación de reforzar normas de certificación frente a impactos de aves.",
+     "noticias": [
+      {
+       "titular": "Un choque contra un ganso causó el accidente de helicóptero en el que murió el exCeo de Siemens España y su familia en Nueva York",
+       "url": "https://www.abc.es/espana/choque-ganso-causo-accidente-helicoptero-murio-exceo-20261211082854-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "medios": [
+  {
+   "medio": "elpais",
+   "nombre": "El País",
+   "resumen": "Prioriza la política nacional con la negociación PP-Vox y las críticas a su estrategia, junto a la figura de Eisenkot en Israel. Incluye también varias opiniones y el caso de la UCO sobre las joyas de Zapatero.",
+   "noticias": [
+    {
+     "titular": "PP y Vox avanzan en la negociación mientras Abascal presiona para marcar perfil",
+     "url": "https://elpais.com/espana/2026-12-11/pp-y-vox-avanzan-en-la-negociacion-mientras-abascal-presiona-para-marcar-perfil.html",
+     "seccion": "España",
+     "resumen": "PP y Vox avanzan en la negociación, mientras Abascal presiona a los populares para diferenciarse y reprocha sus acuerdos con el PSOE en Bruselas."
+    },
+    {
+     "titular": "¿Qué ganan PP y VOX insistiendo en el fraude electoral?",
+     "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-11/que-ganan-pp-y-vox-insistiendo-en-el-fraude-electoral.html",
+     "seccion": "Podcast",
+     "resumen": "Ambos partidos han recurrido el voto exterior y el escrutinio en Melilla mientras negocian el Gobierno."
+    },
+    {
+     "titular": "Gadi Eisenkot, un general pragmático para reconducir Israel",
+     "url": "https://elpais.com/internacional/2026-12-10/gadi-eisenkot-un-general-pragmatico-para-reconducir-israel.html",
+     "seccion": "Gadi Eisenkot​",
+     "resumen": "Perfil de Eisenkot como general con poca trayectoria política que llega al poder con intención de reconducir el país."
+    },
+    {
+     "titular": "Álvarez de Toledo presenta las credenciales de Feijóo en el exterior: un giro radical respecto a Sánchez",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-11/alvarez-de-toledo-presenta-las-credenciales-de-feijoo-en-el-exterior-un-giro-radical-respecto-a-sanchez.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "Álvarez de Toledo promueve en medios extranjeros la postura del PP sobre la OTAN y sobre Israel, calificado como democracia hermana."
+    },
+    {
+     "titular": "España realiza el penúltimo pago a Europa para devolver el rescate financiero de 2012",
+     "url": "https://cincodias.elpais.com/companias/2026-12-11/espana-realiza-el-penultimo-pago-a-europa-para-devolver-el-rescate-financiero-de-2012.html",
+     "seccion": "Empresas",
+     "resumen": "España abona 3.600 millones al MEDE y ya ha pagado más del 90% del rescate de 2012."
+    },
+    {
+     "titular": "Sin noticias de las joyas de Zapatero en la joyería Tufenkjian de Beirut",
+     "url": "https://elpais.com/internacional/2026-12-11/sin-noticias-de-las-joyas-de-zapatero-en-la-joyeria-tufenkjian-de-beirut.html",
+     "seccion": "UCO",
+     "resumen": "La joyería libanesa Tufenkjian cierra su web tras el informe de la UCO que la señala como fabricante de las joyas de Zapatero."
+    },
+    {
+     "titular": "Frente Amplio busca evitar nuevas fugas tras el portazo de Compromís",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-11/frente-amplio-busca-evitar-nuevas-fugas-tras-el-portazo-de-compromis.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "Frente Amplio intenta evitar nuevas bajas tras la salida de Compromís y reúne a su grupo con CHA y Ara Més."
+    },
+    {
+     "titular": "Las familias de Madrid que desafían las restricciones de Ayuso a la huelga educativa: “Lo que piden los profesores es para nuestros hijos”",
+     "url": "https://elpais.com/educacion/2026-12-11/las-familias-de-madrid-que-desafian-las-restricciones-de-ayuso-a-la-huelga-educativa-lo-que-piden-los-profesores-es-para-nuestros-hijos.html",
+     "seccion": "Educación",
+     "resumen": "Familias madrileñas apoyan la huelga educativa frente a las restricciones de la Comunidad, que registra 50 denuncias."
+    }
+   ]
+  },
+  {
+   "medio": "elmundo",
+   "nombre": "El Mundo",
+   "resumen": "Destaca la política nacional y europea con el traspaso de poderes y el acuerdo PP-Vox sobre memoria, además de Israel. Dedica también espacio a temas sociales como el abandono escolar y la vivienda.",
+   "noticias": [
+    {
+     "titular": "Sánchez y Feijóo tensan al máximo el traspaso de poderes pero anticipan un gobierno a principios de enero",
+     "url": "https://www.elmundo.es/espana/2026/12/10/6b1ae7c2fdddff205b8b457e.html",
+     "seccion": "NLPremium",
+     "resumen": "Sánchez logra aplazar el Consejo Europeo sobre el presupuesto de la UE sin consultar a Feijóo, lo que complica el inicio del nuevo Ejecutivo en Europa."
+    },
+    {
+     "titular": "PP y Vox blindarán la apertura de fosas en una nueva Ley de Concordia: \"Basta ya de bandos\"",
+     "url": "https://www.elmundo.es/espana/2026/12/10/6b1ae7a2fdddff381e8b459e.html",
+     "seccion": "NLPremium",
+     "resumen": "PP y Vox acuerdan una Ley de Concordia que blindará la apertura de fosas y equiparará a todas las víctimas."
+    },
+    {
+     "titular": "El abandono escolar temprano repunta tras cuatro años bajando: 521.100 jóvenes dejan las aulas a los 16 años",
+     "url": "https://www.elmundo.es/espana/2026/12/10/6b1ad74321efa0a1368b459c.html",
+     "seccion": "Artículos Olga R. Sanmartín",
+     "resumen": "El abandono escolar temprano sube hasta el 13,6% tras cuatro años de descenso, con 521.100 jóvenes que dejan las aulas a los 16 años."
+    },
+    {
+     "titular": "Netanyahu deja un Israel polarizado y marcado por el trauma del 7-O",
+     "url": "https://www.elmundo.es/internacional/2026/12/10/6b1ac810e85ece23778b459f.html",
+     "seccion": "Israel",
+     "resumen": "Netanyahu abandona el poder tras una legislatura marcada por la guerra y el deterioro de la imagen internacional de Israel."
+    },
+    {
+     "titular": "Puigdemont aterriza en una Cataluña donde el independentismo ni suma ni preocupa: la secesión es el decimotercer problema",
+     "url": "https://www.elmundo.es/cataluna/2026/12/10/6b1af17fe4d4d88b198b45ba.html",
+     "seccion": "NLPremium",
+     "resumen": "Puigdemont regresa a una Cataluña donde el independentismo está en minoría en el Parlament y sin opciones de nuevo acuerdo."
+    },
+    {
+     "titular": "El sistema público gastó un 23% más en Ozempic, que se afianza como el fármaco más costoso",
+     "url": "https://www.elmundo.es/salud/2026/12/11/6b1ba146fc6c83ca228b4587.html",
+     "seccion": "Farmacología",
+     "resumen": "El gasto público en Ozempic sube un 23% y se convierte en el medicamento más caro del sistema sanitario."
+    },
+    {
+     "titular": "¿Por qué sube el precio de la vivienda? Falta oferta, hay especulación y los propietarios no quieren rivales para que sus casas no pierdan valor",
+     "url": "https://www.elmundo.es/economia/vivienda/2026/12/11/6b1a914de9cf4a98778b456f.html",
+     "seccion": "economía",
+     "resumen": "Análisis de las causas del alza del precio de la vivienda, con datos de Funcas sobre la percepción por ideología."
+    }
+   ]
+  },
+  {
+   "medio": "abc",
+   "nombre": "ABC",
+   "resumen": "Combina información política sobre la base parlamentaria de Feijóo con noticias internacionales y de sociedad. Incluye también contenidos culturales y de estilo de vida.",
+   "noticias": [
+    {
+     "titular": "Jon Echeverría, sobre la inmigración: «No puede ser que entres ilegalmente a un país y que eso se recompense»",
+     "url": "https://www.abc.es/play/television/noticias/jon-echeverria-sobre-propuesta-vox-pp-solucionar-20261211053000-nt.html",
+     "seccion": "",
+     "resumen": "El PP suma 132 escaños y Vox 52, lo que permitiría investir a Feijóo como presidente del Gobierno."
+    },
+    {
+     "titular": "Lo que se espera de Eisenkot: recuperar el apoyo internacional sin permitir un Estado palestino",
+     "url": "https://www.abc.es/internacional/espera-eisenkot-recuperar-apoyo-internacional-permitir-estado-20261211013422-nt.html",
+     "seccion": "",
+     "resumen": "Eisenkot, reservado y de formas militares, será el cuarto general en presidir el Gobierno israelí y descarta un Estado palestino."
+    },
+    {
+     "titular": "Enrique Santiago denuncia que le han expulsado de Argentina por entrar como «falso turista»",
+     "url": "https://www.abc.es/espana/enrique-santiago-denuncia-expulsado-argentina-entrar-falso-20261211084344-nt.html",
+     "seccion": "",
+     "resumen": "Enrique Santiago denuncia su expulsión de Argentina por entrar como falso turista tras una reunión del Grupo de Puebla."
+    },
+    {
+     "titular": "Un choque contra un ganso causó el accidente de helicóptero en el que murió el exCeo de Siemens España y su familia en Nueva York",
+     "url": "https://www.abc.es/espana/choque-ganso-causo-accidente-helicoptero-murio-exceo-20261211082854-nt.html",
+     "seccion": "",
+     "resumen": "Un choque con un ganso causó el accidente de helicóptero en Nueva York; la NTSB pide a la FAA reforzar las normas de certificación."
+    },
+    {
+     "titular": "Republicanos y demócratas señalan a España por discriminar a empresas de EE.UU. con la tasa Google",
+     "url": "https://www.abc.es/internacional/republicanos-democratas-senalan-espana-discriminar-empresas-eeuu-20261209212801-nt.html",
+     "seccion": "",
+     "resumen": "Legisladores de EE.UU. piden a la UE retirar la tasa a las tecnológicas, señalando a España como discriminatoria."
+    },
+    {
+     "titular": "Julieta, con seis meses, vuelve a respirar gracias al doble trasplante pulmonar del donante más joven del mundo",
+     "url": "https://www.abc.es/sociedad/recien-nacida-julieta-vuelve-respirar-gracias-doble-20261211000000-nt.html",
+     "seccion": "",
+     "resumen": "Julieta, de seis meses, recibe un doble trasplante pulmonar de un donante muy joven tras meses con ECMO."
+    },
+    {
+     "titular": "BepiColombo supera una maniobra nunca vista y logra separar dos naves en Mercurio",
+     "url": "https://www.abc.es/ciencia/bepicolombo-supera-maniobra-nunca-vista-logra-soltar-20261210131749-nt.html",
+     "seccion": "",
+     "resumen": "La misión BepiColombo separa dos sondas sobre Mercurio en una maniobra sin precedentes."
+    },
+    {
+     "titular": "'Grand Theft Auto VI' gana el premio al juego del año en The Game Awards y se lleva siete estatuillas más",
+     "url": "https://www.abc.es/cultura/grand-theft-auto-gana-premio-juego-ano-20261211071936-nt.html",
+     "seccion": "",
+     "resumen": "GTA VI gana el premio al juego del año en The Game Awards."
+    }
+   ]
+  },
+  {
+   "medio": "lavanguardia",
+   "nombre": "La Vanguardia",
+   "resumen": "Prioriza la información internacional sobre Israel y la política de EE.UU., junto con asuntos catalanes y de Barcelona. Mantiene también la negociación PP-Vox y la banca frente al impuesto.",
+   "noticias": [
+    {
+     "titular": "Eisenkot acaba con la era de Netanyahu en Israel",
+     "url": "https://www.lavanguardia.com/internacional/20261210/11705198/eisenkot-nuevo-primer-ministro-israeli-minima.html",
+     "seccion": "Internacional",
+     "resumen": "El Parlamento israelí elige a Eisenkot como primer ministro con 58 votos a favor, 50 en contra y 12 abstenciones."
+    },
+    {
+     "titular": "El Senado de EE.UU. votará este viernes para evitar 'in extremis' el cierre de Gobierno",
+     "url": "https://www.lavanguardia.com/internacional/20261210/11705261/senado-ee-uu-votara-manana-evitar-in-extremis-cierre-gobierno.html",
+     "seccion": "Internacional",
+     "resumen": "El Senado de EE.UU. votará para evitar el cierre del Gobierno tras aceptar John Thune una prórroga presupuestaria."
+    },
+    {
+     "titular": "PP y Vox avanzan en el ámbito programático con economía e inmigración como claves pero sin hablar aún de cargos",
+     "url": "https://www.lavanguardia.com/politica/20261211/11705400/pp-vox-avanzan-ambito-programatico-economia-e-inmigracion-claves-hablar-aun-cargos.html",
+     "seccion": "Política",
+     "resumen": "PP y Vox avanzan en economía e inmigración sin hablar todavía de cargos, según sus equipos negociadores."
+    },
+    {
+     "titular": "La banca prepara otra batalla legal contra la prórroga del impuesto",
+     "url": "https://www.lavanguardia.com/economia/20261211/11705303/banca-prepara-batalla-legal-prorroga-impuesto.html",
+     "seccion": "Economía",
+     "resumen": "Las entidades bancarias preparan nuevo recurso contra la prórroga del impuesto, cuestionando la urgencia y la constitucionalidad del decreto."
+    },
+    {
+     "titular": "El PSOE explora su relevo en una cantera de 117 diputados",
+     "url": "https://www.lavanguardia.com/politica/20261211/11705271/psoe-explora-relevo-cantera-117-diputados.html",
+     "seccion": "Política",
+     "resumen": "El PSOE busca relevo para sus portavoces entre sus 117 diputados; la gestora decidirá la próxima semana."
+    },
+    {
+     "titular": "Gadi Eisenkot, el general que ha destronado a Netanyahu",
+     "url": "https://www.lavanguardia.com/internacional/20261210/11704894/gadi-eisenkot-general-destronar-netanyahu.html",
+     "seccion": "Internacional",
+     "resumen": "Eisenkot, exjefe del ejército, se convierte en el decimoquinto primer ministro de Israel."
+    },
+    {
+     "titular": "Los Mossos se quedan sin helicópteros al quebrar la empresa concesionaria",
+     "url": "https://www.lavanguardia.com/local/barcelona/20261211/11705300/mossos-quedan-helicopteros-quebrar-empresa-concesionaria.html",
+     "seccion": "Barcelona",
+     "resumen": "Los Mossos se quedan sin helicópteros tras quebrar la empresa concesionaria y los drones suplen el servicio."
+    },
+    {
+     "titular": "Inés Fernández-Ordóñez hace historia al convertirse en la primera directora de la RAE",
+     "url": "https://www.lavanguardia.com/cultura/20261210/11705135/ines-fernandez-ordonez-historia-convertirse-primera-directora-rae.html",
+     "seccion": "Cultura",
+     "resumen": "Inés Fernández-Ordóñez se convierte en la primera mujer al frente de la RAE, elegida por mayoría absoluta."
+    }
+   ]
+  }
+ ]
+}

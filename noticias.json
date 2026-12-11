@@ -1,37 +1,92 @@
 {
- "fecha": "2026-12-10",
- "franja": "tarde",
- "generada": "2026-12-10T22:30+01:00",
+ "fecha": "2026-12-11",
+ "franja": "mañana",
+ "generada": "2026-12-11T09:16+01:00",
  "con_ia": true,
- "resumen_dia": "El Parlamento israelí invistió a Gadi Eisenkot como primer ministro con 58 votos a favor y 50 en contra, desbancando a Netanyahu, aunque gobernará en minoría. En España, el Gobierno en funciones logró aplazar a enero la cumbre europea del presupuesto de la UE, mientras PP y Vox avanzan en su negociación. La Audiencia Nacional citó a declarar a Santos Cerdán, Leire Díez y Pérez Dolset en el caso de las cloacas del PSOE, y el Supremo ratificó la absolución de Dani Alves. Inés Fernández-Ordóñez se convirtió en la primera mujer al frente de la RAE.",
+ "resumen_dia": "Las negociaciones entre PP y Vox avanzan en el plano programático, mientras Israel tiene nuevo primer ministro, Gadi Eisenkot, tras la caída de Netanyahu. En lo nacional, el PSOE busca relevo en su grupo parlamentario y se trata el traspaso de poderes entre Sánchez y Feijóo, con el aplazamiento de un Consejo Europeo. Además, el sistema público de salud ha gastado más en Ozempic y el Gobierno de Milei ha expulsado de Argentina al secretario general del PCE.",
  "temas_comunes": [
   {
-   "titulo": "Investidura de Eisenkot como primer ministro de Israel",
-   "resumen": "El Parlamento israelí aprobó la investidura de Gadi Eisenkot por 58 votos a favor y 50 en contra, en sustitución de Benjamin Netanyahu. El nuevo Gobierno tendrá carácter minoritario.",
+   "titulo": "Negociación PP y Vox para gobernar",
+   "resumen": "PP y Vox avanzan en la negociación de un acuerdo de Gobierno, con economía e inmigración como ejes programáticos y sin reparto de cargos aún. Ambos han recurrido el voto exterior y el escrutinio en Melilla.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Destaca el perfil del general Eisenkot, con más bagaje militar que político, y su intención de 'sanar' el país.",
+     "enfoque": "Subraya la presión de Abascal para marcar perfil y el reproche a los acuerdos del PP con los socialistas en Bruselas; también cuestiona el recurso por fraude electoral.",
      "noticias": [
       {
-       "titular": "Eisenkot logra la investidura como primer ministro de Israel y desbanca a Netanyahu",
-       "url": "https://elpais.com/internacional/2026-12-10/eisenkot-logra-la-investidura-como-primer-ministro-de-israel-y-desbanca-a-netanyahu.html",
-       "seccion": "Israel"
+       "titular": "PP y Vox avanzan en la negociación mientras Abascal presiona para marcar perfil",
+       "url": "https://elpais.com/espana/2026-12-11/pp-y-vox-avanzan-en-la-negociacion-mientras-abascal-presiona-para-marcar-perfil.html",
+       "seccion": "España"
       },
       {
-       "titular": "Gadi Eisenkot, un general pragmático para reconducir Israel",
-       "url": "https://elpais.com/internacional/2026-12-10/gadi-eisenkot-un-general-pragmatico-para-reconducir-israel.html",
-       "seccion": "Gadi Eisenkot​"
+       "titular": "¿Qué ganan PP y VOX insistiendo en el fraude electoral?",
+       "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-11/que-ganan-pp-y-vox-insistiendo-en-el-fraude-electoral.html",
+       "seccion": "Podcast"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Recoge las palabras del nuevo premier sobre cambiar el rumbo del país y su perfil personal, marcado por la muerte de su hijo en la guerra.",
+     "enfoque": "Destaca el acuerdo 'total' en una Ley de Concordia que blindará la apertura de fosas y equiparará a todas las víctimas.",
      "noticias": [
       {
-       "titular": "Gadi Eisenkot se convierte en el nuevo primer ministro de Israel en lugar de Benjamin Netanyahu",
-       "url": "https://www.elmundo.es/internacional/2026/12/10/6b1ad0cafc6c8338608b45a3.html",
+       "titular": "PP y Vox blindarán la apertura de fosas en una nueva Ley de Concordia: \"Basta ya de bandos\"",
+       "url": "https://www.elmundo.es/espana/2026/12/10/6b1ae7a2fdddff381e8b459e.html",
+       "seccion": "NLPremium"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Enfoca el avance programático y la ausencia de conversaciones sobre cargos, citando que las reuniones van 'en la línea correcta'.",
+     "noticias": [
+      {
+       "titular": "PP y Vox avanzan en el ámbito programático con economía e inmigración como claves pero sin hablar aún de cargos",
+       "url": "https://www.lavanguardia.com/politica/20261211/11705400/pp-vox-avanzan-ambito-programatico-economia-e-inmigracion-claves-hablar-aun-cargos.html",
+       "seccion": "Política"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Recoge los 132 escaños del PP y los 52 de Vox como base para la investidura de Feijóo, con una entrevista sobre inmigración.",
+     "noticias": [
+      {
+       "titular": "Jon Echeverría, sobre la inmigración: «No puede ser que entres ilegalmente a un país y que eso se recompense»",
+       "url": "https://www.abc.es/play/television/noticias/jon-echeverria-sobre-propuesta-vox-pp-solucionar-20261211053000-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Eisenkot se convierte en primer ministro de Israel",
+   "resumen": "El Parlamento israelí eligió a Gadi Eisenkot como primer ministro con 58 votos a favor, 50 en contra y 12 abstenciones, poniendo fin a la etapa de Netanyahu. El nuevo Gobierno promete frenar la violencia de los colonos en Cisjordania.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Presenta a Eisenkot como un general pragmático con más bagaje militar que político, y una opinión que valora la posibilidad de rendir cuentas por la etapa de Netanyahu.",
+     "noticias": [
+      {
+       "titular": "Gadi Eisenkot, un general pragmático para reconducir Israel",
+       "url": "https://elpais.com/internacional/2026-12-10/gadi-eisenkot-un-general-pragmatico-para-reconducir-israel.html",
+       "seccion": "Gadi Eisenkot​"
+      },
+      {
+       "titular": "La caída de Netanyahu",
+       "url": "https://elpais.com/opinion/2026-12-10/la-caida-de-netanyahu.html",
+       "seccion": "Opinión"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Subraya el perfil de Eisenkot, la muerte de su hijo en la guerra como motivación y el balance de Netanyahu, con un Israel polarizado.",
+     "noticias": [
+      {
+       "titular": "Netanyahu deja un Israel polarizado y marcado por el trauma del 7-O",
+       "url": "https://www.elmundo.es/internacional/2026/12/10/6b1ac810e85ece23778b459f.html",
        "seccion": "Israel"
       },
       {
@@ -42,209 +97,104 @@
      ]
     },
     {
-     "medio": "abc",
-     "enfoque": "Subraya el apoyo de los partidos árabes, la abstención de la Lista Árabe Conjunta y el clima de interrupciones en el pleno.",
-     "noticias": [
-      {
-       "titular": "Eisenkot pone fin a la era Netanyahu con el apoyo de los partidos árabes",
-       "url": "https://www.abc.es/internacional/gadi-eisenkot-desbanca-netanyahu-nuevo-primer-ministro-20261210211826-nt.html",
-       "seccion": ""
-      }
-     ]
-    },
-    {
      "medio": "lavanguardia",
-     "enfoque": "Pone el foco en el resultado ajustado y en que es el decimoquinto primer ministro del país.",
+     "enfoque": "Recoge la votación parlamentaria, la reacción europea y las líneas de su Gobierno sobre Gaza y Cisjordania.",
      "noticias": [
       {
-       "titular": "Eisenkot, nuevo primer ministro israelí por la mínima",
+       "titular": "Eisenkot acaba con la era de Netanyahu en Israel",
        "url": "https://www.lavanguardia.com/internacional/20261210/11705198/eisenkot-nuevo-primer-ministro-israeli-minima.html",
+       "seccion": "Internacional"
+      },
+      {
+       "titular": "De Zelenski a Macron: Europa felicita a Eisenkot tras derrotar a Netanyahu en Israel",
+       "url": "https://www.lavanguardia.com/internacional/20261210/11705461/zelenski-macron-europa-felicita-eisenkot-derrotar-netanyahu-israel.html",
        "seccion": "Internacional"
       },
       {
        "titular": "Gadi Eisenkot, el general que ha destronado a Netanyahu",
        "url": "https://www.lavanguardia.com/internacional/20261210/11704894/gadi-eisenkot-general-destronar-netanyahu.html",
        "seccion": "Internacional"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Aplazamiento a enero de la cumbre del presupuesto europeo",
-   "resumen": "El presidente del Consejo Europeo, Antonio Costa, aceptó la petición de Pedro Sánchez de retrasar a enero la cumbre sobre el presupuesto de la UE, para que la negociación la lleve Feijóo como futuro presidente del Gobierno.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Presenta el aplazamiento como una decisión que deja en manos de Feijóo la discusión del presupuesto.",
-     "noticias": [
-      {
-       "titular": "Sánchez logra aplazar a enero la negociación del presupuesto europeo",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/sanchez-logra-aplazar-a-enero-la-negociacion-del-presupuesto-europeo.html",
-       "seccion": "Elecciones Generales"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Se centra en que Costa lo aceptó tras una carta de Sánchez y en la contradicción del presidente en funciones respecto a cumbres anteriores.",
-     "noticias": [
-      {
-       "titular": "Costa acepta la petición de Sánchez y retrasa a enero el Consejo Europeo que decide el presupuesto de la UE para que pueda acudir Feijóo ya como presidente",
-       "url": "https://www.elmundo.es/espana/2026/12/10/6b1a95f021efa09b5c8b457e.html",
-       "seccion": "Artículos Raúl Piña"
       },
       {
-       "titular": "La excusa de Sánchez para no votar el reparto presupuestario europeo: alega que no puede ir en funciones tras haber acudido así a cuatro cumbres en el pasado",
-       "url": "https://www.elmundo.es/espana/2026/12/10/6b1afe9421efa067168b456d.html",
-       "seccion": "Artículos Carlos Segovia"
+       "titular": "El nuevo Gobierno israelí promete frenar la violencia de los colonos en Cisjordania",
+       "url": "https://www.lavanguardia.com/internacional/20261211/11705157/nuevo-gobierno-israeli-promete-frenar-violencia-colonos-cisjordania.html",
+       "seccion": "Internacional"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Destaca el estupor y las críticas en Bruselas ante un aplazamiento que califica de gesto extraordinario.",
+     "enfoque": "Destaca el estilo militar y la reserva de Eisenkot, y su postura de no permitir un Estado palestino.",
      "noticias": [
       {
-       "titular": "Estupor y críticas en Bruselas por la maniobra de Sánchez",
-       "url": "https://www.abc.es/espana/estupor-criticas-bruselas-maniobra-sanchez-20261210183517-nt.html",
+       "titular": "Lo que se espera de Eisenkot: recuperar el apoyo internacional sin permitir un Estado palestino",
+       "url": "https://www.abc.es/internacional/espera-eisenkot-recuperar-apoyo-internacional-permitir-estado-20261211013422-nt.html",
        "seccion": ""
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Señala la sorpresa del resto de países y la justificación de Sánchez de garantizar un traspaso de poder ejemplar.",
-     "noticias": [
-      {
-       "titular": "Costa aplaza la cumbre europea del presupuesto a petición de Sánchez hasta enero",
-       "url": "https://www.lavanguardia.com/politica/20261210/11705030/costa-cancela-cumbre-dedicada-presupuesto-europeo-peticion-sanchez.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "Sánchez pide aplazar a enero la cumbre europea: “España ya tendrá un nuevo gobierno”",
-       "url": "https://www.lavanguardia.com/politica/20261210/11705026/sanchez-pide-aplazar-enero-cumbre-europea-espana-tendra-nuevo-gobierno.html",
-       "seccion": "Política"
       }
      ]
     }
    ]
   },
   {
-   "titulo": "Negociación PP y Vox y derogación de leyes",
-   "resumen": "PP y Vox mantienen la negociación para un acuerdo de Gobierno y han celebrado reuniones presenciales. El PP confirma que derogará las leyes de Amnistía y de Memoria Democrática.",
+   "titulo": "Traspaso de poderes y Consejo Europeo",
+   "resumen": "Sánchez ha conseguido aplazar el Consejo Europeo sobre el presupuesto de la UE, previsto a una semana vista, y el nuevo Gobierno se anticipa a principios de enero. La Eurocámara, por su parte, excluye a Marruecos de las ayudas industriales 'made in Europe'.",
    "medios": [
     {
-     "medio": "elpais",
-     "enfoque": "Subraya la confirmación de la derogación de las leyes de memoria y amnistía y la previsión de cerrar el acuerdo con Vox el 23 de diciembre.",
+     "medio": "elmundo",
+     "enfoque": "Pone el foco en la tensión entre Sánchez y Feijóo y en el estreno difícil del nuevo jefe del Ejecutivo en Europa, con cita de Sánchez sobre el voto.",
      "noticias": [
       {
-       "titular": "El PP confirma que derogará la ley de memoria democrática y la de amnistía",
-       "url": "https://elpais.com/espana/2026-12-10/el-pp-apuesta-a-que-el-23-de-diciembre-ya-habra-acuerdo-con-vox.html",
+       "titular": "La última maniobra de Sánchez en Bruselas para regalarle a Feijóo una cumbre endiablada: \"¿No sabía hasta ahora que no podría votar? Es malo para Europa\"",
+       "url": "https://www.elmundo.es/espana/2026/12/10/6b1ab8b1e85ece337e8b4590.html",
+       "seccion": "NLPremium"
+      },
+      {
+       "titular": "Sánchez y Feijóo tensan al máximo el traspaso de poderes pero anticipan un gobierno a principios de enero",
+       "url": "https://www.elmundo.es/espana/2026/12/10/6b1ae7c2fdddff205b8b457e.html",
+       "seccion": "NLPremium"
+      },
+      {
+       "titular": "La Eurocámara pacta excluir a Marruecos de la protección industrial \"made in Europe\" en un varapalo tras la crisis de Ceuta",
+       "url": "https://www.elmundo.es/economia/2026/12/10/6b1adbfd21efa07d168b45b4.html",
+       "seccion": "NLPremium"
+      }
+     ]
+    },
+    {
+     "medio": "elpais",
+     "enfoque": "Recoge en opinión que el cambio de Gobierno exige una política exterior ligada a la fortaleza de la UE.",
+     "noticias": [
+      {
+       "titular": "La política exterior y el Gobierno que viene",
+       "url": "https://elpais.com/opinion/2026-12-11/la-politica-exterior-y-el-gobierno-que-viene.html",
+       "seccion": "Opinión"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Enrique Santiago expulsado de Argentina",
+   "resumen": "El secretario general del PCE denuncia que el Gobierno argentino le ha expulsado del país por entrar como turista, tras una reunión con el Grupo de Puebla.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Lo presenta como una denuncia de deportación por parte del Gobierno de Milei, recordando su cargo anterior como secretario de Estado.",
+     "noticias": [
+      {
+       "titular": "El secretario general del Partido Comunista de España, Enrique Santiago, denuncia que el Gobierno de Milei le ha deportado de Argentina",
+       "url": "https://www.elmundo.es/espana/2026/12/11/6b1b9f91fc6c83e5018b45a8.html",
        "seccion": "España"
       }
      ]
     },
     {
-     "medio": "elmundo",
-     "enfoque": "Destaca el ánimo de entendimiento y las primeras reuniones presenciales, sin hablar aún de ministerios.",
-     "noticias": [
-      {
-       "titular": "PP y Vox confirman las primeras reuniones presenciales una semana después del arranque de la negociación: \"El ánimo de entendimiento es total\"",
-       "url": "https://www.elmundo.es/espana/2026/12/10/6b1addfffc6c8379328b45a9.html",
-       "seccion": "Vox"
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Recoge el compromiso popular de derogar ambas leyes y la aplicación ya hecha de la amnistía en el procés.",
-     "noticias": [
-      {
-       "titular": "El PP mantiene su compromiso de derogar la ley de Amnistía y la ley de Memoria Democrática",
-       "url": "https://www.lavanguardia.com/politica/20261210/11704932/pp-mantiene-compromiso-derogar-ley-amnistia-ley-memoria-democratica.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "PP y Vox avanzan en la “línea correcta” y ya se celebran reuniones entre negociadores en Bruselas",
-       "url": "https://www.lavanguardia.com/politica/20261210/11704833/vox-sacude-presion-entrar-gobierno-mantiene-prioridad-acuerdo-cambiar-espana.html",
-       "seccion": "Política"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Caso Alves: absolución ratificada por el Supremo",
-   "resumen": "El Tribunal Supremo ratificó la absolución de Dani Alves en el caso de agresión sexual. La abogada de la denunciante anunció que estudia recurrir ante el Constitucional.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Recoge la reacción de la abogada de la denunciante, que afirma que las mujeres no callarán, y la celebración de Alves.",
-     "noticias": [
-      {
-       "titular": "La abogada de la mujer que denunció a Dani Alves, tras la sentencia del Supremo: “Las mujeres no callarán”",
-       "url": "https://elpais.com/sociedad/2026-12-10/dani-alves-celebra-que-se-ha-hecho-justicia-y-denuncia-un-proceso-judicial-muy-duro.html",
-       "seccion": "Sociedad"
-      }
-     ]
-    },
-    {
      "medio": "abc",
-     "enfoque": "Se centra en la posibilidad de que la denunciante recurra la absolución ante el Constitucional.",
+     "enfoque": "Destaca su versión de haber entrado como falso turista y la grabación desde el vuelo de regreso.",
      "noticias": [
       {
-       "titular": "La denunciante de Alves se plantea recurrir su absolución ante el Constitucional",
-       "url": "https://www.abc.es/deportes/denunciante-alves-plantea-recurrir-absolucion-ante-constitucional-20261210174855-nt.html",
-       "seccion": ""
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Destaca la cancelación de la rueda de prensa de Alves y el anuncio de la denunciante de romper su silencio.",
-     "noticias": [
-      {
-       "titular": "Dani Alves cancela la rueda de prensa y emite un escueto comunicado: “Se ha hecho justicia”",
-       "url": "https://www.lavanguardia.com/vida/20261210/11705102/dani-alves-celebra-absolucion-escueto-comunicado-hecho-justicia.html",
-       "seccion": "Sociedad"
-      },
-      {
-       "titular": "La denunciante de Alves romperá su silencio: “Cuando se encuentre mejor, explicará todo por lo que ha pasado”",
-       "url": "https://www.lavanguardia.com/vida/20261210/11705211/denunciante-alves-rompera-silencio-encuentre-mejor-explicara-pasado.html",
-       "seccion": "Sociedad"
-      },
-      {
-       "titular": "De la llamada de Alves a Laporta al no del Barça tras una lluvia de quejas",
-       "url": "https://www.lavanguardia.com/vida/20261210/11705298/cronologia-llamada-alves-laporta-barca-lluvia-quejas-peticion-uso-auditori-1899-camp-nou.html",
-       "seccion": "Sociedad"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Caso cloacas del PSOE en la Audiencia Nacional",
-   "resumen": "El juez Santiago Pedraz citó a declarar como investigados a Santos Cerdán, Leire Díez y Javier Pérez Dolset y se planteará si pide al Supremo investigar a Sánchez. El juez advierte al PSOE de desobediencia si no entrega documentación.",
-   "medios": [
-    {
-     "medio": "elmundo",
-     "enfoque": "Destaca que el juez respalda a la UCO y recuerda su obligación de informar de indicios contra Sánchez.",
-     "noticias": [
-      {
-       "titular": "Pedraz respalda a la UCO en el 'caso Cloacas' y recuerda que tenía la \"obligación\" de informar de los indicios contra Pedro Sánchez",
-       "url": "https://www.elmundo.es/espana/2026/12/10/6b1a9c02fc6c8333088b459d.html",
-       "seccion": "Artículos Silvia Lorenzo"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Enfatiza las fechas de las citaciones y la advertencia de desobediencia grave al PSOE.",
-     "noticias": [
-      {
-       "titular": "El juez cita a Cerdán, Leire y Dolset y advierte al PSOE de desobediencia grave si no entrega la documentación que pide",
-       "url": "https://www.abc.es/espana/juez-cita-cerdan-leire-dolset-advierte-psoe-20261210132702-nt.html",
+       "titular": "Enrique Santiago denuncia que le han expulsado de Argentina por entrar como «falso turista»",
+       "url": "https://www.abc.es/espana/enrique-santiago-denuncia-expulsado-argentina-entrar-falso-20261211084344-nt.html",
        "seccion": ""
       }
      ]
@@ -252,104 +202,28 @@
    ]
   },
   {
-   "titulo": "Caída de Sito Miñanco",
-   "resumen": "La Policía Nacional detuvo de nuevo al narcotraficante Sito Miñanco tras un año de vigilancia, en una operación en la que se intervinieron cerca de cinco toneladas y media de cocaína según El Mundo.",
+   "titulo": "Accidente de helicóptero en Nueva York",
+   "resumen": "La Junta Nacional de Seguridad en el Transporte atribuye el accidente de helicóptero en Nueva York, en el que murió una familia española, a un choque con un ganso, y pide reforzar las certificaciones.",
    "medios": [
     {
-     "medio": "elpais",
-     "enfoque": "Presenta un relato de la operación en alta mar y sus métodos, con un documental asociado.",
-     "noticias": [
-      {
-       "titular": "Así cayó Sito Miñanco: el viejo capo intentó huir lanzándose al mar y descargó su rabia a cabezazos",
-       "url": "https://elpais.com/espana/2026-12-10/asi-cayo-sito-minanco-el-viejo-capo-intento-huir-lanzandose-al-mar-y-descargo-su-rabia-a-cabezazos.html",
-       "seccion": "España"
-      },
-      {
-       "titular": "Documental | ‘Odisea en alta mar’, la operación que permitió la segunda detención de Sito Miñanco por tráfico de cocaína en aguas internacionales",
-       "url": "https://elpais.com/videos/2026-12-10/documental-asi-fue-la-primera-detencion-de-sito-minanco-por-trafico-de-cocaina.html",
-       "seccion": "Narcotraficantes"
-      }
-     ]
-    },
-    {
      "medio": "elmundo",
-     "enfoque": "Destaca el dato de cinco toneladas y media de cocaína, las conexiones con los Balcanes y el intento de fuga a nado.",
+     "enfoque": "Destaca la conclusión de la investigación y la petición de actualizar certificaciones.",
      "noticias": [
       {
-       "titular": "Así cayó Sito Miñanco con cinco toneladas y media de cocaína: un año de vigilancia, conexiones con los Balcanes y un intento de fuga a nado por el Miño",
-       "url": "https://www.elmundo.es/espana/2026/12/10/6b1a8dc621efa0da648b457f.html",
-       "seccion": "Policía Nacional"
+       "titular": "La investigación concluye que un ganso causó el accidente de helicóptero en el que murió una familia española en Nueva York",
+       "url": "https://www.elmundo.es/internacional/2026/12/11/6b1ba23021efa03b418b4592.html",
+       "seccion": "internacional"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Se centra en el intento de huida a nado y la intervención en una nave de La Guardia con 177 fardos.",
+     "enfoque": "Señala a la FAA como destinataria de la recomendación de reforzar normas de certificación frente a impactos de aves.",
      "noticias": [
       {
-       "titular": "Sito Miñanco, en plena huida a nado: «Dejadme disfrutar de mis últimos momentos de libertad»",
-       "url": "https://www.abc.es/espana/galicia/sito-minanco-plena-huida-nado-policia-dejadme-20261210132241-nt.html",
+       "titular": "Un choque contra un ganso causó el accidente de helicóptero en el que murió el exCeo de Siemens España y su familia en Nueva York",
+       "url": "https://www.abc.es/espana/choque-ganso-causo-accidente-helicoptero-murio-exceo-20261211082854-nt.html",
        "seccion": ""
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Inés Fernández-Ordóñez, primera directora de la RAE",
-   "resumen": "La filóloga Inés Fernández-Ordóñez fue elegida directora de la Real Academia Española, imponiéndose al periodista Juan Luis Cebrián. Es la primera mujer en dirigir la institución.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Destaca el valor simbólico de la elección y su trayectoria en dialectología.",
-     "noticias": [
-      {
-       "titular": "Inés Fernández-Ordóñez hace historia y se convierte en la primera directora de la RAE: “Soy consciente del valor simbólico de esta elección”",
-       "url": "https://elpais.com/cultura/2026-12-10/ines-fernandez-ordonez-hace-historia-y-se-convierte-en-la-primera-directora-de-la-rae.html",
-       "seccion": "Cultura"
-      },
-      {
-       "titular": "Inés Fernández-Ordóñez, la filóloga que escuchó a los pueblos",
-       "url": "https://elpais.com/cultura/2026-12-10/ines-fernandez-ordonez-la-filologa-que-escucho-a-los-pueblos.html",
-       "seccion": "Cultura"
-      },
-      {
-       "titular": "Inés Fernández-Ordóñez, compromiso con la historia de la lengua española",
-       "url": "https://elpais.com/cultura/2026-12-10/ines-fernandez-ordonez-compromiso-con-la-historia-de-la-lengua-espanola.html",
-       "seccion": "Cultura"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Recoge sus declaraciones sobre el buen trabajo de la Academia y el carácter histórico de la elección.",
-     "noticias": [
-      {
-       "titular": "Inés Fernández-Ordóñez, primera directora de la RAE en tres siglos de historia: \"La Academia está haciendo bien sus deberes\"",
-       "url": "https://www.elmundo.es/papel/2026/12/10/6b1a9cc1fdddff68678b459d.html",
-       "seccion": "Artículos Luis Alemany"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Subraya el contexto histórico, con casi medio siglo desde la entrada de Carmen Conde y 313 años de historia.",
-     "noticias": [
-      {
-       "titular": "Inés Fernández-Ordóñez se convierte en la primera mujer en dirigir la RAE",
-       "url": "https://www.abc.es/cultura/ines-fernandezordonez-convierte-primera-mujer-dirigir-rae-20261210160040-nt.html",
-       "seccion": ""
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Señala que se impuso por mayoría absoluta.",
-     "noticias": [
-      {
-       "titular": "Inés Fernández-Ordóñez hace historia al convertirse en la primera directora de la RAE",
-       "url": "https://www.lavanguardia.com/cultura/20261210/11705135/ines-fernandez-ordonez-historia-convertirse-primera-directora-rae.html",
-       "seccion": "Cultura"
       }
      ]
     }
@@ -360,220 +234,214 @@
   {
    "medio": "elpais",
    "nombre": "El País",
-   "resumen": "Prioriza la investidura de Eisenkot y la elección de Inés Fernández-Ordóñez en la RAE, con varios textos de perfil. Incluye también el caso Alves, la política nacional y la operación contra Sito Miñanco.",
+   "resumen": "Prioriza la política nacional con la negociación PP-Vox y las críticas a su estrategia, junto a la figura de Eisenkot en Israel. Incluye también varias opiniones y el caso de la UCO sobre las joyas de Zapatero.",
    "noticias": [
     {
-     "titular": "Eisenkot logra la investidura como primer ministro de Israel y desbanca a Netanyahu",
-     "url": "https://elpais.com/internacional/2026-12-10/eisenkot-logra-la-investidura-como-primer-ministro-de-israel-y-desbanca-a-netanyahu.html",
-     "seccion": "Israel",
-     "resumen": "El Parlamento israelí invistió a Eisenkot con 58 votos a favor y 50 en contra, y gobernará en minoría."
-    },
-    {
-     "titular": "Inés Fernández-Ordóñez hace historia y se convierte en la primera directora de la RAE: “Soy consciente del valor simbólico de esta elección”",
-     "url": "https://elpais.com/cultura/2026-12-10/ines-fernandez-ordonez-hace-historia-y-se-convierte-en-la-primera-directora-de-la-rae.html",
-     "seccion": "Cultura",
-     "resumen": "Fernández-Ordóñez, filóloga y académica desde 2011, es la primera mujer al frente de la RAE tras imponerse a Cebrián."
-    },
-    {
-     "titular": "Sánchez logra aplazar a enero la negociación del presupuesto europeo",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-10/sanchez-logra-aplazar-a-enero-la-negociacion-del-presupuesto-europeo.html",
-     "seccion": "Elecciones Generales",
-     "resumen": "Costa aceptó aplazar a enero la negociación del presupuesto europeo, que pasará a manos de Feijóo."
-    },
-    {
-     "titular": "El PP confirma que derogará la ley de memoria democrática y la de amnistía",
-     "url": "https://elpais.com/espana/2026-12-10/el-pp-apuesta-a-que-el-23-de-diciembre-ya-habra-acuerdo-con-vox.html",
+     "titular": "PP y Vox avanzan en la negociación mientras Abascal presiona para marcar perfil",
+     "url": "https://elpais.com/espana/2026-12-11/pp-y-vox-avanzan-en-la-negociacion-mientras-abascal-presiona-para-marcar-perfil.html",
      "seccion": "España",
-     "resumen": "El PP confirma que derogará la ley de memoria democrática y la de amnistía, y prevé cerrar el acuerdo con Vox antes de Navidad."
+     "resumen": "PP y Vox avanzan en la negociación, mientras Abascal presiona a los populares para diferenciarse y reprocha sus acuerdos con el PSOE en Bruselas."
+    },
+    {
+     "titular": "¿Qué ganan PP y VOX insistiendo en el fraude electoral?",
+     "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-11/que-ganan-pp-y-vox-insistiendo-en-el-fraude-electoral.html",
+     "seccion": "Podcast",
+     "resumen": "Ambos partidos han recurrido el voto exterior y el escrutinio en Melilla mientras negocian el Gobierno."
     },
     {
      "titular": "Gadi Eisenkot, un general pragmático para reconducir Israel",
      "url": "https://elpais.com/internacional/2026-12-10/gadi-eisenkot-un-general-pragmatico-para-reconducir-israel.html",
      "seccion": "Gadi Eisenkot​",
-     "resumen": "Perfil de Eisenkot: llega al poder con más experiencia militar que política y con la promesa de sanar el país."
+     "resumen": "Perfil de Eisenkot como general con poca trayectoria política que llega al poder con intención de reconducir el país."
     },
     {
-     "titular": "La abogada de la mujer que denunció a Dani Alves, tras la sentencia del Supremo: “Las mujeres no callarán”",
-     "url": "https://elpais.com/sociedad/2026-12-10/dani-alves-celebra-que-se-ha-hecho-justicia-y-denuncia-un-proceso-judicial-muy-duro.html",
-     "seccion": "Sociedad",
-     "resumen": "La abogada de la denunciante afirma que las mujeres no callarán tras ratificarse la absolución de Dani Alves."
+     "titular": "Álvarez de Toledo presenta las credenciales de Feijóo en el exterior: un giro radical respecto a Sánchez",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-11/alvarez-de-toledo-presenta-las-credenciales-de-feijoo-en-el-exterior-un-giro-radical-respecto-a-sanchez.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "Álvarez de Toledo promueve en medios extranjeros la postura del PP sobre la OTAN y sobre Israel, calificado como democracia hermana."
     },
     {
-     "titular": "Así cayó Sito Miñanco: el viejo capo intentó huir lanzándose al mar y descargó su rabia a cabezazos",
-     "url": "https://elpais.com/espana/2026-12-10/asi-cayo-sito-minanco-el-viejo-capo-intento-huir-lanzandose-al-mar-y-descargo-su-rabia-a-cabezazos.html",
-     "seccion": "España",
-     "resumen": "Relato de la caída de Sito Miñanco tras un año de vigilancia y su intento de huida al mar."
+     "titular": "España realiza el penúltimo pago a Europa para devolver el rescate financiero de 2012",
+     "url": "https://cincodias.elpais.com/companias/2026-12-11/espana-realiza-el-penultimo-pago-a-europa-para-devolver-el-rescate-financiero-de-2012.html",
+     "seccion": "Empresas",
+     "resumen": "España abona 3.600 millones al MEDE y ya ha pagado más del 90% del rescate de 2012."
     },
     {
-     "titular": "Vox pide a Ayuso que aplique la prioridad nacional y ella advierte: “Ahora que van a gobernar nos van a demostrar si es tan fácil”",
-     "url": "https://elpais.com/espana/madrid/2026-12-10/ayuso-vuelve-a-la-asamblea-de-madrid-tras-cuestionar-la-limpieza-de-las-elecciones-y-oponerse-a-recibir-menores-de-ceuta.html",
-     "seccion": "Comunidad de Madrid",
-     "resumen": "Vox pide a Ayuso aplicar la prioridad nacional en los servicios públicos madrileños; la presidenta responde que se verá si es viable."
+     "titular": "Sin noticias de las joyas de Zapatero en la joyería Tufenkjian de Beirut",
+     "url": "https://elpais.com/internacional/2026-12-11/sin-noticias-de-las-joyas-de-zapatero-en-la-joyeria-tufenkjian-de-beirut.html",
+     "seccion": "UCO",
+     "resumen": "La joyería libanesa Tufenkjian cierra su web tras el informe de la UCO que la señala como fabricante de las joyas de Zapatero."
+    },
+    {
+     "titular": "Frente Amplio busca evitar nuevas fugas tras el portazo de Compromís",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-11/frente-amplio-busca-evitar-nuevas-fugas-tras-el-portazo-de-compromis.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "Frente Amplio intenta evitar nuevas bajas tras la salida de Compromís y reúne a su grupo con CHA y Ara Més."
+    },
+    {
+     "titular": "Las familias de Madrid que desafían las restricciones de Ayuso a la huelga educativa: “Lo que piden los profesores es para nuestros hijos”",
+     "url": "https://elpais.com/educacion/2026-12-11/las-familias-de-madrid-que-desafian-las-restricciones-de-ayuso-a-la-huelga-educativa-lo-que-piden-los-profesores-es-para-nuestros-hijos.html",
+     "seccion": "Educación",
+     "resumen": "Familias madrileñas apoyan la huelga educativa frente a las restricciones de la Comunidad, que registra 50 denuncias."
     }
    ]
   },
   {
    "medio": "elmundo",
    "nombre": "El Mundo",
-   "resumen": "Pone el foco en la política nacional, con la negociación PP-Vox, la cumbre europea y el caso de las cloacas del PSOE. Incluye también noticias de inmigración y de Ceuta.",
+   "resumen": "Destaca la política nacional y europea con el traspaso de poderes y el acuerdo PP-Vox sobre memoria, además de Israel. Dedica también espacio a temas sociales como el abandono escolar y la vivienda.",
    "noticias": [
     {
-     "titular": "Gadi Eisenkot se convierte en el nuevo primer ministro de Israel en lugar de Benjamin Netanyahu",
-     "url": "https://www.elmundo.es/internacional/2026/12/10/6b1ad0cafc6c8338608b45a3.html",
+     "titular": "Sánchez y Feijóo tensan al máximo el traspaso de poderes pero anticipan un gobierno a principios de enero",
+     "url": "https://www.elmundo.es/espana/2026/12/10/6b1ae7c2fdddff205b8b457e.html",
+     "seccion": "NLPremium",
+     "resumen": "Sánchez logra aplazar el Consejo Europeo sobre el presupuesto de la UE sin consultar a Feijóo, lo que complica el inicio del nuevo Ejecutivo en Europa."
+    },
+    {
+     "titular": "PP y Vox blindarán la apertura de fosas en una nueva Ley de Concordia: \"Basta ya de bandos\"",
+     "url": "https://www.elmundo.es/espana/2026/12/10/6b1ae7a2fdddff381e8b459e.html",
+     "seccion": "NLPremium",
+     "resumen": "PP y Vox acuerdan una Ley de Concordia que blindará la apertura de fosas y equiparará a todas las víctimas."
+    },
+    {
+     "titular": "El abandono escolar temprano repunta tras cuatro años bajando: 521.100 jóvenes dejan las aulas a los 16 años",
+     "url": "https://www.elmundo.es/espana/2026/12/10/6b1ad74321efa0a1368b459c.html",
+     "seccion": "Artículos Olga R. Sanmartín",
+     "resumen": "El abandono escolar temprano sube hasta el 13,6% tras cuatro años de descenso, con 521.100 jóvenes que dejan las aulas a los 16 años."
+    },
+    {
+     "titular": "Netanyahu deja un Israel polarizado y marcado por el trauma del 7-O",
+     "url": "https://www.elmundo.es/internacional/2026/12/10/6b1ac810e85ece23778b459f.html",
      "seccion": "Israel",
-     "resumen": "Eisenkot asume la jefatura del Gobierno israelí y anuncia que su prioridad es cambiar el rumbo y apaciguar tensiones."
+     "resumen": "Netanyahu abandona el poder tras una legislatura marcada por la guerra y el deterioro de la imagen internacional de Israel."
     },
     {
-     "titular": "Pedraz respalda a la UCO en el 'caso Cloacas' y recuerda que tenía la \"obligación\" de informar de los indicios contra Pedro Sánchez",
-     "url": "https://www.elmundo.es/espana/2026/12/10/6b1a9c02fc6c8333088b459d.html",
-     "seccion": "Artículos Silvia Lorenzo",
-     "resumen": "El juez Pedraz respalda a la UCO y cita a declarar a Cerdán, Leire Díez y Pérez Dolset antes de decidir sobre Sánchez."
+     "titular": "Puigdemont aterriza en una Cataluña donde el independentismo ni suma ni preocupa: la secesión es el decimotercer problema",
+     "url": "https://www.elmundo.es/cataluna/2026/12/10/6b1af17fe4d4d88b198b45ba.html",
+     "seccion": "NLPremium",
+     "resumen": "Puigdemont regresa a una Cataluña donde el independentismo está en minoría en el Parlament y sin opciones de nuevo acuerdo."
     },
     {
-     "titular": "La Policía ve como hipótesis más probable que \"una parte del Gobierno marroquí\" participara en la crisis migratoria de Ceuta",
-     "url": "https://www.elmundo.es/espana/2026/12/10/6b1a723cfc6c8323068b459f.html",
-     "seccion": "Artículos Manuel Marraco",
-     "resumen": "Un informe policial considera más probable que una parte del Gobierno marroquí participara en la crisis migratoria de Ceuta."
+     "titular": "El sistema público gastó un 23% más en Ozempic, que se afianza como el fármaco más costoso",
+     "url": "https://www.elmundo.es/salud/2026/12/11/6b1ba146fc6c83ca228b4587.html",
+     "seccion": "Farmacología",
+     "resumen": "El gasto público en Ozempic sube un 23% y se convierte en el medicamento más caro del sistema sanitario."
     },
     {
-     "titular": "Costa acepta la petición de Sánchez y retrasa a enero el Consejo Europeo que decide el presupuesto de la UE para que pueda acudir Feijóo ya como presidente",
-     "url": "https://www.elmundo.es/espana/2026/12/10/6b1a95f021efa09b5c8b457e.html",
-     "seccion": "Artículos Raúl Piña",
-     "resumen": "Costa acepta el aplazamiento a enero de la cumbre presupuestaria europea que había pedido Sánchez por carta."
-    },
-    {
-     "titular": "La prioridad nacional tensa las costuras de la nueva relación entre Ayuso y Vox: \"No deberíamos hacer las cosas de esta manera\"",
-     "url": "https://www.elmundo.es/madrid/2026/12/10/6b1a745bfc6c8390728b457f.html",
-     "seccion": "Artículos Vicente Coll",
-     "resumen": "Ayuso y Vox discrepan sobre la prioridad nacional en el acceso a ayudas y servicios de la Comunidad de Madrid."
-    },
-    {
-     "titular": "PP y Vox confirman las primeras reuniones presenciales una semana después del arranque de la negociación: \"El ánimo de entendimiento es total\"",
-     "url": "https://www.elmundo.es/espana/2026/12/10/6b1addfffc6c8379328b45a9.html",
-     "seccion": "Vox",
-     "resumen": "PP y Vox celebran sus primeras reuniones presenciales y avanzan en el programa sin hablar aún de ministerios."
-    },
-    {
-     "titular": "Así cayó Sito Miñanco con cinco toneladas y media de cocaína: un año de vigilancia, conexiones con los Balcanes y un intento de fuga a nado por el Miño",
-     "url": "https://www.elmundo.es/espana/2026/12/10/6b1a8dc621efa0da648b457f.html",
-     "seccion": "Policía Nacional",
-     "resumen": "Operación de la Policía Nacional que detuvo a Sito Miñanco con cinco toneladas y media de cocaína."
-    },
-    {
-     "titular": "Un informe del SJM alerta de que los Centros de Internamiento de Extranjeros se utilizan para gestionar la expulsión de personas con arraigo en España",
-     "url": "https://www.elmundo.es/espana/2026/12/10/6b1aca76e9cf4a94458b45ae.html",
-     "seccion": "inmigración",
-     "resumen": "Informe del Servicio Jesuita a Migrantes que critica el uso de los CIE para expulsar a personas con arraigo."
+     "titular": "¿Por qué sube el precio de la vivienda? Falta oferta, hay especulación y los propietarios no quieren rivales para que sus casas no pierdan valor",
+     "url": "https://www.elmundo.es/economia/vivienda/2026/12/11/6b1a914de9cf4a98778b456f.html",
+     "seccion": "economía",
+     "resumen": "Análisis de las causas del alza del precio de la vivienda, con datos de Funcas sobre la percepción por ideología."
     }
    ]
   },
   {
    "medio": "abc",
    "nombre": "ABC",
-   "resumen": "Combina información política y judicial con secciones de estilo de vida y recetas navideñas. Destaca la investidura israelí, el caso de las cloacas y la RAE.",
+   "resumen": "Combina información política sobre la base parlamentaria de Feijóo con noticias internacionales y de sociedad. Incluye también contenidos culturales y de estilo de vida.",
    "noticias": [
     {
-     "titular": "Eisenkot pone fin a la era Netanyahu con el apoyo de los partidos árabes",
-     "url": "https://www.abc.es/internacional/gadi-eisenkot-desbanca-netanyahu-nuevo-primer-ministro-20261210211826-nt.html",
+     "titular": "Jon Echeverría, sobre la inmigración: «No puede ser que entres ilegalmente a un país y que eso se recompense»",
+     "url": "https://www.abc.es/play/television/noticias/jon-echeverria-sobre-propuesta-vox-pp-solucionar-20261211053000-nt.html",
      "seccion": "",
-     "resumen": "Eisenkot gana la investidura con 58 votos, con apoyo de partidos árabes y una sesión marcada por interrupciones."
+     "resumen": "El PP suma 132 escaños y Vox 52, lo que permitiría investir a Feijóo como presidente del Gobierno."
     },
     {
-     "titular": "El juez cita a Cerdán, Leire y Dolset y advierte al PSOE de desobediencia grave si no entrega la documentación que pide",
-     "url": "https://www.abc.es/espana/juez-cita-cerdan-leire-dolset-advierte-psoe-20261210132702-nt.html",
+     "titular": "Lo que se espera de Eisenkot: recuperar el apoyo internacional sin permitir un Estado palestino",
+     "url": "https://www.abc.es/internacional/espera-eisenkot-recuperar-apoyo-internacional-permitir-estado-20261211013422-nt.html",
      "seccion": "",
-     "resumen": "Pedraz cita a declarar entre el 13 y el 20 de enero a Cerdán, Leire Díez y Pérez Dolset y advierte al PSOE de desobediencia si no entrega documentos."
+     "resumen": "Eisenkot, reservado y de formas militares, será el cuarto general en presidir el Gobierno israelí y descarta un Estado palestino."
     },
     {
-     "titular": "Estupor y críticas en Bruselas por la maniobra de Sánchez",
-     "url": "https://www.abc.es/espana/estupor-criticas-bruselas-maniobra-sanchez-20261210183517-nt.html",
+     "titular": "Enrique Santiago denuncia que le han expulsado de Argentina por entrar como «falso turista»",
+     "url": "https://www.abc.es/espana/enrique-santiago-denuncia-expulsado-argentina-entrar-falso-20261211084344-nt.html",
      "seccion": "",
-     "resumen": "Bruselas recibe con sorpresa y críticas el aplazamiento de la cumbre de presupuestos de la UE pedido por Sánchez."
+     "resumen": "Enrique Santiago denuncia su expulsión de Argentina por entrar como falso turista tras una reunión del Grupo de Puebla."
     },
     {
-     "titular": "Inés Fernández-Ordóñez se convierte en la primera mujer en dirigir la RAE",
-     "url": "https://www.abc.es/cultura/ines-fernandezordonez-convierte-primera-mujer-dirigir-rae-20261210160040-nt.html",
+     "titular": "Un choque contra un ganso causó el accidente de helicóptero en el que murió el exCeo de Siemens España y su familia en Nueva York",
+     "url": "https://www.abc.es/espana/choque-ganso-causo-accidente-helicoptero-murio-exceo-20261211082854-nt.html",
      "seccion": "",
-     "resumen": "Inés Fernández-Ordóñez se convierte en la primera mujer en dirigir la RAE, tras 313 años de historia."
+     "resumen": "Un choque con un ganso causó el accidente de helicóptero en Nueva York; la NTSB pide a la FAA reforzar las normas de certificación."
     },
     {
      "titular": "Republicanos y demócratas señalan a España por discriminar a empresas de EE.UU. con la tasa Google",
      "url": "https://www.abc.es/internacional/republicanos-democratas-senalan-espana-discriminar-empresas-eeuu-20261209212801-nt.html",
      "seccion": "",
-     "resumen": "27 congresistas de EE.UU. piden a la UE retirar la tasa a las tecnológicas, señalando a España entre los países afectados."
+     "resumen": "Legisladores de EE.UU. piden a la UE retirar la tasa a las tecnológicas, señalando a España como discriminatoria."
     },
     {
-     "titular": "Esperanza Aguirre: «Feijóo debe deflactar el IRPF el primer día, y bajar Patrimonio, Donaciones y Sucesiones, el primer año»",
-     "url": "https://www.abc.es/economia/esperanza-aguirre-feijoo-debe-deflactar-irpf-primer-20261210165320-nt.html",
+     "titular": "Julieta, con seis meses, vuelve a respirar gracias al doble trasplante pulmonar del donante más joven del mundo",
+     "url": "https://www.abc.es/sociedad/recien-nacida-julieta-vuelve-respirar-gracias-doble-20261211000000-nt.html",
      "seccion": "",
-     "resumen": "Aguirre pide a Feijóo rebajar el IRPF y los impuestos de patrimonio, donaciones y sucesiones al inicio de su mandato."
+     "resumen": "Julieta, de seis meses, recibe un doble trasplante pulmonar de un donante muy joven tras meses con ECMO."
     },
     {
-     "titular": "Sito Miñanco, en plena huida a nado: «Dejadme disfrutar de mis últimos momentos de libertad»",
-     "url": "https://www.abc.es/espana/galicia/sito-minanco-plena-huida-nado-policia-dejadme-20261210132241-nt.html",
+     "titular": "BepiColombo supera una maniobra nunca vista y logra separar dos naves en Mercurio",
+     "url": "https://www.abc.es/ciencia/bepicolombo-supera-maniobra-nunca-vista-logra-soltar-20261210131749-nt.html",
      "seccion": "",
-     "resumen": "Miñanco intentó huir a nado tras ser sorprendido en una nave de La Guardia con 177 fardos de cocaína."
+     "resumen": "La misión BepiColombo separa dos sondas sobre Mercurio en una maniobra sin precedentes."
     },
     {
-     "titular": "La denunciante de Alves se plantea recurrir su absolución ante el Constitucional",
-     "url": "https://www.abc.es/deportes/denunciante-alves-plantea-recurrir-absolucion-ante-constitucional-20261210174855-nt.html",
+     "titular": "'Grand Theft Auto VI' gana el premio al juego del año en The Game Awards y se lleva siete estatuillas más",
+     "url": "https://www.abc.es/cultura/grand-theft-auto-gana-premio-juego-ano-20261211071936-nt.html",
      "seccion": "",
-     "resumen": "La abogada de la denunciante de Alves no descarta recurrir la absolución ante el Constitucional."
+     "resumen": "GTA VI gana el premio al juego del año en The Game Awards."
     }
    ]
   },
   {
    "medio": "lavanguardia",
    "nombre": "La Vanguardia",
-   "resumen": "Prioriza la política nacional e internacional, con la investidura israelí, la cumbre europea y la negociación PP-Vox. Incluye también el caso Alves y la aprobación del euro digital.",
+   "resumen": "Prioriza la información internacional sobre Israel y la política de EE.UU., junto con asuntos catalanes y de Barcelona. Mantiene también la negociación PP-Vox y la banca frente al impuesto.",
    "noticias": [
     {
-     "titular": "Eisenkot, nuevo primer ministro israelí por la mínima",
+     "titular": "Eisenkot acaba con la era de Netanyahu en Israel",
      "url": "https://www.lavanguardia.com/internacional/20261210/11705198/eisenkot-nuevo-primer-ministro-israeli-minima.html",
      "seccion": "Internacional",
-     "resumen": "El Parlamento israelí aprueba a Eisenkot por 58 votos a favor, 50 en contra y 12 abstenciones, poniendo fin a la era Netanyahu."
+     "resumen": "El Parlamento israelí elige a Eisenkot como primer ministro con 58 votos a favor, 50 en contra y 12 abstenciones."
     },
     {
-     "titular": "Costa aplaza la cumbre europea del presupuesto a petición de Sánchez hasta enero",
-     "url": "https://www.lavanguardia.com/politica/20261210/11705030/costa-cancela-cumbre-dedicada-presupuesto-europeo-peticion-sanchez.html",
+     "titular": "El Senado de EE.UU. votará este viernes para evitar 'in extremis' el cierre de Gobierno",
+     "url": "https://www.lavanguardia.com/internacional/20261210/11705261/senado-ee-uu-votara-manana-evitar-in-extremis-cierre-gobierno.html",
+     "seccion": "Internacional",
+     "resumen": "El Senado de EE.UU. votará para evitar el cierre del Gobierno tras aceptar John Thune una prórroga presupuestaria."
+    },
+    {
+     "titular": "PP y Vox avanzan en el ámbito programático con economía e inmigración como claves pero sin hablar aún de cargos",
+     "url": "https://www.lavanguardia.com/politica/20261211/11705400/pp-vox-avanzan-ambito-programatico-economia-e-inmigracion-claves-hablar-aun-cargos.html",
      "seccion": "Política",
-     "resumen": "Costa aplaza a mediados de enero la cumbre europea del presupuesto a petición de Sánchez, sorprendiendo a otros países."
+     "resumen": "PP y Vox avanzan en economía e inmigración sin hablar todavía de cargos, según sus equipos negociadores."
     },
     {
-     "titular": "El PP mantiene su compromiso de derogar la ley de Amnistía y la ley de Memoria Democrática",
-     "url": "https://www.lavanguardia.com/politica/20261210/11704932/pp-mantiene-compromiso-derogar-ley-amnistia-ley-memoria-democratica.html",
-     "seccion": "Política",
-     "resumen": "El PP mantiene que derogará las leyes de Amnistía y de Memoria Democrática, aunque la amnistía ya se aplicó a los procesados del procés."
-    },
-    {
-     "titular": "PP y Vox avanzan en la “línea correcta” y ya se celebran reuniones entre negociadores en Bruselas",
-     "url": "https://www.lavanguardia.com/politica/20261210/11704833/vox-sacude-presion-entrar-gobierno-mantiene-prioridad-acuerdo-cambiar-espana.html",
-     "seccion": "Política",
-     "resumen": "PP y Vox avanzan en la línea correcta y ya tienen reuniones entre negociadores, con un ánimo de entendimiento total."
-    },
-    {
-     "titular": "La UE da luz verde al euro digital y allana el camino para que entre en vigor en el 2029",
-     "url": "https://www.lavanguardia.com/economia/20261210/11704740/ue-da-luz-verde-euro-digital-allana-camino-vigor-2029.html",
+     "titular": "La banca prepara otra batalla legal contra la prórroga del impuesto",
+     "url": "https://www.lavanguardia.com/economia/20261211/11705303/banca-prepara-batalla-legal-prorroga-impuesto.html",
      "seccion": "Economía",
-     "resumen": "El Parlamento Europeo y el Consejo de la UE acuerdan avanzar hacia el euro digital, previsto para 2029."
+     "resumen": "Las entidades bancarias preparan nuevo recurso contra la prórroga del impuesto, cuestionando la urgencia y la constitucionalidad del decreto."
     },
     {
-     "titular": "El TSJC aplica la amnistía a Jové y Salvadó y cierra las causas judiciales del 'procés'",
-     "url": "https://www.lavanguardia.com/politica/20261210/11704981/tsjc-aplica-amnistia-organizadores-1-aval-justicia-europea.html",
+     "titular": "El PSOE explora su relevo en una cantera de 117 diputados",
+     "url": "https://www.lavanguardia.com/politica/20261211/11705271/psoe-explora-relevo-cantera-117-diputados.html",
      "seccion": "Política",
-     "resumen": "El TSJC aplica la amnistía a Jové y Salvadó y cierra las causas judiciales del procés."
+     "resumen": "El PSOE busca relevo para sus portavoces entre sus 117 diputados; la gestora decidirá la próxima semana."
     },
     {
-     "titular": "La fiscalía da por buena la sentencia contra los Pujol y no recurrirá ante el Tribunal Supremo",
-     "url": "https://www.lavanguardia.com/politica/20261210/11705236/fiscalia-da-buena-sentencia-pujol-recurrira-tribunal-supremo.html",
-     "seccion": "Política",
-     "resumen": "La Fiscalía no recurrirá ante el Supremo la sentencia contra los Pujol, con 16 años de cárcel para Jordi Pujol Ferrusola."
+     "titular": "Gadi Eisenkot, el general que ha destronado a Netanyahu",
+     "url": "https://www.lavanguardia.com/internacional/20261210/11704894/gadi-eisenkot-general-destronar-netanyahu.html",
+     "seccion": "Internacional",
+     "resumen": "Eisenkot, exjefe del ejército, se convierte en el decimoquinto primer ministro de Israel."
     },
     {
-     "titular": "De la llamada de Alves a Laporta al no del Barça tras una lluvia de quejas",
-     "url": "https://www.lavanguardia.com/vida/20261210/11705298/cronologia-llamada-alves-laporta-barca-lluvia-quejas-peticion-uso-auditori-1899-camp-nou.html",
-     "seccion": "Sociedad",
-     "resumen": "El Barça frena la comparecencia pública de Alves para evitar una crisis reputacional."
+     "titular": "Los Mossos se quedan sin helicópteros al quebrar la empresa concesionaria",
+     "url": "https://www.lavanguardia.com/local/barcelona/20261211/11705300/mossos-quedan-helicopteros-quebrar-empresa-concesionaria.html",
+     "seccion": "Barcelona",
+     "resumen": "Los Mossos se quedan sin helicópteros tras quebrar la empresa concesionaria y los drones suplen el servicio."
+    },
+    {
+     "titular": "Inés Fernández-Ordóñez hace historia al convertirse en la primera directora de la RAE",
+     "url": "https://www.lavanguardia.com/cultura/20261210/11705135/ines-fernandez-ordonez-historia-convertirse-primera-directora-rae.html",
+     "seccion": "Cultura",
+     "resumen": "Inés Fernández-Ordóñez se convierte en la primera mujer al frente de la RAE, elegida por mayoría absoluta."
     }
    ]
   }
