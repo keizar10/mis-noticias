@@ -1,113 +1,253 @@
 {
  "fecha": "2026-12-11",
- "franja": "mañana",
- "generada": "2026-12-11T09:16+01:00",
+ "franja": "tarde",
+ "generada": "2026-12-11T23:32+01:00",
  "con_ia": true,
- "resumen_dia": "Las negociaciones entre PP y Vox avanzan en el plano programático, mientras Israel tiene nuevo primer ministro, Gadi Eisenkot, tras la caída de Netanyahu. En lo nacional, el PSOE busca relevo en su grupo parlamentario y se trata el traspaso de poderes entre Sánchez y Feijóo, con el aplazamiento de un Consejo Europeo. Además, el sistema público de salud ha gastado más en Ozempic y el Gobierno de Milei ha expulsado de Argentina al secretario general del PCE.",
+ "resumen_dia": "Estados Unidos ofrece a la cúpula cubana un exilio en Turquía bajo amenaza de invasión, y Trump anuncia treguas navideñas entre Rusia y Ucrania con un intercambio de prisioneros. En España, el choque entre Gobierno y PP por las sanciones a dirigentes venezolanos provoca el aplazamiento de una votación europea, mientras la Junta Electoral Central rechaza los recursos de PP y Vox sobre Melilla. En Israel, Eisenkot toma posesión como primer ministro tras desbancar a Netanyahu.",
  "temas_comunes": [
   {
-   "titulo": "Negociación PP y Vox para gobernar",
-   "resumen": "PP y Vox avanzan en la negociación de un acuerdo de Gobierno, con economía e inmigración como ejes programáticos y sin reparto de cargos aún. Ambos han recurrido el voto exterior y el escrutinio en Melilla.",
+   "titulo": "Presión de EE.UU. sobre la cúpula cubana",
+   "resumen": "Washington ofrece a Raúl Castro y Díaz-Canel un exilio en Turquía y amenaza con una invasión si lo rechazan. Según los medios, ambos habrían rechazado la propuesta.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Subraya la presión de Abascal para marcar perfil y el reproche a los acuerdos del PP con los socialistas en Bruselas; también cuestiona el recurso por fraude electoral.",
+     "enfoque": "Cita a 'The New York Times' y compara la oferta con la hecha a Maduro, subrayando la negativa de la cúpula a ceder el poder.",
      "noticias": [
       {
-       "titular": "PP y Vox avanzan en la negociación mientras Abascal presiona para marcar perfil",
-       "url": "https://elpais.com/espana/2026-12-11/pp-y-vox-avanzan-en-la-negociacion-mientras-abascal-presiona-para-marcar-perfil.html",
-       "seccion": "España"
-      },
-      {
-       "titular": "¿Qué ganan PP y VOX insistiendo en el fraude electoral?",
-       "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-11/que-ganan-pp-y-vox-insistiendo-en-el-fraude-electoral.html",
-       "seccion": "Podcast"
+       "titular": "Estados Unidos presiona a los líderes de Cuba para que acepten el exilio o se arriesguen a una invasión",
+       "url": "https://elpais.com/us/2026-12-11/estados-unidos-presiona-a-los-lideres-de-cuba-para-que-acepten-el-exilio-o-se-arriesguen-a-una-invasion.html",
+       "seccion": "Estados Unidos"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Destaca el acuerdo 'total' en una Ley de Concordia que blindará la apertura de fosas y equiparará a todas las víctimas.",
+     "enfoque": "Lo presenta como un ultimátum repetido y como un posible farol geopolítico.",
      "noticias": [
       {
-       "titular": "PP y Vox blindarán la apertura de fosas en una nueva Ley de Concordia: \"Basta ya de bandos\"",
-       "url": "https://www.elmundo.es/espana/2026/12/10/6b1ae7a2fdddff381e8b459e.html",
-       "seccion": "NLPremium"
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Enfoca el avance programático y la ausencia de conversaciones sobre cargos, citando que las reuniones van 'en la línea correcta'.",
-     "noticias": [
-      {
-       "titular": "PP y Vox avanzan en el ámbito programático con economía e inmigración como claves pero sin hablar aún de cargos",
-       "url": "https://www.lavanguardia.com/politica/20261211/11705400/pp-vox-avanzan-ambito-programatico-economia-e-inmigracion-claves-hablar-aun-cargos.html",
-       "seccion": "Política"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Recoge los 132 escaños del PP y los 52 de Vox como base para la investidura de Feijóo, con una entrevista sobre inmigración.",
-     "noticias": [
-      {
-       "titular": "Jon Echeverría, sobre la inmigración: «No puede ser que entres ilegalmente a un país y que eso se recompense»",
-       "url": "https://www.abc.es/play/television/noticias/jon-echeverria-sobre-propuesta-vox-pp-solucionar-20261211053000-nt.html",
-       "seccion": ""
+       "titular": "Trump repite ultimátum: ofrece Turquía como exilio dorado a Raúl Castro y Díaz-Canel como ya hiciera hace un año con Maduro",
+       "url": "https://www.elmundo.es/internacional/2026/12/11/6b1c0e7ce9cf4a72258b456e.html",
+       "seccion": "Cuba"
       }
      ]
     }
    ]
   },
   {
-   "titulo": "Eisenkot se convierte en primer ministro de Israel",
-   "resumen": "El Parlamento israelí eligió a Gadi Eisenkot como primer ministro con 58 votos a favor, 50 en contra y 12 abstenciones, poniendo fin a la etapa de Netanyahu. El nuevo Gobierno promete frenar la violencia de los colonos en Cisjordania.",
+   "titulo": "Treguas navideñas y prisioneros en Ucrania",
+   "resumen": "Trump anuncia treguas navideñas entre Rusia y Ucrania y un intercambio de prisioneros tras hablar con Putin. Mientras tanto, se producen ataques con víctimas civiles y militares en Zaporiyia y Kiev.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Presenta a Eisenkot como un general pragmático con más bagaje militar que político, y una opinión que valora la posibilidad de rendir cuentas por la etapa de Netanyahu.",
+     "enfoque": "Recoge la confirmación de Moscú y Kiev de las fechas del alto el fuego.",
      "noticias": [
       {
-       "titular": "Gadi Eisenkot, un general pragmático para reconducir Israel",
-       "url": "https://elpais.com/internacional/2026-12-10/gadi-eisenkot-un-general-pragmatico-para-reconducir-israel.html",
-       "seccion": "Gadi Eisenkot​"
-      },
-      {
-       "titular": "La caída de Netanyahu",
-       "url": "https://elpais.com/opinion/2026-12-10/la-caida-de-netanyahu.html",
-       "seccion": "Opinión"
+       "titular": "Trump anuncia una tregua entre Rusia y Ucrania por Navidad",
+       "url": "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html",
+       "seccion": "Guerra de Rusia en Ucrania"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Subraya el perfil de Eisenkot, la muerte de su hijo en la guerra como motivación y el balance de Netanyahu, con un Israel polarizado.",
+     "enfoque": "Contrasta la anuncio de treguas con un ataque ruso a un autobús y un coche bomba en Kiev el mismo día.",
      "noticias": [
       {
-       "titular": "Netanyahu deja un Israel polarizado y marcado por el trauma del 7-O",
-       "url": "https://www.elmundo.es/internacional/2026/12/10/6b1ac810e85ece23778b459f.html",
-       "seccion": "Israel"
-      },
-      {
-       "titular": "Gadi Eisenkot, el nuevo primer ministro de Israel: estratega, sosegado y tenaz",
-       "url": "https://www.elmundo.es/internacional/2026/12/10/6b1adc60e85ecedd488b458e.html",
-       "seccion": "Israel"
+       "titular": "Trump anuncia dos treguas navideñas entre Rusia y Ucrania y un intercambio de 3.400 prisioneros",
+       "url": "https://www.elmundo.es/internacional/2026/12/11/6b1c3be8e85ece10038b45a5.html",
+       "seccion": "Guerra Ucrania Rusia"
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Recoge la votación parlamentaria, la reacción europea y las líneas de su Gobierno sobre Gaza y Cisjordania.",
+     "enfoque": "Pone el foco en la llamada con Putin y en el coche bomba de Kiev, con cuatro muertos.",
      "noticias": [
       {
-       "titular": "Eisenkot acaba con la era de Netanyahu en Israel",
-       "url": "https://www.lavanguardia.com/internacional/20261210/11705198/eisenkot-nuevo-primer-ministro-israeli-minima.html",
+       "titular": "Trump anuncia que Putin ha aceptado una tregua durante la Navidad",
+       "url": "https://www.lavanguardia.com/internacional/20261211/11706370/trump-anuncia-putin-aceptado-tregua-ucrania-festividades-navidenas.html",
        "seccion": "Internacional"
       },
       {
-       "titular": "De Zelenski a Macron: Europa felicita a Eisenkot tras derrotar a Netanyahu en Israel",
-       "url": "https://www.lavanguardia.com/internacional/20261210/11705461/zelenski-macron-europa-felicita-eisenkot-derrotar-netanyahu-israel.html",
+       "titular": "Cuatro muertos, incluidos un general y dos altos oficiales, en un coche bomba en el centro de Kyiv",
+       "url": "https://www.lavanguardia.com/internacional/20261211/11705958/al-menos-cuatro-muertos-al-explotar-un-coche-en-el-centro-de-kyiv.html",
+       "seccion": "Internacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Sanciones a Delcy Rodríguez y votación en la UE",
+   "resumen": "El Gobierno pide aplazar la votación europea sobre levantar sanciones a dirigentes venezolanos, tras la exigencia de Feijóo de oponerse. Venezuela responde a las críticas del PP.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Sitúa el aplazamiento como consecuencia del choque con el PP en plena transición de poderes.",
+     "noticias": [
+      {
+       "titular": "El Gobierno pide que se posponga la votación europea sobre las sanciones a dirigentes venezolanos tras el choque con el PP",
+       "url": "https://elpais.com/espana/2026-12-11/feijoo-pide-a-sanchez-que-el-gobierno-en-funciones-se-oponga-al-levantamiento-de-sanciones-a-delcy-rodriguez.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca la presión de Feijóo y la negativa de Moncloa a cambiar de posición; añade la respuesta del gobierno venezolano.",
+     "noticias": [
+      {
+       "titular": "Feijóo exige a Sánchez rechazar que se levanten las sanciones a Delcy Rodríguez y Moncloa se niega a cambiar su posición y pide aplazar la votación en la UE",
+       "url": "https://www.elmundo.es/espana/2026/12/11/6b1be19ee85ece7e1f8b45a8.html",
+       "seccion": "Artículos Carlos Segovia"
+      },
+      {
+       "titular": "El gobierno de Delcy Rodríguez responde ante los \"condicionamientos externos\" de Feijóo",
+       "url": "https://www.elmundo.es/espana/2026/12/11/6b1c78c5fdddff90038b457a.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Enmarca el asunto como nuevo frente de tensión entre Sánchez y Feijóo antes de su reunión.",
+     "noticias": [
+      {
+       "titular": "Las sanciones a Delcy agrietan todavía más el traspaso de poderes de Sánchez a Feijóo",
+       "url": "https://www.abc.es/espana/moncloa-advierte-pp-mantener-sanciones-delcy-rodriguez-20261211141736-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Recoge el aplazamiento y el malestar en Bruselas por la interferencia en la negociación presupuestaria.",
+     "noticias": [
+      {
+       "titular": "El Gobierno pide aplazar también la votación sobre las sanciones a Venezuela en la UE",
+       "url": "https://www.lavanguardia.com/politica/20261211/11706087/feijoo-exige-sanchez-rechace-levanten-sanciones-delcy-rodriguez-ue.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "Malestar en Bruselas por la interferencia de la pugna política española en su mayor negociación",
+       "url": "https://www.lavanguardia.com/politica/20261211/11705876/malestar-bruselas-bronca-politica-espanola-interfiera-mayor-negociacion.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Junta Electoral y elecciones en Melilla",
+   "resumen": "La Junta Electoral Central rechaza los recursos de PP y Vox contra el escrutinio de Melilla y otras reclamaciones sobre el voto exterior, y los electos pueden recoger sus credenciales.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Destaca la unanimidad del órgano y que se descartan reclamaciones fuera de plazo.",
+     "noticias": [
+      {
+       "titular": "La Junta Electoral Central rechaza por unanimidad el recurso del PP y Vox sobre las elecciones en Melilla",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-11/la-junta-electoral-central-rechaza-el-recurso-del-pp-y-vox-sobre-las-elecciones-en-melilla.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Señala también el rechazo a la docena de recursos sobre el voto CERA en otras provincias.",
+     "noticias": [
+      {
+       "titular": "La Junta Electoral Central rechaza los recursos del PP y Vox contra el resultado de la votación del 29-N en Melilla",
+       "url": "https://www.elmundo.es/espana/2026/12/11/6b1bee83fc6c83034e8b456e.html",
+       "seccion": "PP"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Subraya el rechazo a repetir la votación pedida por PP y Vox y la victoria socialista en la ciudad.",
+     "noticias": [
+      {
+       "titular": "La Junta Electoral rechaza repetir las elecciones en Melilla como pedían PP y Vox",
+       "url": "https://www.abc.es/espana/junta-electoral-rechaza-repetir-elecciones-melilla-pedian-20261211140138-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Recoge el rechazo de los recursos y la entrega de credenciales a los diputados.",
+     "noticias": [
+      {
+       "titular": "La JEC rechaza los recursos de PP y Vox sobre el supuesto pucherazo en Melilla",
+       "url": "https://www.lavanguardia.com/politica/20261211/11706160/jec-rechaza-recursos-pp-vox-sobre-supuesto-pucherazo-melilla.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Expedientes a Intxaurrondo por la silla vacía de Feijóo",
+   "resumen": "La Junta Electoral Central abre un nuevo expediente a la presentadora por criticar la negativa de Feijóo a acudir a su programa, al considerar que vulneró la neutralidad informativa.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Incluye la cita literal de la presentadora que motiva el expediente, sin valorarla.",
+     "noticias": [
+      {
+       "titular": "La Junta Electoral Central abre un segundo expediente a Silvia Intxaurrondo por criticar la negativa de Feijóo a ser entrevistado",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-11/la-junta-electoral-central-abre-un-segundo-expediente-a-silvia-intxaurrondo-por-criticar-la-negativa-de-feijoo-a-ser-entrevistado.html",
+       "seccion": "Elecciones Generales"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Cita el principio de neutralidad informativa exigido a los medios públicos como base del expediente.",
+     "noticias": [
+      {
+       "titular": "La JEC expedienta de nuevo a Intxaurrondo por poner una silla vacía para Feijóo en su programa",
+       "url": "https://www.lavanguardia.com/politica/20261211/11706225/jec-expedienta-nuevo-intxaurrondo-poner-silla-vacia-feijoo.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Nuevo Gobierno israelí de Eisenkot",
+   "resumen": "Eisenkot asume como primer ministro de Israel tras las elecciones, con llamadas a la concordia y medidas contra la violencia de colonos. Netanyahu convoca protestas y Trump lo felicita.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Subraya el país fracturado y la convocatoria de protestas por Netanyahu.",
+     "noticias": [
+      {
+       "titular": "Eisenkot estrena el poder en un Israel fracturado mientras Netanyahu agita la calle para volver",
+       "url": "https://www.elmundo.es/internacional/2026/12/11/6b1c3283e85ececd0b8b4588.html",
+       "seccion": "Israel"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Destaca el respaldo de Trump, que le ha invitado a la Casa Blanca y critica a Netanyahu.",
+     "noticias": [
+      {
+       "titular": "Trump se vuelca con Eisenkot tras un largo distanciamiento de Netanyahu",
+       "url": "https://www.abc.es/internacional/eisenkot-apresura-alabar-trump-romper-alianza-eeuu-20261211204953-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Se centra en su perfil de general, la mano dura contra los colonos y el plan para Gaza.",
+     "noticias": [
+      {
+       "titular": "Eisenkot estrena su gobierno con mano dura contra la violencia colona",
+       "url": "https://www.lavanguardia.com/internacional/20261211/11706315/eisenkot-estrena-gobierno-mano-dura-violencia-colona.html",
        "seccion": "Internacional"
       },
       {
@@ -121,109 +261,32 @@
        "seccion": "Internacional"
       }
      ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Destaca el estilo militar y la reserva de Eisenkot, y su postura de no permitir un Estado palestino.",
-     "noticias": [
-      {
-       "titular": "Lo que se espera de Eisenkot: recuperar el apoyo internacional sin permitir un Estado palestino",
-       "url": "https://www.abc.es/internacional/espera-eisenkot-recuperar-apoyo-internacional-permitir-estado-20261211013422-nt.html",
-       "seccion": ""
-      }
-     ]
     }
    ]
   },
   {
-   "titulo": "Traspaso de poderes y Consejo Europeo",
-   "resumen": "Sánchez ha conseguido aplazar el Consejo Europeo sobre el presupuesto de la UE, previsto a una semana vista, y el nuevo Gobierno se anticipa a principios de enero. La Eurocámara, por su parte, excluye a Marruecos de las ayudas industriales 'made in Europe'.",
+   "titulo": "Fundación Franco y Audiencia Nacional",
+   "resumen": "La Audiencia Nacional paraliza la disolución de la Fundación Franco tras el recurso presentado por la propia fundación contra el Ministerio de Cultura.",
    "medios": [
     {
      "medio": "elmundo",
-     "enfoque": "Pone el foco en la tensión entre Sánchez y Feijóo y en el estreno difícil del nuevo jefe del Ejecutivo en Europa, con cita de Sánchez sobre el voto.",
+     "enfoque": "Presenta la decisión como respuesta al recurso de la fundación contra la resolución ministerial.",
      "noticias": [
       {
-       "titular": "La última maniobra de Sánchez en Bruselas para regalarle a Feijóo una cumbre endiablada: \"¿No sabía hasta ahora que no podría votar? Es malo para Europa\"",
-       "url": "https://www.elmundo.es/espana/2026/12/10/6b1ab8b1e85ece337e8b4590.html",
-       "seccion": "NLPremium"
-      },
-      {
-       "titular": "Sánchez y Feijóo tensan al máximo el traspaso de poderes pero anticipan un gobierno a principios de enero",
-       "url": "https://www.elmundo.es/espana/2026/12/10/6b1ae7c2fdddff205b8b457e.html",
-       "seccion": "NLPremium"
-      },
-      {
-       "titular": "La Eurocámara pacta excluir a Marruecos de la protección industrial \"made in Europe\" en un varapalo tras la crisis de Ceuta",
-       "url": "https://www.elmundo.es/economia/2026/12/10/6b1adbfd21efa07d168b45b4.html",
-       "seccion": "NLPremium"
-      }
-     ]
-    },
-    {
-     "medio": "elpais",
-     "enfoque": "Recoge en opinión que el cambio de Gobierno exige una política exterior ligada a la fortaleza de la UE.",
-     "noticias": [
-      {
-       "titular": "La política exterior y el Gobierno que viene",
-       "url": "https://elpais.com/opinion/2026-12-11/la-politica-exterior-y-el-gobierno-que-viene.html",
-       "seccion": "Opinión"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Enrique Santiago expulsado de Argentina",
-   "resumen": "El secretario general del PCE denuncia que el Gobierno argentino le ha expulsado del país por entrar como turista, tras una reunión con el Grupo de Puebla.",
-   "medios": [
-    {
-     "medio": "elmundo",
-     "enfoque": "Lo presenta como una denuncia de deportación por parte del Gobierno de Milei, recordando su cargo anterior como secretario de Estado.",
-     "noticias": [
-      {
-       "titular": "El secretario general del Partido Comunista de España, Enrique Santiago, denuncia que el Gobierno de Milei le ha deportado de Argentina",
-       "url": "https://www.elmundo.es/espana/2026/12/11/6b1b9f91fc6c83e5018b45a8.html",
-       "seccion": "España"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Destaca su versión de haber entrado como falso turista y la grabación desde el vuelo de regreso.",
-     "noticias": [
-      {
-       "titular": "Enrique Santiago denuncia que le han expulsado de Argentina por entrar como «falso turista»",
-       "url": "https://www.abc.es/espana/enrique-santiago-denuncia-expulsado-argentina-entrar-falso-20261211084344-nt.html",
+       "titular": "La Audiencia Nacional paraliza los trámites para disolver la Fundación Franco",
+       "url": "https://www.elmundo.es/espana/2026/12/11/6b1c2e0021efa099108b45b5.html",
        "seccion": ""
       }
      ]
-    }
-   ]
-  },
-  {
-   "titulo": "Accidente de helicóptero en Nueva York",
-   "resumen": "La Junta Nacional de Seguridad en el Transporte atribuye el accidente de helicóptero en Nueva York, en el que murió una familia española, a un choque con un ganso, y pide reforzar las certificaciones.",
-   "medios": [
-    {
-     "medio": "elmundo",
-     "enfoque": "Destaca la conclusión de la investigación y la petición de actualizar certificaciones.",
-     "noticias": [
-      {
-       "titular": "La investigación concluye que un ganso causó el accidente de helicóptero en el que murió una familia española en Nueva York",
-       "url": "https://www.elmundo.es/internacional/2026/12/11/6b1ba23021efa03b418b4592.html",
-       "seccion": "internacional"
-      }
-     ]
     },
     {
-     "medio": "abc",
-     "enfoque": "Señala a la FAA como destinataria de la recomendación de reforzar normas de certificación frente a impactos de aves.",
+     "medio": "lavanguardia",
+     "enfoque": "Indica que la suspensión es cautelar y que la sala estima la solicitud de la fundación.",
      "noticias": [
       {
-       "titular": "Un choque contra un ganso causó el accidente de helicóptero en el que murió el exCeo de Siemens España y su familia en Nueva York",
-       "url": "https://www.abc.es/espana/choque-ganso-causo-accidente-helicoptero-murio-exceo-20261211082854-nt.html",
-       "seccion": ""
+       "titular": "La Audiencia Nacional suspende cautelarmente la extinción de la Fundación Franco",
+       "url": "https://www.lavanguardia.com/politica/20261211/11706342/audiencia-nacional-suspende-cautetelarmente-extincion-fundacion-franco.html",
+       "seccion": "Política"
       }
      ]
     }
@@ -234,214 +297,214 @@
   {
    "medio": "elpais",
    "nombre": "El País",
-   "resumen": "Prioriza la política nacional con la negociación PP-Vox y las críticas a su estrategia, junto a la figura de Eisenkot en Israel. Incluye también varias opiniones y el caso de la UCO sobre las joyas de Zapatero.",
+   "resumen": "Prioriza la política española con el choque por Venezuela, la Junta Electoral y la nueva etapa de Feijóo, junto a la presión de EE.UU. sobre Cuba. Incluye también varias piezas de opinión y de cultura.",
    "noticias": [
     {
-     "titular": "PP y Vox avanzan en la negociación mientras Abascal presiona para marcar perfil",
-     "url": "https://elpais.com/espana/2026-12-11/pp-y-vox-avanzan-en-la-negociacion-mientras-abascal-presiona-para-marcar-perfil.html",
+     "titular": "Estados Unidos presiona a los líderes de Cuba para que acepten el exilio o se arriesguen a una invasión",
+     "url": "https://elpais.com/us/2026-12-11/estados-unidos-presiona-a-los-lideres-de-cuba-para-que-acepten-el-exilio-o-se-arriesguen-a-una-invasion.html",
+     "seccion": "Estados Unidos",
+     "resumen": "EE.UU. ofrece a la cúpula cubana exilio en Turquía, según The New York Times, y esta se niega a ceder el poder."
+    },
+    {
+     "titular": "Trump anuncia una tregua entre Rusia y Ucrania por Navidad",
+     "url": "https://elpais.com/internacional/2026-12-11/trump-asegura-que-putin-ha-accedido-a-una-tregua-de-navidad-en-ucrania.html",
+     "seccion": "Guerra de Rusia en Ucrania",
+     "resumen": "Rusia y Ucrania confirman el alto el fuego navideño anunciado por Trump, con dos tramos en diciembre y enero."
+    },
+    {
+     "titular": "El Gobierno pide que se posponga la votación europea sobre las sanciones a dirigentes venezolanos tras el choque con el PP",
+     "url": "https://elpais.com/espana/2026-12-11/feijoo-pide-a-sanchez-que-el-gobierno-en-funciones-se-oponga-al-levantamiento-de-sanciones-a-delcy-rodriguez.html",
      "seccion": "España",
-     "resumen": "PP y Vox avanzan en la negociación, mientras Abascal presiona a los populares para diferenciarse y reprocha sus acuerdos con el PSOE en Bruselas."
+     "resumen": "El Gobierno pide aplazar la votación europea sobre sanciones a dirigentes venezolanos tras la presión del PP."
     },
     {
-     "titular": "¿Qué ganan PP y VOX insistiendo en el fraude electoral?",
-     "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-11/que-ganan-pp-y-vox-insistiendo-en-el-fraude-electoral.html",
-     "seccion": "Podcast",
-     "resumen": "Ambos partidos han recurrido el voto exterior y el escrutinio en Melilla mientras negocian el Gobierno."
+     "titular": "La Junta Electoral Central rechaza por unanimidad el recurso del PP y Vox sobre las elecciones en Melilla",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-11/la-junta-electoral-central-rechaza-el-recurso-del-pp-y-vox-sobre-las-elecciones-en-melilla.html",
+     "seccion": "España",
+     "resumen": "La JEC mantiene íntegros los resultados de Melilla y rechaza las reclamaciones del PP y Vox."
     },
     {
-     "titular": "Gadi Eisenkot, un general pragmático para reconducir Israel",
-     "url": "https://elpais.com/internacional/2026-12-10/gadi-eisenkot-un-general-pragmatico-para-reconducir-israel.html",
-     "seccion": "Gadi Eisenkot​",
-     "resumen": "Perfil de Eisenkot como general con poca trayectoria política que llega al poder con intención de reconducir el país."
+     "titular": "La Junta Electoral Central abre un segundo expediente a Silvia Intxaurrondo por criticar la negativa de Feijóo a ser entrevistado",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-11/la-junta-electoral-central-abre-un-segundo-expediente-a-silvia-intxaurrondo-por-criticar-la-negativa-de-feijoo-a-ser-entrevistado.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "La JEC abre un segundo expediente a Intxaurrondo por sus críticas a Feijóo tras su negativa a acudir a un programa."
     },
     {
      "titular": "Álvarez de Toledo presenta las credenciales de Feijóo en el exterior: un giro radical respecto a Sánchez",
      "url": "https://elpais.com/espana/elecciones-generales/2026-12-11/alvarez-de-toledo-presenta-las-credenciales-de-feijoo-en-el-exterior-un-giro-radical-respecto-a-sanchez.html",
      "seccion": "Elecciones Generales",
-     "resumen": "Álvarez de Toledo promueve en medios extranjeros la postura del PP sobre la OTAN y sobre Israel, calificado como democracia hermana."
+     "resumen": "Álvarez de Toledo defiende en medios extranjeros que España cumplirá con la OTAN y llama a Israel democracia hermana."
     },
     {
-     "titular": "España realiza el penúltimo pago a Europa para devolver el rescate financiero de 2012",
-     "url": "https://cincodias.elpais.com/companias/2026-12-11/espana-realiza-el-penultimo-pago-a-europa-para-devolver-el-rescate-financiero-de-2012.html",
-     "seccion": "Empresas",
-     "resumen": "España abona 3.600 millones al MEDE y ya ha pagado más del 90% del rescate de 2012."
-    },
-    {
-     "titular": "Sin noticias de las joyas de Zapatero en la joyería Tufenkjian de Beirut",
-     "url": "https://elpais.com/internacional/2026-12-11/sin-noticias-de-las-joyas-de-zapatero-en-la-joyeria-tufenkjian-de-beirut.html",
-     "seccion": "UCO",
-     "resumen": "La joyería libanesa Tufenkjian cierra su web tras el informe de la UCO que la señala como fabricante de las joyas de Zapatero."
-    },
-    {
-     "titular": "Frente Amplio busca evitar nuevas fugas tras el portazo de Compromís",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-11/frente-amplio-busca-evitar-nuevas-fugas-tras-el-portazo-de-compromis.html",
-     "seccion": "Elecciones Generales",
-     "resumen": "Frente Amplio intenta evitar nuevas bajas tras la salida de Compromís y reúne a su grupo con CHA y Ara Més."
-    },
-    {
-     "titular": "Las familias de Madrid que desafían las restricciones de Ayuso a la huelga educativa: “Lo que piden los profesores es para nuestros hijos”",
-     "url": "https://elpais.com/educacion/2026-12-11/las-familias-de-madrid-que-desafian-las-restricciones-de-ayuso-a-la-huelga-educativa-lo-que-piden-los-profesores-es-para-nuestros-hijos.html",
-     "seccion": "Educación",
-     "resumen": "Familias madrileñas apoyan la huelga educativa frente a las restricciones de la Comunidad, que registra 50 denuncias."
+     "titular": "El Gobierno de Milei deporta a un diputado español tras impedirle entrar a Argentina",
+     "url": "https://elpais.com/argentina/2026-12-11/el-gobierno-de-milei-deporta-a-un-diputado-espanol-tras-impedirle-entrar-a-argentina.html",
+     "seccion": "Argentina",
+     "resumen": "Argentina expulsa al diputado español Enrique Santiago, que denuncia motivos políticos."
     }
    ]
   },
   {
    "medio": "elmundo",
    "nombre": "El Mundo",
-   "resumen": "Destaca la política nacional y europea con el traspaso de poderes y el acuerdo PP-Vox sobre memoria, además de Israel. Dedica también espacio a temas sociales como el abandono escolar y la vivienda.",
+   "resumen": "Pone el foco en la política española y en la negociación con Venezuela, con la Junta Electoral y el caso de Ceuta. Dedica también espacio a sucesos de alto impacto como el tráfico de cocaína en Barcelona.",
    "noticias": [
     {
-     "titular": "Sánchez y Feijóo tensan al máximo el traspaso de poderes pero anticipan un gobierno a principios de enero",
-     "url": "https://www.elmundo.es/espana/2026/12/10/6b1ae7c2fdddff205b8b457e.html",
-     "seccion": "NLPremium",
-     "resumen": "Sánchez logra aplazar el Consejo Europeo sobre el presupuesto de la UE sin consultar a Feijóo, lo que complica el inicio del nuevo Ejecutivo en Europa."
+     "titular": "Feijóo exige a Sánchez rechazar que se levanten las sanciones a Delcy Rodríguez y Moncloa se niega a cambiar su posición y pide aplazar la votación en la UE",
+     "url": "https://www.elmundo.es/espana/2026/12/11/6b1be19ee85ece7e1f8b45a8.html",
+     "seccion": "Artículos Carlos Segovia",
+     "resumen": "Feijóo pide a Sánchez oponerse al levantamiento de sanciones a Delcy Rodríguez y Moncloa pide aplazar la votación en la UE."
     },
     {
-     "titular": "PP y Vox blindarán la apertura de fosas en una nueva Ley de Concordia: \"Basta ya de bandos\"",
-     "url": "https://www.elmundo.es/espana/2026/12/10/6b1ae7a2fdddff381e8b459e.html",
-     "seccion": "NLPremium",
-     "resumen": "PP y Vox acuerdan una Ley de Concordia que blindará la apertura de fosas y equiparará a todas las víctimas."
+     "titular": "Trump repite ultimátum: ofrece Turquía como exilio dorado a Raúl Castro y Díaz-Canel como ya hiciera hace un año con Maduro",
+     "url": "https://www.elmundo.es/internacional/2026/12/11/6b1c0e7ce9cf4a72258b456e.html",
+     "seccion": "Cuba",
+     "resumen": "Trump ofrece a Raúl Castro y Díaz-Canel exilio en Turquía; ambos lo rechazarían, según el medio."
     },
     {
-     "titular": "El abandono escolar temprano repunta tras cuatro años bajando: 521.100 jóvenes dejan las aulas a los 16 años",
-     "url": "https://www.elmundo.es/espana/2026/12/10/6b1ad74321efa0a1368b459c.html",
-     "seccion": "Artículos Olga R. Sanmartín",
-     "resumen": "El abandono escolar temprano sube hasta el 13,6% tras cuatro años de descenso, con 521.100 jóvenes que dejan las aulas a los 16 años."
+     "titular": "Trump anuncia dos treguas navideñas entre Rusia y Ucrania y un intercambio de 3.400 prisioneros",
+     "url": "https://www.elmundo.es/internacional/2026/12/11/6b1c3be8e85ece10038b45a5.html",
+     "seccion": "Guerra Ucrania Rusia",
+     "resumen": "Trump anuncia treguas navideñas y un intercambio de 3.400 prisioneros mientras continúan los ataques en Ucrania."
     },
     {
-     "titular": "Netanyahu deja un Israel polarizado y marcado por el trauma del 7-O",
-     "url": "https://www.elmundo.es/internacional/2026/12/10/6b1ac810e85ece23778b459f.html",
+     "titular": "La Junta Electoral Central rechaza los recursos del PP y Vox contra el resultado de la votación del 29-N en Melilla",
+     "url": "https://www.elmundo.es/espana/2026/12/11/6b1bee83fc6c83034e8b456e.html",
+     "seccion": "PP",
+     "resumen": "La JEC rechaza los recursos del PP y Vox sobre Melilla y también las reclamaciones sobre el voto CERA en otras provincias."
+    },
+    {
+     "titular": "El gobierno de Milei le impide la entrada al diputado español Enrique Santiago acusándolo de \"falso turismo\"",
+     "url": "https://www.elmundo.es/espana/2026/12/11/6b1c1a2ce4d4d898048b4571.html",
+     "seccion": "Política",
+     "resumen": "Argentina impide la entrada a Enrique Santiago alegando falso turismo y le obliga a regresar a España."
+    },
+    {
+     "titular": "Eisenkot estrena el poder en un Israel fracturado mientras Netanyahu agita la calle para volver",
+     "url": "https://www.elmundo.es/internacional/2026/12/11/6b1c3283e85ececd0b8b4588.html",
      "seccion": "Israel",
-     "resumen": "Netanyahu abandona el poder tras una legislatura marcada por la guerra y el deterioro de la imagen internacional de Israel."
+     "resumen": "Eisenkot se estrena como primer ministro israelí mientras Netanyahu convoca protestas en Tel Aviv."
     },
     {
-     "titular": "Puigdemont aterriza en una Cataluña donde el independentismo ni suma ni preocupa: la secesión es el decimotercer problema",
-     "url": "https://www.elmundo.es/cataluna/2026/12/10/6b1af17fe4d4d88b198b45ba.html",
-     "seccion": "NLPremium",
-     "resumen": "Puigdemont regresa a una Cataluña donde el independentismo está en minoría en el Parlament y sin opciones de nuevo acuerdo."
+     "titular": "Un móvil y 27 cámaras en casa de Bubito, un ex estibador asesinado a tiros, permiten desmantelar la mayor estructura de tráfico de cocaína del puerto de Barcelona",
+     "url": "https://www.elmundo.es/cataluna/2026/12/11/6b1be13b21efa073368b4573.html",
+     "seccion": "Artículos Cristina Rubio",
+     "resumen": "Desmantelada la mayor estructura de tráfico de cocaína del puerto de Barcelona, con 52 detenidos y 5.000 kilos incautados."
     },
     {
-     "titular": "El sistema público gastó un 23% más en Ozempic, que se afianza como el fármaco más costoso",
-     "url": "https://www.elmundo.es/salud/2026/12/11/6b1ba146fc6c83ca228b4587.html",
-     "seccion": "Farmacología",
-     "resumen": "El gasto público en Ozempic sube un 23% y se convierte en el medicamento más caro del sistema sanitario."
-    },
-    {
-     "titular": "¿Por qué sube el precio de la vivienda? Falta oferta, hay especulación y los propietarios no quieren rivales para que sus casas no pierdan valor",
-     "url": "https://www.elmundo.es/economia/vivienda/2026/12/11/6b1a914de9cf4a98778b456f.html",
-     "seccion": "economía",
-     "resumen": "Análisis de las causas del alza del precio de la vivienda, con datos de Funcas sobre la percepción por ideología."
+     "titular": "La Policía identifica a otros cinco \"altos cargos\" marroquíes en la frontera de Ceuta, entre ellos el responsable de los servicios de Información",
+     "url": "https://www.elmundo.es/espana/2026/12/11/6b1be34be4d4d8b1648b45b8.html",
+     "seccion": "Artículos Manuel Marraco",
+     "resumen": "La Policía identifica a cinco altos cargos marroquíes con capacidad de decisión en la frontera de Ceuta."
     }
    ]
   },
   {
    "medio": "abc",
    "nombre": "ABC",
-   "resumen": "Combina información política sobre la base parlamentaria de Feijóo con noticias internacionales y de sociedad. Incluye también contenidos culturales y de estilo de vida.",
+   "resumen": "Combina la actualidad internacional (Milwaukee, Israel, Trump) con la política española y la Junta Electoral. Incluye bastante contenido de ocio, gastronomía y deportes.",
    "noticias": [
     {
-     "titular": "Jon Echeverría, sobre la inmigración: «No puede ser que entres ilegalmente a un país y que eso se recompense»",
-     "url": "https://www.abc.es/play/television/noticias/jon-echeverria-sobre-propuesta-vox-pp-solucionar-20261211053000-nt.html",
+     "titular": "Al menos un muerto y un herido en un ataque a un centro islámico de Milwaukee",
+     "url": "https://www.abc.es/internacional/multiples-victimas-tras-tiroteo-centro-islamico-milwaukee-20261211213258-nt.html",
      "seccion": "",
-     "resumen": "El PP suma 132 escaños y Vox 52, lo que permitiría investir a Feijóo como presidente del Gobierno."
+     "resumen": "Un tiroteo en un centro islámico de Milwaukee deja al menos un muerto y un herido; el atacante, abatido, retransmitió el ataque."
     },
     {
-     "titular": "Lo que se espera de Eisenkot: recuperar el apoyo internacional sin permitir un Estado palestino",
-     "url": "https://www.abc.es/internacional/espera-eisenkot-recuperar-apoyo-internacional-permitir-estado-20261211013422-nt.html",
+     "titular": "Trump se vuelca con Eisenkot tras un largo distanciamiento de Netanyahu",
+     "url": "https://www.abc.es/internacional/eisenkot-apresura-alabar-trump-romper-alianza-eeuu-20261211204953-nt.html",
      "seccion": "",
-     "resumen": "Eisenkot, reservado y de formas militares, será el cuarto general en presidir el Gobierno israelí y descarta un Estado palestino."
+     "resumen": "Trump felicita a Eisenkot, lo invita a la Casa Blanca y critica a Netanyahu tras meses de distanciamiento."
     },
     {
-     "titular": "Enrique Santiago denuncia que le han expulsado de Argentina por entrar como «falso turista»",
-     "url": "https://www.abc.es/espana/enrique-santiago-denuncia-expulsado-argentina-entrar-falso-20261211084344-nt.html",
+     "titular": "Las sanciones a Delcy agrietan todavía más el traspaso de poderes de Sánchez a Feijóo",
+     "url": "https://www.abc.es/espana/moncloa-advierte-pp-mantener-sanciones-delcy-rodriguez-20261211141736-nt.html",
      "seccion": "",
-     "resumen": "Enrique Santiago denuncia su expulsión de Argentina por entrar como falso turista tras una reunión del Grupo de Puebla."
+     "resumen": "El levantamiento de sanciones a Delcy Rodríguez tensiona el traspaso de poderes entre Sánchez y Feijóo."
     },
     {
-     "titular": "Un choque contra un ganso causó el accidente de helicóptero en el que murió el exCeo de Siemens España y su familia en Nueva York",
-     "url": "https://www.abc.es/espana/choque-ganso-causo-accidente-helicoptero-murio-exceo-20261211082854-nt.html",
+     "titular": "La Junta Electoral rechaza repetir las elecciones en Melilla como pedían PP y Vox",
+     "url": "https://www.abc.es/espana/junta-electoral-rechaza-repetir-elecciones-melilla-pedian-20261211140138-nt.html",
      "seccion": "",
-     "resumen": "Un choque con un ganso causó el accidente de helicóptero en Nueva York; la NTSB pide a la FAA reforzar las normas de certificación."
+     "resumen": "La JEC rechaza repetir las elecciones en Melilla pedidas por PP y Vox."
     },
     {
-     "titular": "Republicanos y demócratas señalan a España por discriminar a empresas de EE.UU. con la tasa Google",
-     "url": "https://www.abc.es/internacional/republicanos-democratas-senalan-espana-discriminar-empresas-eeuu-20261209212801-nt.html",
+     "titular": "Ayuso, proclamada candidata única ante el congreso del PP de Madrid de enero",
+     "url": "https://www.abc.es/espana/madrid/ayuso-proclamada-candidata-unica-ante-congreso-pp-20261211203646-nt.html",
      "seccion": "",
-     "resumen": "Legisladores de EE.UU. piden a la UE retirar la tasa a las tecnológicas, señalando a España como discriminatoria."
+     "resumen": "Ayuso es proclamada candidata única a la presidencia del PP de Madrid en el congreso de enero."
     },
     {
-     "titular": "Julieta, con seis meses, vuelve a respirar gracias al doble trasplante pulmonar del donante más joven del mundo",
-     "url": "https://www.abc.es/sociedad/recien-nacida-julieta-vuelve-respirar-gracias-doble-20261211000000-nt.html",
+     "titular": "La ONT sufre un ciberataque: «Estamos coordinando los trasplantes a la antigua usanza, con teléfono»",
+     "url": "https://www.abc.es/sociedad/organizacion-nacional-trasplantes-sufre-ciberataque-20261211153345-nt.html",
      "seccion": "",
-     "resumen": "Julieta, de seis meses, recibe un doble trasplante pulmonar de un donante muy joven tras meses con ECMO."
+     "resumen": "La ONT sufre un ciberataque y coordina los trasplantes por teléfono mientras se investiga su alcance."
     },
     {
-     "titular": "BepiColombo supera una maniobra nunca vista y logra separar dos naves en Mercurio",
-     "url": "https://www.abc.es/ciencia/bepicolombo-supera-maniobra-nunca-vista-logra-soltar-20261210131749-nt.html",
+     "titular": "Los chats de 'Bubito', asesinado en 2024, llevan hasta el 'hub' criminal que movía la cocaína para tres bandas de narcos",
+     "url": "https://www.abc.es/espana/cataluna/chats-bubito-asesinado-2024-llevan-hub-criminal-20261211142406-nt.html",
      "seccion": "",
-     "resumen": "La misión BepiColombo separa dos sondas sobre Mercurio en una maniobra sin precedentes."
+     "resumen": "Los chats de Bubito revelan el centro logístico que movía cocaína para tres bandas de narcos."
     },
     {
-     "titular": "'Grand Theft Auto VI' gana el premio al juego del año en The Game Awards y se lleva siete estatuillas más",
-     "url": "https://www.abc.es/cultura/grand-theft-auto-gana-premio-juego-ano-20261211071936-nt.html",
+     "titular": "Carmen Iglesias deja la dirección de la Real Academia de la Historia tras doce años al frente",
+     "url": "https://www.abc.es/cultura/carmen-iglesias-deja-direccion-real-academia-historia-20261211194327-nt.html",
      "seccion": "",
-     "resumen": "GTA VI gana el premio al juego del año en The Game Awards."
+     "resumen": "Carmen Iglesias deja la dirección de la Real Academia de la Historia tras doce años."
     }
    ]
   },
   {
    "medio": "lavanguardia",
    "nombre": "La Vanguardia",
-   "resumen": "Prioriza la información internacional sobre Israel y la política de EE.UU., junto con asuntos catalanes y de Barcelona. Mantiene también la negociación PP-Vox y la banca frente al impuesto.",
+   "resumen": "Prioriza la política internacional, con Israel, Ucrania y el caso de Venezuela en la UE, y la política española. Incluye también noticias de Cataluña y del ámbito social y cultural.",
    "noticias": [
     {
-     "titular": "Eisenkot acaba con la era de Netanyahu en Israel",
-     "url": "https://www.lavanguardia.com/internacional/20261210/11705198/eisenkot-nuevo-primer-ministro-israeli-minima.html",
-     "seccion": "Internacional",
-     "resumen": "El Parlamento israelí elige a Eisenkot como primer ministro con 58 votos a favor, 50 en contra y 12 abstenciones."
-    },
-    {
-     "titular": "El Senado de EE.UU. votará este viernes para evitar 'in extremis' el cierre de Gobierno",
-     "url": "https://www.lavanguardia.com/internacional/20261210/11705261/senado-ee-uu-votara-manana-evitar-in-extremis-cierre-gobierno.html",
-     "seccion": "Internacional",
-     "resumen": "El Senado de EE.UU. votará para evitar el cierre del Gobierno tras aceptar John Thune una prórroga presupuestaria."
-    },
-    {
-     "titular": "PP y Vox avanzan en el ámbito programático con economía e inmigración como claves pero sin hablar aún de cargos",
-     "url": "https://www.lavanguardia.com/politica/20261211/11705400/pp-vox-avanzan-ambito-programatico-economia-e-inmigracion-claves-hablar-aun-cargos.html",
+     "titular": "El Gobierno pide aplazar también la votación sobre las sanciones a Venezuela en la UE",
+     "url": "https://www.lavanguardia.com/politica/20261211/11706087/feijoo-exige-sanchez-rechace-levanten-sanciones-delcy-rodriguez-ue.html",
      "seccion": "Política",
-     "resumen": "PP y Vox avanzan en economía e inmigración sin hablar todavía de cargos, según sus equipos negociadores."
+     "resumen": "El Gobierno pide aplazar la votación en la UE sobre sanciones a Venezuela tras la exigencia de Feijóo."
     },
     {
-     "titular": "La banca prepara otra batalla legal contra la prórroga del impuesto",
-     "url": "https://www.lavanguardia.com/economia/20261211/11705303/banca-prepara-batalla-legal-prorroga-impuesto.html",
-     "seccion": "Economía",
-     "resumen": "Las entidades bancarias preparan nuevo recurso contra la prórroga del impuesto, cuestionando la urgencia y la constitucionalidad del decreto."
-    },
-    {
-     "titular": "El PSOE explora su relevo en una cantera de 117 diputados",
-     "url": "https://www.lavanguardia.com/politica/20261211/11705271/psoe-explora-relevo-cantera-117-diputados.html",
+     "titular": "Malestar en Bruselas por la interferencia de la pugna política española en su mayor negociación",
+     "url": "https://www.lavanguardia.com/politica/20261211/11705876/malestar-bruselas-bronca-politica-espanola-interfiera-mayor-negociacion.html",
      "seccion": "Política",
-     "resumen": "El PSOE busca relevo para sus portavoces entre sus 117 diputados; la gestora decidirá la próxima semana."
+     "resumen": "En Bruselas hay malestar porque la disputa española obliga a aplazar la cumbre sobre el presupuesto comunitario."
     },
     {
      "titular": "Gadi Eisenkot, el general que ha destronado a Netanyahu",
      "url": "https://www.lavanguardia.com/internacional/20261210/11704894/gadi-eisenkot-general-destronar-netanyahu.html",
      "seccion": "Internacional",
-     "resumen": "Eisenkot, exjefe del ejército, se convierte en el decimoquinto primer ministro de Israel."
+     "resumen": "Eisenkot, exjefe del ejército, se convierte en el decimoquinto primer ministro de Israel tras destronar a Netanyahu."
     },
     {
-     "titular": "Los Mossos se quedan sin helicópteros al quebrar la empresa concesionaria",
-     "url": "https://www.lavanguardia.com/local/barcelona/20261211/11705300/mossos-quedan-helicopteros-quebrar-empresa-concesionaria.html",
-     "seccion": "Barcelona",
-     "resumen": "Los Mossos se quedan sin helicópteros tras quebrar la empresa concesionaria y los drones suplen el servicio."
+     "titular": "Cuatro muertos, incluidos un general y dos altos oficiales, en un coche bomba en el centro de Kyiv",
+     "url": "https://www.lavanguardia.com/internacional/20261211/11705958/al-menos-cuatro-muertos-al-explotar-un-coche-en-el-centro-de-kyiv.html",
+     "seccion": "Internacional",
+     "resumen": "Un coche bomba en Kiev mata a cuatro personas, entre ellas un general; Ucrania atribuye el atentado a Rusia."
     },
     {
-     "titular": "Inés Fernández-Ordóñez hace historia al convertirse en la primera directora de la RAE",
-     "url": "https://www.lavanguardia.com/cultura/20261210/11705135/ines-fernandez-ordonez-historia-convertirse-primera-directora-rae.html",
-     "seccion": "Cultura",
-     "resumen": "Inés Fernández-Ordóñez se convierte en la primera mujer al frente de la RAE, elegida por mayoría absoluta."
+     "titular": "Trump anuncia que Putin ha aceptado una tregua durante la Navidad",
+     "url": "https://www.lavanguardia.com/internacional/20261211/11706370/trump-anuncia-putin-aceptado-tregua-ucrania-festividades-navidenas.html",
+     "seccion": "Internacional",
+     "resumen": "Trump anuncia que Putin acepta una tregua navideña tras una llamada telefónica y los preparativos de un canje de prisioneros."
+    },
+    {
+     "titular": "Vox enfría un pacto inminente con el PP por “el caos y el desastre” de Sánchez",
+     "url": "https://www.lavanguardia.com/politica/20261211/11705957/vox-enfria-pacto-inminente-caos-desastre-sanchez-llegar-acuerdo-cinco-dias.html",
+     "seccion": "Política",
+     "resumen": "Vox enfría el pacto con el PP y prevé que el nuevo gobierno esté en marcha a mediados de enero."
+    },
+    {
+     "titular": "La JEC expedienta de nuevo a Intxaurrondo por poner una silla vacía para Feijóo en su programa",
+     "url": "https://www.lavanguardia.com/politica/20261211/11706225/jec-expedienta-nuevo-intxaurrondo-poner-silla-vacia-feijoo.html",
+     "seccion": "Política",
+     "resumen": "La JEC expedienta de nuevo a Intxaurrondo por la silla vacía para Feijóo, al considerar vulnerada la neutralidad informativa."
+    },
+    {
+     "titular": "Julieta, que ha recibido los pulmones más pequeños del mundo, ya respira por sí sola",
+     "url": "https://www.lavanguardia.com/vida/20261211/11705714/paz-trasplanta-exito-pulmones-mas-pequenos-mundo-bebe-seis-meses.html",
+     "seccion": "Sociedad",
+     "resumen": "El hospital La Paz realiza un trasplante bipulmonar a Julieta, con la donante y la receptora más pequeñas del mundo."
     }
    ]
   }
