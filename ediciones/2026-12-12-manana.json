@@ -1,0 +1,472 @@
+{
+ "fecha": "2026-12-12",
+ "franja": "mañana",
+ "generada": "2026-12-12T09:30+01:00",
+ "con_ia": true,
+ "resumen_dia": "Puigdemont regresa este sábado a Cataluña tras nueve años en Bélgica, y su vuelta centra la portada de los cuatro diarios. Las negociaciones entre PP y Vox para un eventual gobierno de Feijóo y el choque PSOE-PP por las sanciones a responsables venezolanos completan la agenda política. Además, la explosión en una fábrica de explosivos en Serbia, con cientos de heridos, y la tragedia del cayuco de Senegal ocupan la sección internacional.",
+ "temas_comunes": [
+  {
+   "titulo": "Regreso de Puigdemont a Cataluña",
+   "resumen": "Puigdemont vuelve este sábado a Cataluña tras más de nueve años fuera de España. Tiene previsto un acto institucional en el Parlament y una visita a Amer, su localidad natal.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Lo presenta como el cierre del ciclo del 'procés' y subraya que la vivienda, la inmigración y los servicios públicos han desplazado el conflicto territorial entre las preocupaciones ciudadanas.",
+     "noticias": [
+      {
+       "titular": "Última hora del regreso de Carles Puigdemont a España y de la actualidad política, en directo | El vuelo del expresidente ha salido ya de Bruselas",
+       "url": "https://elpais.com/espana/2026-12-12/ultima-hora-del-regreso-de-carles-puigdemont-a-espana-y-de-la-actualidad-politica-en-directo.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "El regreso de Carles Puigdemont a Cataluña cierra el ciclo político del ‘procés’",
+       "url": "https://elpais.com/espana/catalunya/2026-12-12/el-regreso-de-carles-puigdemont-a-cataluna-cierra-el-ciclo-politico-del-proces.html",
+       "seccion": "Cataluña"
+      },
+      {
+       "titular": "Todo lo que puede pasar con la vuelta de Puigdemont a Cataluña",
+       "url": "https://elpais.com/videos/2026-12-12/todo-lo-que-puede-pasar-con-la-vuelta-de-puigdemont-a-cataluna.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Se centra en la expectación en Amer, frente a la indiferencia general, y en el abrazo que esperan allí.",
+     "noticias": [
+      {
+       "titular": "Amer, el pueblo donde sí esperan a Puigdemont, frente a la indiferencia general: \"Queremos darle el abrazo que ha aguardado nueve años\"",
+       "url": "https://www.elmundo.es/cataluna/2026/12/11/6b1bfbdffdddffca3d8b458c.html",
+       "seccion": "Artículos Gerard Melgar"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Destaca que regresa a una Cataluña sin mayoría independentista y con el soberanismo fragmentado, y aporta datos de su patrimonio.",
+     "noticias": [
+      {
+       "titular": "El patrimonio de Puigdemont: una casa de 325.000 euros, 120.000 en el banco y una hipoteca de 100.000",
+       "url": "https://www.abc.es/espana/cataluna/patrimonio-carles-puigdemont-casa-325000-euros-120000-20261212070000-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Puigdemont vuelve a una Cataluña sin mayoría independentista y con el soberanismo fragmentado",
+       "url": "https://www.abc.es/espana/cataluna/puigdemont-vuelve-cataluna-mayoria-independentista-soberanismo-fragmentado-20261212012219-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Vuelve a España el que ya no es nada",
+       "url": "https://www.abc.es/opinion/cristina-lopez-schlichting-hoy-vuelve-espana-20261211190145-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Retrato de un enemigo de España",
+       "url": "https://www.abc.es/opinion/retrato-enemigo-espana-20261211140302-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Enfoca su vuelta como un actor que ha dirigido a distancia su espacio político y se pregunta por su futuro político, con agenda del primer día.",
+     "noticias": [
+      {
+       "titular": "Puigdemont vuelve a Catalunya nueve años después sin haber definido su futuro político",
+       "url": "https://www.lavanguardia.com/politica/20261212/11706366/puigdemont-nueve-anos.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "Las primeras horas de Puigdemont en Catalunya: En coche oficial al Parlament y visita a Amer",
+       "url": "https://www.lavanguardia.com/politica/20261212/11706356/primeras-horas-puigdemont-catalunya-coche-oficial-parlament-visita-amer.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "¿Y ahora qué? Los deberes de Puigdemont",
+       "url": "https://www.lavanguardia.com/politica/20261212/11706413/que-deberes-expresident-puigdemont.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Negociación PP y Vox y gobierno de Feijóo",
+   "resumen": "PP y Vox negocian en secreto un posible acuerdo para un gobierno presidido por Feijóo, con debate sobre el papel de Abascal y sobre las políticas de Europa y cultura. Hay choques públicos entre Vox y la patronal CEOE.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Analiza las opciones de Abascal para entrar en el gobierno y compara la negociación actual con el primer pacto de Moreno con Vox.",
+     "noticias": [
+      {
+       "titular": "Abascal sopesa sus opciones para encajar en un gobierno presidido por Feijóo sin desgastarse",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-12/abascal-sopesa-sus-opciones-para-encajar-en-un-gobierno-presidido-por-feijoo-sin-desgastarse.html",
+       "seccion": "Elecciones Generales"
+      },
+      {
+       "titular": "Auditorías, hoteles y sospechas: Feijóo sigue la pista de Juan Manuel Moreno para pactar con Vox",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-11/auditorias-hoteles-y-sospechas-feijoo-sigue-la-pista-de-juan-manuel-moreno-para-pactar-con-vox.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Recoge la presión de Vox sobre el PP andaluz en asuntos como clima, aborto y andalucismo.",
+     "noticias": [
+      {
+       "titular": "Vox eleva la presión tras el 29N y fuerza a Moreno a entrar en sus \"batallas culturales\": contra la agenda climática, contra el aborto y contra el andalucismo",
+       "url": "https://www.elmundo.es/andalucia/2026/12/11/6b1aeee2e9cf4ac23e8b459c.html",
+       "seccion": "Andalucía"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Informa de reuniones presenciales entre delegaciones y de contactos internacionales de Feijóo, sin detalles del acuerdo.",
+     "noticias": [
+      {
+       "titular": "Feijóo pone en marcha su agenda internacional: contactos con Milei, Meloni y Burnham",
+       "url": "https://www.abc.es/espana/feijoo-pone-marcha-agenda-internacional-contactos-milei-20261212012034-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Subraya el peso de las propuestas europeas de Vox y el temor a un frente antieuropeo en el nuevo gobierno.",
+     "noticias": [
+      {
+       "titular": "Vox juega fuerte",
+       "url": "https://www.lavanguardia.com/politica/20261212/11706433/vox-juega-fuerte.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "España, ante la tentación antieuropeísta",
+       "url": "https://www.lavanguardia.com/internacional/20261212/11706401/newsletter-europa-ue-espana-francia-italia-abascal-le-pen-meloni-feijoo.html",
+       "seccion": "Internacional"
+      },
+      {
+       "titular": "¿Qué cultura nos espera?",
+       "url": "https://www.lavanguardia.com/opinion/20261212/11706504/que-cultura-espera.html",
+       "seccion": "Opinión"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Sanciones a responsables venezolanos y choque PSOE-PP",
+   "resumen": "El PP exige mantener las sanciones europeas a Delcy Rodríguez, lo que enfrenta al Gobierno con la oposición y deja en el aire otras medidas contra responsables chavistas. La discusión en Bruselas se ha aplazado.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Describe la confusión en Bruselas y el riesgo para el resto de medidas contra responsables venezolanos.",
+     "noticias": [
+      {
+       "titular": "Confusión en Bruselas tras la exigencia del PP de mantener las sanciones a Delcy Rodríguez",
+       "url": "https://elpais.com/espana/2026-12-12/confusion-en-bruselas-tras-la-exigencia-del-pp-de-mantener-las-sanciones-a-delcy-rodriguez.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Vincula el enfrentamiento Sánchez-Feijóo con el limbo de las sanciones a 68 jerarcas chavistas.",
+     "noticias": [
+      {
+       "titular": "El enfrentamiento entre Sánchez y Feijóo deja en un limbo las sanciones a 68 jerarcas chavistas",
+       "url": "https://www.elmundo.es/espana/2026/12/11/6b1c436cfdddff6e798b4588.html",
+       "seccion": "Gobierno de España"
+      },
+      {
+       "titular": "Cayetana Álvarez de Toledo aterriza en Caracas: \"La libertad se abre paso en Venezuela, falta esa fase final\"",
+       "url": "https://www.elmundo.es/espana/2026/12/12/6b1c81f5e85ecee9188b4591.html",
+       "seccion": "Venezuela"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Atribuye a la decisión de Sánchez de no coordinar posición con Feijóo el aplazamiento del Consejo Europeo.",
+     "noticias": [
+      {
+       "titular": "El aplazamiento del Consejo a petición de Sánchez descabalga todo el calendario político de la UE",
+       "url": "https://www.abc.es/espana/aplazamiento-consejo-peticion-sanchez-descabalga-calendario-politico-20261212012028-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Señala que el choque puede paralizar la agenda europea de España durante el traspaso de poderes.",
+     "noticias": [
+      {
+       "titular": "El traspaso de poderes en España amenaza con paralizar la agenda de la UE",
+       "url": "https://www.lavanguardia.com/politica/20261212/11706399/traspaso-poderes-espana-amenaza-paralizar-agenda-ue.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Tragedia del cayuco de Senegal y migración a Canarias",
+   "resumen": "Un cayuco zarpado de Bargny, en Senegal, naufragó con 224 muertos. Los reportajes sobre sus causas describen las salidas hacia Canarias impulsadas por redes sociales y expectativas de empleo.",
+   "medios": [
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Recoge el testimonio de un superviviente y el grito de los migrantes en las playas, con foco en las causas en Senegal.",
+     "noticias": [
+      {
+       "titular": "‘Barça o muerte’, el grito de los migrantes en las playas de Senegal",
+       "url": "https://www.lavanguardia.com/internacional/20261212/11706226/mil-raices-barca-barzakh.html",
+       "seccion": "Internacional"
+      },
+      {
+       "titular": "Cayucos sobre las olas de TikTok",
+       "url": "https://www.lavanguardia.com/internacional/20261208/11702889/cayucos-sobre-olas-tiktok.html",
+       "seccion": "Internacional"
+      },
+      {
+       "titular": "A bordo del cayuco maldito: “Un poder nos impedía avanzar”",
+       "url": "https://www.lavanguardia.com/internacional/20261207/11702314/impedia-avanzar.html",
+       "seccion": "Internacional"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "No recoge esta noticia en su selección de portada.",
+     "noticias": []
+    }
+   ]
+  },
+  {
+   "titulo": "Explosión en fábrica de explosivos en Serbia",
+   "resumen": "Una fuerte explosión en una fábrica de explosivos de Serbia ha dejado cientos de heridos y obligado a evacuar la zona. Las autoridades temen que haya fallecidos.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca el número de heridos, al menos 600, y la sucesión de explosiones posteriores.",
+     "noticias": [
+      {
+       "titular": "Una enorme explosión en una fábrica de explosivos en Serbia deja al menos 600 heridos y obliga a evacuar toda la zona",
+       "url": "https://www.elmundo.es/internacional/2026/12/12/6b1cebd721efa09f7c8b4580.html",
+       "seccion": "Serbia"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Cifra los heridos en al menos 300 y destaca la evacuación de residentes.",
+     "noticias": [
+      {
+       "titular": "Al menos 300 heridos en una serie de explosiones en una fábrica de armas en Serbia",
+       "url": "https://www.lavanguardia.com/internacional/20261212/11706716/potente-explosion-sacude-zona-industrial-serbia.html",
+       "seccion": "Internacional"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "medios": [
+  {
+   "medio": "elpais",
+   "nombre": "El País",
+   "resumen": "Prioriza la vuelta de Puigdemont como cierre del ciclo del 'procés' y la negociación PP-Vox con el papel de Abascal. Incluye también análisis de voto y de la agenda cultural de fin de año.",
+   "noticias": [
+    {
+     "titular": "Abascal sopesa sus opciones para encajar en un gobierno presidido por Feijóo sin desgastarse",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-12/abascal-sopesa-sus-opciones-para-encajar-en-un-gobierno-presidido-por-feijoo-sin-desgastarse.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "Abascal estudia qué fórmulas de entrada en un gobierno de Feijóo le convienen, como una vicepresidencia con o sin cartera o Defensa."
+    },
+    {
+     "titular": "Última hora del regreso de Carles Puigdemont a España y de la actualidad política, en directo | El vuelo del expresidente ha salido ya de Bruselas",
+     "url": "https://elpais.com/espana/2026-12-12/ultima-hora-del-regreso-de-carles-puigdemont-a-espana-y-de-la-actualidad-politica-en-directo.html",
+     "seccion": "España",
+     "resumen": "Seguimiento en directo del regreso de Puigdemont, cuyo vuelo ya sale de Bruselas, y de la agenda política."
+    },
+    {
+     "titular": "Auditorías, hoteles y sospechas: Feijóo sigue la pista de Juan Manuel Moreno para pactar con Vox",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-11/auditorias-hoteles-y-sospechas-feijoo-sigue-la-pista-de-juan-manuel-moreno-para-pactar-con-vox.html",
+     "seccion": "España",
+     "resumen": "Compara la negociación actual de Feijóo con Vox con el primer pacto de Moreno con la ultraderecha en Andalucía."
+    },
+    {
+     "titular": "Confusión en Bruselas tras la exigencia del PP de mantener las sanciones a Delcy Rodríguez",
+     "url": "https://elpais.com/espana/2026-12-12/confusion-en-bruselas-tras-la-exigencia-del-pp-de-mantener-las-sanciones-a-delcy-rodriguez.html",
+     "seccion": "España",
+     "resumen": "Bruselas no sabe qué hacer tras la exigencia del PP de mantener las sanciones a Delcy Rodríguez, lo que podría afectar a otras medidas."
+    },
+    {
+     "titular": "El regreso de Carles Puigdemont a Cataluña cierra el ciclo político del ‘procés’",
+     "url": "https://elpais.com/espana/catalunya/2026-12-12/el-regreso-de-carles-puigdemont-a-cataluna-cierra-el-ciclo-politico-del-proces.html",
+     "seccion": "Cataluña",
+     "resumen": "El regreso de Puigdemont se presenta como el fin del ciclo del procés, con vivienda e inmigración como preocupaciones principales."
+    },
+    {
+     "titular": "¿Cómo votaron ricos y pobres? Vox y SALF crecieron en los barrios humildes",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-12/como-votaron-ricos-y-pobres-vox-y-salf-crecieron-en-los-barrios-humildes.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "Análisis por rentas del 29-N: PP, Vox y SALF superan a la izquierda en casi todos los tramos de renta."
+    },
+    {
+     "titular": "Víctimas del franquismo lamentan “volver a la casilla de salida” con el PP y Vox",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-12/victimas-del-franquismo-lamentan-volver-a-la-casilla-de-salida-con-el-pp-y-vox.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "Las víctimas del franquismo temen que la derogación de la Ley de Memoria paralice Cuelgamuros y la Fundación Franco."
+    }
+   ]
+  },
+  {
+   "medio": "elmundo",
+   "nombre": "El Mundo",
+   "resumen": "Destaca el enfrentamiento Sánchez-Feijóo sobre las sanciones venezolanas y la vuelta de Puigdemont a Amer. Mantiene también la atención a la política andaluza y a sucesos.",
+   "noticias": [
+    {
+     "titular": "El enfrentamiento entre Sánchez y Feijóo deja en un limbo las sanciones a 68 jerarcas chavistas",
+     "url": "https://www.elmundo.es/espana/2026/12/11/6b1c436cfdddff6e798b4588.html",
+     "seccion": "Gobierno de España",
+     "resumen": "El choque entre Sánchez y Feijóo deja sin resolver las sanciones a 68 responsables chavistas."
+    },
+    {
+     "titular": "Amer, el pueblo donde sí esperan a Puigdemont, frente a la indiferencia general: \"Queremos darle el abrazo que ha aguardado nueve años\"",
+     "url": "https://www.elmundo.es/cataluna/2026/12/11/6b1bfbdffdddffca3d8b458c.html",
+     "seccion": "Artículos Gerard Melgar",
+     "resumen": "Amer espera a Puigdemont con un acto de recibimiento, en contraste con la indiferencia general del resto del país."
+    },
+    {
+     "titular": "Vox eleva la presión tras el 29N y fuerza a Moreno a entrar en sus \"batallas culturales\": contra la agenda climática, contra el aborto y contra el andalucismo",
+     "url": "https://www.elmundo.es/andalucia/2026/12/11/6b1aeee2e9cf4ac23e8b459c.html",
+     "seccion": "Andalucía",
+     "resumen": "Vox presiona al PP andaluz para entrar en batallas culturales sobre clima, aborto y andalucismo."
+    },
+    {
+     "titular": "Una enorme explosión en una fábrica de explosivos en Serbia deja al menos 600 heridos y obliga a evacuar toda la zona",
+     "url": "https://www.elmundo.es/internacional/2026/12/12/6b1cebd721efa09f7c8b4580.html",
+     "seccion": "Serbia",
+     "resumen": "La explosión en una fábrica de explosivos de Serbia deja al menos 600 heridos y obliga a evacuar la zona."
+    },
+    {
+     "titular": "El trauma de las renovaciones fallidas con Almunia y Rubalcaba revive en el PSOE tras Sánchez",
+     "url": "https://www.elmundo.es/espana/2026/12/11/6b1c484afc6c839c2b8b4595.html",
+     "seccion": "PSOE",
+     "resumen": "Repaso de las renovaciones fallidas de Almunia y Rubalcaba en el PSOE, los únicos líderes que no llegaron a la Moncloa."
+    },
+    {
+     "titular": "Cayetana Álvarez de Toledo aterriza en Caracas: \"La libertad se abre paso en Venezuela, falta esa fase final\"",
+     "url": "https://www.elmundo.es/espana/2026/12/12/6b1c81f5e85ecee9188b4591.html",
+     "seccion": "Venezuela",
+     "resumen": "Cayetana Álvarez de Toledo viaja a Caracas para un acto con María Corina Machado."
+    },
+    {
+     "titular": "Un político marroquí anexionista entre los asaltantes de Ceuta",
+     "url": "https://www.elmundo.es/espana/2026/12/12/6b1c5117e9cf4aeb158b45ad.html",
+     "seccion": "Ceuta",
+     "resumen": "Un informe policial sitúa a un político marroquí anexionista entre los asaltantes de Ceuta."
+    }
+   ]
+  },
+  {
+   "medio": "abc",
+   "nombre": "ABC",
+   "resumen": "Pone el foco en el patrimonio y la trayectoria de Puigdemont y en la negociación del PP con Vox. Incluye también investigaciones policiales sobre la entrada en Ceuta.",
+   "noticias": [
+    {
+     "titular": "Puigdemont vuelve a una Cataluña sin mayoría independentista y con el soberanismo fragmentado",
+     "url": "https://www.abc.es/espana/cataluna/puigdemont-vuelve-cataluna-mayoria-independentista-soberanismo-fragmentado-20261212012219-nt.html",
+     "seccion": "",
+     "resumen": "Puigdemont vuelve a una Cataluña sin mayoría independentista y con el soberanismo fragmentado, tras la amnistía."
+    },
+    {
+     "titular": "El patrimonio de Puigdemont: una casa de 325.000 euros, 120.000 en el banco y una hipoteca de 100.000",
+     "url": "https://www.abc.es/espana/cataluna/patrimonio-carles-puigdemont-casa-325000-euros-120000-20261212070000-nt.html",
+     "seccion": "",
+     "resumen": "Detalla el patrimonio del expresidente: una casa, ahorros y una hipoteca."
+    },
+    {
+     "titular": "El aplazamiento del Consejo a petición de Sánchez descabalga todo el calendario político de la UE",
+     "url": "https://www.abc.es/espana/aplazamiento-consejo-peticion-sanchez-descabalga-calendario-politico-20261212012028-nt.html",
+     "seccion": "",
+     "resumen": "El aplazamiento del Consejo Europeo a petición de Sánchez retrasa la agenda comunitaria, según fuentes citadas."
+    },
+    {
+     "titular": "Feijóo pone en marcha su agenda internacional: contactos con Milei, Meloni y Burnham",
+     "url": "https://www.abc.es/espana/feijoo-pone-marcha-agenda-internacional-contactos-milei-20261212012034-nt.html",
+     "seccion": "",
+     "resumen": "Feijóo mantiene reuniones con Vox en secreto y contactos internacionales con Milei, Meloni y Burnham."
+    },
+    {
+     "titular": "La Policía, tras la pista de un dinamizador de la invasión de Ceuta y la ruta canaria",
+     "url": "https://www.abc.es/espana/policia-sigue-pista-marruecos-dinamizador-invasion-ceuta-20261212012240-nt.html",
+     "seccion": "",
+     "resumen": "La Policía sigue el rastro de un dinamizador de grupos vinculados a la entrada en Ceuta de julio."
+    },
+    {
+     "titular": "Dos muertos y un herido en un ataque a un centro islámico de Milwaukee",
+     "url": "https://www.abc.es/internacional/multiples-victimas-tras-tiroteo-centro-islamico-milwaukee-20261211213258-nt.html",
+     "seccion": "",
+     "resumen": "Un ataque a un centro islámico de Milwaukee deja dos muertos, incluido el atacante, y un herido."
+    },
+    {
+     "titular": "Melilla revisará el censo para desempadronar a los que están en situación irregular",
+     "url": "https://www.abc.es/espana/melilla-reforzara-control-padron-descensar-inscritos-frudulentos-20261212012233-nt.html",
+     "seccion": "",
+     "resumen": "Melilla revisará el padrón para dar de baja a personas que usan residencias ficticias para cobrar ayudas."
+    }
+   ]
+  },
+  {
+   "medio": "lavanguardia",
+   "nombre": "La Vanguardia",
+   "resumen": "Prioriza la agenda de Puigdemont en Cataluña y el debate sobre el papel de Vox en Europa y la cultura. Dedica una parte relevante a la migración desde Senegal y a la política internacional.",
+   "noticias": [
+    {
+     "titular": "Las primeras horas de Puigdemont en Catalunya: En coche oficial al Parlament y visita a Amer",
+     "url": "https://www.lavanguardia.com/politica/20261212/11706356/primeras-horas-puigdemont-catalunya-coche-oficial-parlament-visita-amer.html",
+     "seccion": "Política",
+     "resumen": "Puigdemont viaja en vuelo directo a Barcelona, pasa por Amer y tiene una recepción institucional en el Parlament."
+    },
+    {
+     "titular": "Puigdemont vuelve a Catalunya nueve años después sin haber definido su futuro político",
+     "url": "https://www.lavanguardia.com/politica/20261212/11706366/puigdemont-nueve-anos.html",
+     "seccion": "Política",
+     "resumen": "El expresident vuelve tras casi una década de liderazgo a distancia sin haber definido su futuro político."
+    },
+    {
+     "titular": "El traspaso de poderes en España amenaza con paralizar la agenda de la UE",
+     "url": "https://www.lavanguardia.com/politica/20261212/11706399/traspaso-poderes-espana-amenaza-paralizar-agenda-ue.html",
+     "seccion": "Política",
+     "resumen": "El Gobierno y el PP chocan por las sanciones europeas a Delcy Rodríguez, lo que podría paralizar la agenda de la UE."
+    },
+    {
+     "titular": "España, ante la tentación antieuropeísta",
+     "url": "https://www.lavanguardia.com/internacional/20261212/11706401/newsletter-europa-ue-espana-francia-italia-abascal-le-pen-meloni-feijoo.html",
+     "seccion": "Internacional",
+     "resumen": "Las extremas derechas de Francia e Italia, junto a Vox, buscan arrastrar a un eventual gobierno de Feijóo hacia el antieuropeísmo."
+    },
+    {
+     "titular": "Al menos 300 heridos en una serie de explosiones en una fábrica de armas en Serbia",
+     "url": "https://www.lavanguardia.com/internacional/20261212/11706716/potente-explosion-sacude-zona-industrial-serbia.html",
+     "seccion": "Internacional",
+     "resumen": "Una serie de explosiones en una fábrica de armas de Serbia deja al menos 300 heridos y obliga a evacuar la zona."
+    },
+    {
+     "titular": "A bordo del cayuco maldito: “Un poder nos impedía avanzar”",
+     "url": "https://www.lavanguardia.com/internacional/20261207/11702314/impedia-avanzar.html",
+     "seccion": "Internacional",
+     "resumen": "Superviviente del naufragio del cayuco de Bargny que atribuye lo ocurrido a un poder que impedía avanzar."
+    },
+    {
+     "titular": "El Senado aprueba una prórroga presupuestaria y evita a última hora el cierre de Gobierno",
+     "url": "https://www.lavanguardia.com/internacional/20261212/11706703/senado-ee-uu-aprueba-prorroga-presupuestaria-evita-ultima-hora-cierre-gobierno.html",
+     "seccion": "Internacional",
+     "resumen": "El Senado aprueba una prórroga presupuestaria que evita el cierre del Gobierno federal de EE. UU. hasta el 19 de marzo."
+    }
+   ]
+  }
+ ]
+}
