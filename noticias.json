@@ -1,491 +1,186 @@
 {
- "fecha": "2026-12-12",
- "franja": "tarde",
- "generada": "2026-12-12T22:09+01:00",
+ "fecha": "2026-12-13",
+ "franja": "mañana",
+ "generada": "2026-12-13T07:40+01:00",
  "con_ia": true,
- "resumen_dia": "Carles Puigdemont regresó a Barcelona tras nueve años en Bélgica, con acto en el Parlament y mitin posterior en Amer, en un día que dominó la portada catalana y nacional. Una explosión en una fábrica de munición en Serbia dejó al menos 11 muertos y más de 1.600 heridos, con sabotaje como hipótesis que el Gobierno serbio no descarta. Abascal reclamó un \"cambio tranquilo\" en el congreso de Meloni en Roma, mientras Álvarez de Toledo pedía en Caracas un calendario electoral en Venezuela. Pasqual Maragall está en estado grave en su domicilio, según su familia.",
- "temas_comunes": [
-  {
-   "titulo": "Regreso de Puigdemont a Cataluña",
-   "resumen": "Puigdemont volvió a España el sábado 12 de diciembre tras nueve años fuera, aplicada la amnistía. Habló en el Parlament y después en Amer, su localidad natal, y reivindicó el 1-O y la independencia.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Lo presenta como regreso con un discurso anclado en el pasado y pone el foco en el papel que quiere mantener dentro del independentismo.",
-     "noticias": [
-      {
-       "titular": "Carles Puigdemont regresa a Barcelona y culmina la aplicación de la amnistía tras nueve años en Bélgica",
-       "url": "https://elpais.com/espana/catalunya/2026-12-12/carles-puigdemont-regresa-a-barcelona-y-culmina-la-aplicacion-de-la-amnistia-tras-nueve-anos-en-belgica.html",
-       "seccion": "Cataluña"
-      },
-      {
-       "titular": "Puigdemont, en otra Cataluña",
-       "url": "https://elpais.com/opinion/2026-12-13/puigdemont-en-otra-cataluna.html",
-       "seccion": "Opinión"
-      },
-      {
-       "titular": "Carles Puigdemont: regreso de un héroe por accidente",
-       "url": "https://elpais.com/espana/catalunya/2026-12-12/carles-puigdemont-regreso-de-un-heroe-por-accidente.html",
-       "seccion": "Cataluña"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Recoge su mensaje de 'victoria' y la defensa del 1-O como legal, junto con la reacción de asistentes en la Ciutadella.",
-     "noticias": [
-      {
-       "titular": "Puigdemont reivindica su \"victoria\" tras regresar a España, defiende el 1-O como \"legal\" y promete \"retomar el combate por la independencia\"",
-       "url": "https://www.elmundo.es/cataluna/2026/12/12/6b1c417921efa0e7088b4576.html",
-       "seccion": "Carles Puigdemont"
-      },
-      {
-       "titular": "Rubén, con uniforme militar de la URSS para recibir a Puigdemont: \"Me identifico con él para lograr la independencia y poder hacer la revolución de clase en Cataluña\"",
-       "url": "https://www.elmundo.es/cataluna/2026/12/12/6b1d4ccfe4d4d8d9108b457d.html",
-       "seccion": "Artículos Gerard Melgar"
-      },
-      {
-       "titular": "Puigdemont, el regreso de un jarrón belga que incomoda a todos",
-       "url": "https://www.elmundo.es/cataluna/2026/12/12/6b1d7eddfdddff90038b459f.html",
-       "seccion": "Artículos Iñaki Ellakuría"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Destaca las declaraciones de terceros (Juan del Val, Carlos Herrera, Forcadell) y el mensaje de Puigdemont sobre retomar el proyecto secesionista.",
-     "noticias": [
-      {
-       "titular": "Juan del Val, contundente sobre el regreso de Puigdemont a España: «Es la humillación que Pedro Sánchez provocó al Estado por siete votos»",
-       "url": "https://www.abc.es/play/television/noticias/juan-val-contundente-sobre-regreso-puigdemont-espana-20261212202136-nt.html",
-       "seccion": ""
-      },
-      {
-       "titular": "Carlos Herrera, sobre el regreso de Puigdemont: «Cómo va a pedir permiso si ha demostrado que es el que manda»",
-       "url": "https://www.abc.es/recreo/carlos-herrera-sobre-regreso-puigdemont-espana-pedir-20261212070000-nt.html",
-       "seccion": ""
-      },
-      {
-       "titular": "'Good Bye, Lenin!' en la Ciutadella",
-       "url": "https://www.abc.es/espana/cataluna/good-bye-lenin-ciutadella-20261212185216-nt.html",
-       "seccion": ""
-      },
-      {
-       "titular": "Forcadell augura que la independencia de Cataluña no será pacífica: «Se debería asumir el riesgo de que haya incluso muertos»",
-       "url": "https://www.abc.es/espana/cataluna/forcadell-augura-independencia-cataluna-pacifica-deberia-asumir-20261212203616-nt.html",
-       "seccion": ""
-      },
-      {
-       "titular": "Un Puigdemont combativo y retador regresa con la idea de retomar el proyecto secesionista",
-       "url": "https://www.abc.es/espana/cataluna/puigdemont-regresa-pais-dejo-esperarle-20261212161108-nt.html",
-       "seccion": ""
-      },
-      {
-       "titular": "Pedro Ruiz, a Puigdemont: «Encontrará un paisaje distinto al que dejó»",
-       "url": "https://www.abc.es/recreo/pedro-ruiz-regreso-puigdemont-espana-dice-espanoles-20261212153841-nt.html",
-       "seccion": ""
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Sigue la jornada en directo y en imágenes, con el acto de Amer y la reacción del PP y Vox como contrapunto.",
-     "noticias": [
-      {
-       "titular": "Puigdemont reivindica la legalidad del 1-O y llama a recuperar la mayoría independentista",
-       "url": "https://www.lavanguardia.com/politica/20261212/11706852/puigdemont-reivindica-legalidad-1-llama-recuperar-mayoria-independentista-retorno.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "Puigdemont vuelve a España, el regreso a Catalunya en directo | Puigdemont se da un baño de masas en Amer, su pueblo natal",
-       "url": "https://www.lavanguardia.com/politica/20261212/11706432/llegada-carles-puigdemont-barcelona-catalunya-amnistia-actos-reacciones-ultima-hora-hoy-en-directo.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "El regreso de Carles Puigdemont a Catalunya, en imágenes",
-       "url": "https://www.lavanguardia.com/politica/20261212/11706744/regreso-carles-puigdemont-catalunya-imagenes.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "Puigdemont cierra su día de regreso a Catalunya con el retorno “más personal” a su localidad natal, Amer",
-       "url": "https://www.lavanguardia.com/politica/20261212/11706951/puigdemont-cierra-dia-regreso-catalunya-retorno-mas-personal-localidad-natal-amer.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "El PP y Vox cargan contra el regreso de Puigdemont y la Ley de Amnistía",
-       "url": "https://www.lavanguardia.com/politica/20261212/11706857/pp-vox-cargan-regreso-puigdemont-ley-amnistia.html",
-       "seccion": "Política"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Explosión en fábrica de munición en Serbia",
-   "resumen": "Una explosión en la fábrica Prva Iskra, en Baric, cerca de Belgrado, causó al menos 11 muertos y más de 1.600 heridos. El Gobierno no descarta un sabotaje.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Cifra de heridos y muertos y la posibilidad de sabotaje en la instalación militar.",
-     "noticias": [
-      {
-       "titular": "Más de 1.600 heridos y al menos 11 muertos por varias explosiones en una fábrica de munición en Serbia",
-       "url": "https://elpais.com/internacional/2026-12-12/cientos-de-heridos-por-la-explosion-de-una-planta-industrial-de-defensa-cerca-de-belgrado.html",
-       "seccion": "Serbia"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Vincula la investigación con la guerra de Ucrania y detalla la Fiscalía que asume el caso y el daño al centro de Baric.",
-     "noticias": [
-      {
-       "titular": "Una enorme explosión en una fábrica de explosivos en Serbia deja al menos 11 muertos y 1.700 heridos y se investiga un posible sabotaje vinculado a la guerra de Ucrania",
-       "url": "https://www.elmundo.es/internacional/2026/12/12/6b1cebd721efa09f7c8b4580.html",
-       "seccion": "Serbia"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Describe la explosión como tragedia y da el nombre de la fábrica y la localización.",
-     "noticias": [
-      {
-       "titular": "Al menos once muertos y 1.770 heridos por la explosión de un complejo industrial de defensa en Serbia",
-       "url": "https://www.abc.es/internacional/varios-muertos-700-heridos-explosion-complejo-industrial-20261212093512-nt.html",
-       "seccion": ""
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Enmarca el suceso como acto internacional y recoge que las autoridades no descartan sabotaje.",
-     "noticias": [
-      {
-       "titular": "Al menos once muertos y 1.600 heridos en una serie de explosiones en una fábrica de armas en Serbia",
-       "url": "https://www.lavanguardia.com/internacional/20261212/11706716/potente-explosion-sacude-zona-industrial-serbia.html",
-       "seccion": "Internacional"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Abascal y Vox en la cumbre de Meloni",
-   "resumen": "Abascal participó en el congreso de Hermanos de Italia en Roma, donde defendió un cambio político 'tranquilo' y una alianza conservadora europea.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Subraya la propuesta de una alianza ultra global y la advertencia sobre el Gobierno español.",
-     "noticias": [
-      {
-       "titular": "Abascal reivindica junto a Meloni una alianza ultra global: “Está Roma, Madrid y París si los franceses lo deciden en primavera”",
-       "url": "https://elpais.com/espana/2026-12-12/abascal-reivindica-junto-a-meloni-una-alianza-ultra-global-esta-roma-madrid-y-paris-si-los-franceses-lo-deciden-en-primavera.html",
-       "seccion": "España"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Pone el acento en el tono de la intervención y en el primer viaje internacional del líder de Vox tras las elecciones.",
-     "noticias": [
-      {
-       "titular": "Abascal apuesta por un \"cambio tranquilo\" en España y una Europa con \"decisión\"",
-       "url": "https://www.elmundo.es/espana/2026/12/12/6b1d9fcde9cf4ab5508b458b.html",
-       "seccion": "Santiago Abascal Conde"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Recoge el mensaje de moderación estratégica y el cambio de rumbo 'profundo, pero tranquilo'.",
-     "noticias": [
-      {
-       "titular": "Abascal promete un cambio político «profundo pero tranquilo»: «No nos votaron simplemente para ocupar un sitio»",
-       "url": "https://www.abc.es/espana/abascal-promete-cambio-politico-profundo-tranquilo-votaron-20261212201341-nt.html",
-       "seccion": ""
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Refleja la propuesta de un eje Roma-Madrid-París y aclara que el regreso al grupo conservador europeo no es inminente.",
-     "noticias": [
-      {
-       "titular": "Abascal invoca un eje Roma-Madrid-París para refundar Europa",
-       "url": "https://www.lavanguardia.com/internacional/20261212/11706950/abascal-invoca-eje-roma-madrid-paris-refundar-europa.html",
-       "seccion": "Internacional"
-      },
-      {
-       "titular": "Vox juega fuerte",
-       "url": "https://www.lavanguardia.com/politica/20261212/11706433/vox-juega-fuerte.html",
-       "seccion": "Política"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Álvarez de Toledo en Venezuela",
-   "resumen": "La dirigente del PP visitó Caracas, se reunió con María Corina Machado y pidió un calendario electoral y mantener sanciones hasta que haya presos políticos liberados.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Insiste en exigir un cronograma electoral y en no levantar sanciones a Delcy Rodríguez.",
-     "noticias": [
-      {
-       "titular": "Álvarez de Toledo insiste en Venezuela en exigir un cronograma electoral y en no levantar las sanciones a Delcy Rodríguez",
-       "url": "https://elpais.com/espana/2026-12-12/alvarez-de-toledo-insiste-en-venezuela-en-exigir-un-cronograma-electoral-y-en-no-levantar-las-sanciones-a-delcy-rodriguez.html",
-       "seccion": "España"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Vincula el levantamiento de sanciones con la liberación de presos políticos, con cita textual de la dirigente.",
-     "noticias": [
-      {
-       "titular": "Álvarez de Toledo vincula el levantamiento de las sanciones a Delcy Rodríguez con la liberación de los presos políticos",
-       "url": "https://www.elmundo.es/espana/2026/12/12/6b1d8758e4d4d87b018b458b.html",
-       "seccion": "Cayetana Álvarez de Toledo"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Señala la reunión con Machado y fija como fecha deseada de elecciones el próximo año.",
-     "noticias": [
-      {
-       "titular": "Álvarez de Toledo vincula la liberación de los presos políticos venezolanos al levantamiento de sanciones",
-       "url": "https://www.abc.es/espana/alvarez-toledo-exige-fecha-elecciones-venezuela-junto-20261212202514-nt.html",
-       "seccion": ""
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Estado de salud de Pasqual Maragall",
-   "resumen": "El expresidente de la Generalitat, enfermo de Alzheimer, empeoró y permanece en casa con su familia, que pide respeto a su intimidad.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Titular centrado en el estado grave, con la familia pidiendo intimidad.",
-     "noticias": [
-      {
-       "titular": "El expresidente de la Generalitat Pasqual Maragall, en estado grave",
-       "url": "https://elpais.com/espana/catalunya/2026-12-12/el-expresidente-de-la-generalitat-pasqual-maragall-en-estado-grave.html",
-       "seccion": "Cataluña"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Añade la enfermedad (Alzheimer) y la cita de la familia.",
-     "noticias": [
-      {
-       "titular": "Se agrava el estado de salud del ex presidente de la Generalitat y ex alcalde de Barcelona Pasqual Maragall, enfermo de Alzhéimer",
-       "url": "https://www.elmundo.es/cataluna/2026/12/12/6b1d48b8fdddff224f8b45a7.html",
-       "seccion": "Cataluña"
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Recoge la situación en casa y la petición de respeto a la intimidad.",
-     "noticias": [
-      {
-       "titular": "Pasqual Maragall, en estado grave",
-       "url": "https://www.lavanguardia.com/politica/20261212/11706835/maragall-grave.html",
-       "seccion": "Política"
-      }
-     ]
-    }
-   ]
-  }
- ],
+ "resumen_dia": "Las portadas coinciden en la agenda política tras las elecciones del 29-N: el posible nuevo Gobierno y la influencia de Vox y la ultraderecha en Europa, así como el regreso de Puigdemont a Cataluña. Internacionalmente destacan la presión de Estados Unidos sobre Cuba, la situación en Israel tras el relevo en el Gobierno y la crisis humanitaria en Gaza. También aparecen el caso del narcotraficante Sito Miñanco y el estado de salud de Pasqual Maragall.</resumen_dia>\n<parameter name=\"temas_comunes\">[{\"titulo\": \"Vox, PP y la ultraderecha en Europa\", \"resumen\": \"Vox busca influir en las alianzas europeas y el PP y Vox debaten la llamada 'prioridad nacional' y la política migratoria de un futuro Gobierno. Varios diarios siguen la proyección internacional de estas fuerzas.\", \"medios\": [{\"medio\": \"elpais\", \"enfoque\": \"Subraya el posible encaje legal de la 'remigración' en la normativa europea de retorno y el temor de la población extranjera ante un futuro Gobierno con Vox.\", \"ids\": [\"elpais-0\", \"elpais-1\", \"elpais-11\"]}, {\"medio\": \"elmundo\", \"enfoque\": \"Enfoca la presión de Vox para cambiar las alianzas europeas y el congreso del partido de Meloni, con Abascal como protagonista.\", \"ids\": [\"elmundo-3\", \"elmundo-7\"]}, {\"medio\": \"lavanguardia\", \"enfoque\": \"Destaca la mayor presencia institucional de la ultraderecha en Europa y el eje Roma-Madrid-París que plantea Abascal.\", \"ids\": [\"lavanguardia-0\", \"lavanguardia-1\", \"lavanguardia-2\"]}]}, {\"titulo\": \"Regreso de Puigdemont a Cataluña\", \"resumen\": \"Carles Puigdemont ha regresado a Cataluña y ha reivindicado el 1-O en su vuelta. Dos diarios siguen su llegada y su mensaje político.\", \"medios\": [{\"medio\": \"elmundo\", \"enfoque\": \"Lo presenta como un balance de la impunidad en el marco de los mandatos de Sánchez, en un artículo de opinión de ABC que se suma a la discusión.\", \"ids\": [\"abc-16\"]}, {\"medio\": \"lavanguardia\", \"enfoque\": \"Recoge el vuelo de retorno, su parada en Sant Just Desvern y su discurso de reivindicación del procés.\", \"ids\": [\"lavanguardia-6\", \"lavanguardia-7\", \"lavanguardia-8\"]}]}, {\"titulo\": \"Cuba y la presión de Estados Unidos\", \"resumen\": \"Trump no descarta una acción en Cuba en un futuro no muy lejano y el presidente cubano responde que no se rendirá, aunque defiende el diálogo.\", \"medios\": [{\"medio\": \"elpais\", \"enfoque\": \"Recoge tanto las palabras de Trump, que descarta una intervención inminente, como la respuesta de Díaz-Canel.\", \"ids\": [\"elpais-3\", \"elpais-4\"]}]}, {\"titulo\": \"Caso Sito Miñanco y narcotráfico\", \"resumen\": \"La detención de Sito Miñanco vuelve a poner el foco en el narcotráfico en Galicia y en el Estrecho.\", \"medios\": [{\"medio\": \"elpais\", \"enfoque\": \"Presenta el narcotráfico gallego como un ecosistema difícil de combatir, con la detención como punta del iceberg.\", \"ids\": [\"elpais-2\"]}, {\"medio\": \"elmundo\", \"enfoque\": \"Ofrece el perfil de Miñanco a través de investigadores y abogados que lo siguen desde 1983.\", \"ids\": [\"elmundo-2\"]}]}, {\"titulo\": \"Pasqual Maragall, en estado grave\", \"resumen\": \"El expresident de la Generalitat, enfermo de Alzhéimer, empeora y permanece en casa con su familia.\", \"medios\": [{\"medio\": \"elmundo\", \"enfoque\": \"Recoge el empeoramento y el comunicado de la familia pidiendo respeto a su intimidad.\", \"ids\": [\"elmundo-5\"]}, {\"medio\": \"lavanguardia\", \"enfoque\": \"Destaca el estado grave y la petición de la familia de respeto a su intimidad.\", \"ids\": [\"lavanguardia-5\"]}]}, {\"titulo\": \"Crisis de Gaza y el invierno en la Franja\", \"resumen\": \"Al menos 18 palestinos han muerto desde noviembre por las condiciones de vida en Gaza, mientras Israel mantiene bloqueada la reconstrucción.\", \"medios\": [{\"medio\": \"elpais\", \"enfoque\": \"Pone el acento en el sufrimiento de la población desplazada y en el bloqueo israelí a la reconstrucción.\", \"ids\": [\"elpais-17\"]}]}]",
+ "temas_comunes": [],
  "medios": [
   {
    "medio": "elpais",
    "nombre": "El País",
-   "resumen": "Prioriza la llegada de Puigdemont con varios artículos de opinión y análisis sobre su figura y el independentismo. Combina la política nacional (Abascal, Venezuela, IU) con la cobertura internacional de Serbia.",
+   "resumen": "Prioriza la política migratoria y la posible llegada de Vox a un futuro Gobierno, junto con temas internacionales como Cuba y Gaza. Incluye también reportajes sociales sobre pobreza y el narcotráfico gallego.",
    "noticias": [
     {
-     "titular": "Carles Puigdemont regresa a Barcelona y culmina la aplicación de la amnistía tras nueve años en Bélgica",
-     "url": "https://elpais.com/espana/catalunya/2026-12-12/carles-puigdemont-regresa-a-barcelona-y-culmina-la-aplicacion-de-la-amnistia-tras-nueve-anos-en-belgica.html",
-     "seccion": "Cataluña",
-     "resumen": "Puigdemont aterrizó en El Prat procedente de Bruselas en un vuelo chárter y se dirigió al Parlament, con lo que se aplica la amnistía tras nueve años en Bélgica."
-    },
-    {
-     "titular": "Más de 1.600 heridos y al menos 11 muertos por varias explosiones en una fábrica de munición en Serbia",
-     "url": "https://elpais.com/internacional/2026-12-12/cientos-de-heridos-por-la-explosion-de-una-planta-industrial-de-defensa-cerca-de-belgrado.html",
-     "seccion": "Serbia",
-     "resumen": "Explosiones en una fábrica de munición en Serbia dejan al menos 11 muertos y más de 1.600 heridos; el Gobierno no descarta un sabotaje."
-    },
-    {
-     "titular": "Abascal reivindica junto a Meloni una alianza ultra global: “Está Roma, Madrid y París si los franceses lo deciden en primavera”",
-     "url": "https://elpais.com/espana/2026-12-12/abascal-reivindica-junto-a-meloni-una-alianza-ultra-global-esta-roma-madrid-y-paris-si-los-franceses-lo-deciden-en-primavera.html",
+     "titular": "El PP busca encaje legal a la “remigración” de Vox en el nuevo reglamento europeo de retorno",
+     "url": "https://elpais.com/espana/2026-12-13/el-pp-busca-encaje-legal-a-la-remigracion-de-vox-en-el-nuevo-reglamento-europeo-de-retorno.html",
      "seccion": "España",
-     "resumen": "Abascal, junto a Meloni, propone una alianza de la ultraderecha europea y advierte al Gobierno de un 'cambio de rumbo' sin prisas."
+     "resumen": "El PP buscaría encaje legal a la 'remigración' de Vox en la normativa europea de retorno, que no ampara las deportaciones indiscriminadas."
     },
     {
-     "titular": "Álvarez de Toledo insiste en Venezuela en exigir un cronograma electoral y en no levantar las sanciones a Delcy Rodríguez",
-     "url": "https://elpais.com/espana/2026-12-12/alvarez-de-toledo-insiste-en-venezuela-en-exigir-un-cronograma-electoral-y-en-no-levantar-las-sanciones-a-delcy-rodriguez.html",
+     "titular": "Inmigrantes entre la confianza y el miedo: “No podrán hacer lo que quieran, las calles son del pueblo todavía”",
+     "url": "https://elpais.com/espana/2026-12-13/inmigrantes-entre-la-confianza-y-el-miedo-no-podran-hacer-lo-que-quieran-las-calles-son-del-pueblo-todavia.html",
      "seccion": "España",
-     "resumen": "Álvarez de Toledo, en Caracas, reclama un calendario electoral y no levantar sanciones a Delcy Rodríguez; se reunió con Machado."
+     "resumen": "Parte de la población extranjera teme que se cumplan las promesas xenófobas de un nuevo Gobierno, aunque confía en que el día a día en el poder lo limite."
     },
     {
-     "titular": "El expresidente de la Generalitat Pasqual Maragall, en estado grave",
-     "url": "https://elpais.com/espana/catalunya/2026-12-12/el-expresidente-de-la-generalitat-pasqual-maragall-en-estado-grave.html",
-     "seccion": "Cataluña",
-     "resumen": "Pasqual Maragall, expresidente de la Generalitat, está grave en su casa; la familia pide respeto a su intimidad."
+     "titular": "Trump sobre una posible acción militar contra Cuba: “Todavía no he pensado en eso”, pero “algo sucederá en un futuro no muy lejano”",
+     "url": "https://elpais.com/us/2026-12-13/trump-sobre-una-posible-accion-militar-contra-cuba-todavia-no-he-pensado-en-eso-pero-algo-sucedera-en-un-futuro-no-muy-lejano.html",
+     "seccion": "Estados Unidos",
+     "resumen": "Trump descarta por ahora una acción militar inminente contra Cuba, pero anticipa un desenlace próximo por el colapso económico de la isla."
     },
     {
-     "titular": "¿Cómo votaron ricos y pobres? Vox y SALF crecieron en los barrios humildes",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-12/como-votaron-ricos-y-pobres-vox-y-salf-crecieron-en-los-barrios-humildes.html",
-     "seccion": "Elecciones Generales",
-     "resumen": "Análisis del voto por renta en las generales del 29-N: PP, Vox y SALF superan a la izquierda en casi todos los tramos de renta."
+     "titular": "Díaz-Canel ante el plan de intervención de Estados Unidos en Cuba: “Ninguna fuerza del mundo podrá ser capaz de vencernos”",
+     "url": "https://elpais.com/us/2026-12-13/diaz-canel-ante-el-plan-de-intervencion-de-estados-unidos-en-cuba-ninguna-fuerza-del-mundo-podra-ser-capaz-de-vencernos.html",
+     "seccion": "América",
+     "resumen": "Díaz-Canel afirma que Cuba no se rendirá ante una intervención militar y reclama mantener la vía del diálogo."
     },
     {
-     "titular": "Maíllo aplaza la crisis y llama a la “cohesión” interna para afrontar las elecciones de mayo",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-12/maillo-busca-aplacar-las-criticas-y-llama-a-la-cohesion-interna-para-afrontar-las-elecciones-de-mayo.html",
-     "seccion": "Elecciones Generales",
-     "resumen": "Maíllo aplaza una crisis interna en IU y pide cohesión de cara a las elecciones de mayo, con respaldo del 60% de la dirección."
+     "titular": "El narco gallego, fuera de control: “Está más activo que nunca”",
+     "url": "https://elpais.com/espana/2026-12-13/el-narco-gallego-fuera-de-control-esta-mas-activo-que-nunca.html",
+     "seccion": "España",
+     "resumen": "La presión policial en el Estrecho devuelve la atención al narcotráfico gallego, donde la detención de Sito Miñanco sería solo una parte del problema."
+    },
+    {
+     "titular": "Los bebés y las personas mayores sucumben al invierno en Gaza: “Me dijeron que mi hijo había muerto, que su cuerpo se había congelado”",
+     "url": "https://elpais.com/planeta-futuro/2026-12-13/los-bebes-y-las-personas-mayores-sucumben-al-invierno-en-gaza-me-dijeron-que-mi-hijo-habia-muerto-que-su-cuerpo-se-habia-congelado.html",
+     "seccion": "Franja Gaza",
+     "resumen": "Al menos 18 palestinos han muerto desde noviembre por el frío en Gaza, donde el 65% de la población vive en tiendas pese al alto el fuego."
+    },
+    {
+     "titular": "Trabajadores y pobres: “Estamos pendientes de cada céntimo”",
+     "url": "https://elpais.com/sociedad/2026-12-13/trabajadores-y-pobres-estamos-pendientes-de-cada-centimo.html",
+     "seccion": "Pobreza",
+     "resumen": "Reportaje sobre trabajadores pobres en España, donde tener empleo no garantiza cubrir las necesidades básicas."
     }
    ]
   },
   {
    "medio": "elmundo",
    "nombre": "El Mundo",
-   "resumen": "Destaca el discurso de Puigdemont y lo enmarca con varios textos de opinión críticos con su regreso. Da peso a la política de Vox y el PP y a sucesos internacionales como Serbia, Cuba y Venezuela.",
+   "resumen": "Destaca la política nacional, con el fondo del PSOE y el coste de los presupuestos de Feijóo, y la proyección de Vox en Europa. Mantiene un peso notable de deportes y de temas de servicio.",
    "noticias": [
     {
-     "titular": "Puigdemont reivindica su \"victoria\" tras regresar a España, defiende el 1-O como \"legal\" y promete \"retomar el combate por la independencia\"",
-     "url": "https://www.elmundo.es/cataluna/2026/12/12/6b1c417921efa0e7088b4576.html",
-     "seccion": "Carles Puigdemont",
-     "resumen": "Puigdemont, desde el Parlament, habla de 'victoria', defiende el 1-O como legal y anuncia retomar la lucha por la independencia."
+     "titular": "El PSOE cuenta con un 'colchón' de seis millones para rescatar a sus contratados que pierdan ahora cargos públicos tras el 29-N",
+     "url": "https://www.elmundo.es/espana/2026/12/12/6b1d3752fc6c8341538b458a.html",
+     "seccion": "PSOE",
+     "resumen": "El PSOE reserva unos seis millones para recolocar o indemnizar a sus contratados que pierdan cargos públicos tras el 29-N, provisión que el Tribunal de Cuentas critica por su tamaño."
     },
     {
-     "titular": "Una enorme explosión en una fábrica de explosivos en Serbia deja al menos 11 muertos y 1.700 heridos y se investiga un posible sabotaje vinculado a la guerra de Ucrania",
-     "url": "https://www.elmundo.es/internacional/2026/12/12/6b1cebd721efa09f7c8b4580.html",
-     "seccion": "Serbia",
-     "resumen": "La explosión en la fábrica Prva Iskra deja al menos 11 muertos y unos 1.700 heridos; se investiga un posible sabotaje vinculado a la guerra de Ucrania."
+     "titular": "El rechazo de Defensa al submarino S82 de Navantia endosa 1.000 millones extra de déficit para las primeras cuentas de Feijóo",
+     "url": "https://www.elmundo.es/economia/empresas/2026/12/13/6b1a737021efa089798b4570.html",
+     "seccion": "Defensa",
+     "resumen": "La Armada rechaza el submarino S82 de Navantia, lo que añadiría cerca de 1.000 millones de déficit a los primeros presupuestos de Feijóo."
     },
     {
-     "titular": "Abascal apuesta por un \"cambio tranquilo\" en España y una Europa con \"decisión\"",
-     "url": "https://www.elmundo.es/espana/2026/12/12/6b1d9fcde9cf4ab5508b458b.html",
-     "seccion": "Santiago Abascal Conde",
-     "resumen": "Abascal, en el congreso de Meloni en Roma, plantea un 'cambio tranquilo' en España y una Europa con más decisión."
+     "titular": "Dos mensajes en 48 horas contra el \"cordón del miedo\": Vox presiona al PP para cambiar las alianzas de España en Europa",
+     "url": "https://www.elmundo.es/espana/2026/12/13/6b1d7d3be85eced1338b45a0.html",
+     "seccion": "Vox",
+     "resumen": "Vox y su fundación Disenso piden cambiar las alianzas europeas del PP con una mayoría que incluya a Meloni y Le Pen."
     },
     {
      "titular": "Álvarez de Toledo vincula el levantamiento de las sanciones a Delcy Rodríguez con la liberación de los presos políticos",
      "url": "https://www.elmundo.es/espana/2026/12/12/6b1d8758e4d4d87b018b458b.html",
      "seccion": "Cayetana Álvarez de Toledo",
-     "resumen": "Álvarez de Toledo condiciona el levantamiento de sanciones en Venezuela a la liberación de presos políticos."
+     "resumen": "Álvarez de Toledo condiciona el levantamiento de sanciones a Delcy Rodríguez a la liberación de presos políticos en Venezuela."
     },
     {
-     "titular": "EEUU tiene lista una operación militar contra la cúpula cubana a la espera de la orden presidencial, según 'The Atlantic': \"Necesita urgentemente una victoria\"",
-     "url": "https://www.elmundo.es/internacional/2026/12/12/6b1d6dbbe85ececd0b8b459f.html",
-     "seccion": "Cuba",
-     "resumen": "Según The Atlantic, EEUU tendría lista una operación militar contra la cúpula cubana pendiente de la orden presidencial."
+     "titular": "Una enorme explosión en una fábrica de explosivos en Serbia deja al menos 11 muertos y 1.800 heridos y se investiga un posible sabotaje vinculado a la guerra de Ucrania",
+     "url": "https://www.elmundo.es/internacional/2026/12/12/6b1cebd721efa09f7c8b4580.html",
+     "seccion": "Serbia",
+     "resumen": "Una explosión en una fábrica de explosivos en Serbia deja al menos 11 muertos y 1.800 heridos; se investiga un posible sabotaje."
     },
     {
-     "titular": "Carlos Cuerpo viaja \"en representación\" de Sánchez a la única reunión del G20 de todo el año a la que Trump les ha invitado",
-     "url": "https://www.elmundo.es/economia/2026/12/12/6b1d25e2e4d4d8146e8b45a2.html",
-     "seccion": "Artículos Carlos Segovia",
-     "resumen": "Carlos Cuerpo acude al G20 en representación de Sánchez, con Trump como anfitrión de la única reunión del año a la que está invitado."
+     "titular": "De la China que fabricaba para Occidente a la que desafía su hegemonía: 25 años del gran vuelco al comercio mundial",
+     "url": "https://www.elmundo.es/economia/2026/12/12/6b1c3cf521efa0e7088b456f.html",
+     "seccion": "China",
+     "resumen": "Se cumplen 25 años del ingreso de China en la OMC y de su paso a desafiar la hegemonía occidental en sectores estratégicos."
     },
     {
-     "titular": "El dictador Daniel Ortega, hospitalizado en estado grave, según medios independientes",
-     "url": "https://www.elmundo.es/internacional/2026/12/12/6b1d1fc3e4d4d8095d8b456f.html",
-     "seccion": "",
-     "resumen": "Daniel Ortega está hospitalizado en estado grave según medios independientes, tras signos de deterioro visibles desde hace un mes."
+     "titular": "Un invitado incómodo en el corazón del federalismo alemán",
+     "url": "https://www.elmundo.es/internacional/2026/12/12/6b1c2aeae4d4d8806e8b4577.html",
+     "seccion": "Alemania",
+     "resumen": "La elección de un candidato ultraderechista en Sajonia-Anhalt traslada el bloqueo a las relaciones entre gobiernos alemanes."
     }
    ]
   },
   {
    "medio": "abc",
    "nombre": "ABC",
-   "resumen": "Abre con el regreso de Puigdemont y sus reacciones políticas, y añade bastante cobertura deportiva (tenis, fútbol) y de Oriente Medio. Incluye también la crisis del Gobierno belga y el accidente de Orense.",
+   "resumen": "Mezcla temas de seguridad y de sociedad con una agenda más variada, con foco en Cataluña y en el País Vasco. Incluye también crónicas de tendencias y de cultura.",
    "noticias": [
     {
-     "titular": "Abascal promete un cambio político «profundo pero tranquilo»: «No nos votaron simplemente para ocupar un sitio»",
-     "url": "https://www.abc.es/espana/abascal-promete-cambio-politico-profundo-tranquilo-votaron-20261212201341-nt.html",
+     "titular": "Puigdemont solo es un problema para Cataluña",
+     "url": "https://www.abc.es/opinion/editorial-puigdemont-solo-problema-cataluna-20261212190143-nt.html",
      "seccion": "",
-     "resumen": "Abascal, en Roma, promete un cambio de rumbo 'profundo pero tranquilo' y reclama que no fue votado solo para ocupar un sitio."
+     "resumen": "Opinión sobre el regreso de Puigdemont, que sostiene que la impunidad concedida ha sido el resultado de los mandatos de Sánchez."
     },
     {
-     "titular": "Juan del Val, contundente sobre el regreso de Puigdemont a España: «Es la humillación que Pedro Sánchez provocó al Estado por siete votos»",
-     "url": "https://www.abc.es/play/television/noticias/juan-val-contundente-sobre-regreso-puigdemont-espana-20261212202136-nt.html",
+     "titular": "Trump usa la idea del «estado 51» para negociar un pacto duradero con Venezuela",
+     "url": "https://www.abc.es/internacional/trump-usa-idea-estado-negociar-pacto-duradero-20261213022526-nt.html",
      "seccion": "",
-     "resumen": "Juan del Val critica el regreso de Puigdemont como consecuencia de la amnistía que aplicó el Supremo."
+     "resumen": "Trump plantea la idea de Venezuela como 'estado 51' para que los acuerdos con Caracas sigan vigentes tras su mandato, según fuentes consultadas por ABC."
     },
     {
-     "titular": "Al menos once muertos y 1.770 heridos por la explosión de un complejo industrial de defensa en Serbia",
-     "url": "https://www.abc.es/internacional/varios-muertos-700-heridos-explosion-complejo-industrial-20261212093512-nt.html",
+     "titular": "Cae Jang Joe, Cabeza de Serpiente, el mayor traficante de personas de Asia",
+     "url": "https://www.abc.es/espana/madrid/vuelta-operacion-inmigrantes-asiaticos-20261212011433-nt.html",
      "seccion": "",
-     "resumen": "Once muertos y más de 1.770 heridos en la explosión de la fábrica Prva Iskra, en Baric, cerca de Belgrado."
+     "resumen": "La policía desarticula la red de Jang Joe, señalado como el mayor traficante de personas de Asia, a partir de documentos falsos detectados en Barajas."
     },
     {
-     "titular": "El Rey de Bélgica acepta la dimisión del primer ministro tras el fracaso de la negociación del presupuesto",
-     "url": "https://www.abc.es/internacional/primer-ministro-belga-vuelve-presentar-dimision-ante-20261212131824-nt.html",
+     "titular": "El mecanismo de la intolerancia, por Jon Echeverría",
+     "url": "https://www.abc.es/opinion/jon-echeverria-mecanismo-20261213185802-nt.html",
      "seccion": "",
-     "resumen": "El primer ministro belga, Bart De Wever, presenta su dimisión al Rey tras no lograr acuerdo sobre el presupuesto con su coalición."
+     "resumen": "Opinión sobre la coacción que sufren quienes disienten en el País Vasco, donde pensar distinto y no esconderlo tiene consecuencias."
     },
     {
-     "titular": "Miles de personas participan en manifestaciones de apoyo y rechazo al nuevo gobierno de Israel",
-     "url": "https://www.abc.es/internacional/miles-personas-participan-manifestaciones-apoyo-rechazo-nuevo-20261212204940-nt.html",
+     "titular": "Med Emre: así se evitó un nuevo Prestige en el Mediterráneo",
+     "url": "https://www.abc.es/espana/baleares/med-emre-evito-nuevo-prestige-mediterraneo-20261213022432-nt.html",
      "seccion": "",
-     "resumen": "Gadi Eisenkot se convierte en primer ministro de Israel tras una investidura con 58 votos a favor y 50 en contra, y provoca manifestaciones de apoyo y rechazo."
+     "resumen": "Relato de cómo se evitó un nuevo Prestige con el hundimiento del petrolero Med Emre en el Mediterráneo."
     },
     {
-     "titular": "Álvarez de Toledo vincula la liberación de los presos políticos venezolanos al levantamiento de sanciones",
-     "url": "https://www.abc.es/espana/alvarez-toledo-exige-fecha-elecciones-venezuela-junto-20261212202514-nt.html",
+     "titular": "¿El aborto como método anticonceptivo? En la mitad de los embarazos no se usó protección",
+     "url": "https://www.abc.es/sociedad/aborto-metodo-anticonceptivo-mitad-embarazos-uso-proteccion-20261213022444-nt.html",
      "seccion": "",
-     "resumen": "Álvarez de Toledo se reúne con Machado en Caracas y pide fecha electoral para el año que viene y vincula la amnistía a presos venezolanos."
+     "resumen": "Datos oficiales: casi la mitad de los abortos voluntarios del año pasado en España se hicieron sin método anticonceptivo previo, 53.264 de 107.824."
     },
     {
-     "titular": "Encuentran la avioneta caída al mar en Oia a 70 metros de profundidad, con sus tres ocupantes en el interior",
-     "url": "https://www.abc.es/espana/galicia/encuentran-avioneta-caida-mar-oia-metros-profundidad-20261212183629-nt.html",
+     "titular": "A Illa y al PSC se les funde el chip",
+     "url": "https://www.abc.es/economia/maria-jesus-perez-illa-psc-funde-chip-20261213022807-nt.html",
      "seccion": "",
-     "resumen": "La avioneta caída en Oia (Pontevedra) se localiza a 70 metros de profundidad con sus tres ocupantes dentro."
+     "resumen": "Crítica al Gobierno catalán por su programa de chips tras una inversión de 115,7 millones autorizada en junio."
     }
    ]
   },
   {
    "medio": "lavanguardia",
    "nombre": "La Vanguardia",
-   "resumen": "Dedica la portada principalmente a la vuelta de Puigdemont en formato en directo y galería de imágenes, con atención a su acto en Amer. Mantiene también la información sobre Serbia y la política de Vox a nivel europeo.",
+   "resumen": "Prioriza la política europea, con el ascenso de la ultraderecha, y el retorno de Puigdemont. También sigue el caso Andic y la economía laboral.",
    "noticias": [
     {
-     "titular": "Puigdemont vuelve a España, el regreso a Catalunya en directo | Puigdemont se da un baño de masas en Amer, su pueblo natal",
-     "url": "https://www.lavanguardia.com/politica/20261212/11706432/llegada-carles-puigdemont-barcelona-catalunya-amnistia-actos-reacciones-ultima-hora-hoy-en-directo.html",
-     "seccion": "Política",
-     "resumen": "Crónica en directo de la llegada de Puigdemont a Catalunya, con el baño de masas en Amer, su pueblo natal."
-    },
-    {
-     "titular": "Puigdemont reivindica la legalidad del 1-O y llama a recuperar la mayoría independentista",
-     "url": "https://www.lavanguardia.com/politica/20261212/11706852/puigdemont-reivindica-legalidad-1-llama-recuperar-mayoria-independentista-retorno.html",
-     "seccion": "Política",
-     "resumen": "Puigdemont reivindica la legalidad del 1-O y pide recuperar la mayoría independentista ante los manifestantes."
-    },
-    {
-     "titular": "El PP y Vox cargan contra el regreso de Puigdemont y la Ley de Amnistía",
-     "url": "https://www.lavanguardia.com/politica/20261212/11706857/pp-vox-cargan-regreso-puigdemont-ley-amnistia.html",
-     "seccion": "Política",
-     "resumen": "PP y Vox censuran el regreso de Puigdemont y la Ley de Amnistía, y hablan de impunidad a cambio de investiduras."
-    },
-    {
-     "titular": "Al menos once muertos y 1.600 heridos en una serie de explosiones en una fábrica de armas en Serbia",
-     "url": "https://www.lavanguardia.com/internacional/20261212/11706716/potente-explosion-sacude-zona-industrial-serbia.html",
+     "titular": "La ultraderecha que ya está moldeando Europa",
+     "url": "https://www.lavanguardia.com/internacional/20261213/11706896/ultraderecha-esta-moldeaando-europa.html",
      "seccion": "Internacional",
-     "resumen": "Once muertos y 1.600 heridos en explosiones en una fábrica de armas en Serbia; no se descarta sabotaje."
+     "resumen": "La mayor presencia institucional de fuerzas ultras en Europa podría dificultar el gobierno de la UE."
     },
     {
      "titular": "Abascal invoca un eje Roma-Madrid-París para refundar Europa",
      "url": "https://www.lavanguardia.com/internacional/20261212/11706950/abascal-invoca-eje-roma-madrid-paris-refundar-europa.html",
      "seccion": "Internacional",
-     "resumen": "Abascal propone un eje Roma-Madrid-París para refundar Europa, pero no se espera su pronto regreso al grupo conservador europeo."
+     "resumen": "Abascal propone un eje Roma-Madrid-París en la fiesta de Hermanos de Italia, aunque su regreso al grupo conservador europeo no es inminente."
+    },
+    {
+     "titular": "Marine Le Pen entierra el eje francoalemán",
+     "url": "https://www.lavanguardia.com/internacional/20261213/11706934/marine-le-pen-entierra-eje-francoaleman.html",
+     "seccion": "Internacional",
+     "resumen": "Le Pen rechaza el tándem franco-alemán y acusa a la UE de favorecer los intereses de Alemania."
+    },
+    {
+     "titular": "Puigdemont reivindica el 1-O y recupera la retórica del ‘procés’ en su retorno",
+     "url": "https://www.lavanguardia.com/politica/20261212/11707017/puigdemont-reivindica-1-recupera-retorica-proces-retorno.html",
+     "seccion": "Política",
+     "resumen": "Puigdemont reivindica el 1-O y el discurso del procés en su regreso, y apela a la unidad del independentismo."
     },
     {
      "titular": "Pasqual Maragall, en estado grave",
@@ -494,10 +189,22 @@
      "resumen": "Pasqual Maragall está en estado grave en casa con su familia, que pide respeto a su intimidad."
     },
     {
-     "titular": "Vox juega fuerte",
-     "url": "https://www.lavanguardia.com/politica/20261212/11706433/vox-juega-fuerte.html",
+     "titular": "¿Tuvo la izquierda alguna posibilidad el 29-N?",
+     "url": "https://www.lavanguardia.com/politica/20261213/11705255/tuvo-izquierda-posibilidad-29-n.html",
      "seccion": "Política",
-     "resumen": "Vox quiere que sus ideas sobre Europa estén en el centro del nuevo Gobierno."
+     "resumen": "Análisis: si la izquierda hubiera concentrado su voto útil, podría haber recortado la mayoría de la derecha el 29-N."
+    },
+    {
+     "titular": "Caso Andic, dos años bajo el foco",
+     "url": "https://www.lavanguardia.com/local/barcelona/20261213/11706952/caso-andic-dos-anos-foco.html",
+     "seccion": "Barcelona",
+     "resumen": "Dos años después de la muerte de Andic, la jueza de Martorell retoma las declaraciones en la instrucción del caso."
+    },
+    {
+     "titular": "El auge tecnológico obligará a España a redefinir su mercado laboral en cinco años",
+     "url": "https://www.lavanguardia.com/economia/20261213/11706923/ia-2031.html",
+     "seccion": "Economía",
+     "resumen": "El auge tecnológico obligará a España a redefinir su mercado laboral, con salarios que podrían caer a menos de la mitad del PIB."
     }
    ]
   }

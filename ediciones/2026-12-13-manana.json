@@ -1,0 +1,212 @@
+{
+ "fecha": "2026-12-13",
+ "franja": "mañana",
+ "generada": "2026-12-13T07:40+01:00",
+ "con_ia": true,
+ "resumen_dia": "Las portadas coinciden en la agenda política tras las elecciones del 29-N: el posible nuevo Gobierno y la influencia de Vox y la ultraderecha en Europa, así como el regreso de Puigdemont a Cataluña. Internacionalmente destacan la presión de Estados Unidos sobre Cuba, la situación en Israel tras el relevo en el Gobierno y la crisis humanitaria en Gaza. También aparecen el caso del narcotraficante Sito Miñanco y el estado de salud de Pasqual Maragall.</resumen_dia>\n<parameter name=\"temas_comunes\">[{\"titulo\": \"Vox, PP y la ultraderecha en Europa\", \"resumen\": \"Vox busca influir en las alianzas europeas y el PP y Vox debaten la llamada 'prioridad nacional' y la política migratoria de un futuro Gobierno. Varios diarios siguen la proyección internacional de estas fuerzas.\", \"medios\": [{\"medio\": \"elpais\", \"enfoque\": \"Subraya el posible encaje legal de la 'remigración' en la normativa europea de retorno y el temor de la población extranjera ante un futuro Gobierno con Vox.\", \"ids\": [\"elpais-0\", \"elpais-1\", \"elpais-11\"]}, {\"medio\": \"elmundo\", \"enfoque\": \"Enfoca la presión de Vox para cambiar las alianzas europeas y el congreso del partido de Meloni, con Abascal como protagonista.\", \"ids\": [\"elmundo-3\", \"elmundo-7\"]}, {\"medio\": \"lavanguardia\", \"enfoque\": \"Destaca la mayor presencia institucional de la ultraderecha en Europa y el eje Roma-Madrid-París que plantea Abascal.\", \"ids\": [\"lavanguardia-0\", \"lavanguardia-1\", \"lavanguardia-2\"]}]}, {\"titulo\": \"Regreso de Puigdemont a Cataluña\", \"resumen\": \"Carles Puigdemont ha regresado a Cataluña y ha reivindicado el 1-O en su vuelta. Dos diarios siguen su llegada y su mensaje político.\", \"medios\": [{\"medio\": \"elmundo\", \"enfoque\": \"Lo presenta como un balance de la impunidad en el marco de los mandatos de Sánchez, en un artículo de opinión de ABC que se suma a la discusión.\", \"ids\": [\"abc-16\"]}, {\"medio\": \"lavanguardia\", \"enfoque\": \"Recoge el vuelo de retorno, su parada en Sant Just Desvern y su discurso de reivindicación del procés.\", \"ids\": [\"lavanguardia-6\", \"lavanguardia-7\", \"lavanguardia-8\"]}]}, {\"titulo\": \"Cuba y la presión de Estados Unidos\", \"resumen\": \"Trump no descarta una acción en Cuba en un futuro no muy lejano y el presidente cubano responde que no se rendirá, aunque defiende el diálogo.\", \"medios\": [{\"medio\": \"elpais\", \"enfoque\": \"Recoge tanto las palabras de Trump, que descarta una intervención inminente, como la respuesta de Díaz-Canel.\", \"ids\": [\"elpais-3\", \"elpais-4\"]}]}, {\"titulo\": \"Caso Sito Miñanco y narcotráfico\", \"resumen\": \"La detención de Sito Miñanco vuelve a poner el foco en el narcotráfico en Galicia y en el Estrecho.\", \"medios\": [{\"medio\": \"elpais\", \"enfoque\": \"Presenta el narcotráfico gallego como un ecosistema difícil de combatir, con la detención como punta del iceberg.\", \"ids\": [\"elpais-2\"]}, {\"medio\": \"elmundo\", \"enfoque\": \"Ofrece el perfil de Miñanco a través de investigadores y abogados que lo siguen desde 1983.\", \"ids\": [\"elmundo-2\"]}]}, {\"titulo\": \"Pasqual Maragall, en estado grave\", \"resumen\": \"El expresident de la Generalitat, enfermo de Alzhéimer, empeora y permanece en casa con su familia.\", \"medios\": [{\"medio\": \"elmundo\", \"enfoque\": \"Recoge el empeoramento y el comunicado de la familia pidiendo respeto a su intimidad.\", \"ids\": [\"elmundo-5\"]}, {\"medio\": \"lavanguardia\", \"enfoque\": \"Destaca el estado grave y la petición de la familia de respeto a su intimidad.\", \"ids\": [\"lavanguardia-5\"]}]}, {\"titulo\": \"Crisis de Gaza y el invierno en la Franja\", \"resumen\": \"Al menos 18 palestinos han muerto desde noviembre por las condiciones de vida en Gaza, mientras Israel mantiene bloqueada la reconstrucción.\", \"medios\": [{\"medio\": \"elpais\", \"enfoque\": \"Pone el acento en el sufrimiento de la población desplazada y en el bloqueo israelí a la reconstrucción.\", \"ids\": [\"elpais-17\"]}]}]",
+ "temas_comunes": [],
+ "medios": [
+  {
+   "medio": "elpais",
+   "nombre": "El País",
+   "resumen": "Prioriza la política migratoria y la posible llegada de Vox a un futuro Gobierno, junto con temas internacionales como Cuba y Gaza. Incluye también reportajes sociales sobre pobreza y el narcotráfico gallego.",
+   "noticias": [
+    {
+     "titular": "El PP busca encaje legal a la “remigración” de Vox en el nuevo reglamento europeo de retorno",
+     "url": "https://elpais.com/espana/2026-12-13/el-pp-busca-encaje-legal-a-la-remigracion-de-vox-en-el-nuevo-reglamento-europeo-de-retorno.html",
+     "seccion": "España",
+     "resumen": "El PP buscaría encaje legal a la 'remigración' de Vox en la normativa europea de retorno, que no ampara las deportaciones indiscriminadas."
+    },
+    {
+     "titular": "Inmigrantes entre la confianza y el miedo: “No podrán hacer lo que quieran, las calles son del pueblo todavía”",
+     "url": "https://elpais.com/espana/2026-12-13/inmigrantes-entre-la-confianza-y-el-miedo-no-podran-hacer-lo-que-quieran-las-calles-son-del-pueblo-todavia.html",
+     "seccion": "España",
+     "resumen": "Parte de la población extranjera teme que se cumplan las promesas xenófobas de un nuevo Gobierno, aunque confía en que el día a día en el poder lo limite."
+    },
+    {
+     "titular": "Trump sobre una posible acción militar contra Cuba: “Todavía no he pensado en eso”, pero “algo sucederá en un futuro no muy lejano”",
+     "url": "https://elpais.com/us/2026-12-13/trump-sobre-una-posible-accion-militar-contra-cuba-todavia-no-he-pensado-en-eso-pero-algo-sucedera-en-un-futuro-no-muy-lejano.html",
+     "seccion": "Estados Unidos",
+     "resumen": "Trump descarta por ahora una acción militar inminente contra Cuba, pero anticipa un desenlace próximo por el colapso económico de la isla."
+    },
+    {
+     "titular": "Díaz-Canel ante el plan de intervención de Estados Unidos en Cuba: “Ninguna fuerza del mundo podrá ser capaz de vencernos”",
+     "url": "https://elpais.com/us/2026-12-13/diaz-canel-ante-el-plan-de-intervencion-de-estados-unidos-en-cuba-ninguna-fuerza-del-mundo-podra-ser-capaz-de-vencernos.html",
+     "seccion": "América",
+     "resumen": "Díaz-Canel afirma que Cuba no se rendirá ante una intervención militar y reclama mantener la vía del diálogo."
+    },
+    {
+     "titular": "El narco gallego, fuera de control: “Está más activo que nunca”",
+     "url": "https://elpais.com/espana/2026-12-13/el-narco-gallego-fuera-de-control-esta-mas-activo-que-nunca.html",
+     "seccion": "España",
+     "resumen": "La presión policial en el Estrecho devuelve la atención al narcotráfico gallego, donde la detención de Sito Miñanco sería solo una parte del problema."
+    },
+    {
+     "titular": "Los bebés y las personas mayores sucumben al invierno en Gaza: “Me dijeron que mi hijo había muerto, que su cuerpo se había congelado”",
+     "url": "https://elpais.com/planeta-futuro/2026-12-13/los-bebes-y-las-personas-mayores-sucumben-al-invierno-en-gaza-me-dijeron-que-mi-hijo-habia-muerto-que-su-cuerpo-se-habia-congelado.html",
+     "seccion": "Franja Gaza",
+     "resumen": "Al menos 18 palestinos han muerto desde noviembre por el frío en Gaza, donde el 65% de la población vive en tiendas pese al alto el fuego."
+    },
+    {
+     "titular": "Trabajadores y pobres: “Estamos pendientes de cada céntimo”",
+     "url": "https://elpais.com/sociedad/2026-12-13/trabajadores-y-pobres-estamos-pendientes-de-cada-centimo.html",
+     "seccion": "Pobreza",
+     "resumen": "Reportaje sobre trabajadores pobres en España, donde tener empleo no garantiza cubrir las necesidades básicas."
+    }
+   ]
+  },
+  {
+   "medio": "elmundo",
+   "nombre": "El Mundo",
+   "resumen": "Destaca la política nacional, con el fondo del PSOE y el coste de los presupuestos de Feijóo, y la proyección de Vox en Europa. Mantiene un peso notable de deportes y de temas de servicio.",
+   "noticias": [
+    {
+     "titular": "El PSOE cuenta con un 'colchón' de seis millones para rescatar a sus contratados que pierdan ahora cargos públicos tras el 29-N",
+     "url": "https://www.elmundo.es/espana/2026/12/12/6b1d3752fc6c8341538b458a.html",
+     "seccion": "PSOE",
+     "resumen": "El PSOE reserva unos seis millones para recolocar o indemnizar a sus contratados que pierdan cargos públicos tras el 29-N, provisión que el Tribunal de Cuentas critica por su tamaño."
+    },
+    {
+     "titular": "El rechazo de Defensa al submarino S82 de Navantia endosa 1.000 millones extra de déficit para las primeras cuentas de Feijóo",
+     "url": "https://www.elmundo.es/economia/empresas/2026/12/13/6b1a737021efa089798b4570.html",
+     "seccion": "Defensa",
+     "resumen": "La Armada rechaza el submarino S82 de Navantia, lo que añadiría cerca de 1.000 millones de déficit a los primeros presupuestos de Feijóo."
+    },
+    {
+     "titular": "Dos mensajes en 48 horas contra el \"cordón del miedo\": Vox presiona al PP para cambiar las alianzas de España en Europa",
+     "url": "https://www.elmundo.es/espana/2026/12/13/6b1d7d3be85eced1338b45a0.html",
+     "seccion": "Vox",
+     "resumen": "Vox y su fundación Disenso piden cambiar las alianzas europeas del PP con una mayoría que incluya a Meloni y Le Pen."
+    },
+    {
+     "titular": "Álvarez de Toledo vincula el levantamiento de las sanciones a Delcy Rodríguez con la liberación de los presos políticos",
+     "url": "https://www.elmundo.es/espana/2026/12/12/6b1d8758e4d4d87b018b458b.html",
+     "seccion": "Cayetana Álvarez de Toledo",
+     "resumen": "Álvarez de Toledo condiciona el levantamiento de sanciones a Delcy Rodríguez a la liberación de presos políticos en Venezuela."
+    },
+    {
+     "titular": "Una enorme explosión en una fábrica de explosivos en Serbia deja al menos 11 muertos y 1.800 heridos y se investiga un posible sabotaje vinculado a la guerra de Ucrania",
+     "url": "https://www.elmundo.es/internacional/2026/12/12/6b1cebd721efa09f7c8b4580.html",
+     "seccion": "Serbia",
+     "resumen": "Una explosión en una fábrica de explosivos en Serbia deja al menos 11 muertos y 1.800 heridos; se investiga un posible sabotaje."
+    },
+    {
+     "titular": "De la China que fabricaba para Occidente a la que desafía su hegemonía: 25 años del gran vuelco al comercio mundial",
+     "url": "https://www.elmundo.es/economia/2026/12/12/6b1c3cf521efa0e7088b456f.html",
+     "seccion": "China",
+     "resumen": "Se cumplen 25 años del ingreso de China en la OMC y de su paso a desafiar la hegemonía occidental en sectores estratégicos."
+    },
+    {
+     "titular": "Un invitado incómodo en el corazón del federalismo alemán",
+     "url": "https://www.elmundo.es/internacional/2026/12/12/6b1c2aeae4d4d8806e8b4577.html",
+     "seccion": "Alemania",
+     "resumen": "La elección de un candidato ultraderechista en Sajonia-Anhalt traslada el bloqueo a las relaciones entre gobiernos alemanes."
+    }
+   ]
+  },
+  {
+   "medio": "abc",
+   "nombre": "ABC",
+   "resumen": "Mezcla temas de seguridad y de sociedad con una agenda más variada, con foco en Cataluña y en el País Vasco. Incluye también crónicas de tendencias y de cultura.",
+   "noticias": [
+    {
+     "titular": "Puigdemont solo es un problema para Cataluña",
+     "url": "https://www.abc.es/opinion/editorial-puigdemont-solo-problema-cataluna-20261212190143-nt.html",
+     "seccion": "",
+     "resumen": "Opinión sobre el regreso de Puigdemont, que sostiene que la impunidad concedida ha sido el resultado de los mandatos de Sánchez."
+    },
+    {
+     "titular": "Trump usa la idea del «estado 51» para negociar un pacto duradero con Venezuela",
+     "url": "https://www.abc.es/internacional/trump-usa-idea-estado-negociar-pacto-duradero-20261213022526-nt.html",
+     "seccion": "",
+     "resumen": "Trump plantea la idea de Venezuela como 'estado 51' para que los acuerdos con Caracas sigan vigentes tras su mandato, según fuentes consultadas por ABC."
+    },
+    {
+     "titular": "Cae Jang Joe, Cabeza de Serpiente, el mayor traficante de personas de Asia",
+     "url": "https://www.abc.es/espana/madrid/vuelta-operacion-inmigrantes-asiaticos-20261212011433-nt.html",
+     "seccion": "",
+     "resumen": "La policía desarticula la red de Jang Joe, señalado como el mayor traficante de personas de Asia, a partir de documentos falsos detectados en Barajas."
+    },
+    {
+     "titular": "El mecanismo de la intolerancia, por Jon Echeverría",
+     "url": "https://www.abc.es/opinion/jon-echeverria-mecanismo-20261213185802-nt.html",
+     "seccion": "",
+     "resumen": "Opinión sobre la coacción que sufren quienes disienten en el País Vasco, donde pensar distinto y no esconderlo tiene consecuencias."
+    },
+    {
+     "titular": "Med Emre: así se evitó un nuevo Prestige en el Mediterráneo",
+     "url": "https://www.abc.es/espana/baleares/med-emre-evito-nuevo-prestige-mediterraneo-20261213022432-nt.html",
+     "seccion": "",
+     "resumen": "Relato de cómo se evitó un nuevo Prestige con el hundimiento del petrolero Med Emre en el Mediterráneo."
+    },
+    {
+     "titular": "¿El aborto como método anticonceptivo? En la mitad de los embarazos no se usó protección",
+     "url": "https://www.abc.es/sociedad/aborto-metodo-anticonceptivo-mitad-embarazos-uso-proteccion-20261213022444-nt.html",
+     "seccion": "",
+     "resumen": "Datos oficiales: casi la mitad de los abortos voluntarios del año pasado en España se hicieron sin método anticonceptivo previo, 53.264 de 107.824."
+    },
+    {
+     "titular": "A Illa y al PSC se les funde el chip",
+     "url": "https://www.abc.es/economia/maria-jesus-perez-illa-psc-funde-chip-20261213022807-nt.html",
+     "seccion": "",
+     "resumen": "Crítica al Gobierno catalán por su programa de chips tras una inversión de 115,7 millones autorizada en junio."
+    }
+   ]
+  },
+  {
+   "medio": "lavanguardia",
+   "nombre": "La Vanguardia",
+   "resumen": "Prioriza la política europea, con el ascenso de la ultraderecha, y el retorno de Puigdemont. También sigue el caso Andic y la economía laboral.",
+   "noticias": [
+    {
+     "titular": "La ultraderecha que ya está moldeando Europa",
+     "url": "https://www.lavanguardia.com/internacional/20261213/11706896/ultraderecha-esta-moldeaando-europa.html",
+     "seccion": "Internacional",
+     "resumen": "La mayor presencia institucional de fuerzas ultras en Europa podría dificultar el gobierno de la UE."
+    },
+    {
+     "titular": "Abascal invoca un eje Roma-Madrid-París para refundar Europa",
+     "url": "https://www.lavanguardia.com/internacional/20261212/11706950/abascal-invoca-eje-roma-madrid-paris-refundar-europa.html",
+     "seccion": "Internacional",
+     "resumen": "Abascal propone un eje Roma-Madrid-París en la fiesta de Hermanos de Italia, aunque su regreso al grupo conservador europeo no es inminente."
+    },
+    {
+     "titular": "Marine Le Pen entierra el eje francoalemán",
+     "url": "https://www.lavanguardia.com/internacional/20261213/11706934/marine-le-pen-entierra-eje-francoaleman.html",
+     "seccion": "Internacional",
+     "resumen": "Le Pen rechaza el tándem franco-alemán y acusa a la UE de favorecer los intereses de Alemania."
+    },
+    {
+     "titular": "Puigdemont reivindica el 1-O y recupera la retórica del ‘procés’ en su retorno",
+     "url": "https://www.lavanguardia.com/politica/20261212/11707017/puigdemont-reivindica-1-recupera-retorica-proces-retorno.html",
+     "seccion": "Política",
+     "resumen": "Puigdemont reivindica el 1-O y el discurso del procés en su regreso, y apela a la unidad del independentismo."
+    },
+    {
+     "titular": "Pasqual Maragall, en estado grave",
+     "url": "https://www.lavanguardia.com/politica/20261212/11706835/maragall-grave.html",
+     "seccion": "Política",
+     "resumen": "Pasqual Maragall está en estado grave en casa con su familia, que pide respeto a su intimidad."
+    },
+    {
+     "titular": "¿Tuvo la izquierda alguna posibilidad el 29-N?",
+     "url": "https://www.lavanguardia.com/politica/20261213/11705255/tuvo-izquierda-posibilidad-29-n.html",
+     "seccion": "Política",
+     "resumen": "Análisis: si la izquierda hubiera concentrado su voto útil, podría haber recortado la mayoría de la derecha el 29-N."
+    },
+    {
+     "titular": "Caso Andic, dos años bajo el foco",
+     "url": "https://www.lavanguardia.com/local/barcelona/20261213/11706952/caso-andic-dos-anos-foco.html",
+     "seccion": "Barcelona",
+     "resumen": "Dos años después de la muerte de Andic, la jueza de Martorell retoma las declaraciones en la instrucción del caso."
+    },
+    {
+     "titular": "El auge tecnológico obligará a España a redefinir su mercado laboral en cinco años",
+     "url": "https://www.lavanguardia.com/economia/20261213/11706923/ia-2031.html",
+     "seccion": "Economía",
+     "resumen": "El auge tecnológico obligará a España a redefinir su mercado laboral, con salarios que podrían caer a menos de la mitad del PIB."
+    }
+   ]
+  }
+ ]
+}
