@@ -1,210 +1,478 @@
 {
  "fecha": "2026-12-13",
- "franja": "mañana",
- "generada": "2026-12-13T07:40+01:00",
+ "franja": "tarde",
+ "generada": "2026-12-13T21:29+01:00",
  "con_ia": true,
- "resumen_dia": "Las portadas coinciden en la agenda política tras las elecciones del 29-N: el posible nuevo Gobierno y la influencia de Vox y la ultraderecha en Europa, así como el regreso de Puigdemont a Cataluña. Internacionalmente destacan la presión de Estados Unidos sobre Cuba, la situación en Israel tras el relevo en el Gobierno y la crisis humanitaria en Gaza. También aparecen el caso del narcotraficante Sito Miñanco y el estado de salud de Pasqual Maragall.</resumen_dia>\n<parameter name=\"temas_comunes\">[{\"titulo\": \"Vox, PP y la ultraderecha en Europa\", \"resumen\": \"Vox busca influir en las alianzas europeas y el PP y Vox debaten la llamada 'prioridad nacional' y la política migratoria de un futuro Gobierno. Varios diarios siguen la proyección internacional de estas fuerzas.\", \"medios\": [{\"medio\": \"elpais\", \"enfoque\": \"Subraya el posible encaje legal de la 'remigración' en la normativa europea de retorno y el temor de la población extranjera ante un futuro Gobierno con Vox.\", \"ids\": [\"elpais-0\", \"elpais-1\", \"elpais-11\"]}, {\"medio\": \"elmundo\", \"enfoque\": \"Enfoca la presión de Vox para cambiar las alianzas europeas y el congreso del partido de Meloni, con Abascal como protagonista.\", \"ids\": [\"elmundo-3\", \"elmundo-7\"]}, {\"medio\": \"lavanguardia\", \"enfoque\": \"Destaca la mayor presencia institucional de la ultraderecha en Europa y el eje Roma-Madrid-París que plantea Abascal.\", \"ids\": [\"lavanguardia-0\", \"lavanguardia-1\", \"lavanguardia-2\"]}]}, {\"titulo\": \"Regreso de Puigdemont a Cataluña\", \"resumen\": \"Carles Puigdemont ha regresado a Cataluña y ha reivindicado el 1-O en su vuelta. Dos diarios siguen su llegada y su mensaje político.\", \"medios\": [{\"medio\": \"elmundo\", \"enfoque\": \"Lo presenta como un balance de la impunidad en el marco de los mandatos de Sánchez, en un artículo de opinión de ABC que se suma a la discusión.\", \"ids\": [\"abc-16\"]}, {\"medio\": \"lavanguardia\", \"enfoque\": \"Recoge el vuelo de retorno, su parada en Sant Just Desvern y su discurso de reivindicación del procés.\", \"ids\": [\"lavanguardia-6\", \"lavanguardia-7\", \"lavanguardia-8\"]}]}, {\"titulo\": \"Cuba y la presión de Estados Unidos\", \"resumen\": \"Trump no descarta una acción en Cuba en un futuro no muy lejano y el presidente cubano responde que no se rendirá, aunque defiende el diálogo.\", \"medios\": [{\"medio\": \"elpais\", \"enfoque\": \"Recoge tanto las palabras de Trump, que descarta una intervención inminente, como la respuesta de Díaz-Canel.\", \"ids\": [\"elpais-3\", \"elpais-4\"]}]}, {\"titulo\": \"Caso Sito Miñanco y narcotráfico\", \"resumen\": \"La detención de Sito Miñanco vuelve a poner el foco en el narcotráfico en Galicia y en el Estrecho.\", \"medios\": [{\"medio\": \"elpais\", \"enfoque\": \"Presenta el narcotráfico gallego como un ecosistema difícil de combatir, con la detención como punta del iceberg.\", \"ids\": [\"elpais-2\"]}, {\"medio\": \"elmundo\", \"enfoque\": \"Ofrece el perfil de Miñanco a través de investigadores y abogados que lo siguen desde 1983.\", \"ids\": [\"elmundo-2\"]}]}, {\"titulo\": \"Pasqual Maragall, en estado grave\", \"resumen\": \"El expresident de la Generalitat, enfermo de Alzhéimer, empeora y permanece en casa con su familia.\", \"medios\": [{\"medio\": \"elmundo\", \"enfoque\": \"Recoge el empeoramento y el comunicado de la familia pidiendo respeto a su intimidad.\", \"ids\": [\"elmundo-5\"]}, {\"medio\": \"lavanguardia\", \"enfoque\": \"Destaca el estado grave y la petición de la familia de respeto a su intimidad.\", \"ids\": [\"lavanguardia-5\"]}]}, {\"titulo\": \"Crisis de Gaza y el invierno en la Franja\", \"resumen\": \"Al menos 18 palestinos han muerto desde noviembre por las condiciones de vida en Gaza, mientras Israel mantiene bloqueada la reconstrucción.\", \"medios\": [{\"medio\": \"elpais\", \"enfoque\": \"Pone el acento en el sufrimiento de la población desplazada y en el bloqueo israelí a la reconstrucción.\", \"ids\": [\"elpais-17\"]}]}]",
- "temas_comunes": [],
+ "resumen_dia": "Israel anuncia el restablecimiento de su embajador en Madrid y la reapertura de su legación en Irlanda, tras más de dos años de crisis diplomática. En política nacional, Feijóo pide a Sánchez un equipo negociador para el traspaso de poderes, mientras el PSOE afronta su relevo tras el 29-N y Vox presiona al PP en Europa. Una explosión en una fábrica de explosivos en Serbia deja al menos 13 muertos y cerca de 1.800 heridos, y en Madrid decenas de miles de personas secundan la defensa de la educación pública tras dos meses de huelga.",
+ "temas_comunes": [
+  {
+   "titulo": "Restablecimiento de relaciones diplomáticas con Israel",
+   "resumen": "Israel anuncia el regreso de su embajadora o embajador a Madrid y la reapertura de su embajada en Irlanda. La medida pone fin a un periodo de crisis iniciado tras el reconocimiento del Estado palestino por parte del Gobierno español.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Destaca la intención del ministro de Exteriores de enfrentar los conflictos desde la diplomacia, pese a sus críticas al Gobierno de Sánchez.",
+     "noticias": [
+      {
+       "titular": "El nuevo Gobierno de Israel anuncia que volverá a tener embajador en Madrid",
+       "url": "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html",
+       "seccion": "Israel"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Pone el foco en el anuncio del regreso de la embajadora y en la reapertura de la embajada en Irlanda, citando al nuevo ministro.",
+     "noticias": [
+      {
+       "titular": "Israel anuncia el regreso de su embajadora a España tras años de crisis diplomáticas",
+       "url": "https://www.elmundo.es/internacional/2026/12/13/6b1e84c9e9cf4a00698b4573.html",
+       "seccion": "Israel"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Lo enmarca como un nuevo tiempo de relaciones tras más de dos años de crisis, vinculándolo al reconocimiento del Estado palestino.",
+     "noticias": [
+      {
+       "titular": "España e Israel se preparan para un nuevo tiempo de relaciones diplomáticas",
+       "url": "https://www.abc.es/espana/espana-israel-preparan-nuevo-tiempo-relaciones-diplomaticas-20261213153531-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Subraya que Tel Aviv había retirado a su embajadora por el reconocimiento palestino de 2024.",
+     "noticias": [
+      {
+       "titular": "Israel normaliza la relación con España con el regreso de su embajador",
+       "url": "https://www.lavanguardia.com/internacional/20261213/11707367/israel-anuncia-devolvera-embajadora-espana-reabrira-embajada-irlanda.html",
+       "seccion": "Internacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Explosión en fábrica de explosivos en Serbia",
+   "resumen": "Una explosión en una fábrica de explosivos en Serbia deja al menos 13 muertos y cerca de 1.800 heridos. Las autoridades y los servicios de seguridad investigan y damnificados relatan la destrucción de viviendas.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Recoge los testimonios de supervivientes y la destrucción de viviendas, con albergues de emergencia improvisados.",
+     "noticias": [
+      {
+       "titular": "Los supervivientes de la explosión en Serbia: “Fue como una bomba atómica, de pronto se hizo de día”",
+       "url": "https://elpais.com/internacional/2026-12-13/los-supervivientes-de-la-explosion-en-serbia-fue-como-una-bomba-atomica-de-pronto-se-hizo-de-dia.html",
+       "seccion": "Serbia"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Vincula la explosión a la amenaza de sabotaje ruso contra la industria de defensa que suministra a Ucrania.",
+     "noticias": [
+      {
+       "titular": "Serbia blinda su industria militar bajo la sombra del sabotaje ruso tras la tragedia en una fábrica de explosivos",
+       "url": "https://www.elmundo.es/internacional/2026/12/13/6b1eb8cfe85ece6b6c8b458a.html",
+       "seccion": "Serbia"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Ofrece el recuento provisional y el relato de vecinos sobre la madrugada de explosiones.",
+     "noticias": [
+      {
+       "titular": "“Pensé que había empezado la guerra”: el terror de una madrugada de explosiones en Serbia",
+       "url": "https://www.lavanguardia.com/internacional/20261213/11707424/pense-habia-empezado-guerra-terror-madrugada-explosiones-serbia.html",
+       "seccion": "Internacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Feijóo y el traspaso de poderes con Sánchez",
+   "resumen": "Feijóo pedirá a Sánchez la designación de un equipo negociador para el traspaso de poderes y el intercambio de documentación. La reunión en Moncloa se produce tras años de escasa interlocución.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca el clima de desconfianza mutua y la ausencia de interlocución en los últimos tres años.",
+     "noticias": [
+      {
+       "titular": "Feijóo pedirá mañana a Sánchez la designación formal de un equipo negociador para el traspaso de poderes \"y el intercambio de documentación\"",
+       "url": "https://www.elmundo.es/espana/2026/12/13/6b1e7cb7e4d4d88c2e8b4599.html",
+       "seccion": "Pedro Sánchez"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Se centra en la petición del líder del PP de empezar a trabajar en el intercambio de documentación.",
+     "noticias": [
+      {
+       "titular": "Feijóo pedirá a Sánchez crear un equipo para el traspaso de poderes",
+       "url": "https://www.lavanguardia.com/politica/20261213/11707347/feijoo-pedira-sanchez-crear-equipo-negociador-traspaso-poderes.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Relevo en el PSOE tras el 29-N",
+   "resumen": "Sánchez se retira a Moncloa y el PSOE debate sobre su sucesión sin nombres consensuados. El partido prevé elecciones municipales y autonómicas próximas y revisa su provisión para contratados.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Subraya la preocupación interna por la falta de candidatos y la provisión de seis millones para contratados que pierdan cargos.",
+     "noticias": [
+      {
+       "titular": "Sánchez se enclaustra en Moncloa, renuncia a tutelar su relevo y cunde la preocupación en el PSOE: \"No convence ninguno de los nombres para sucederle\"",
+       "url": "https://www.elmundo.es/espana/2026/12/13/6b1d725cfdddff055f8b4579.html",
+       "seccion": "PSOE"
+      },
+      {
+       "titular": "El PSOE cuenta con un 'colchón' de seis millones para rescatar a sus contratados que pierdan ahora cargos públicos tras el 29-N",
+       "url": "https://www.elmundo.es/espana/2026/12/12/6b1d3752fc6c8341538b458a.html",
+       "seccion": "PSOE"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Recoge las palabras de Susana Díaz sobre el futuro del partido tras la dimisión de Sánchez.",
+     "noticias": [
+      {
+       "titular": "Susana Díaz, convencida sobre cuál es el futuro del PSOE tras la dimisión de Pedro Sánchez: «La gente nos ha mandado al rincón de pensar»",
+       "url": "https://www.abc.es/play/television/noticias/susana-diaz-convencida-sobre-futuro-psoe-tras-20261213183000-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Vox, la ultraderecha europea y el PP",
+   "resumen": "Vox busca un nuevo bloque con Meloni y Le Pen y el PP negocia con la formación de Abascal en varios frentes, incluida la política migratoria europea. Las fuerzas ultras ganan presencia en las instituciones europeas.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Analiza el encaje legal de la remigración de Vox en el reglamento europeo de retorno y compara a Vox con AfD.",
+     "noticias": [
+      {
+       "titular": "El PP busca encaje legal a la “remigración” de Vox en el nuevo reglamento europeo de retorno",
+       "url": "https://elpais.com/espana/2026-12-13/el-pp-busca-encaje-legal-a-la-remigracion-de-vox-en-el-nuevo-reglamento-europeo-de-retorno.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "¿Es Vox la ‘Alternativa para España’?",
+       "url": "https://elpais.com/opinion/2026-12-13/es-vox-la-alternativa-para-espana.html",
+       "seccion": "Opinión"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Describe la presión de Vox y su fundación Disenso al PP para cambiar alianzas en Europa.",
+     "noticias": [
+      {
+       "titular": "Dos mensajes en 48 horas contra el \"cordón del miedo\": Vox presiona al PP para cambiar las alianzas de España en Europa",
+       "url": "https://www.elmundo.es/espana/2026/12/13/6b1d7d3be85eced1338b45a0.html",
+       "seccion": "Vox"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Enfoca la invocación de Abascal a un eje Roma-Madrid-París y la mayor presencia de la ultraderecha en Europa.",
+     "noticias": [
+      {
+       "titular": "La ultraderecha que ya está moldeando Europa",
+       "url": "https://www.lavanguardia.com/internacional/20261213/11706896/ultraderecha-esta-moldeaando-europa.html",
+       "seccion": "Internacional"
+      },
+      {
+       "titular": "Abascal invoca un eje Roma-Madrid-París para refundar Europa",
+       "url": "https://www.lavanguardia.com/internacional/20261212/11706950/abascal-invoca-eje-roma-madrid-paris-refundar-europa.html",
+       "seccion": "Internacional"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Pone el foco en las negociaciones PP-Vox y en la estrategia de los pactos.",
+     "noticias": [
+      {
+       "titular": "La SEPI, la tele y otras casas que han entrado en pánico",
+       "url": "https://www.abc.es/espana/jose-antonio-perez-sepi-tele-casas-entrado-panico-20261213023707-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Protesta por la educación pública en Madrid",
+   "resumen": "Unas 30.000 personas se manifiestan en Madrid en defensa de la educación pública tras dos meses de huelga docente. Dos profesores son detenidos tras increpar a Ayuso en la firma de su libro.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Destaca la cifra de manifestantes, el respaldo de más de 40 organizaciones y la petición de negociar con el comité de huelga.",
+     "noticias": [
+      {
+       "titular": "30.000 personas salen a las calles de Madrid en defensa de la educación pública después de dos meses de huelga",
+       "url": "https://elpais.com/espana/madrid/2026-12-13/30000-personas-salen-a-las-calles-de-madrid-en-defensa-de-la-educacion-publica-despues-de-dos-meses-de-huelga.html",
+       "seccion": "Comunidad de Madrid"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Informa de la detención de dos profesores tras increpar a Ayuso en el Corte Inglés.",
+     "noticias": [
+      {
+       "titular": "Dos profesores detenidos por increpar a Ayuso en la firma de su libro en el Corte Inglés de Goya y pedirle que se siente a negociar con el comité de huelga",
+       "url": "https://www.elmundo.es/madrid/2026/12/13/6b1ed05be85ecec0188b457d.html",
+       "seccion": "Madrid"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Recoge la detención de dos docentes de 31 años en la firma del libro de Ayuso.",
+     "noticias": [
+      {
+       "titular": "Dos profesores detenidos en la firma del libro de Isabel Díaz Ayuso en el Corte Inglés de Goya",
+       "url": "https://www.abc.es/espana/madrid/dos-detenidos-tras-irrumpir-grupo-docentes-firma-20261213182753-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  }
+ ],
  "medios": [
   {
    "medio": "elpais",
    "nombre": "El País",
-   "resumen": "Prioriza la política migratoria y la posible llegada de Vox a un futuro Gobierno, junto con temas internacionales como Cuba y Gaza. Incluye también reportajes sociales sobre pobreza y el narcotráfico gallego.",
+   "resumen": "Prioriza la política española con foco en la extrema derecha (Vox, AfD, Lisnard en Francia) y en la pobreza laboral. Incluye también noticias de cultura y deportes de interés general.",
    "noticias": [
+    {
+     "titular": "El nuevo Gobierno de Israel anuncia que volverá a tener embajador en Madrid",
+     "url": "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html",
+     "seccion": "Israel",
+     "resumen": "El nuevo Gobierno israelí anuncia el regreso de su embajador a Madrid y la reapertura de la legación en Irlanda."
+    },
     {
      "titular": "El PP busca encaje legal a la “remigración” de Vox en el nuevo reglamento europeo de retorno",
      "url": "https://elpais.com/espana/2026-12-13/el-pp-busca-encaje-legal-a-la-remigracion-de-vox-en-el-nuevo-reglamento-europeo-de-retorno.html",
      "seccion": "España",
-     "resumen": "El PP buscaría encaje legal a la 'remigración' de Vox en la normativa europea de retorno, que no ampara las deportaciones indiscriminadas."
+     "resumen": "El PP estudia cómo encajar la remigración de Vox en el reglamento europeo de retorno, que no admite deportaciones indiscriminadas."
     },
     {
-     "titular": "Inmigrantes entre la confianza y el miedo: “No podrán hacer lo que quieran, las calles son del pueblo todavía”",
-     "url": "https://elpais.com/espana/2026-12-13/inmigrantes-entre-la-confianza-y-el-miedo-no-podran-hacer-lo-que-quieran-las-calles-son-del-pueblo-todavia.html",
-     "seccion": "España",
-     "resumen": "Parte de la población extranjera teme que se cumplan las promesas xenófobas de un nuevo Gobierno, aunque confía en que el día a día en el poder lo limite."
-    },
-    {
-     "titular": "Trump sobre una posible acción militar contra Cuba: “Todavía no he pensado en eso”, pero “algo sucederá en un futuro no muy lejano”",
-     "url": "https://elpais.com/us/2026-12-13/trump-sobre-una-posible-accion-militar-contra-cuba-todavia-no-he-pensado-en-eso-pero-algo-sucedera-en-un-futuro-no-muy-lejano.html",
-     "seccion": "Estados Unidos",
-     "resumen": "Trump descarta por ahora una acción militar inminente contra Cuba, pero anticipa un desenlace próximo por el colapso económico de la isla."
-    },
-    {
-     "titular": "Díaz-Canel ante el plan de intervención de Estados Unidos en Cuba: “Ninguna fuerza del mundo podrá ser capaz de vencernos”",
-     "url": "https://elpais.com/us/2026-12-13/diaz-canel-ante-el-plan-de-intervencion-de-estados-unidos-en-cuba-ninguna-fuerza-del-mundo-podra-ser-capaz-de-vencernos.html",
-     "seccion": "América",
-     "resumen": "Díaz-Canel afirma que Cuba no se rendirá ante una intervención militar y reclama mantener la vía del diálogo."
-    },
-    {
-     "titular": "El narco gallego, fuera de control: “Está más activo que nunca”",
-     "url": "https://elpais.com/espana/2026-12-13/el-narco-gallego-fuera-de-control-esta-mas-activo-que-nunca.html",
-     "seccion": "España",
-     "resumen": "La presión policial en el Estrecho devuelve la atención al narcotráfico gallego, donde la detención de Sito Miñanco sería solo una parte del problema."
-    },
-    {
-     "titular": "Los bebés y las personas mayores sucumben al invierno en Gaza: “Me dijeron que mi hijo había muerto, que su cuerpo se había congelado”",
-     "url": "https://elpais.com/planeta-futuro/2026-12-13/los-bebes-y-las-personas-mayores-sucumben-al-invierno-en-gaza-me-dijeron-que-mi-hijo-habia-muerto-que-su-cuerpo-se-habia-congelado.html",
-     "seccion": "Franja Gaza",
-     "resumen": "Al menos 18 palestinos han muerto desde noviembre por el frío en Gaza, donde el 65% de la población vive en tiendas pese al alto el fuego."
+     "titular": "El plan de la extrema derecha alemana para laminar la sociedad civil en su primer Gobierno en 80 años",
+     "url": "https://elpais.com/internacional/2026-12-13/el-subversivo-plan-de-la-extrema-derecha-alemana-para-su-primer-gobierno-en-80-anos.html",
+     "seccion": "Alemania",
+     "resumen": "El nuevo Gobierno de AfD en Sajonia-Anhalt plantea recortes en igualdad de género, educación cívica y migración."
     },
     {
      "titular": "Trabajadores y pobres: “Estamos pendientes de cada céntimo”",
      "url": "https://elpais.com/sociedad/2026-12-13/trabajadores-y-pobres-estamos-pendientes-de-cada-centimo.html",
      "seccion": "Pobreza",
-     "resumen": "Reportaje sobre trabajadores pobres en España, donde tener empleo no garantiza cubrir las necesidades básicas."
+     "resumen": "Un empleo ya no garantiza cubrir necesidades básicas, según casos de trabajadores pobres en España."
+    },
+    {
+     "titular": "30.000 personas salen a las calles de Madrid en defensa de la educación pública después de dos meses de huelga",
+     "url": "https://elpais.com/espana/madrid/2026-12-13/30000-personas-salen-a-las-calles-de-madrid-en-defensa-de-la-educacion-publica-despues-de-dos-meses-de-huelga.html",
+     "seccion": "Comunidad de Madrid",
+     "resumen": "30.000 personas se manifiestan en Madrid por la educación pública tras dos meses de huelga docente."
+    },
+    {
+     "titular": "Un Trump debilitado trata de sacar músculo internacional en el G-20 de Florida",
+     "url": "https://elpais.com/internacional/2026-12-13/un-trump-mas-debil-en-ee-uu-trata-de-sacar-musculo-internacional-en-un-g-20-en-casa.html",
+     "seccion": "Donald Trump",
+     "resumen": "Trump se reúne con Xi Jinping en el G-20 de Doral en medio del escándalo de Nvidia."
+    },
+    {
+     "titular": "Los supervivientes de la explosión en Serbia: “Fue como una bomba atómica, de pronto se hizo de día”",
+     "url": "https://elpais.com/internacional/2026-12-13/los-supervivientes-de-la-explosion-en-serbia-fue-como-una-bomba-atomica-de-pronto-se-hizo-de-dia.html",
+     "seccion": "Serbia",
+     "resumen": "Supervivientes de la explosión en Serbia describen la destrucción de sus viviendas."
+    },
+    {
+     "titular": "Lisnard, el Milei francés que amenaza a Le Pen",
+     "url": "https://elpais.com/internacional/2026-12-13/lisnard-el-milei-frances-que-amenaza-a-le-pen.html",
+     "seccion": "Emmanuel Macron",
+     "resumen": "El alcalde de Cannes, Lisnard, sube en las encuestas y aparece como posible rival de Le Pen en una segunda vuelta."
     }
    ]
   },
   {
    "medio": "elmundo",
    "nombre": "El Mundo",
-   "resumen": "Destaca la política nacional, con el fondo del PSOE y el coste de los presupuestos de Feijóo, y la proyección de Vox en Europa. Mantiene un peso notable de deportes y de temas de servicio.",
+   "resumen": "Destaca la política interna del PSOE y la negociación de la transición con el PP, con una agenda que incluye también asuntos de Defensa y Cataluña. Mantiene una sección amplia de sucesos y deportes.",
    "noticias": [
+    {
+     "titular": "Sánchez se enclaustra en Moncloa, renuncia a tutelar su relevo y cunde la preocupación en el PSOE: \"No convence ninguno de los nombres para sucederle\"",
+     "url": "https://www.elmundo.es/espana/2026/12/13/6b1d725cfdddff055f8b4579.html",
+     "seccion": "PSOE",
+     "resumen": "Sánchez se mantiene en Moncloa sin tutelar su relevo y el PSOE no ve candidatos claros para sucederle."
+    },
+    {
+     "titular": "Feijóo pedirá mañana a Sánchez la designación formal de un equipo negociador para el traspaso de poderes \"y el intercambio de documentación\"",
+     "url": "https://www.elmundo.es/espana/2026/12/13/6b1e7cb7e4d4d88c2e8b4599.html",
+     "seccion": "Pedro Sánchez",
+     "resumen": "Feijóo pedirá a Sánchez un equipo negociador para el traspaso de poderes, en un clima de desconfianza."
+    },
     {
      "titular": "El PSOE cuenta con un 'colchón' de seis millones para rescatar a sus contratados que pierdan ahora cargos públicos tras el 29-N",
      "url": "https://www.elmundo.es/espana/2026/12/12/6b1d3752fc6c8341538b458a.html",
      "seccion": "PSOE",
-     "resumen": "El PSOE reserva unos seis millones para recolocar o indemnizar a sus contratados que pierdan cargos públicos tras el 29-N, provisión que el Tribunal de Cuentas critica por su tamaño."
+     "resumen": "El PSOE mantiene una provisión de seis millones para contratados que dejen cargos públicos, cuestionada por el Tribunal de Cuentas."
     },
     {
      "titular": "El rechazo de Defensa al submarino S82 de Navantia endosa 1.000 millones extra de déficit para las primeras cuentas de Feijóo",
      "url": "https://www.elmundo.es/economia/empresas/2026/12/13/6b1a737021efa089798b4570.html",
      "seccion": "Defensa",
-     "resumen": "La Armada rechaza el submarino S82 de Navantia, lo que añadiría cerca de 1.000 millones de déficit a los primeros presupuestos de Feijóo."
+     "resumen": "El rechazo de Defensa al submarino S82 de Navantia añadiría unos 1.000 millones de déficit al primer presupuesto de Feijóo."
+    },
+    {
+     "titular": "Serbia blinda su industria militar bajo la sombra del sabotaje ruso tras la tragedia en una fábrica de explosivos",
+     "url": "https://www.elmundo.es/internacional/2026/12/13/6b1eb8cfe85ece6b6c8b458a.html",
+     "seccion": "Serbia",
+     "resumen": "Serbia refuerza la seguridad de su industria militar tras la explosión que deja al menos 13 muertos, en un contexto de alerta por sabotajes."
+    },
+    {
+     "titular": "Renfe acepta restablecer el tráfico en la línea del AVE Madrid-Sevilla pero avisa a Adif de que hay \"anomalías\" en la vía",
+     "url": "https://www.elmundo.es/economia/2026/12/13/6b1ec957fdddff35148b459d.html",
+     "seccion": "Artículos César Urrutia",
+     "resumen": "Renfe acepta reanudar el tráfico del AVE Madrid-Sevilla, pero señala anomalías en la vía detectadas por Adif."
     },
     {
      "titular": "Dos mensajes en 48 horas contra el \"cordón del miedo\": Vox presiona al PP para cambiar las alianzas de España en Europa",
      "url": "https://www.elmundo.es/espana/2026/12/13/6b1d7d3be85eced1338b45a0.html",
      "seccion": "Vox",
-     "resumen": "Vox y su fundación Disenso piden cambiar las alianzas europeas del PP con una mayoría que incluya a Meloni y Le Pen."
+     "resumen": "Vox y su fundación Disenso piden al PP un nuevo bloque europeo con Meloni y Le Pen."
     },
     {
-     "titular": "Álvarez de Toledo vincula el levantamiento de las sanciones a Delcy Rodríguez con la liberación de los presos políticos",
-     "url": "https://www.elmundo.es/espana/2026/12/12/6b1d8758e4d4d87b018b458b.html",
-     "seccion": "Cayetana Álvarez de Toledo",
-     "resumen": "Álvarez de Toledo condiciona el levantamiento de sanciones a Delcy Rodríguez a la liberación de presos políticos en Venezuela."
-    },
-    {
-     "titular": "Una enorme explosión en una fábrica de explosivos en Serbia deja al menos 11 muertos y 1.800 heridos y se investiga un posible sabotaje vinculado a la guerra de Ucrania",
-     "url": "https://www.elmundo.es/internacional/2026/12/12/6b1cebd721efa09f7c8b4580.html",
-     "seccion": "Serbia",
-     "resumen": "Una explosión en una fábrica de explosivos en Serbia deja al menos 11 muertos y 1.800 heridos; se investiga un posible sabotaje."
-    },
-    {
-     "titular": "De la China que fabricaba para Occidente a la que desafía su hegemonía: 25 años del gran vuelco al comercio mundial",
-     "url": "https://www.elmundo.es/economia/2026/12/12/6b1c3cf521efa0e7088b456f.html",
-     "seccion": "China",
-     "resumen": "Se cumplen 25 años del ingreso de China en la OMC y de su paso a desafiar la hegemonía occidental en sectores estratégicos."
-    },
-    {
-     "titular": "Un invitado incómodo en el corazón del federalismo alemán",
-     "url": "https://www.elmundo.es/internacional/2026/12/12/6b1c2aeae4d4d8806e8b4577.html",
-     "seccion": "Alemania",
-     "resumen": "La elección de un candidato ultraderechista en Sajonia-Anhalt traslada el bloqueo a las relaciones entre gobiernos alemanes."
+     "titular": "Israel anuncia el regreso de su embajadora a España tras años de crisis diplomáticas",
+     "url": "https://www.elmundo.es/internacional/2026/12/13/6b1e84c9e9cf4a00698b4573.html",
+     "seccion": "Israel",
+     "resumen": "Israel anuncia el regreso de su embajadora a España y la reapertura de su embajada en Irlanda."
     }
    ]
   },
   {
    "medio": "abc",
    "nombre": "ABC",
-   "resumen": "Mezcla temas de seguridad y de sociedad con una agenda más variada, con foco en Cataluña y en el País Vasco. Incluye también crónicas de tendencias y de cultura.",
+   "resumen": "Combina la actualidad de la RAE y la política con un tono de crónica y columna, con atención a los pactos PP-Vox y al AVE. Dedica espacio a deportes y cultura.",
    "noticias": [
     {
-     "titular": "Puigdemont solo es un problema para Cataluña",
-     "url": "https://www.abc.es/opinion/editorial-puigdemont-solo-problema-cataluna-20261212190143-nt.html",
+     "titular": "Los viajes de prueba para reabrir el AVE Madrid-Andalucía revelan más anomalías y fallos fuera del tramo del accidente de Urda",
+     "url": "https://www.abc.es/espana/andalucia/viajes-prueba-reabrir-ave-madridandalucia-revelan-anomalias-20261213204246-nts.html",
      "seccion": "",
-     "resumen": "Opinión sobre el regreso de Puigdemont, que sostiene que la impunidad concedida ha sido el resultado de los mandatos de Sánchez."
+     "resumen": "Las pruebas para reabrir el AVE Madrid-Andalucía encuentran nuevas anomalías fuera del tramo del accidente de Urda, que causó 69 muertos."
     },
     {
-     "titular": "Trump usa la idea del «estado 51» para negociar un pacto duradero con Venezuela",
-     "url": "https://www.abc.es/internacional/trump-usa-idea-estado-negociar-pacto-duradero-20261213022526-nt.html",
+     "titular": "España e Israel se preparan para un nuevo tiempo de relaciones diplomáticas",
+     "url": "https://www.abc.es/espana/espana-israel-preparan-nuevo-tiempo-relaciones-diplomaticas-20261213153531-nt.html",
      "seccion": "",
-     "resumen": "Trump plantea la idea de Venezuela como 'estado 51' para que los acuerdos con Caracas sigan vigentes tras su mandato, según fuentes consultadas por ABC."
+     "resumen": "España e Israel preparan la normalización de relaciones tras más de dos años de crisis, con el regreso de representación plena en Madrid."
     },
     {
-     "titular": "Cae Jang Joe, Cabeza de Serpiente, el mayor traficante de personas de Asia",
-     "url": "https://www.abc.es/espana/madrid/vuelta-operacion-inmigrantes-asiaticos-20261212011433-nt.html",
+     "titular": "Susana Díaz, convencida sobre cuál es el futuro del PSOE tras la dimisión de Pedro Sánchez: «La gente nos ha mandado al rincón de pensar»",
+     "url": "https://www.abc.es/play/television/noticias/susana-diaz-convencida-sobre-futuro-psoe-tras-20261213183000-nt.html",
      "seccion": "",
-     "resumen": "La policía desarticula la red de Jang Joe, señalado como el mayor traficante de personas de Asia, a partir de documentos falsos detectados en Barajas."
+     "resumen": "Susana Díaz valora el futuro del PSOE tras la derrota del 29-N y la dimisión de Pedro Sánchez."
     },
     {
-     "titular": "El mecanismo de la intolerancia, por Jon Echeverría",
-     "url": "https://www.abc.es/opinion/jon-echeverria-mecanismo-20261213185802-nt.html",
+     "titular": "La SEPI, la tele y otras casas que han entrado en pánico",
+     "url": "https://www.abc.es/espana/jose-antonio-perez-sepi-tele-casas-entrado-panico-20261213023707-nt.html",
      "seccion": "",
-     "resumen": "Opinión sobre la coacción que sufren quienes disienten en el País Vasco, donde pensar distinto y no esconderlo tiene consecuencias."
+     "resumen": "El artículo analiza la negociación entre Feijóo y Abascal y el encaje de los pactos PP-Vox."
     },
     {
-     "titular": "Med Emre: así se evitó un nuevo Prestige en el Mediterráneo",
-     "url": "https://www.abc.es/espana/baleares/med-emre-evito-nuevo-prestige-mediterraneo-20261213022432-nt.html",
+     "titular": "Dos profesores detenidos en la firma del libro de Isabel Díaz Ayuso en el Corte Inglés de Goya",
+     "url": "https://www.abc.es/espana/madrid/dos-detenidos-tras-irrumpir-grupo-docentes-firma-20261213182753-nt.html",
      "seccion": "",
-     "resumen": "Relato de cómo se evitó un nuevo Prestige con el hundimiento del petrolero Med Emre en el Mediterráneo."
+     "resumen": "Dos docentes son detenidos tras irrumpir en la firma del libro de Ayuso en el Corte Inglés de Goya."
     },
     {
-     "titular": "¿El aborto como método anticonceptivo? En la mitad de los embarazos no se usó protección",
-     "url": "https://www.abc.es/sociedad/aborto-metodo-anticonceptivo-mitad-embarazos-uso-proteccion-20261213022444-nt.html",
+     "titular": "El Papa León XIV hará nuevos cardenales en febrero, pero no incluye españoles en su lista",
+     "url": "https://www.abc.es/sociedad/papa-hara-nuevos-cardenales-febrero-incluye-espanoles-20261213135356-nt.html",
      "seccion": "",
-     "resumen": "Datos oficiales: casi la mitad de los abortos voluntarios del año pasado en España se hicieron sin método anticonceptivo previo, 53.264 de 107.824."
+     "resumen": "El Papa León XIV anuncia siete nuevos cardenales el 22 de febrero, sin españoles entre ellos."
     },
     {
-     "titular": "A Illa y al PSC se les funde el chip",
-     "url": "https://www.abc.es/economia/maria-jesus-perez-illa-psc-funde-chip-20261213022807-nt.html",
+     "titular": "Miami, la nueva diplomacia trumpista de sol y palmera",
+     "url": "https://www.abc.es/internacional/miami-nueva-diplomacia-trumpista-sol-palmera-20261213201303-nt.html",
      "seccion": "",
-     "resumen": "Crítica al Gobierno catalán por su programa de chips tras una inversión de 115,7 millones autorizada en junio."
+     "resumen": "Trump plantea el encuentro en su club de Doral como nueva forma de diplomacia, tras la polémica de conflicto de intereses de su primer mandato."
+    },
+    {
+     "titular": "Álex Grijelmo entra en la RAE cargado con 26 siglos de libros de estilo",
+     "url": "https://www.abc.es/cultura/alex-grijelmo-entra-rae-cargado-siglos-libros-20261213201535-nt.html",
+     "seccion": "",
+     "resumen": "Álex Grijelmo ingresa en la RAE con un discurso sobre el estilo periodístico, con la Reina Letizia entre los asistentes."
     }
    ]
   },
   {
    "medio": "lavanguardia",
    "nombre": "La Vanguardia",
-   "resumen": "Prioriza la política europea, con el ascenso de la ultraderecha, y el retorno de Puigdemont. También sigue el caso Andic y la economía laboral.",
+   "resumen": "Pone el foco en la política nacional (traspaso de poderes, PP y Vox) y en la proyección internacional de la ultraderecha europea. Dedica también atención a Cataluña y a la crisis en Israel.",
    "noticias": [
     {
-     "titular": "La ultraderecha que ya está moldeando Europa",
-     "url": "https://www.lavanguardia.com/internacional/20261213/11706896/ultraderecha-esta-moldeaando-europa.html",
+     "titular": "Feijóo pedirá a Sánchez crear un equipo para el traspaso de poderes",
+     "url": "https://www.lavanguardia.com/politica/20261213/11707347/feijoo-pedira-sanchez-crear-equipo-negociador-traspaso-poderes.html",
+     "seccion": "Política",
+     "resumen": "Feijóo pide a Sánchez un equipo para el traspaso de poderes y el intercambio de documentación."
+    },
+    {
+     "titular": "Israel normaliza la relación con España con el regreso de su embajador",
+     "url": "https://www.lavanguardia.com/internacional/20261213/11707367/israel-anuncia-devolvera-embajadora-espana-reabrira-embajada-irlanda.html",
      "seccion": "Internacional",
-     "resumen": "La mayor presencia institucional de fuerzas ultras en Europa podría dificultar el gobierno de la UE."
+     "resumen": "Israel recupera la relación con España con el regreso de su embajador, retirado en 2024 tras el reconocimiento palestino."
+    },
+    {
+     "titular": "Masiva protesta contra el nuevo Gobierno israelí y Netanyahu advierte: “Apenas hemos comenzado”",
+     "url": "https://www.lavanguardia.com/internacional/20261213/11707405/masiva-protesta-nuevo-gobierno-israeli-netanyahu-advierte-apenas-hemos-comenzado.html",
+     "seccion": "Internacional",
+     "resumen": "Una gran protesta en Tel Aviv contra el nuevo Gobierno israelí deja 30 detenidos; Netanyahu afirma que el proceso acaba de empezar."
+    },
+    {
+     "titular": "“Pensé que había empezado la guerra”: el terror de una madrugada de explosiones en Serbia",
+     "url": "https://www.lavanguardia.com/internacional/20261213/11707424/pense-habia-empezado-guerra-terror-madrugada-explosiones-serbia.html",
+     "seccion": "Internacional",
+     "resumen": "El recuento provisional de la explosión en Serbia asciende a trece muertos y unos 1.800 heridos."
     },
     {
      "titular": "Abascal invoca un eje Roma-Madrid-París para refundar Europa",
      "url": "https://www.lavanguardia.com/internacional/20261212/11706950/abascal-invoca-eje-roma-madrid-paris-refundar-europa.html",
      "seccion": "Internacional",
-     "resumen": "Abascal propone un eje Roma-Madrid-París en la fiesta de Hermanos de Italia, aunque su regreso al grupo conservador europeo no es inminente."
+     "resumen": "Abascal propone un eje Roma-Madrid-París, aunque su regreso al grupo conservador europeo no es inminente."
     },
     {
      "titular": "Marine Le Pen entierra el eje francoalemán",
      "url": "https://www.lavanguardia.com/internacional/20261213/11706934/marine-le-pen-entierra-eje-francoaleman.html",
      "seccion": "Internacional",
-     "resumen": "Le Pen rechaza el tándem franco-alemán y acusa a la UE de favorecer los intereses de Alemania."
-    },
-    {
-     "titular": "Puigdemont reivindica el 1-O y recupera la retórica del ‘procés’ en su retorno",
-     "url": "https://www.lavanguardia.com/politica/20261212/11707017/puigdemont-reivindica-1-recupera-retorica-proces-retorno.html",
-     "seccion": "Política",
-     "resumen": "Puigdemont reivindica el 1-O y el discurso del procés en su regreso, y apela a la unidad del independentismo."
+     "resumen": "Le Pen rechaza el eje franco-alemán y acusa a la UE de favorecer a Alemania."
     },
     {
      "titular": "Pasqual Maragall, en estado grave",
      "url": "https://www.lavanguardia.com/politica/20261212/11706835/maragall-grave.html",
      "seccion": "Política",
-     "resumen": "Pasqual Maragall está en estado grave en casa con su familia, que pide respeto a su intimidad."
+     "resumen": "Pasqual Maragall está en estado grave y su familia pide respeto a su intimidad."
     },
     {
-     "titular": "¿Tuvo la izquierda alguna posibilidad el 29-N?",
-     "url": "https://www.lavanguardia.com/politica/20261213/11705255/tuvo-izquierda-posibilidad-29-n.html",
+     "titular": "El bautismo del ‘Cat Force One’ de Puigdemont",
+     "url": "https://www.lavanguardia.com/politica/20261213/11706959/bautismo-cat-force-one.html",
      "seccion": "Política",
-     "resumen": "Análisis: si la izquierda hubiera concentrado su voto útil, podría haber recortado la mayoría de la derecha el 29-N."
-    },
-    {
-     "titular": "Caso Andic, dos años bajo el foco",
-     "url": "https://www.lavanguardia.com/local/barcelona/20261213/11706952/caso-andic-dos-anos-foco.html",
-     "seccion": "Barcelona",
-     "resumen": "Dos años después de la muerte de Andic, la jueza de Martorell retoma las declaraciones en la instrucción del caso."
-    },
-    {
-     "titular": "El auge tecnológico obligará a España a redefinir su mercado laboral en cinco años",
-     "url": "https://www.lavanguardia.com/economia/20261213/11706923/ia-2031.html",
-     "seccion": "Economía",
-     "resumen": "El auge tecnológico obligará a España a redefinir su mercado laboral, con salarios que podrían caer a menos de la mitad del PIB."
+     "resumen": "Puigdemont regresa a Cataluña en un vuelo sin apoyos políticos catalanes, según la crónica."
     }
    ]
   }
