@@ -1,17 +1,152 @@
 {
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "franja": "mañana",
- "generada": "2026-12-14T07:50+01:00",
+ "generada": "2026-12-15T00:40+01:00",
  "con_ia": true,
- "resumen_dia": "La muerte de Pasqual Maragall, expresidente de la Generalitat y alcalde olímpico de Barcelona, copa la portada de los cuatro diarios. En paralelo, PP y PSOE preparan el traspaso de poderes con una reunión entre Sánchez y Feijóo marcada por la desconfianza. Otros asuntos destacados son la huelga educativa en Madrid, que cumple dos meses, el terremoto con al menos 61 muertos en China y la cumbre del G20 convocada por Trump.",
+ "resumen_dia": "Vox entrará en las reuniones del traspaso de poderes a petición de Feijóo, mientras el Gobierno en funciones negocia la subida de pensiones de 2027. En el G-20 de Doral, Putin defiende que en Ucrania no hay invasión y los líderes europeos le replican. Muere Pasqual Maragall, expresident de la Generalitat y exalcalde de Barcelona, lo que ha centrado buena parte de la portada catalana. Redsys confirma un ciberataque que afectó a unas 500.000 tarjetas bancarias durante el Cyber Monday.",
  "temas_comunes": [
   {
-   "titulo": "Muerte de Pasqual Maragall",
-   "resumen": "Pasqual Maragall, de 85 años, ha fallecido en Barcelona tras años apartado de la vida pública por alzhéimer. Su figura como alcalde olímpico y presidente de la Generalitat concentra homenajes y reconocimientos políticos.",
+   "titulo": "Traspaso de poderes con Vox incluido",
+   "resumen": "Feijóo ha invitado a Vox al traspaso de poderes con el Gobierno en funciones. Vox ha aceptado, pero condiciona su entrada en un eventual gobierno a que el PP europeo no decida sus políticas.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Subraya su legado en la convivencia y la idea de España, con varios artículos de opinión y un relato de sus últimos mensajes a amigos.",
+     "enfoque": "Destaca que Feijóo acepta la 'remigración' que exige Vox, con la definición que da el líder del PP.",
+     "noticias": [
+      {
+       "titular": "Vox formará parte del traspaso de poderes tras aceptar la invitación de Feijóo",
+       "url": "https://elpais.com/espana/2026-12-14/vox-formara-parte-del-traspaso-de-poderes-tras-aceptar-la-invitacion-de-feijoo.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Pone el foco en la reunión 'cordial' e 'institucional' y en los temas que Feijóo quiere tratar, como Gibraltar, Marruecos o los indultos, y en el aviso de Vox sobre la cartera de Exteriores.",
+     "noticias": [
+      {
+       "titular": "Vox avisa al PP tras cuestionar su postura en Bruselas: \"Si el Partido Popular Europeo decide sus políticas, no estaremos en ese gobierno\"",
+       "url": "https://www.elmundo.es/espana/2026/12/14/6b203448fdddffd2478b4573.html",
+       "seccion": "Vox"
+      },
+      {
+       "titular": "Vox participará en las reuniones del traspaso de poder con el Gobierno a petición de Feijóo",
+       "url": "https://www.elmundo.es/espana/2026/12/14/6b1fdf84fdddff42278b456d.html",
+       "seccion": "Pedro Sánchez"
+      },
+      {
+       "titular": "Sánchez atenderá las exigencias de Feijóo \"dentro del marco de la legalidad\" y designa un equipo negociador \"flexible\" comandado por Rubio y Bolaños",
+       "url": "https://www.elmundo.es/espana/2026/12/14/6b1fcf19fc6c833a408b4594.html",
+       "seccion": "Artículos Raúl Piña"
+      },
+      {
+       "titular": "Dos jefes de Gabinete, un ministro y la 'número tres' del PP: los elegidos de Sánchez y Feijóo para pilotar el relevo en La Moncloa, a la espera del nombre de Abascal",
+       "url": "https://www.elmundo.es/espana/2026/12/14/6b1fecb6e4d4d8864e8b4596.html",
+       "seccion": "PP"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Recoge las seis prioridades que Feijóo trasladó a Sánchez y la invitación a Vox.",
+     "noticias": [
+      {
+       "titular": "Feijóo traslada «seis prioridades» a Sánchez e invita a Vox al traspaso de poderes",
+       "url": "https://www.abc.es/espana/feijoo-traslada-seis-prioridades-sanchez-invita-vox-20261214145001-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Subraya la inclusión de una persona de Vox en el equipo de traspaso y la reacción de Vox ante la postura del PP europeo.",
+     "noticias": [
+      {
+       "titular": "Feijóo incluye a Vox en el traspaso de poderes",
+       "url": "https://www.lavanguardia.com/politica/20261214/11708158/feijoo-pide-sanchez-informacion-sobre-europa-marruecos-gibraltar-presupuestos.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "Vox avisa que si el PP europeo “decide las políticas del PP”, no entrarán en el gobierno",
+       "url": "https://www.lavanguardia.com/politica/20261214/11708439/vox-avisa-pp-europeo-decide-politicas-pp-entraran-gobierno.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Putin en el G-20 sobre Ucrania",
+   "resumen": "Putin ha negado en la cumbre del G-20 de Doral que la guerra en Ucrania sea una invasión, y los líderes europeos le han respondido. Trump no ha invitado a Ucrania a la cita.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Enfatiza que la invitación de Trump rompe casi cinco años de aislamiento de Putin en este foro.",
+     "noticias": [
+      {
+       "titular": "Trump inaugura la cumbre del G-20 en Doral con guiños a Xi y Putin",
+       "url": "https://elpais.com/internacional/2026-12-14/trump-inaugura-la-cumbre-del-g-20-en-doral-con-guinos-a-xi-y-putin.html",
+       "seccion": "Cumbres internacionales"
+      },
+      {
+       "titular": "Putin niega en el G-20 que la guerra en Ucrania sea “una invasión” y los líderes europeos le rebaten",
+       "url": "https://elpais.com/us/2026-12-14/putin-vuelve-al-g-20-para-defender-ante-los-lideres-mundiales-en-doral-que-la-guerra-en-ucrania-no-es-una-invasion-ilegal.html",
+       "seccion": "Estados Unidos"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca la respuesta de Meloni y el tono de la cumbre, más centrada en lo económico y el proteccionismo.",
+     "noticias": [
+      {
+       "titular": "Putin aprovecha el altavoz que le ofrece Trump en el G-20 para hacer revisionismo sobre Ucrania: \"No es una invasión\"",
+       "url": "https://www.elmundo.es/internacional/2026/12/14/6b201ca1e4d4d84b258b4591.html",
+       "seccion": "Estados Unidos"
+      },
+      {
+       "titular": "Cuerpo evita fricciones con Trump en el G20 pero llama a \"valorar y fortalecer el orden multilateral y el derecho internacional\"",
+       "url": "https://www.elmundo.es/internacional/2026/12/14/6b204d37e4d4d8864e8b45b9.html",
+       "seccion": "Donald Trump"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Presenta la intervención de Putin como fuente de tensión y resalta la guerra comercial y los acuerdos de Trump.",
+     "noticias": [
+      {
+       "titular": "La intervención de Putin desata las tensiones sobre Ucrania en el G20",
+       "url": "https://www.abc.es/internacional/g20-miami-20261214210903-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Entre acuerdos y pellizcos a Trump, la guerra comercial gana protagonismo en Miami",
+       "url": "https://www.abc.es/internacional/comercio-20261214213626-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Recoge el intento de Putin de justificar la invasión y que Trump excluyó a Zelenski.",
+     "noticias": [
+      {
+       "titular": "Putin intenta justificar la invasión de Ucrania ante la cumbre del G-20",
+       "url": "https://www.lavanguardia.com/internacional/20261214/11708451/putin-intenta-justificar-la-invasion-de-ucrania-ante-la-cumbre-del-g20.html",
+       "seccion": "Internacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Muerte de Pasqual Maragall",
+   "resumen": "Pasqual Maragall, expresident de la Generalitat y exalcalde de Barcelona, ha muerto a los 85 años. El Govern ha decretado luto institucional y han llegado mensajes de los Reyes y de Pujol.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Repasa su etapa como alcalde olímpico y como impulsor del Estatuto, con varias piezas de opinión y homenaje.",
      "noticias": [
       {
        "titular": "Muere Pasqual Maragall, el político olímpico que quiso cambiar España",
@@ -24,225 +159,98 @@
        "seccion": "Opinión"
       },
       {
-       "titular": "“Pierdo la memoria, pero no los sentimientos”",
-       "url": "https://elpais.com/espana/catalunya/2026-12-13/pierdo-la-memoria-pero-no-los-sentimientos.html",
-       "seccion": "Cataluña"
+       "titular": "La excepcionalidad deportiva de Maragall",
+       "url": "https://elpais.com/deportes/2026-12-14/la-excepcionalidad-deportiva-de-maragall.html",
+       "seccion": "Deportes"
       },
       {
-       "titular": "La victoria de Maragall",
-       "url": "https://elpais.com/opinion/2026-12-13/la-victoria-de-maragall.html",
+       "titular": "El arquitecto de la España plural",
+       "url": "https://elpais.com/opinion/2026-12-14/el-arquitecto-de-la-espana-plural.html",
        "seccion": "Opinión"
       },
       {
-       "titular": "Pasqual Maragall, el mejor alcalde de Barcelona",
-       "url": "https://elpais.com/espana/catalunya/2026-12-13/pasqual-maragall-el-mejor-alcalde-de-barcelona.html",
-       "seccion": "Cataluña"
-      },
-      {
-       "titular": "El alcalde que puso Barcelona en el mapa del mundo",
-       "url": "https://elpais.com/espana/catalunya/2026-12-13/el-alcalde-que-puso-barcelona-en-el-mapa-del-mundo.html",
+       "titular": "Cuatro momentos para recordar a Pasqual Maragall",
+       "url": "https://elpais.com/espana/catalunya/2026-12-14/cuatro-momentos-para-recordar-a-pasqual-maragall.html",
        "seccion": "Cataluña"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Destaca la reacción de la clase política y su pulso con el nacionalismo catalán, con las dos caras de su trayectoria.",
-     "noticias": [
-      {
-       "titular": "Muere Pasqual Maragall, alcalde de la Barcelona olímpica y 'president' del Estatut",
-       "url": "https://www.elmundo.es/cataluna/2026/12/13/6b1d4ebae85eced17b8b457a.html",
-       "seccion": "Artículos Gerard Melgar"
-      },
-      {
-       "titular": "Luto y consternación en la política por la muerte de Pasqual Maragall: \"Un referente político, moral y social\"",
-       "url": "https://www.elmundo.es/cataluna/2026/12/13/6b1f1998fc6c83f3458b4592.html",
-       "seccion": "Cataluña"
-      },
-      {
-       "titular": "Pasqual Maragall, el socialista que desafió al nacionalismo",
-       "url": "https://www.elmundo.es/cataluna/2026/12/13/6b1dedb121efa09f7c8b4596.html",
-       "seccion": ""
-      }
-     ]
+     "enfoque": "Apenas recoge la noticia en su portada de hoy.",
+     "noticias": []
     },
     {
      "medio": "abc",
-     "enfoque": "Presenta su alcaldía como el momento de Barcelona y contrasta la etapa olímpica con la segunda parte de su vida pública.",
-     "noticias": [
-      {
-       "titular": "Con él renació Barcelona",
-       "url": "https://www.abc.es/espana/cataluna/renacio-barcelona-20260605201202-nt.html",
-       "seccion": ""
-      },
-      {
-       "titular": "Muere Pasqual Maragall, alcalde olímpico y expresidente de la Generalitat, a los 85 años",
-       "url": "https://www.abc.es/espana/cataluna/muere-pasqual-maragall-expresidente-cataluna-anos-20261213225251-nt.html",
-       "seccion": ""
-      }
-     ]
+     "enfoque": "No recoge la noticia en su portada.",
+     "noticias": []
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Recoge la última hora, las reacciones de Illa y de los partidos catalanes, y la capilla ardiente prevista en el Palau de la Generalitat.",
+     "enfoque": "Dedica gran parte de su portada al funeral de Estado catalán, la reacción institucional y el legado, incluida su etapa como president.",
      "noticias": [
       {
-       "titular": "Muere Pasqual Maragall, adiós a un rebelde",
-       "url": "https://www.lavanguardia.com/politica/20261213/11544272/muere-pasqual-maragall-adios-rebelde.html",
+       "titular": "Catalunya despide con un funeral de país a Pasqual Maragall",
+       "url": "https://www.lavanguardia.com/politica/20261215/11708459/catalunya-despide-funeral-pais-pasqual-maragall.html",
        "seccion": "Política"
       },
       {
-       "titular": "Illa remarca que Maragall enseñó a Catalunya a “creer como país” y resalta su compromiso con las personas",
-       "url": "https://www.lavanguardia.com/politica/20261213/11707527/illa-remarca-maragall-enseno-catalunya-creer-pais-compromiso-personas.html",
+       "titular": "Illa enarbola el patriotismo de Maragall y su papel en la transformación de Barcelona y de Catalunya",
+       "url": "https://www.lavanguardia.com/politica/20261214/11707805/illa-enarbola-patriotismo-maragall-papel-transformacion-barcelona-catalunya.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "Los Reyes destacan el “carisma y entusiasmo” de Maragall en un telegrama de pésame a su familia",
+       "url": "https://www.lavanguardia.com/politica/20261214/11708470/reyes-destacan-carisma-entusiasmo-maragall-telegrama-pesame-familia.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "Jordi Pujol despide a Maragall: “un catalán fuera de lo común: genial”",
+       "url": "https://www.lavanguardia.com/politica/20261214/11707968/pujol-despide-maragall-catalan-fuera-comun-genial.html",
        "seccion": "Política"
       },
       {
        "titular": "Maragall president, el político que no fue feliz",
        "url": "https://www.lavanguardia.com/politica/20261213/11706962/maragall-president-politico-feliz.html",
        "seccion": "Política"
-      },
-      {
-       "titular": "Muere Pasqual Maragall a los 85 años: última hora en directo, reacciones políticas y horarios de la capilla ardiente en la Generalitat",
-       "url": "https://www.lavanguardia.com/politica/20261214/11707753/muere-pasqual-maragall-85-anos-reacciones-fallecimiento-expresidente-generalitat-ultima-hora-hoy-en-directo.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "La capilla ardiente de Pasqual Maragall será el miércoles en el Palau de la Generalitat",
-       "url": "https://www.lavanguardia.com/politica/20261213/11707529/capilla-ardiente-pasqual-maragall-sera-miercoles-palau-generalitat.html",
-       "seccion": "Política"
       }
      ]
     }
    ]
   },
   {
-   "titulo": "Reunión Sánchez-Feijóo para el traspaso de poderes",
-   "resumen": "Sánchez y Feijóo se reúnen en la Moncloa para iniciar el traspaso de poderes y pactar equipos de transición, en un clima de desconfianza. El Gobierno y el PP discrepan sobre si el PP puede gobernar antes de la investidura.",
+   "titulo": "Ciberataque a Redsys en el Cyber Monday",
+   "resumen": "La plataforma de pagos Redsys ha reconocido un ciberataque que afectó a unas 500.000 tarjetas bancarias el 30 de noviembre. Según la entidad, no afectó a pagos en comercios físicos ni a Bizum.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Describe el choque de versiones: la Moncloa acusa al PP de querer gobernar antes de la investidura y Génova critica la falta de información.",
+     "enfoque": "Precisa que la plataforma, propiedad de las entidades financieras, descarta efectos en pagos presenciales y Bizum.",
      "noticias": [
       {
-       "titular": "Sánchez y Feijóo mantienen las espadas en alto hasta el final",
-       "url": "https://elpais.com/espana/2026-12-14/sanchez-y-feijoo-mantienen-las-espadas-en-alto-hasta-el-final.html",
-       "seccion": "España"
+       "titular": "Redsys reconoce un ciberataque durante el Cyber Monday sobre medio millón de tarjetas bancarias",
+       "url": "https://elpais.com/economia/2026-12-14/redsys-reconoce-un-ciberataque-que-habria-comprometido-los-datos-de-hasta-tres-millones-de-tarjetas-bancarias.html",
+       "seccion": "Economía"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Centra el foco en los 'días rarísimos' de Sánchez y en la cita tensa del traspaso de poderes.",
+     "enfoque": "Subraya el robo de datos en pleno Black Friday y que, por ahora, no se han detectado operaciones fraudulentas.",
      "noticias": [
       {
-       "titular": "Una cita tensa con Feijóo tras los \"días rarísimos\" de Sánchez en La Moncloa",
-       "url": "https://www.elmundo.es/espana/2026/12/14/6b1ed6c6e4d4d8563f8b4571.html",
-       "seccion": "Pedro Sánchez"
+       "titular": "Un ciberataque a Redsys roba los datos de 500.000 tarjetas de bancos españoles en pleno Black Friday",
+       "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/14/6b204802e4d4d84d4b8b45bd.html",
+       "seccion": "Artículos María Hernández"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Anticipa un acuerdo entre PP y Vox tras las vacaciones para investir a Feijóo.",
+     "enfoque": "Recoge el reconocimiento de la plataforma a EFE y el riesgo de exposición de datos.",
      "noticias": [
       {
-       "titular": "Pedro Ruiz, sobre RTVE: «Una tele pública sin libertad, equilibrio y elegancia siempre es un fracaso»",
-       "url": "https://www.abc.es/recreo/pedro-ruiz-atreve-decir-espanoles-piensan-sobre-20261214054500-nt.html",
-       "seccion": ""
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Enmarca la reunión tras un doble choque en Europa.",
-     "noticias": [
-      {
-       "titular": "Feijóo y Sánchez se citan hoy en la Moncloa tras un doble choque en Europa",
-       "url": "https://www.lavanguardia.com/politica/20261214/11707482/feijoo-sanchez-citan-hoy-moncloa-doble-choque-europa.html",
-       "seccion": "Política"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Huelga educativa en Madrid",
-   "resumen": "La huelga educativa en la Comunidad de Madrid cumple dos meses sin negociación formal. Más de 30.000 personas se manifestaron en Madrid en defensa de la educación pública.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Pone el foco en la falta de negociación de la Consejería y en la movilización de más de 30.000 personas.",
-     "noticias": [
-      {
-       "titular": "Dos meses de la huelga educativa más larga de la historia en Madrid que sigue sin tener solución",
-       "url": "https://elpais.com/espana/madrid/2026-12-14/dos-meses-de-la-huelga-educativa-mas-larga-de-la-historia-en-madrid-que-sigue-sin-tener-solucion.html",
-       "seccion": "Comunidad de Madrid"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Plantea el conflicto entre el derecho a la huelga y el derecho a la educación, con las familias como afectadas.",
-     "noticias": [
-      {
-       "titular": "Las familias, rehenes de una huelga educativa",
-       "url": "https://www.elmundo.es/espana/2026/12/14/6b1ee40ce9cf4a0b218b4587.html",
-       "seccion": "Artículos Roberto Benito"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Terremoto en el noroeste de China",
-   "resumen": "Un terremoto de magnitud 5,8 sacudió la provincia china de Gansu en la madrugada del lunes. Deja al menos 61 muertos, cientos de heridos y personas atrapadas bajo los escombros.",
-   "medios": [
-    {
-     "medio": "elmundo",
-     "enfoque": "Destaca el número de víctimas y las dificultades de rescate por la nieve y las bajas temperaturas.",
-     "noticias": [
-      {
-       "titular": "Al menos 61 muertos tras un fuerte terremoto en una de las regiones más pobres del noroeste de China",
-       "url": "https://www.elmundo.es/internacional/2026/12/14/6b1f40d5fc6c83f3458b459b.html",
-       "seccion": "Terremotos"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Recoge la cifra oficial de fallecidos y heridos y los detalles del seísmo en el condado de Huining.",
-     "noticias": [
-      {
-       "titular": "Al menos 61 muertos y más de un centenar de heridos tras un terremoto en el noroeste de China",
-       "url": "https://www.abc.es/internacional/terremoto-deja-fallecidos-decenas-atrapados-china-20261214054139-nt.html",
-       "seccion": ""
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Cumbre del G20 en Doral con Trump",
-   "resumen": "Trump acoge el G20 en su campo de golf de Doral, cerca de Miami. La cumbre se centra en intereses de EEUU e incluye la participación de Putin por videoconferencia.",
-   "medios": [
-    {
-     "medio": "elmundo",
-     "enfoque": "Subraya que la cita se centra en los intereses de EEUU y en la invitación a Putin, con críticas a Zelenski.",
-     "noticias": [
-      {
-       "titular": "Un G-20 a la medida de Donald Trump",
-       "url": "https://www.elmundo.es/internacional/2026/12/13/6b1e8491e4d4d8a02a8b459b.html",
-       "seccion": "Estados Unidos"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Destaca la división y la falta de eficacia del encuentro y el escenario de la residencia de Trump.",
-     "noticias": [
-      {
-       "titular": "Trump organiza un G20 tocado por la división y la falta de eficacia",
-       "url": "https://www.abc.es/internacional/trump-organiza-g20-tocado-division-falta-eficacia-20261214015942-nt.html",
+       "titular": "Redsys reconoce un ciberataque que afectó a cientos de miles de tarjetas de crédito",
+       "url": "https://www.abc.es/economia/redsys-reconoce-ciberataque-afecto-cientos-miles-tarjetas-20261214224856-nt.html",
        "seccion": ""
       }
      ]
@@ -254,220 +262,220 @@
   {
    "medio": "elpais",
    "nombre": "El País",
-   "resumen": "Prioriza el legado de Maragall con un bloque amplio de artículos de opinión y reportajes sobre su figura. En la agenda política destaca la reunión Sánchez-Feijóo y la polarización en torno a la inmigración.",
+   "resumen": "Prioriza la política nacional con el acuerdo sobre el traspaso de poderes y la muerte de Maragall, a quien dedica varias piezas de análisis. También incluye la economía y la cumbre del G-20.",
    "noticias": [
+    {
+     "titular": "Vox formará parte del traspaso de poderes tras aceptar la invitación de Feijóo",
+     "url": "https://elpais.com/espana/2026-12-14/vox-formara-parte-del-traspaso-de-poderes-tras-aceptar-la-invitacion-de-feijoo.html",
+     "seccion": "España",
+     "resumen": "Vox participará en el traspaso de poderes tras la invitación de Feijóo, que ha aceptado la exigencia de 'remigración' de Vox, definida como expulsión de inmigrantes que delincan."
+    },
     {
      "titular": "Muere Pasqual Maragall, el político olímpico que quiso cambiar España",
      "url": "https://elpais.com/espana/catalunya/2026-12-13/fallece-pasqual-maragall-el-politico-olimpico-que-quiso-cambiar-espana.html",
      "seccion": "Pasqual Maragall",
-     "resumen": "Anuncio de la muerte de Maragall a los 85 años y repaso de su etapa como alcalde de Barcelona y presidente de la Generalitat."
+     "resumen": "Muere a los 85 años Pasqual Maragall, expresident de la Generalitat y exalcalde de Barcelona, figura clave de los Juegos de 1992 y del Estatuto."
     },
     {
-     "titular": "Sánchez y Feijóo mantienen las espadas en alto hasta el final",
-     "url": "https://elpais.com/espana/2026-12-14/sanchez-y-feijoo-mantienen-las-espadas-en-alto-hasta-el-final.html",
-     "seccion": "España",
-     "resumen": "Sánchez y Feijóo se reúnen con desconfianza mutua; la Moncloa acusa al PP de querer gobernar antes de la investidura."
+     "titular": "Putin niega en el G-20 que la guerra en Ucrania sea “una invasión” y los líderes europeos le rebaten",
+     "url": "https://elpais.com/us/2026-12-14/putin-vuelve-al-g-20-para-defender-ante-los-lideres-mundiales-en-doral-que-la-guerra-en-ucrania-no-es-una-invasion-ilegal.html",
+     "seccion": "Estados Unidos",
+     "resumen": "Putin niega en el G-20 que la guerra en Ucrania sea una invasión y los líderes europeos le replican; la invitación de Trump rompe su aislamiento en el foro."
     },
     {
-     "titular": "La inmigración destaca como el asunto político más divisivo y el 30% defiende ni tocarlo en Navidad para evitar broncas",
-     "url": "https://elpais.com/espana/2026-12-14/la-inmigracion-destaca-como-el-asunto-politico-mas-divisivo-y-el-30-defiende-ni-tocarlo-en-navidad-para-evitar-broncas.html",
-     "seccion": "España",
-     "resumen": "Un estudio sobre polarización señala la inmigración como el tema más divisivo entre votantes de distintas ideologías."
-    },
-    {
-     "titular": "Dos meses de la huelga educativa más larga de la historia en Madrid que sigue sin tener solución",
-     "url": "https://elpais.com/espana/madrid/2026-12-14/dos-meses-de-la-huelga-educativa-mas-larga-de-la-historia-en-madrid-que-sigue-sin-tener-solucion.html",
-     "seccion": "Comunidad de Madrid",
-     "resumen": "La huelga educativa en Madrid cumple dos meses sin negociación; más de 30.000 personas se manifestaron el día anterior."
-    },
-    {
-     "titular": "El mapa de la expansión de los centros de datos en Europa: pueden consumir tanta energía como Alemania y emitir tantos gases como Bélgica",
-     "url": "https://elpais.com/tecnologia/2026-12-14/el-mapa-de-la-expansion-de-los-centros-de-datos-en-europa-pueden-consumir-tanta-energia-como-alemania-y-emitir-tantos-gases-como-belgica.html",
-     "seccion": "Tecnología",
-     "resumen": "Una investigación con participación del diario calcula el consumo energético y las emisiones de los centros de datos previstos en Europa."
-    },
-    {
-     "titular": "El precio de los alimentos frescos no da tregua a las puertas de la Navidad",
-     "url": "https://elpais.com/economia/2026-12-14/el-precio-de-los-alimentos-frescos-no-da-tregua-a-las-puertas-de-la-navidad.html",
+     "titular": "El Gobierno en funciones aprobará este martes la subida de las pensiones de 2027",
+     "url": "https://elpais.com/economia/2026-12-14/el-gobierno-en-funciones-aprobara-este-martes-la-subida-de-las-pensiones-de-2027.html",
      "seccion": "Economía",
-     "resumen": "Los alimentos frescos suben más que la inflación general en las fechas navideñas pese a la moderación de noviembre."
+     "resumen": "El Gobierno en funciones aprobará la subida de las pensiones de 2027, con un aumento general del 3,5% y del 8,8% al 14,2% en las mínimas y no contributivas."
     },
     {
-     "titular": "Hallado muerto en el interior de su coche José Hernández, cantante de Los Calis",
-     "url": "https://elpais.com/cultura/2026-12-13/hallado-muerto-a-los-64-anos-jose-hernandez-cantante-de-los-calis-en-el-interior-de-su-coche.html",
-     "seccion": "Cultura",
-     "resumen": "Hallazgo sin vida del cantante de Los Calis en Madrid, a los 64 años."
+     "titular": "Redsys reconoce un ciberataque durante el Cyber Monday sobre medio millón de tarjetas bancarias",
+     "url": "https://elpais.com/economia/2026-12-14/redsys-reconoce-un-ciberataque-que-habria-comprometido-los-datos-de-hasta-tres-millones-de-tarjetas-bancarias.html",
+     "seccion": "Economía",
+     "resumen": "Redsys reconoce un ciberataque durante el Cyber Monday que afectó a medio millón de tarjetas, sin impacto declarado en pagos físicos ni en Bizum."
     },
     {
-     "titular": "¿Nos encaminamos hacia una Tercera Guerra Mundial?",
-     "url": "https://elpais.com/opinion/2026-12-14/nos-encaminamos-hacia-una-tercera-guerra-mundial.html",
-     "seccion": "Opinión",
-     "resumen": "Artículo de opinión que plantea si el mundo se encamina hacia un conflicto de gran escala."
+     "titular": "Bruselas busca una solución para que no decaigan las sanciones contra casi 70 dirigentes del régimen venezolano",
+     "url": "https://elpais.com/espana/2026-12-14/bruselas-acepta-la-peticion-de-espana-de-posponer-la-votacion-sobre-las-sanciones-contra-delcy-rodriguez.html",
+     "seccion": "España",
+     "resumen": "Bruselas busca fórmula para que no caduquen las sanciones a casi 70 dirigentes venezolanos, con el PP forzando el aplazamiento de la decisión sobre Delcy Rodríguez."
+    },
+    {
+     "titular": "Trump inaugura la cumbre del G-20 en Doral con guiños a Xi y Putin",
+     "url": "https://elpais.com/internacional/2026-12-14/trump-inaugura-la-cumbre-del-g-20-en-doral-con-guinos-a-xi-y-putin.html",
+     "seccion": "Cumbres internacionales",
+     "resumen": "Trump inaugura en Doral una cumbre del G-20 con muchos asistentes pero pocas expectativas de acuerdos concretos."
+    },
+    {
+     "titular": "53 horas con la mano pegada a un coche: el sufrimiento de tres mujeres en A Coruña para ganar un Fiat 500",
+     "url": "https://elpais.com/espana/2026-12-14/mas-de-50-horas-con-la-mano-pegada-a-un-coche-el-sufrimiento-de-tres-mujeres-en-a-coruna-para-ganarse-un-fiat-500.html",
+     "seccion": "España",
+     "resumen": "Tres mujeres en A Coruña pasan 53 horas con la mano pegada a un coche en un reto comercial; Sumar lo califica de denigrante."
     }
    ]
   },
   {
    "medio": "elmundo",
    "nombre": "El Mundo",
-   "resumen": "Combina la política nacional con la economía y las investigaciones judiciales. Dedica también atención a la situación internacional, con Venezuela e Israel como ejes.",
+   "resumen": "Destaca la preparación del traspaso de poderes, con el equipo negociador de Sánchez y las críticas de Vox a la postura del PP europeo. También lleva casos judiciales y de corrupción en Aragón y la cumbre del G-20.",
    "noticias": [
     {
-     "titular": "Así burla Delcy Rodríguez las sanciones internacionales con el petróleo venezolano: \"Podemos pagarle 18,6 millones de dólares en una cuenta en Rusia o en efectivo\"",
-     "url": "https://www.elmundo.es/espana/2026/12/13/6b1ea10fe9cf4aac7b8b4570.html",
-     "seccion": "Delcy Rodríguez",
-     "resumen": "Documentos judiciales describen pagos del petróleo venezolano que eluden sanciones, vinculados a una empresa con Víctor Aldama."
+     "titular": "Vox avisa al PP tras cuestionar su postura en Bruselas: \"Si el Partido Popular Europeo decide sus políticas, no estaremos en ese gobierno\"",
+     "url": "https://www.elmundo.es/espana/2026/12/14/6b203448fdddffd2478b4573.html",
+     "seccion": "Vox",
+     "resumen": "Vox advierte al PP que no entrará en el gobierno si el Partido Popular Europeo decide sus políticas, tras conocerse el rechazo de los populares europeos a que Vox ocupe Exteriores."
     },
     {
-     "titular": "Una cita tensa con Feijóo tras los \"días rarísimos\" de Sánchez en La Moncloa",
-     "url": "https://www.elmundo.es/espana/2026/12/14/6b1ed6c6e4d4d8563f8b4571.html",
-     "seccion": "Pedro Sánchez",
-     "resumen": "Sánchez y Feijóo se reúnen para abordar el traspaso de poderes en un contexto de tensión."
+     "titular": "Sánchez atenderá las exigencias de Feijóo \"dentro del marco de la legalidad\" y designa un equipo negociador \"flexible\" comandado por Rubio y Bolaños",
+     "url": "https://www.elmundo.es/espana/2026/12/14/6b1fcf19fc6c833a408b4594.html",
+     "seccion": "Artículos Raúl Piña",
+     "resumen": "Sánchez atenderá las peticiones de Feijóo dentro de la legalidad, con un equipo negociador encabezado por Rubio y Bolaños."
     },
     {
-     "titular": "Cayetana Álvarez de Toledo, desde Caracas: \"España puede ser protagonista en la creación de un nuevo espacio atlántico de libertad\"",
-     "url": "https://www.elmundo.es/espana/2026/12/13/6b1ed69de4d4d8aa418b4580.html",
-     "seccion": "Cayetana Álvarez de Toledo",
-     "resumen": "Cayetana Álvarez de Toledo, desde Caracas, expone la posición del PP sobre un posible levantamiento de sanciones de la UE a Venezuela."
+     "titular": "La Guardia Civil detiene a dos altos cargos del PSOE aragonés por cobrar 3,2 millones de soborno por parte de Forestalia",
+     "url": "https://www.elmundo.es/aragon/2026/12/14/6b1fc974fdddffdf568b4599.html",
+     "seccion": "Aragón",
+     "resumen": "La Guardia Civil detiene a dos altos cargos del PSOE aragonés por presunto cohecho de 3,2 millones vinculado a permisos de renovables de Forestalia."
     },
     {
-     "titular": "Financiación irregular del PSOE: el Tribunal de Cuentas entrega a la UCO el informe sobre las donaciones injustificadas de Ferraz",
-     "url": "https://www.elmundo.es/espana/2026/12/14/6b1ea093e9cf4a00698b457a.html",
-     "seccion": "UCO",
-     "resumen": "El Tribunal de Cuentas remite a la UCO su informe sobre donaciones injustificadas al PSOE en la causa de financiación irregular."
-    },
-    {
-     "titular": "Renfe acepta restablecer el tráfico en la línea del AVE Madrid-Sevilla pero avisa a Adif de que hay \"anomalías\" en la vía",
-     "url": "https://www.elmundo.es/economia/2026/12/13/6b1ec957fdddff35148b459d.html",
-     "seccion": "Artículos César Urrutia",
-     "resumen": "Renfe acepta restablecer el tráfico en el AVE Madrid-Sevilla, aunque señala anomalías en la vía tras un frenado de emergencia de un tren auditor."
-    },
-    {
-     "titular": "¿Es el fin de la era Netanyahu en Israel? \"Su objetivo es volver cuanto antes\"",
-     "url": "https://www.elmundo.es/podcasts/el-mundo-al-dia/2026/12/14/6b1c36e421efa07f2d8b45ab.html",
-     "seccion": "Israel",
-     "resumen": "Netanyahu pierde el poder tras ser el primer ministro más longevo de Israel, pero no descarta volver."
-    },
-    {
-     "titular": "Al menos 61 muertos tras un fuerte terremoto en una de las regiones más pobres del noroeste de China",
-     "url": "https://www.elmundo.es/internacional/2026/12/14/6b1f40d5fc6c83f3458b459b.html",
-     "seccion": "Terremotos",
-     "resumen": "El terremoto de Gansu deja al menos 61 muertos y cientos de heridos en una zona pobre del noroeste de China."
-    },
-    {
-     "titular": "Un G-20 a la medida de Donald Trump",
-     "url": "https://www.elmundo.es/internacional/2026/12/13/6b1e8491e4d4d8a02a8b459b.html",
+     "titular": "Putin aprovecha el altavoz que le ofrece Trump en el G-20 para hacer revisionismo sobre Ucrania: \"No es una invasión\"",
+     "url": "https://www.elmundo.es/internacional/2026/12/14/6b201ca1e4d4d84b258b4591.html",
      "seccion": "Estados Unidos",
-     "resumen": "Trump plantea un G20 centrado en intereses de EEUU, con Putin por videoconferencia."
+     "resumen": "Putin afirma que en Ucrania no hay invasión; Meloni le responde que la mayor contribución de Moscú a la paz es poner fin a la guerra."
+    },
+    {
+     "titular": "Un ciberataque a Redsys roba los datos de 500.000 tarjetas de bancos españoles en pleno Black Friday",
+     "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/14/6b204802e4d4d84d4b8b45bd.html",
+     "seccion": "Artículos María Hernández",
+     "resumen": "Un ciberataque a Redsys expone datos de 500.000 tarjetas en el Black Friday; por ahora no se han identificado operaciones fraudulentas."
+    },
+    {
+     "titular": "Dos jefes de Gabinete, un ministro y la 'número tres' del PP: los elegidos de Sánchez y Feijóo para pilotar el relevo en La Moncloa, a la espera del nombre de Abascal",
+     "url": "https://www.elmundo.es/espana/2026/12/14/6b1fecb6e4d4d8864e8b4596.html",
+     "seccion": "PP",
+     "resumen": "Sánchez y Feijóo designan a sus jefes de Gabinete y otros perfiles para el relevo, a la espera del nombre que proponga Vox."
+    },
+    {
+     "titular": "Feijóo, \"sin ninguna información\" a un mes de la cumbre europea en la que tendrá que defender 12.000 millones anuales para España hasta 2034",
+     "url": "https://www.elmundo.es/espana/2026/12/14/6b2036df21efa001438b4594.html",
+     "seccion": "Artículos Carlos Segovia",
+     "resumen": "Feijóo afirma no tener información a un mes de la cumbre europea sobre los 12.000 millones anuales para España hasta 2034."
+    },
+    {
+     "titular": "Factura de 61.000 euros y \"en plena Navidad\": la lucha vecinal contra el Gobierno para evitar el derribo 'in extremis' de casas en la playa",
+     "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/14/6b1e6b61fdddffce1d8b4596.html",
+     "seccion": "Alicante",
+     "resumen": "Vecinos de la playa de Babilonia en Guardamar luchan contra la orden de derribo de sus casas, que consideran precipitada por parte del Ejecutivo en funciones."
     }
    ]
   },
   {
    "medio": "abc",
    "nombre": "ABC",
-   "resumen": "Da mucho peso a la muerte de Maragall y a la previsión de un acuerdo PP-Vox tras Navidad. Mezcla la actualidad con contenidos de servicio, cultura y sociedad.",
+   "resumen": "Pone en portada la reunión entre Feijóo y Sánchez y el G-20 de Trump, con un tono centrado en la guerra comercial. Mezcla la actualidad con contenidos de servicio y gastronomía navideña.",
    "noticias": [
     {
-     "titular": "Con él renació Barcelona",
-     "url": "https://www.abc.es/espana/cataluna/renacio-barcelona-20260605201202-nt.html",
+     "titular": "Feijóo traslada «seis prioridades» a Sánchez e invita a Vox al traspaso de poderes",
+     "url": "https://www.abc.es/espana/feijoo-traslada-seis-prioridades-sanchez-invita-vox-20261214145001-nt.html",
      "seccion": "",
-     "resumen": "Crónica del legado de Maragall, centrada en los Juegos Olímpicos de 1992 y su alternativa al nacionalismo."
+     "resumen": "Feijóo traslada a Sánchez seis prioridades tras una reunión de más de dos horas que describe como cordial e institucional, e invita a Vox al traspaso de poderes."
     },
     {
-     "titular": "Muere Pasqual Maragall, alcalde olímpico y expresidente de la Generalitat, a los 85 años",
-     "url": "https://www.abc.es/espana/cataluna/muere-pasqual-maragall-expresidente-cataluna-anos-20261213225251-nt.html",
+     "titular": "La intervención de Putin desata las tensiones sobre Ucrania en el G20",
+     "url": "https://www.abc.es/internacional/g20-miami-20261214210903-nt.html",
      "seccion": "",
-     "resumen": "Anuncio del fallecimiento de Maragall en Barcelona a los 85 años, tras años con alzhéimer."
+     "resumen": "La intervención de Putin en el G-20 de Doral tensiona el debate sobre Ucrania en una cumbre que Trump concibió como celebración de su gestión."
     },
     {
-     "titular": "Al menos 61 muertos y más de un centenar de heridos tras un terremoto en el noroeste de China",
-     "url": "https://www.abc.es/internacional/terremoto-deja-fallecidos-decenas-atrapados-china-20261214054139-nt.html",
+     "titular": "Entre acuerdos y pellizcos a Trump, la guerra comercial gana protagonismo en Miami",
+     "url": "https://www.abc.es/internacional/comercio-20261214213626-nt.html",
      "seccion": "",
-     "resumen": "El terremoto de magnitud 5,8 en Gansu deja al menos 61 muertos, más de cien heridos y 41 personas atrapadas."
+     "resumen": "Trump firma acuerdos comerciales con dos países exportadores en la primera jornada del G-20, donde la guerra comercial gana protagonismo."
     },
     {
-     "titular": "Pedro Ruiz, sobre RTVE: «Una tele pública sin libertad, equilibrio y elegancia siempre es un fracaso»",
-     "url": "https://www.abc.es/recreo/pedro-ruiz-atreve-decir-espanoles-piensan-sobre-20261214054500-nt.html",
+     "titular": "Redsys reconoce un ciberataque que afectó a cientos de miles de tarjetas de crédito",
+     "url": "https://www.abc.es/economia/redsys-reconoce-ciberataque-afecto-cientos-miles-tarjetas-20261214224856-nt.html",
      "seccion": "",
-     "resumen": "Se prevé que PP y Vox alcancen un acuerdo tras las vacaciones que permita investir a Feijóo."
+     "resumen": "Redsys reconoce a EFE un ciberataque que afectó a unas 500.000 tarjetas de crédito en compras por internet el 30 de noviembre."
     },
     {
-     "titular": "Alarma en el PSOE por el espejismo del voto útil: una sangría de 800.000 electores",
-     "url": "https://www.abc.es/espana/alarma-psoe-espejismo-voto-util-sangria-800000-20261214020726-nt.html",
+     "titular": "Louzán identifica a Luis Rubiales como el instigador del escándalo Novanet",
+     "url": "https://www.abc.es/deportes/futbol/louzan-identifica-luis-rubiales-instigador-escandalo-novanet-20261214215204-nt.html",
      "seccion": "",
-     "resumen": "El PSOE teme una fuga de votos hacia opciones que el electorado percibe como más útiles, tras la campaña del 29 de noviembre."
+     "resumen": "Louzán señala a Luis Rubiales como instigador del escándalo Novanet en la Real Federación Española de Fútbol."
     },
     {
-     "titular": "El discurso de odio de Netanyahu resucita el fantasma del asesinato de Rabin",
-     "url": "https://www.abc.es/internacional/discurso-odio-netanyahu-resucita-fantasma-asesinato-rabin-20261214024631-nt.html",
+     "titular": "Muere un estudiante de la Universidad de Vigo en una avalancha de nieve en Bulgaria",
+     "url": "https://www.abc.es/espana/galicia/muere-estudiante-universidad-vigo-avalancha-nieve-bulgaria-20261214200254-nt.html",
      "seccion": "",
-     "resumen": "Netanyahu lleva a las calles de Tel Aviv a sus seguidores en una protesta en medio de su pulso con Eisenkot."
+     "resumen": "Un estudiante de la Universidad de Vigo muere en Bulgaria tras una avalancha de nieve durante un programa Erasmus+."
     },
     {
-     "titular": "HM Hospitales alerta de un ciberataque que deja al descubierto los DNI y datos médicos de sus pacientes: así puede afectarte la filtración",
-     "url": "https://www.abc.es/ciencia/hospitales-alerta-ciberataque-deja-descubierto-dni-datos-20261213122510-nt.html",
+     "titular": "El sexo sin consentimiento no es violencia de género para un 11,5% de los jóvenes",
+     "url": "https://www.abc.es/sociedad/empujon-violencia-genero-135-jovenes-tampoco-obliguen-20261214143021-nt.html",
      "seccion": "",
-     "resumen": "HM Hospitales informa de un ciberataque que expone datos personales y médicos de pacientes, tras otros incidentes recientes."
+     "resumen": "Una encuesta indica que un 11,5% de jóvenes de 16 a 21 años no considera violencia de género obligar a mantener relaciones sexuales."
     },
     {
-     "titular": "Trump organiza un G20 tocado por la división y la falta de eficacia",
-     "url": "https://www.abc.es/internacional/trump-organiza-g20-tocado-division-falta-eficacia-20261214015942-nt.html",
+     "titular": "España da la cara ante la todopoderosa Noruega",
+     "url": "https://www.abc.es/deportes/espana-cae-dignidad-ante-todopoderosa-noruega-20261214190827-nt.html",
      "seccion": "",
-     "resumen": "El G20 de Doral, en un campo de golf de Trump, se presenta marcado por la división entre los participantes."
+     "resumen": "La selección española se enfrenta a Noruega en el Europeo, líder del grupo con victorias en todos sus partidos."
     }
    ]
   },
   {
    "medio": "lavanguardia",
    "nombre": "La Vanguardia",
-   "resumen": "Dedica la mayor parte de su portada a la figura de Maragall, con reacciones políticas y datos del velatorio. Incluye también asuntos de vivienda en Cataluña y un tema de inteligencia artificial.",
+   "resumen": "Vuelca su portada en la muerte de Maragall, con luto institucional y homenajes, y en el traspaso de poderes en Madrid. Incluye también la cumbre del G-20 y la votación europea sobre Venezuela.",
    "noticias": [
     {
-     "titular": "Muere Pasqual Maragall, adiós a un rebelde",
-     "url": "https://www.lavanguardia.com/politica/20261213/11544272/muere-pasqual-maragall-adios-rebelde.html",
+     "titular": "Catalunya despide con un funeral de país a Pasqual Maragall",
+     "url": "https://www.lavanguardia.com/politica/20261215/11708459/catalunya-despide-funeral-pais-pasqual-maragall.html",
      "seccion": "Política",
-     "resumen": "La muerte de Maragall deja huérfanas a Barcelona y Cataluña de un político heterodoxo, según el diario."
+     "resumen": "El Govern decreta cuatro días de luto institucional por Maragall, con actos en el Parlament y la Generalitat."
     },
     {
-     "titular": "Muere Pasqual Maragall a los 85 años: última hora en directo, reacciones políticas y horarios de la capilla ardiente en la Generalitat",
-     "url": "https://www.lavanguardia.com/politica/20261214/11707753/muere-pasqual-maragall-85-anos-reacciones-fallecimiento-expresidente-generalitat-ultima-hora-hoy-en-directo.html",
+     "titular": "Illa enarbola el patriotismo de Maragall y su papel en la transformación de Barcelona y de Catalunya",
+     "url": "https://www.lavanguardia.com/politica/20261214/11707805/illa-enarbola-patriotismo-maragall-papel-transformacion-barcelona-catalunya.html",
      "seccion": "Política",
-     "resumen": "Cobertura en directo de la muerte de Maragall, reacciones políticas y horario de la capilla ardiente."
+     "resumen": "Illa destaca la vida de servicio público de Maragall, su lucha contra el alzhéimer y su apuesta por una España plural y una Europa federal."
     },
     {
-     "titular": "La capilla ardiente de Pasqual Maragall será el miércoles en el Palau de la Generalitat",
-     "url": "https://www.lavanguardia.com/politica/20261213/11707529/capilla-ardiente-pasqual-maragall-sera-miercoles-palau-generalitat.html",
+     "titular": "Feijóo incluye a Vox en el traspaso de poderes",
+     "url": "https://www.lavanguardia.com/politica/20261214/11708158/feijoo-pide-sanchez-informacion-sobre-europa-marruecos-gibraltar-presupuestos.html",
      "seccion": "Política",
-     "resumen": "La capilla ardiente se instalará en el Palau de la Generalitat, que abrirá 12 horas para el homenaje ciudadano."
+     "resumen": "Feijóo incluye a Vox en el traspaso de poderes; Alma Ezcurra y Marta Varela lideran el equipo negociador del PP."
     },
     {
-     "titular": "Illa remarca que Maragall enseñó a Catalunya a “creer como país” y resalta su compromiso con las personas",
-     "url": "https://www.lavanguardia.com/politica/20261213/11707527/illa-remarca-maragall-enseno-catalunya-creer-pais-compromiso-personas.html",
+     "titular": "Vox avisa que si el PP europeo “decide las políticas del PP”, no entrarán en el gobierno",
+     "url": "https://www.lavanguardia.com/politica/20261214/11708439/vox-avisa-pp-europeo-decide-politicas-pp-entraran-gobierno.html",
      "seccion": "Política",
-     "resumen": "Illa destaca que Maragall enseñó a Cataluña a creer como país; Junts y ERC también valoran su papel en el Estatut."
+     "resumen": "Vox advierte que no entrará en el gobierno si el PP europeo decide las políticas del PP, y niega haber pedido ningún ministerio."
     },
     {
-     "titular": "Feijóo y Sánchez se citan hoy en la Moncloa tras un doble choque en Europa",
-     "url": "https://www.lavanguardia.com/politica/20261214/11707482/feijoo-sanchez-citan-hoy-moncloa-doble-choque-europa.html",
+     "titular": "Kallas indica que levantar las sanciones a Delcy Rodríguez facilitaría la liberación de presos",
+     "url": "https://www.lavanguardia.com/politica/20261214/11707789/kallas-pospone-votacion-sobre-sanciones-delcy-rodriguez-peticion-espana.html",
      "seccion": "Política",
-     "resumen": "Feijóo y Sánchez se reúnen en la Moncloa tras un doble choque en Europa para iniciar el traspaso de poderes."
+     "resumen": "Kallas sostiene que levantar sanciones a Delcy Rodríguez facilitaría la liberación de presos; la votación de Exteriores se aplaza a petición de España."
     },
     {
-     "titular": "El Govern estudia vías para mantener la regulación del alquiler al margen del PP",
-     "url": "https://www.lavanguardia.com/economia/20261214/11707446/govern-estudia-vias-mantener-regulacion-alquiler-margen-pp.html",
-     "seccion": "Economía",
-     "resumen": "El Govern estudia fórmulas para mantener la regulación del alquiler, aunque los expertos dudan de sus competencias para topar rentas."
+     "titular": "Putin intenta justificar la invasión de Ucrania ante la cumbre del G-20",
+     "url": "https://www.lavanguardia.com/internacional/20261214/11708451/putin-intenta-justificar-la-invasion-de-ucrania-ante-la-cumbre-del-g20.html",
+     "seccion": "Internacional",
+     "resumen": "Putin justifica la invasión de Ucrania ante el G-20 que preside Trump, del que ha quedado excluido Zelenski."
     },
     {
-     "titular": "La IA es capaz de inventar lenguajes que los humanos no pueden entender",
-     "url": "https://www.lavanguardia.com/vida/20261214/11707464/ia-capaz-inventar-lenguajes-humanos-entender.html",
-     "seccion": "Sociedad",
-     "resumen": "Un modelo de Anthropic creó un lenguaje propio que dificulta entender su razonamiento."
-    },
-    {
-     "titular": "Maragall president, el político que no fue feliz",
-     "url": "https://www.lavanguardia.com/politica/20261213/11706962/maragall-president-politico-feliz.html",
+     "titular": "Los Reyes destacan el “carisma y entusiasmo” de Maragall en un telegrama de pésame a su familia",
+     "url": "https://www.lavanguardia.com/politica/20261214/11708470/reyes-destacan-carisma-entusiasmo-maragall-telegrama-pesame-familia.html",
      "seccion": "Política",
-     "resumen": "Análisis de la etapa de Maragall al frente de la Generalitat, descrita como dura y frustrante."
+     "resumen": "Los Reyes envían un telegrama de pésame a la familia de Maragall destacando su vocación de servicio público."
+    },
+    {
+     "titular": "Barcelona apaga las luces de Navidad por la muerte de Pasqual Maragall",
+     "url": "https://www.lavanguardia.com/local/barcelona/20261214/11708462/barcelona-apaga-luces-navidad-muerte-pasqual-maragall.html",
+     "seccion": "Barcelona",
+     "resumen": "Barcelona apaga las luces navideñas tras la muerte de Maragall, fallecido el domingo a los 85 años."
     }
    ]
   }
