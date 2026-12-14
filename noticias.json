@@ -1,121 +1,114 @@
 {
- "fecha": "2026-12-13",
- "franja": "tarde",
- "generada": "2026-12-13T21:29+01:00",
+ "fecha": "2026-12-14",
+ "franja": "mañana",
+ "generada": "2026-12-14T07:50+01:00",
  "con_ia": true,
- "resumen_dia": "Israel anuncia el restablecimiento de su embajador en Madrid y la reapertura de su legación en Irlanda, tras más de dos años de crisis diplomática. En política nacional, Feijóo pide a Sánchez un equipo negociador para el traspaso de poderes, mientras el PSOE afronta su relevo tras el 29-N y Vox presiona al PP en Europa. Una explosión en una fábrica de explosivos en Serbia deja al menos 13 muertos y cerca de 1.800 heridos, y en Madrid decenas de miles de personas secundan la defensa de la educación pública tras dos meses de huelga.",
+ "resumen_dia": "La muerte de Pasqual Maragall, expresidente de la Generalitat y alcalde olímpico de Barcelona, copa la portada de los cuatro diarios. En paralelo, PP y PSOE preparan el traspaso de poderes con una reunión entre Sánchez y Feijóo marcada por la desconfianza. Otros asuntos destacados son la huelga educativa en Madrid, que cumple dos meses, el terremoto con al menos 61 muertos en China y la cumbre del G20 convocada por Trump.",
  "temas_comunes": [
   {
-   "titulo": "Restablecimiento de relaciones diplomáticas con Israel",
-   "resumen": "Israel anuncia el regreso de su embajadora o embajador a Madrid y la reapertura de su embajada en Irlanda. La medida pone fin a un periodo de crisis iniciado tras el reconocimiento del Estado palestino por parte del Gobierno español.",
+   "titulo": "Muerte de Pasqual Maragall",
+   "resumen": "Pasqual Maragall, de 85 años, ha fallecido en Barcelona tras años apartado de la vida pública por alzhéimer. Su figura como alcalde olímpico y presidente de la Generalitat concentra homenajes y reconocimientos políticos.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Destaca la intención del ministro de Exteriores de enfrentar los conflictos desde la diplomacia, pese a sus críticas al Gobierno de Sánchez.",
+     "enfoque": "Subraya su legado en la convivencia y la idea de España, con varios artículos de opinión y un relato de sus últimos mensajes a amigos.",
      "noticias": [
       {
-       "titular": "El nuevo Gobierno de Israel anuncia que volverá a tener embajador en Madrid",
-       "url": "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html",
-       "seccion": "Israel"
+       "titular": "Muere Pasqual Maragall, el político olímpico que quiso cambiar España",
+       "url": "https://elpais.com/espana/catalunya/2026-12-13/fallece-pasqual-maragall-el-politico-olimpico-que-quiso-cambiar-espana.html",
+       "seccion": "Pasqual Maragall"
+      },
+      {
+       "titular": "Pasqual Maragall, una manera de entender la convivencia, un ejemplo a seguir",
+       "url": "https://elpais.com/opinion/2026-12-13/pasqual-maragall-una-manera-de-entender-la-convivencia-un-ejemplo-a-seguir.html",
+       "seccion": "Opinión"
+      },
+      {
+       "titular": "“Pierdo la memoria, pero no los sentimientos”",
+       "url": "https://elpais.com/espana/catalunya/2026-12-13/pierdo-la-memoria-pero-no-los-sentimientos.html",
+       "seccion": "Cataluña"
+      },
+      {
+       "titular": "La victoria de Maragall",
+       "url": "https://elpais.com/opinion/2026-12-13/la-victoria-de-maragall.html",
+       "seccion": "Opinión"
+      },
+      {
+       "titular": "Pasqual Maragall, el mejor alcalde de Barcelona",
+       "url": "https://elpais.com/espana/catalunya/2026-12-13/pasqual-maragall-el-mejor-alcalde-de-barcelona.html",
+       "seccion": "Cataluña"
+      },
+      {
+       "titular": "El alcalde que puso Barcelona en el mapa del mundo",
+       "url": "https://elpais.com/espana/catalunya/2026-12-13/el-alcalde-que-puso-barcelona-en-el-mapa-del-mundo.html",
+       "seccion": "Cataluña"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Pone el foco en el anuncio del regreso de la embajadora y en la reapertura de la embajada en Irlanda, citando al nuevo ministro.",
+     "enfoque": "Destaca la reacción de la clase política y su pulso con el nacionalismo catalán, con las dos caras de su trayectoria.",
      "noticias": [
       {
-       "titular": "Israel anuncia el regreso de su embajadora a España tras años de crisis diplomáticas",
-       "url": "https://www.elmundo.es/internacional/2026/12/13/6b1e84c9e9cf4a00698b4573.html",
-       "seccion": "Israel"
+       "titular": "Muere Pasqual Maragall, alcalde de la Barcelona olímpica y 'president' del Estatut",
+       "url": "https://www.elmundo.es/cataluna/2026/12/13/6b1d4ebae85eced17b8b457a.html",
+       "seccion": "Artículos Gerard Melgar"
+      },
+      {
+       "titular": "Luto y consternación en la política por la muerte de Pasqual Maragall: \"Un referente político, moral y social\"",
+       "url": "https://www.elmundo.es/cataluna/2026/12/13/6b1f1998fc6c83f3458b4592.html",
+       "seccion": "Cataluña"
+      },
+      {
+       "titular": "Pasqual Maragall, el socialista que desafió al nacionalismo",
+       "url": "https://www.elmundo.es/cataluna/2026/12/13/6b1dedb121efa09f7c8b4596.html",
+       "seccion": ""
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Lo enmarca como un nuevo tiempo de relaciones tras más de dos años de crisis, vinculándolo al reconocimiento del Estado palestino.",
+     "enfoque": "Presenta su alcaldía como el momento de Barcelona y contrasta la etapa olímpica con la segunda parte de su vida pública.",
      "noticias": [
       {
-       "titular": "España e Israel se preparan para un nuevo tiempo de relaciones diplomáticas",
-       "url": "https://www.abc.es/espana/espana-israel-preparan-nuevo-tiempo-relaciones-diplomaticas-20261213153531-nt.html",
+       "titular": "Con él renació Barcelona",
+       "url": "https://www.abc.es/espana/cataluna/renacio-barcelona-20260605201202-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Muere Pasqual Maragall, alcalde olímpico y expresidente de la Generalitat, a los 85 años",
+       "url": "https://www.abc.es/espana/cataluna/muere-pasqual-maragall-expresidente-cataluna-anos-20261213225251-nt.html",
        "seccion": ""
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Subraya que Tel Aviv había retirado a su embajadora por el reconocimiento palestino de 2024.",
+     "enfoque": "Recoge la última hora, las reacciones de Illa y de los partidos catalanes, y la capilla ardiente prevista en el Palau de la Generalitat.",
      "noticias": [
       {
-       "titular": "Israel normaliza la relación con España con el regreso de su embajador",
-       "url": "https://www.lavanguardia.com/internacional/20261213/11707367/israel-anuncia-devolvera-embajadora-espana-reabrira-embajada-irlanda.html",
-       "seccion": "Internacional"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Explosión en fábrica de explosivos en Serbia",
-   "resumen": "Una explosión en una fábrica de explosivos en Serbia deja al menos 13 muertos y cerca de 1.800 heridos. Las autoridades y los servicios de seguridad investigan y damnificados relatan la destrucción de viviendas.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Recoge los testimonios de supervivientes y la destrucción de viviendas, con albergues de emergencia improvisados.",
-     "noticias": [
+       "titular": "Muere Pasqual Maragall, adiós a un rebelde",
+       "url": "https://www.lavanguardia.com/politica/20261213/11544272/muere-pasqual-maragall-adios-rebelde.html",
+       "seccion": "Política"
+      },
       {
-       "titular": "Los supervivientes de la explosión en Serbia: “Fue como una bomba atómica, de pronto se hizo de día”",
-       "url": "https://elpais.com/internacional/2026-12-13/los-supervivientes-de-la-explosion-en-serbia-fue-como-una-bomba-atomica-de-pronto-se-hizo-de-dia.html",
-       "seccion": "Serbia"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Vincula la explosión a la amenaza de sabotaje ruso contra la industria de defensa que suministra a Ucrania.",
-     "noticias": [
+       "titular": "Illa remarca que Maragall enseñó a Catalunya a “creer como país” y resalta su compromiso con las personas",
+       "url": "https://www.lavanguardia.com/politica/20261213/11707527/illa-remarca-maragall-enseno-catalunya-creer-pais-compromiso-personas.html",
+       "seccion": "Política"
+      },
       {
-       "titular": "Serbia blinda su industria militar bajo la sombra del sabotaje ruso tras la tragedia en una fábrica de explosivos",
-       "url": "https://www.elmundo.es/internacional/2026/12/13/6b1eb8cfe85ece6b6c8b458a.html",
-       "seccion": "Serbia"
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Ofrece el recuento provisional y el relato de vecinos sobre la madrugada de explosiones.",
-     "noticias": [
+       "titular": "Maragall president, el político que no fue feliz",
+       "url": "https://www.lavanguardia.com/politica/20261213/11706962/maragall-president-politico-feliz.html",
+       "seccion": "Política"
+      },
       {
-       "titular": "“Pensé que había empezado la guerra”: el terror de una madrugada de explosiones en Serbia",
-       "url": "https://www.lavanguardia.com/internacional/20261213/11707424/pense-habia-empezado-guerra-terror-madrugada-explosiones-serbia.html",
-       "seccion": "Internacional"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Feijóo y el traspaso de poderes con Sánchez",
-   "resumen": "Feijóo pedirá a Sánchez la designación de un equipo negociador para el traspaso de poderes y el intercambio de documentación. La reunión en Moncloa se produce tras años de escasa interlocución.",
-   "medios": [
-    {
-     "medio": "elmundo",
-     "enfoque": "Destaca el clima de desconfianza mutua y la ausencia de interlocución en los últimos tres años.",
-     "noticias": [
+       "titular": "Muere Pasqual Maragall a los 85 años: última hora en directo, reacciones políticas y horarios de la capilla ardiente en la Generalitat",
+       "url": "https://www.lavanguardia.com/politica/20261214/11707753/muere-pasqual-maragall-85-anos-reacciones-fallecimiento-expresidente-generalitat-ultima-hora-hoy-en-directo.html",
+       "seccion": "Política"
+      },
       {
-       "titular": "Feijóo pedirá mañana a Sánchez la designación formal de un equipo negociador para el traspaso de poderes \"y el intercambio de documentación\"",
-       "url": "https://www.elmundo.es/espana/2026/12/13/6b1e7cb7e4d4d88c2e8b4599.html",
-       "seccion": "Pedro Sánchez"
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Se centra en la petición del líder del PP de empezar a trabajar en el intercambio de documentación.",
-     "noticias": [
-      {
-       "titular": "Feijóo pedirá a Sánchez crear un equipo para el traspaso de poderes",
-       "url": "https://www.lavanguardia.com/politica/20261213/11707347/feijoo-pedira-sanchez-crear-equipo-negociador-traspaso-poderes.html",
+       "titular": "La capilla ardiente de Pasqual Maragall será el miércoles en el Palau de la Generalitat",
+       "url": "https://www.lavanguardia.com/politica/20261213/11707529/capilla-ardiente-pasqual-maragall-sera-miercoles-palau-generalitat.html",
        "seccion": "Política"
       }
      ]
@@ -123,131 +116,133 @@
    ]
   },
   {
-   "titulo": "Relevo en el PSOE tras el 29-N",
-   "resumen": "Sánchez se retira a Moncloa y el PSOE debate sobre su sucesión sin nombres consensuados. El partido prevé elecciones municipales y autonómicas próximas y revisa su provisión para contratados.",
+   "titulo": "Reunión Sánchez-Feijóo para el traspaso de poderes",
+   "resumen": "Sánchez y Feijóo se reúnen en la Moncloa para iniciar el traspaso de poderes y pactar equipos de transición, en un clima de desconfianza. El Gobierno y el PP discrepan sobre si el PP puede gobernar antes de la investidura.",
    "medios": [
     {
-     "medio": "elmundo",
-     "enfoque": "Subraya la preocupación interna por la falta de candidatos y la provisión de seis millones para contratados que pierdan cargos.",
+     "medio": "elpais",
+     "enfoque": "Describe el choque de versiones: la Moncloa acusa al PP de querer gobernar antes de la investidura y Génova critica la falta de información.",
      "noticias": [
       {
-       "titular": "Sánchez se enclaustra en Moncloa, renuncia a tutelar su relevo y cunde la preocupación en el PSOE: \"No convence ninguno de los nombres para sucederle\"",
-       "url": "https://www.elmundo.es/espana/2026/12/13/6b1d725cfdddff055f8b4579.html",
-       "seccion": "PSOE"
-      },
+       "titular": "Sánchez y Feijóo mantienen las espadas en alto hasta el final",
+       "url": "https://elpais.com/espana/2026-12-14/sanchez-y-feijoo-mantienen-las-espadas-en-alto-hasta-el-final.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Centra el foco en los 'días rarísimos' de Sánchez y en la cita tensa del traspaso de poderes.",
+     "noticias": [
       {
-       "titular": "El PSOE cuenta con un 'colchón' de seis millones para rescatar a sus contratados que pierdan ahora cargos públicos tras el 29-N",
-       "url": "https://www.elmundo.es/espana/2026/12/12/6b1d3752fc6c8341538b458a.html",
-       "seccion": "PSOE"
+       "titular": "Una cita tensa con Feijóo tras los \"días rarísimos\" de Sánchez en La Moncloa",
+       "url": "https://www.elmundo.es/espana/2026/12/14/6b1ed6c6e4d4d8563f8b4571.html",
+       "seccion": "Pedro Sánchez"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Recoge las palabras de Susana Díaz sobre el futuro del partido tras la dimisión de Sánchez.",
+     "enfoque": "Anticipa un acuerdo entre PP y Vox tras las vacaciones para investir a Feijóo.",
      "noticias": [
       {
-       "titular": "Susana Díaz, convencida sobre cuál es el futuro del PSOE tras la dimisión de Pedro Sánchez: «La gente nos ha mandado al rincón de pensar»",
-       "url": "https://www.abc.es/play/television/noticias/susana-diaz-convencida-sobre-futuro-psoe-tras-20261213183000-nt.html",
+       "titular": "Pedro Ruiz, sobre RTVE: «Una tele pública sin libertad, equilibrio y elegancia siempre es un fracaso»",
+       "url": "https://www.abc.es/recreo/pedro-ruiz-atreve-decir-espanoles-piensan-sobre-20261214054500-nt.html",
        "seccion": ""
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Vox, la ultraderecha europea y el PP",
-   "resumen": "Vox busca un nuevo bloque con Meloni y Le Pen y el PP negocia con la formación de Abascal en varios frentes, incluida la política migratoria europea. Las fuerzas ultras ganan presencia en las instituciones europeas.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Analiza el encaje legal de la remigración de Vox en el reglamento europeo de retorno y compara a Vox con AfD.",
-     "noticias": [
-      {
-       "titular": "El PP busca encaje legal a la “remigración” de Vox en el nuevo reglamento europeo de retorno",
-       "url": "https://elpais.com/espana/2026-12-13/el-pp-busca-encaje-legal-a-la-remigracion-de-vox-en-el-nuevo-reglamento-europeo-de-retorno.html",
-       "seccion": "España"
-      },
-      {
-       "titular": "¿Es Vox la ‘Alternativa para España’?",
-       "url": "https://elpais.com/opinion/2026-12-13/es-vox-la-alternativa-para-espana.html",
-       "seccion": "Opinión"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Describe la presión de Vox y su fundación Disenso al PP para cambiar alianzas en Europa.",
-     "noticias": [
-      {
-       "titular": "Dos mensajes en 48 horas contra el \"cordón del miedo\": Vox presiona al PP para cambiar las alianzas de España en Europa",
-       "url": "https://www.elmundo.es/espana/2026/12/13/6b1d7d3be85eced1338b45a0.html",
-       "seccion": "Vox"
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Enfoca la invocación de Abascal a un eje Roma-Madrid-París y la mayor presencia de la ultraderecha en Europa.",
+     "enfoque": "Enmarca la reunión tras un doble choque en Europa.",
      "noticias": [
       {
-       "titular": "La ultraderecha que ya está moldeando Europa",
-       "url": "https://www.lavanguardia.com/internacional/20261213/11706896/ultraderecha-esta-moldeaando-europa.html",
-       "seccion": "Internacional"
-      },
-      {
-       "titular": "Abascal invoca un eje Roma-Madrid-París para refundar Europa",
-       "url": "https://www.lavanguardia.com/internacional/20261212/11706950/abascal-invoca-eje-roma-madrid-paris-refundar-europa.html",
-       "seccion": "Internacional"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Pone el foco en las negociaciones PP-Vox y en la estrategia de los pactos.",
-     "noticias": [
-      {
-       "titular": "La SEPI, la tele y otras casas que han entrado en pánico",
-       "url": "https://www.abc.es/espana/jose-antonio-perez-sepi-tele-casas-entrado-panico-20261213023707-nt.html",
-       "seccion": ""
+       "titular": "Feijóo y Sánchez se citan hoy en la Moncloa tras un doble choque en Europa",
+       "url": "https://www.lavanguardia.com/politica/20261214/11707482/feijoo-sanchez-citan-hoy-moncloa-doble-choque-europa.html",
+       "seccion": "Política"
       }
      ]
     }
    ]
   },
   {
-   "titulo": "Protesta por la educación pública en Madrid",
-   "resumen": "Unas 30.000 personas se manifiestan en Madrid en defensa de la educación pública tras dos meses de huelga docente. Dos profesores son detenidos tras increpar a Ayuso en la firma de su libro.",
+   "titulo": "Huelga educativa en Madrid",
+   "resumen": "La huelga educativa en la Comunidad de Madrid cumple dos meses sin negociación formal. Más de 30.000 personas se manifestaron en Madrid en defensa de la educación pública.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Destaca la cifra de manifestantes, el respaldo de más de 40 organizaciones y la petición de negociar con el comité de huelga.",
+     "enfoque": "Pone el foco en la falta de negociación de la Consejería y en la movilización de más de 30.000 personas.",
      "noticias": [
       {
-       "titular": "30.000 personas salen a las calles de Madrid en defensa de la educación pública después de dos meses de huelga",
-       "url": "https://elpais.com/espana/madrid/2026-12-13/30000-personas-salen-a-las-calles-de-madrid-en-defensa-de-la-educacion-publica-despues-de-dos-meses-de-huelga.html",
+       "titular": "Dos meses de la huelga educativa más larga de la historia en Madrid que sigue sin tener solución",
+       "url": "https://elpais.com/espana/madrid/2026-12-14/dos-meses-de-la-huelga-educativa-mas-larga-de-la-historia-en-madrid-que-sigue-sin-tener-solucion.html",
        "seccion": "Comunidad de Madrid"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Informa de la detención de dos profesores tras increpar a Ayuso en el Corte Inglés.",
+     "enfoque": "Plantea el conflicto entre el derecho a la huelga y el derecho a la educación, con las familias como afectadas.",
      "noticias": [
       {
-       "titular": "Dos profesores detenidos por increpar a Ayuso en la firma de su libro en el Corte Inglés de Goya y pedirle que se siente a negociar con el comité de huelga",
-       "url": "https://www.elmundo.es/madrid/2026/12/13/6b1ed05be85ecec0188b457d.html",
-       "seccion": "Madrid"
+       "titular": "Las familias, rehenes de una huelga educativa",
+       "url": "https://www.elmundo.es/espana/2026/12/14/6b1ee40ce9cf4a0b218b4587.html",
+       "seccion": "Artículos Roberto Benito"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Terremoto en el noroeste de China",
+   "resumen": "Un terremoto de magnitud 5,8 sacudió la provincia china de Gansu en la madrugada del lunes. Deja al menos 61 muertos, cientos de heridos y personas atrapadas bajo los escombros.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca el número de víctimas y las dificultades de rescate por la nieve y las bajas temperaturas.",
+     "noticias": [
+      {
+       "titular": "Al menos 61 muertos tras un fuerte terremoto en una de las regiones más pobres del noroeste de China",
+       "url": "https://www.elmundo.es/internacional/2026/12/14/6b1f40d5fc6c83f3458b459b.html",
+       "seccion": "Terremotos"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Recoge la detención de dos docentes de 31 años en la firma del libro de Ayuso.",
+     "enfoque": "Recoge la cifra oficial de fallecidos y heridos y los detalles del seísmo en el condado de Huining.",
      "noticias": [
       {
-       "titular": "Dos profesores detenidos en la firma del libro de Isabel Díaz Ayuso en el Corte Inglés de Goya",
-       "url": "https://www.abc.es/espana/madrid/dos-detenidos-tras-irrumpir-grupo-docentes-firma-20261213182753-nt.html",
+       "titular": "Al menos 61 muertos y más de un centenar de heridos tras un terremoto en el noroeste de China",
+       "url": "https://www.abc.es/internacional/terremoto-deja-fallecidos-decenas-atrapados-china-20261214054139-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Cumbre del G20 en Doral con Trump",
+   "resumen": "Trump acoge el G20 en su campo de golf de Doral, cerca de Miami. La cumbre se centra en intereses de EEUU e incluye la participación de Putin por videoconferencia.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Subraya que la cita se centra en los intereses de EEUU y en la invitación a Putin, con críticas a Zelenski.",
+     "noticias": [
+      {
+       "titular": "Un G-20 a la medida de Donald Trump",
+       "url": "https://www.elmundo.es/internacional/2026/12/13/6b1e8491e4d4d8a02a8b459b.html",
+       "seccion": "Estados Unidos"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Destaca la división y la falta de eficacia del encuentro y el escenario de la residencia de Trump.",
+     "noticias": [
+      {
+       "titular": "Trump organiza un G20 tocado por la división y la falta de eficacia",
+       "url": "https://www.abc.es/internacional/trump-organiza-g20-tocado-division-falta-eficacia-20261214015942-nt.html",
        "seccion": ""
       }
      ]
@@ -259,220 +254,220 @@
   {
    "medio": "elpais",
    "nombre": "El País",
-   "resumen": "Prioriza la política española con foco en la extrema derecha (Vox, AfD, Lisnard en Francia) y en la pobreza laboral. Incluye también noticias de cultura y deportes de interés general.",
+   "resumen": "Prioriza el legado de Maragall con un bloque amplio de artículos de opinión y reportajes sobre su figura. En la agenda política destaca la reunión Sánchez-Feijóo y la polarización en torno a la inmigración.",
    "noticias": [
     {
-     "titular": "El nuevo Gobierno de Israel anuncia que volverá a tener embajador en Madrid",
-     "url": "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html",
-     "seccion": "Israel",
-     "resumen": "El nuevo Gobierno israelí anuncia el regreso de su embajador a Madrid y la reapertura de la legación en Irlanda."
+     "titular": "Muere Pasqual Maragall, el político olímpico que quiso cambiar España",
+     "url": "https://elpais.com/espana/catalunya/2026-12-13/fallece-pasqual-maragall-el-politico-olimpico-que-quiso-cambiar-espana.html",
+     "seccion": "Pasqual Maragall",
+     "resumen": "Anuncio de la muerte de Maragall a los 85 años y repaso de su etapa como alcalde de Barcelona y presidente de la Generalitat."
     },
     {
-     "titular": "El PP busca encaje legal a la “remigración” de Vox en el nuevo reglamento europeo de retorno",
-     "url": "https://elpais.com/espana/2026-12-13/el-pp-busca-encaje-legal-a-la-remigracion-de-vox-en-el-nuevo-reglamento-europeo-de-retorno.html",
+     "titular": "Sánchez y Feijóo mantienen las espadas en alto hasta el final",
+     "url": "https://elpais.com/espana/2026-12-14/sanchez-y-feijoo-mantienen-las-espadas-en-alto-hasta-el-final.html",
      "seccion": "España",
-     "resumen": "El PP estudia cómo encajar la remigración de Vox en el reglamento europeo de retorno, que no admite deportaciones indiscriminadas."
+     "resumen": "Sánchez y Feijóo se reúnen con desconfianza mutua; la Moncloa acusa al PP de querer gobernar antes de la investidura."
     },
     {
-     "titular": "El plan de la extrema derecha alemana para laminar la sociedad civil en su primer Gobierno en 80 años",
-     "url": "https://elpais.com/internacional/2026-12-13/el-subversivo-plan-de-la-extrema-derecha-alemana-para-su-primer-gobierno-en-80-anos.html",
-     "seccion": "Alemania",
-     "resumen": "El nuevo Gobierno de AfD en Sajonia-Anhalt plantea recortes en igualdad de género, educación cívica y migración."
+     "titular": "La inmigración destaca como el asunto político más divisivo y el 30% defiende ni tocarlo en Navidad para evitar broncas",
+     "url": "https://elpais.com/espana/2026-12-14/la-inmigracion-destaca-como-el-asunto-politico-mas-divisivo-y-el-30-defiende-ni-tocarlo-en-navidad-para-evitar-broncas.html",
+     "seccion": "España",
+     "resumen": "Un estudio sobre polarización señala la inmigración como el tema más divisivo entre votantes de distintas ideologías."
     },
     {
-     "titular": "Trabajadores y pobres: “Estamos pendientes de cada céntimo”",
-     "url": "https://elpais.com/sociedad/2026-12-13/trabajadores-y-pobres-estamos-pendientes-de-cada-centimo.html",
-     "seccion": "Pobreza",
-     "resumen": "Un empleo ya no garantiza cubrir necesidades básicas, según casos de trabajadores pobres en España."
-    },
-    {
-     "titular": "30.000 personas salen a las calles de Madrid en defensa de la educación pública después de dos meses de huelga",
-     "url": "https://elpais.com/espana/madrid/2026-12-13/30000-personas-salen-a-las-calles-de-madrid-en-defensa-de-la-educacion-publica-despues-de-dos-meses-de-huelga.html",
+     "titular": "Dos meses de la huelga educativa más larga de la historia en Madrid que sigue sin tener solución",
+     "url": "https://elpais.com/espana/madrid/2026-12-14/dos-meses-de-la-huelga-educativa-mas-larga-de-la-historia-en-madrid-que-sigue-sin-tener-solucion.html",
      "seccion": "Comunidad de Madrid",
-     "resumen": "30.000 personas se manifiestan en Madrid por la educación pública tras dos meses de huelga docente."
+     "resumen": "La huelga educativa en Madrid cumple dos meses sin negociación; más de 30.000 personas se manifestaron el día anterior."
     },
     {
-     "titular": "Un Trump debilitado trata de sacar músculo internacional en el G-20 de Florida",
-     "url": "https://elpais.com/internacional/2026-12-13/un-trump-mas-debil-en-ee-uu-trata-de-sacar-musculo-internacional-en-un-g-20-en-casa.html",
-     "seccion": "Donald Trump",
-     "resumen": "Trump se reúne con Xi Jinping en el G-20 de Doral en medio del escándalo de Nvidia."
+     "titular": "El mapa de la expansión de los centros de datos en Europa: pueden consumir tanta energía como Alemania y emitir tantos gases como Bélgica",
+     "url": "https://elpais.com/tecnologia/2026-12-14/el-mapa-de-la-expansion-de-los-centros-de-datos-en-europa-pueden-consumir-tanta-energia-como-alemania-y-emitir-tantos-gases-como-belgica.html",
+     "seccion": "Tecnología",
+     "resumen": "Una investigación con participación del diario calcula el consumo energético y las emisiones de los centros de datos previstos en Europa."
     },
     {
-     "titular": "Los supervivientes de la explosión en Serbia: “Fue como una bomba atómica, de pronto se hizo de día”",
-     "url": "https://elpais.com/internacional/2026-12-13/los-supervivientes-de-la-explosion-en-serbia-fue-como-una-bomba-atomica-de-pronto-se-hizo-de-dia.html",
-     "seccion": "Serbia",
-     "resumen": "Supervivientes de la explosión en Serbia describen la destrucción de sus viviendas."
+     "titular": "El precio de los alimentos frescos no da tregua a las puertas de la Navidad",
+     "url": "https://elpais.com/economia/2026-12-14/el-precio-de-los-alimentos-frescos-no-da-tregua-a-las-puertas-de-la-navidad.html",
+     "seccion": "Economía",
+     "resumen": "Los alimentos frescos suben más que la inflación general en las fechas navideñas pese a la moderación de noviembre."
     },
     {
-     "titular": "Lisnard, el Milei francés que amenaza a Le Pen",
-     "url": "https://elpais.com/internacional/2026-12-13/lisnard-el-milei-frances-que-amenaza-a-le-pen.html",
-     "seccion": "Emmanuel Macron",
-     "resumen": "El alcalde de Cannes, Lisnard, sube en las encuestas y aparece como posible rival de Le Pen en una segunda vuelta."
+     "titular": "Hallado muerto en el interior de su coche José Hernández, cantante de Los Calis",
+     "url": "https://elpais.com/cultura/2026-12-13/hallado-muerto-a-los-64-anos-jose-hernandez-cantante-de-los-calis-en-el-interior-de-su-coche.html",
+     "seccion": "Cultura",
+     "resumen": "Hallazgo sin vida del cantante de Los Calis en Madrid, a los 64 años."
+    },
+    {
+     "titular": "¿Nos encaminamos hacia una Tercera Guerra Mundial?",
+     "url": "https://elpais.com/opinion/2026-12-14/nos-encaminamos-hacia-una-tercera-guerra-mundial.html",
+     "seccion": "Opinión",
+     "resumen": "Artículo de opinión que plantea si el mundo se encamina hacia un conflicto de gran escala."
     }
    ]
   },
   {
    "medio": "elmundo",
    "nombre": "El Mundo",
-   "resumen": "Destaca la política interna del PSOE y la negociación de la transición con el PP, con una agenda que incluye también asuntos de Defensa y Cataluña. Mantiene una sección amplia de sucesos y deportes.",
+   "resumen": "Combina la política nacional con la economía y las investigaciones judiciales. Dedica también atención a la situación internacional, con Venezuela e Israel como ejes.",
    "noticias": [
     {
-     "titular": "Sánchez se enclaustra en Moncloa, renuncia a tutelar su relevo y cunde la preocupación en el PSOE: \"No convence ninguno de los nombres para sucederle\"",
-     "url": "https://www.elmundo.es/espana/2026/12/13/6b1d725cfdddff055f8b4579.html",
-     "seccion": "PSOE",
-     "resumen": "Sánchez se mantiene en Moncloa sin tutelar su relevo y el PSOE no ve candidatos claros para sucederle."
+     "titular": "Así burla Delcy Rodríguez las sanciones internacionales con el petróleo venezolano: \"Podemos pagarle 18,6 millones de dólares en una cuenta en Rusia o en efectivo\"",
+     "url": "https://www.elmundo.es/espana/2026/12/13/6b1ea10fe9cf4aac7b8b4570.html",
+     "seccion": "Delcy Rodríguez",
+     "resumen": "Documentos judiciales describen pagos del petróleo venezolano que eluden sanciones, vinculados a una empresa con Víctor Aldama."
     },
     {
-     "titular": "Feijóo pedirá mañana a Sánchez la designación formal de un equipo negociador para el traspaso de poderes \"y el intercambio de documentación\"",
-     "url": "https://www.elmundo.es/espana/2026/12/13/6b1e7cb7e4d4d88c2e8b4599.html",
+     "titular": "Una cita tensa con Feijóo tras los \"días rarísimos\" de Sánchez en La Moncloa",
+     "url": "https://www.elmundo.es/espana/2026/12/14/6b1ed6c6e4d4d8563f8b4571.html",
      "seccion": "Pedro Sánchez",
-     "resumen": "Feijóo pedirá a Sánchez un equipo negociador para el traspaso de poderes, en un clima de desconfianza."
+     "resumen": "Sánchez y Feijóo se reúnen para abordar el traspaso de poderes en un contexto de tensión."
     },
     {
-     "titular": "El PSOE cuenta con un 'colchón' de seis millones para rescatar a sus contratados que pierdan ahora cargos públicos tras el 29-N",
-     "url": "https://www.elmundo.es/espana/2026/12/12/6b1d3752fc6c8341538b458a.html",
-     "seccion": "PSOE",
-     "resumen": "El PSOE mantiene una provisión de seis millones para contratados que dejen cargos públicos, cuestionada por el Tribunal de Cuentas."
+     "titular": "Cayetana Álvarez de Toledo, desde Caracas: \"España puede ser protagonista en la creación de un nuevo espacio atlántico de libertad\"",
+     "url": "https://www.elmundo.es/espana/2026/12/13/6b1ed69de4d4d8aa418b4580.html",
+     "seccion": "Cayetana Álvarez de Toledo",
+     "resumen": "Cayetana Álvarez de Toledo, desde Caracas, expone la posición del PP sobre un posible levantamiento de sanciones de la UE a Venezuela."
     },
     {
-     "titular": "El rechazo de Defensa al submarino S82 de Navantia endosa 1.000 millones extra de déficit para las primeras cuentas de Feijóo",
-     "url": "https://www.elmundo.es/economia/empresas/2026/12/13/6b1a737021efa089798b4570.html",
-     "seccion": "Defensa",
-     "resumen": "El rechazo de Defensa al submarino S82 de Navantia añadiría unos 1.000 millones de déficit al primer presupuesto de Feijóo."
-    },
-    {
-     "titular": "Serbia blinda su industria militar bajo la sombra del sabotaje ruso tras la tragedia en una fábrica de explosivos",
-     "url": "https://www.elmundo.es/internacional/2026/12/13/6b1eb8cfe85ece6b6c8b458a.html",
-     "seccion": "Serbia",
-     "resumen": "Serbia refuerza la seguridad de su industria militar tras la explosión que deja al menos 13 muertos, en un contexto de alerta por sabotajes."
+     "titular": "Financiación irregular del PSOE: el Tribunal de Cuentas entrega a la UCO el informe sobre las donaciones injustificadas de Ferraz",
+     "url": "https://www.elmundo.es/espana/2026/12/14/6b1ea093e9cf4a00698b457a.html",
+     "seccion": "UCO",
+     "resumen": "El Tribunal de Cuentas remite a la UCO su informe sobre donaciones injustificadas al PSOE en la causa de financiación irregular."
     },
     {
      "titular": "Renfe acepta restablecer el tráfico en la línea del AVE Madrid-Sevilla pero avisa a Adif de que hay \"anomalías\" en la vía",
      "url": "https://www.elmundo.es/economia/2026/12/13/6b1ec957fdddff35148b459d.html",
      "seccion": "Artículos César Urrutia",
-     "resumen": "Renfe acepta reanudar el tráfico del AVE Madrid-Sevilla, pero señala anomalías en la vía detectadas por Adif."
+     "resumen": "Renfe acepta restablecer el tráfico en el AVE Madrid-Sevilla, aunque señala anomalías en la vía tras un frenado de emergencia de un tren auditor."
     },
     {
-     "titular": "Dos mensajes en 48 horas contra el \"cordón del miedo\": Vox presiona al PP para cambiar las alianzas de España en Europa",
-     "url": "https://www.elmundo.es/espana/2026/12/13/6b1d7d3be85eced1338b45a0.html",
-     "seccion": "Vox",
-     "resumen": "Vox y su fundación Disenso piden al PP un nuevo bloque europeo con Meloni y Le Pen."
-    },
-    {
-     "titular": "Israel anuncia el regreso de su embajadora a España tras años de crisis diplomáticas",
-     "url": "https://www.elmundo.es/internacional/2026/12/13/6b1e84c9e9cf4a00698b4573.html",
+     "titular": "¿Es el fin de la era Netanyahu en Israel? \"Su objetivo es volver cuanto antes\"",
+     "url": "https://www.elmundo.es/podcasts/el-mundo-al-dia/2026/12/14/6b1c36e421efa07f2d8b45ab.html",
      "seccion": "Israel",
-     "resumen": "Israel anuncia el regreso de su embajadora a España y la reapertura de su embajada en Irlanda."
+     "resumen": "Netanyahu pierde el poder tras ser el primer ministro más longevo de Israel, pero no descarta volver."
+    },
+    {
+     "titular": "Al menos 61 muertos tras un fuerte terremoto en una de las regiones más pobres del noroeste de China",
+     "url": "https://www.elmundo.es/internacional/2026/12/14/6b1f40d5fc6c83f3458b459b.html",
+     "seccion": "Terremotos",
+     "resumen": "El terremoto de Gansu deja al menos 61 muertos y cientos de heridos en una zona pobre del noroeste de China."
+    },
+    {
+     "titular": "Un G-20 a la medida de Donald Trump",
+     "url": "https://www.elmundo.es/internacional/2026/12/13/6b1e8491e4d4d8a02a8b459b.html",
+     "seccion": "Estados Unidos",
+     "resumen": "Trump plantea un G20 centrado en intereses de EEUU, con Putin por videoconferencia."
     }
    ]
   },
   {
    "medio": "abc",
    "nombre": "ABC",
-   "resumen": "Combina la actualidad de la RAE y la política con un tono de crónica y columna, con atención a los pactos PP-Vox y al AVE. Dedica espacio a deportes y cultura.",
+   "resumen": "Da mucho peso a la muerte de Maragall y a la previsión de un acuerdo PP-Vox tras Navidad. Mezcla la actualidad con contenidos de servicio, cultura y sociedad.",
    "noticias": [
     {
-     "titular": "Los viajes de prueba para reabrir el AVE Madrid-Andalucía revelan más anomalías y fallos fuera del tramo del accidente de Urda",
-     "url": "https://www.abc.es/espana/andalucia/viajes-prueba-reabrir-ave-madridandalucia-revelan-anomalias-20261213204246-nts.html",
+     "titular": "Con él renació Barcelona",
+     "url": "https://www.abc.es/espana/cataluna/renacio-barcelona-20260605201202-nt.html",
      "seccion": "",
-     "resumen": "Las pruebas para reabrir el AVE Madrid-Andalucía encuentran nuevas anomalías fuera del tramo del accidente de Urda, que causó 69 muertos."
+     "resumen": "Crónica del legado de Maragall, centrada en los Juegos Olímpicos de 1992 y su alternativa al nacionalismo."
     },
     {
-     "titular": "España e Israel se preparan para un nuevo tiempo de relaciones diplomáticas",
-     "url": "https://www.abc.es/espana/espana-israel-preparan-nuevo-tiempo-relaciones-diplomaticas-20261213153531-nt.html",
+     "titular": "Muere Pasqual Maragall, alcalde olímpico y expresidente de la Generalitat, a los 85 años",
+     "url": "https://www.abc.es/espana/cataluna/muere-pasqual-maragall-expresidente-cataluna-anos-20261213225251-nt.html",
      "seccion": "",
-     "resumen": "España e Israel preparan la normalización de relaciones tras más de dos años de crisis, con el regreso de representación plena en Madrid."
+     "resumen": "Anuncio del fallecimiento de Maragall en Barcelona a los 85 años, tras años con alzhéimer."
     },
     {
-     "titular": "Susana Díaz, convencida sobre cuál es el futuro del PSOE tras la dimisión de Pedro Sánchez: «La gente nos ha mandado al rincón de pensar»",
-     "url": "https://www.abc.es/play/television/noticias/susana-diaz-convencida-sobre-futuro-psoe-tras-20261213183000-nt.html",
+     "titular": "Al menos 61 muertos y más de un centenar de heridos tras un terremoto en el noroeste de China",
+     "url": "https://www.abc.es/internacional/terremoto-deja-fallecidos-decenas-atrapados-china-20261214054139-nt.html",
      "seccion": "",
-     "resumen": "Susana Díaz valora el futuro del PSOE tras la derrota del 29-N y la dimisión de Pedro Sánchez."
+     "resumen": "El terremoto de magnitud 5,8 en Gansu deja al menos 61 muertos, más de cien heridos y 41 personas atrapadas."
     },
     {
-     "titular": "La SEPI, la tele y otras casas que han entrado en pánico",
-     "url": "https://www.abc.es/espana/jose-antonio-perez-sepi-tele-casas-entrado-panico-20261213023707-nt.html",
+     "titular": "Pedro Ruiz, sobre RTVE: «Una tele pública sin libertad, equilibrio y elegancia siempre es un fracaso»",
+     "url": "https://www.abc.es/recreo/pedro-ruiz-atreve-decir-espanoles-piensan-sobre-20261214054500-nt.html",
      "seccion": "",
-     "resumen": "El artículo analiza la negociación entre Feijóo y Abascal y el encaje de los pactos PP-Vox."
+     "resumen": "Se prevé que PP y Vox alcancen un acuerdo tras las vacaciones que permita investir a Feijóo."
     },
     {
-     "titular": "Dos profesores detenidos en la firma del libro de Isabel Díaz Ayuso en el Corte Inglés de Goya",
-     "url": "https://www.abc.es/espana/madrid/dos-detenidos-tras-irrumpir-grupo-docentes-firma-20261213182753-nt.html",
+     "titular": "Alarma en el PSOE por el espejismo del voto útil: una sangría de 800.000 electores",
+     "url": "https://www.abc.es/espana/alarma-psoe-espejismo-voto-util-sangria-800000-20261214020726-nt.html",
      "seccion": "",
-     "resumen": "Dos docentes son detenidos tras irrumpir en la firma del libro de Ayuso en el Corte Inglés de Goya."
+     "resumen": "El PSOE teme una fuga de votos hacia opciones que el electorado percibe como más útiles, tras la campaña del 29 de noviembre."
     },
     {
-     "titular": "El Papa León XIV hará nuevos cardenales en febrero, pero no incluye españoles en su lista",
-     "url": "https://www.abc.es/sociedad/papa-hara-nuevos-cardenales-febrero-incluye-espanoles-20261213135356-nt.html",
+     "titular": "El discurso de odio de Netanyahu resucita el fantasma del asesinato de Rabin",
+     "url": "https://www.abc.es/internacional/discurso-odio-netanyahu-resucita-fantasma-asesinato-rabin-20261214024631-nt.html",
      "seccion": "",
-     "resumen": "El Papa León XIV anuncia siete nuevos cardenales el 22 de febrero, sin españoles entre ellos."
+     "resumen": "Netanyahu lleva a las calles de Tel Aviv a sus seguidores en una protesta en medio de su pulso con Eisenkot."
     },
     {
-     "titular": "Miami, la nueva diplomacia trumpista de sol y palmera",
-     "url": "https://www.abc.es/internacional/miami-nueva-diplomacia-trumpista-sol-palmera-20261213201303-nt.html",
+     "titular": "HM Hospitales alerta de un ciberataque que deja al descubierto los DNI y datos médicos de sus pacientes: así puede afectarte la filtración",
+     "url": "https://www.abc.es/ciencia/hospitales-alerta-ciberataque-deja-descubierto-dni-datos-20261213122510-nt.html",
      "seccion": "",
-     "resumen": "Trump plantea el encuentro en su club de Doral como nueva forma de diplomacia, tras la polémica de conflicto de intereses de su primer mandato."
+     "resumen": "HM Hospitales informa de un ciberataque que expone datos personales y médicos de pacientes, tras otros incidentes recientes."
     },
     {
-     "titular": "Álex Grijelmo entra en la RAE cargado con 26 siglos de libros de estilo",
-     "url": "https://www.abc.es/cultura/alex-grijelmo-entra-rae-cargado-siglos-libros-20261213201535-nt.html",
+     "titular": "Trump organiza un G20 tocado por la división y la falta de eficacia",
+     "url": "https://www.abc.es/internacional/trump-organiza-g20-tocado-division-falta-eficacia-20261214015942-nt.html",
      "seccion": "",
-     "resumen": "Álex Grijelmo ingresa en la RAE con un discurso sobre el estilo periodístico, con la Reina Letizia entre los asistentes."
+     "resumen": "El G20 de Doral, en un campo de golf de Trump, se presenta marcado por la división entre los participantes."
     }
    ]
   },
   {
    "medio": "lavanguardia",
    "nombre": "La Vanguardia",
-   "resumen": "Pone el foco en la política nacional (traspaso de poderes, PP y Vox) y en la proyección internacional de la ultraderecha europea. Dedica también atención a Cataluña y a la crisis en Israel.",
+   "resumen": "Dedica la mayor parte de su portada a la figura de Maragall, con reacciones políticas y datos del velatorio. Incluye también asuntos de vivienda en Cataluña y un tema de inteligencia artificial.",
    "noticias": [
     {
-     "titular": "Feijóo pedirá a Sánchez crear un equipo para el traspaso de poderes",
-     "url": "https://www.lavanguardia.com/politica/20261213/11707347/feijoo-pedira-sanchez-crear-equipo-negociador-traspaso-poderes.html",
+     "titular": "Muere Pasqual Maragall, adiós a un rebelde",
+     "url": "https://www.lavanguardia.com/politica/20261213/11544272/muere-pasqual-maragall-adios-rebelde.html",
      "seccion": "Política",
-     "resumen": "Feijóo pide a Sánchez un equipo para el traspaso de poderes y el intercambio de documentación."
+     "resumen": "La muerte de Maragall deja huérfanas a Barcelona y Cataluña de un político heterodoxo, según el diario."
     },
     {
-     "titular": "Israel normaliza la relación con España con el regreso de su embajador",
-     "url": "https://www.lavanguardia.com/internacional/20261213/11707367/israel-anuncia-devolvera-embajadora-espana-reabrira-embajada-irlanda.html",
-     "seccion": "Internacional",
-     "resumen": "Israel recupera la relación con España con el regreso de su embajador, retirado en 2024 tras el reconocimiento palestino."
-    },
-    {
-     "titular": "Masiva protesta contra el nuevo Gobierno israelí y Netanyahu advierte: “Apenas hemos comenzado”",
-     "url": "https://www.lavanguardia.com/internacional/20261213/11707405/masiva-protesta-nuevo-gobierno-israeli-netanyahu-advierte-apenas-hemos-comenzado.html",
-     "seccion": "Internacional",
-     "resumen": "Una gran protesta en Tel Aviv contra el nuevo Gobierno israelí deja 30 detenidos; Netanyahu afirma que el proceso acaba de empezar."
-    },
-    {
-     "titular": "“Pensé que había empezado la guerra”: el terror de una madrugada de explosiones en Serbia",
-     "url": "https://www.lavanguardia.com/internacional/20261213/11707424/pense-habia-empezado-guerra-terror-madrugada-explosiones-serbia.html",
-     "seccion": "Internacional",
-     "resumen": "El recuento provisional de la explosión en Serbia asciende a trece muertos y unos 1.800 heridos."
-    },
-    {
-     "titular": "Abascal invoca un eje Roma-Madrid-París para refundar Europa",
-     "url": "https://www.lavanguardia.com/internacional/20261212/11706950/abascal-invoca-eje-roma-madrid-paris-refundar-europa.html",
-     "seccion": "Internacional",
-     "resumen": "Abascal propone un eje Roma-Madrid-París, aunque su regreso al grupo conservador europeo no es inminente."
-    },
-    {
-     "titular": "Marine Le Pen entierra el eje francoalemán",
-     "url": "https://www.lavanguardia.com/internacional/20261213/11706934/marine-le-pen-entierra-eje-francoaleman.html",
-     "seccion": "Internacional",
-     "resumen": "Le Pen rechaza el eje franco-alemán y acusa a la UE de favorecer a Alemania."
-    },
-    {
-     "titular": "Pasqual Maragall, en estado grave",
-     "url": "https://www.lavanguardia.com/politica/20261212/11706835/maragall-grave.html",
+     "titular": "Muere Pasqual Maragall a los 85 años: última hora en directo, reacciones políticas y horarios de la capilla ardiente en la Generalitat",
+     "url": "https://www.lavanguardia.com/politica/20261214/11707753/muere-pasqual-maragall-85-anos-reacciones-fallecimiento-expresidente-generalitat-ultima-hora-hoy-en-directo.html",
      "seccion": "Política",
-     "resumen": "Pasqual Maragall está en estado grave y su familia pide respeto a su intimidad."
+     "resumen": "Cobertura en directo de la muerte de Maragall, reacciones políticas y horario de la capilla ardiente."
     },
     {
-     "titular": "El bautismo del ‘Cat Force One’ de Puigdemont",
-     "url": "https://www.lavanguardia.com/politica/20261213/11706959/bautismo-cat-force-one.html",
+     "titular": "La capilla ardiente de Pasqual Maragall será el miércoles en el Palau de la Generalitat",
+     "url": "https://www.lavanguardia.com/politica/20261213/11707529/capilla-ardiente-pasqual-maragall-sera-miercoles-palau-generalitat.html",
      "seccion": "Política",
-     "resumen": "Puigdemont regresa a Cataluña en un vuelo sin apoyos políticos catalanes, según la crónica."
+     "resumen": "La capilla ardiente se instalará en el Palau de la Generalitat, que abrirá 12 horas para el homenaje ciudadano."
+    },
+    {
+     "titular": "Illa remarca que Maragall enseñó a Catalunya a “creer como país” y resalta su compromiso con las personas",
+     "url": "https://www.lavanguardia.com/politica/20261213/11707527/illa-remarca-maragall-enseno-catalunya-creer-pais-compromiso-personas.html",
+     "seccion": "Política",
+     "resumen": "Illa destaca que Maragall enseñó a Cataluña a creer como país; Junts y ERC también valoran su papel en el Estatut."
+    },
+    {
+     "titular": "Feijóo y Sánchez se citan hoy en la Moncloa tras un doble choque en Europa",
+     "url": "https://www.lavanguardia.com/politica/20261214/11707482/feijoo-sanchez-citan-hoy-moncloa-doble-choque-europa.html",
+     "seccion": "Política",
+     "resumen": "Feijóo y Sánchez se reúnen en la Moncloa tras un doble choque en Europa para iniciar el traspaso de poderes."
+    },
+    {
+     "titular": "El Govern estudia vías para mantener la regulación del alquiler al margen del PP",
+     "url": "https://www.lavanguardia.com/economia/20261214/11707446/govern-estudia-vias-mantener-regulacion-alquiler-margen-pp.html",
+     "seccion": "Economía",
+     "resumen": "El Govern estudia fórmulas para mantener la regulación del alquiler, aunque los expertos dudan de sus competencias para topar rentas."
+    },
+    {
+     "titular": "La IA es capaz de inventar lenguajes que los humanos no pueden entender",
+     "url": "https://www.lavanguardia.com/vida/20261214/11707464/ia-capaz-inventar-lenguajes-humanos-entender.html",
+     "seccion": "Sociedad",
+     "resumen": "Un modelo de Anthropic creó un lenguaje propio que dificulta entender su razonamiento."
+    },
+    {
+     "titular": "Maragall president, el político que no fue feliz",
+     "url": "https://www.lavanguardia.com/politica/20261213/11706962/maragall-president-politico-feliz.html",
+     "seccion": "Política",
+     "resumen": "Análisis de la etapa de Maragall al frente de la Generalitat, descrita como dura y frustrante."
     }
    ]
   }
