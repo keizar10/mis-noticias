@@ -1,0 +1,463 @@
+{
+ "fecha": "2026-12-15",
+ "franja": "tarde",
+ "generada": "2026-12-15T14:04+01:00",
+ "con_ia": true,
+ "resumen_dia": "Los cuatro diarios destacan el ciberataque a Redsys, que afectó a unas 500.000 tarjetas, y el indulto de unos 1.200 presos políticos en Venezuela anunciado por Delcy Rodríguez. También coinciden en la suspensión por el Constitucional de la ley madrileña del concebido no nacido y en la aprobación de Hernández de Cos para presidir el BCE. La muerte de Pasqual Maragall copa la portada de La Vanguardia, y las nominaciones a los Goya de 'La bola negra' aparecen en tres de los cuatro diarios.",
+ "temas_comunes": [
+  {
+   "titulo": "Ciberataque a Redsys y tarjetas bloqueadas",
+   "resumen": "Un ciberataque a la plataforma de pagos Redsys, ocurrido el 30 de noviembre, afectó a unas 500.000 tarjetas, cerca de 400.000 en España. Los bancos han bloqueado operaciones sospechosas y niegan fraude.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Subraya el bloqueo masivo de tarjetas para evitar un aumento del fraude y el ciberataque a Nuek (Indra) como otro incidente.",
+     "noticias": [
+      {
+       "titular": "Los bancos bloquean miles de tarjetas tras el ciberataque del Black Friday para evitar un bum del fraude",
+       "url": "https://elpais.com/economia/2026-12-15/los-bancos-bloquean-miles-de-tarjetas-tras-el-ciberataque-del-black-friday-para-evitar-un-bum-del-fraude.html",
+       "seccion": "Economía"
+      },
+      {
+       "titular": "Nuek (Indra) sufre un ciberataque en su plataforma de pagos que afecta a “varios” de sus clientes",
+       "url": "https://cincodias.elpais.com/companias/2026-12-15/nuek-indra-sufre-un-ciberataque-en-su-plataforma-de-pagos-que-afecta-a-varios-de-sus-clientes.html",
+       "seccion": "Empresas"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Pone el foco en por qué los bancos no avisaron a los clientes afectados.",
+     "noticias": [
+      {
+       "titular": "Ciberataque a Redsys: ¿Por qué los bancos españoles no avisaron a los clientes afectados por el robo de datos?",
+       "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/15/6b2118dfe85ece78578b4579.html",
+       "seccion": "economía"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Recoge el mensaje de calma de la banca, que asegura que no ha habido fraude.",
+     "noticias": [
+      {
+       "titular": "La banca llama a la calma tras el ciberataque a Redsys: «No ha habido fraude y es seguro operar»",
+       "url": "https://www.abc.es/economia/banca-llama-calma-tras-ciberataque-redsys-fraude-20261215115702-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Destaca el bloqueo de operaciones sospechosas y la cifra de clientes afectados.",
+     "noticias": [
+      {
+       "titular": "La banca bloquea operaciones “sospechosas” con tarjetas ante el ciberataque a Redsys",
+       "url": "https://www.lavanguardia.com/economia/20261215/11709023/banca-bloquea-operaciones-sospechosas-tarjetas-ciberataque-redsys.html",
+       "seccion": "Economía"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Indulto a presos políticos en Venezuela",
+   "resumen": "Delcy Rodríguez firmó un decreto de indulto que beneficia a unos 1.200 condenados o procesados por motivos políticos o por hechos de violencia. El PP vincula el anuncio a la postura de Feijóo ante el levantamiento de sanciones de la UE.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca el indulto como histórico y menciona a dos presos españoles, además de atribuir la decisión al aplazamiento de sanciones por petición de Feijóo.",
+     "noticias": [
+      {
+       "titular": "Indulto histórico de presos políticos en Venezuela tras aplazar la UE el levantamiento de sanciones al régimen chavista a petición de Feijóo",
+       "url": "https://www.elmundo.es/internacional/2026/12/15/6b208f9ee85ece4b718b456e.html",
+       "seccion": "Venezuela"
+      },
+      {
+       "titular": "Feijóo celebra la liberación de 300 presos políticos en Venezuela y el PP la atribuye a su \"valentía\"",
+       "url": "https://www.elmundo.es/espana/2026/12/15/6b21058c21efa0fd558b45a1.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Informa de la firma del decreto y de su alcance, con 1.200 beneficiarios.",
+     "noticias": [
+      {
+       "titular": "Delcy Rodríguez indulta a unos 1.200 presos políticos venezolanos",
+       "url": "https://www.abc.es/internacional/delcy-rodriguez-autoriza-1200-indultos-personas-vinculadas-20261215003109-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Constitucional suspende la ley del concebido no nacido",
+   "resumen": "El Tribunal Constitucional admitió a trámite el recurso del Gobierno contra la ley madrileña del concebido no nacido, lo que suspende su vigencia de forma automática.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Enmarca la suspensión dentro de una serie de decisiones del TC, junto a la orden castellanoleonesa de ayudas al cine.",
+     "noticias": [
+      {
+       "titular": "El Constitucional suspende la ley del ‘concebido no nacido’ de Ayuso por el recurso del Gobierno",
+       "url": "https://elpais.com/espana/2026-12-15/el-constitucional-suspende-la-ley-del-concebido-no-nacido-de-ayuso-por-el-recurso-del-gobierno.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "El Constitucional suspende la orden de Castilla y León que vetaba las ayudas al cine por “adoctrinamiento”",
+       "url": "https://elpais.com/espana/2026-12-15/el-constitucional-suspende-la-orden-de-castilla-y-leon-que-vetaba-las-ayudas-al-cine-por-adoctrinamiento.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Señala que la suspensión dura cinco meses.",
+     "noticias": [
+      {
+       "titular": "El Constitucional suspende la ley de Ayuso sobre el concebido no nacido",
+       "url": "https://www.elmundo.es/madrid/2026/12/15/6b21305ee4d4d820648b45aa.html",
+       "seccion": "Madrid"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Explica el recurso por el artículo 161.2 de la Constitución.",
+     "noticias": [
+      {
+       "titular": "El Constitucional suspende la ley de Ayuso del 'concebido no nacido'",
+       "url": "https://www.abc.es/espana/madrid/tc-suspende-ley-ayuso-concedido-nacido-20261215130905-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Nominaciones a los Goya de 'La bola negra'",
+   "resumen": "La bola negra iguala el récord de 20 nominaciones a los Goya, por delante de El ser querido, con 14. La gala se celebrará en Pamplona el 6 de febrero.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Destaca el empate con el récord y añade dónde ver las películas nominadas.",
+     "noticias": [
+      {
+       "titular": "‘La bola negra’ iguala el récord histórico con 20 nominaciones a los premios Goya",
+       "url": "https://elpais.com/cultura/premios-goya/2026-12-15/las-nominaciones-a-los-41-premios-goya.html",
+       "seccion": "Premios Goya"
+      },
+      {
+       "titular": "Dónde ver las películas nominadas a los Goya 2027: de ‘La bola negra’ a ‘El ser querido’",
+       "url": "https://elpais.com/cultura/premios-goya/2026-12-15/donde-ver-las-peliculas-nominadas-a-los-goya-2027-de-la-bola-negra-a-el-ser-querido.html",
+       "seccion": "Premios Goya"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Subraya la posible candidatura a los Oscar y las nominaciones a los Globos de Oro.",
+     "noticias": [
+      {
+       "titular": "La bola negra continúa su idilio con la hipérbole e iguala el récord de 20 nominaciones a los Goya",
+       "url": "https://www.elmundo.es/cultura/cine/2026/12/15/6b21054de4d4d8152b8b458c.html",
+       "seccion": "cine"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Recuerda que iguala el récord de El buen patrón y que optaba a 21 premios.",
+     "noticias": [
+      {
+       "titular": "'La bola negra' hace historia en los premios Goya con 20 nominaciones e iguala el récord de 'El buen patrón'",
+       "url": "https://www.abc.es/play/cine/noticias/bola-negra-historia-premios-goya-nominaciones-iguala-20261215115011-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Hernández de Cos, presidente del BCE",
+   "resumen": "El Parlamento Europeo aprobó el nombramiento de Pablo Hernández de Cos para presidir el Banco Central Europeo, en sustitución de Christine Lagarde, con 477 votos a favor.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Presenta la votación como respaldo mayoritario, con las cifras de votos.",
+     "noticias": [
+      {
+       "titular": "El Parlamento Europeo respalda con una sólida mayoría el nombramiento de Hernández de Cos para la presidencia del BCE",
+       "url": "https://elpais.com/economia/2026-12-15/el-parlamento-europeo-respalda-con-una-solida-mayoria-el-nombramiento-de-hernandez-de-cos-para-la-presidencia-del-bce.html",
+       "seccion": "Economía"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Destaca el perfil de De Cos, de 55 años, y su cargo actual en el BPI.",
+     "noticias": [
+      {
+       "titular": "El Europarlamento aprueba a De Cos para presidir el Banco Central Europeo",
+       "url": "https://www.abc.es/economia/europarlamento-elige-cos-presidir-banco-central-europeo-20261215131404-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Caso Zapatero, Redsys y pensiones: otros asuntos",
+   "resumen": "Las pensiones suben un 3,5% en 2027 tras una inflación del 4% en noviembre, y la fiscalía de Plus Ultra insiste en investigar a Zapatero por malversación.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Sitúa la subida de pensiones en el contexto de la inflación de noviembre.",
+     "noticias": [
+      {
+       "titular": "Las pensiones subirán un 3,5% en 2027 tras confirmar el INE una inflación del 4% en noviembre",
+       "url": "https://elpais.com/economia/2026-12-15/las-pensiones-subiran-un-35-en-2027-tras-confirmar-el-ine-una-inflacion-del-4-en-noviembre.html",
+       "seccion": "Economía"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Se centra en cómo quedan las pensiones medias tras la subida.",
+     "noticias": [
+      {
+       "titular": "Cómo quedan las pensiones en el 2027 tras la subida del Gobierno",
+       "url": "https://www.lavanguardia.com/economia/20261215/11709032/como-quedan-pensiones-2027-subida-gobierno.html",
+       "seccion": "Economía"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "medios": [
+  {
+   "medio": "elpais",
+   "nombre": "El País",
+   "resumen": "Prioriza la economía con el ciberataque a Redsys y la subida de pensiones, junto a la política nacional con las decisiones del Constitucional y las palabras del Gobierno sobre la remigración de Vox. También incluye la cultura con los Goya y la televisión pública.",
+   "noticias": [
+    {
+     "titular": "Los bancos bloquean miles de tarjetas tras el ciberataque del Black Friday para evitar un bum del fraude",
+     "url": "https://elpais.com/economia/2026-12-15/los-bancos-bloquean-miles-de-tarjetas-tras-el-ciberataque-del-black-friday-para-evitar-un-bum-del-fraude.html",
+     "seccion": "Economía",
+     "resumen": "Los bancos han bloqueado miles de tarjetas tras el ciberataque a Redsys, que la plataforma admite durante los últimos días de noviembre."
+    },
+    {
+     "titular": "El Constitucional suspende la ley del ‘concebido no nacido’ de Ayuso por el recurso del Gobierno",
+     "url": "https://elpais.com/espana/2026-12-15/el-constitucional-suspende-la-ley-del-concebido-no-nacido-de-ayuso-por-el-recurso-del-gobierno.html",
+     "seccion": "España",
+     "resumen": "El Constitucional suspende la ley madrileña del concebido no nacido al admitir el recurso del Gobierno, lo que la deja sin vigencia."
+    },
+    {
+     "titular": "Última hora de la actualidad política, en directo | El Gobierno tacha de “abominable” la “remigración” que defiende Vox: “Es limpieza étnica”",
+     "url": "https://elpais.com/espana/2026-12-15/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "seccion": "España",
+     "resumen": "El Gobierno califica de abominable la remigración que defiende Vox, mientras el PP la matiza sin hablar de deportaciones masivas."
+    },
+    {
+     "titular": "Las pensiones subirán un 3,5% en 2027 tras confirmar el INE una inflación del 4% en noviembre",
+     "url": "https://elpais.com/economia/2026-12-15/las-pensiones-subiran-un-35-en-2027-tras-confirmar-el-ine-una-inflacion-del-4-en-noviembre.html",
+     "seccion": "Economía",
+     "resumen": "Las pensiones subirán un 3,5% en 2027, con la inflación de noviembre en el 4%, y el Consejo de Ministros lo aprobará este martes."
+    },
+    {
+     "titular": "El Parlamento Europeo respalda con una sólida mayoría el nombramiento de Hernández de Cos para la presidencia del BCE",
+     "url": "https://elpais.com/economia/2026-12-15/el-parlamento-europeo-respalda-con-una-solida-mayoria-el-nombramiento-de-hernandez-de-cos-para-la-presidencia-del-bce.html",
+     "seccion": "Economía",
+     "resumen": "El Parlamento Europeo aprueba a Hernández de Cos para presidir el BCE con 477 votos a favor."
+    },
+    {
+     "titular": "‘La bola negra’ iguala el récord histórico con 20 nominaciones a los premios Goya",
+     "url": "https://elpais.com/cultura/premios-goya/2026-12-15/las-nominaciones-a-los-41-premios-goya.html",
+     "seccion": "Premios Goya",
+     "resumen": "La bola negra iguala el récord de 20 nominaciones a los Goya, seguida de El ser querido con 14."
+    },
+    {
+     "titular": "El Constitucional suspende la orden de Castilla y León que vetaba las ayudas al cine por “adoctrinamiento”",
+     "url": "https://elpais.com/espana/2026-12-15/el-constitucional-suspende-la-orden-de-castilla-y-leon-que-vetaba-las-ayudas-al-cine-por-adoctrinamiento.html",
+     "seccion": "España",
+     "resumen": "El Constitucional suspende también la orden de Castilla y León que vetaba ayudas al cine por adoctrinamiento."
+    },
+    {
+     "titular": "Nuek (Indra) sufre un ciberataque en su plataforma de pagos que afecta a “varios” de sus clientes",
+     "url": "https://cincodias.elpais.com/companias/2026-12-15/nuek-indra-sufre-un-ciberataque-en-su-plataforma-de-pagos-que-afecta-a-varios-de-sus-clientes.html",
+     "seccion": "Empresas",
+     "resumen": "Un ciberataque a la plataforma de pagos de Nuek (Indra) afecta a varios de sus clientes, según la compañía."
+    }
+   ]
+  },
+  {
+   "medio": "elmundo",
+   "nombre": "El Mundo",
+   "resumen": "Prioriza la política nacional y el PP, con la posición de Feijóo sobre Venezuela y la remigración, además de la causa del ex fiscal general. También da espacio a sucesos y a la gestión del Redsys y del AVE.",
+   "noticias": [
+    {
+     "titular": "Indulto histórico de presos políticos en Venezuela tras aplazar la UE el levantamiento de sanciones al régimen chavista a petición de Feijóo",
+     "url": "https://www.elmundo.es/internacional/2026/12/15/6b208f9ee85ece4b718b456e.html",
+     "seccion": "Venezuela",
+     "resumen": "Indulto a unos 1.200 presos políticos en Venezuela, con dos españoles entre los más de 300 presos incluidos."
+    },
+    {
+     "titular": "Feijóo encaja la \"remigración\" para atar a Abascal a la coalición pero Vox también exige el \"retorno de los que vivan de subsidios\"",
+     "url": "https://www.elmundo.es/espana/2026/12/14/6b2054ccfc6c83a10b8b45a5.html",
+     "seccion": "PP",
+     "resumen": "Feijóo acepta el término remigración, mientras Vox pide también el retorno de quienes vivan de subsidios."
+    },
+    {
+     "titular": "El Constitucional suspende la ley de Ayuso sobre el concebido no nacido",
+     "url": "https://www.elmundo.es/madrid/2026/12/15/6b21305ee4d4d820648b45aa.html",
+     "seccion": "Madrid",
+     "resumen": "El Constitucional suspende durante cinco meses la ley de Ayuso sobre el concebido no nacido."
+    },
+    {
+     "titular": "Ciberataque a Redsys: ¿Por qué los bancos españoles no avisaron a los clientes afectados por el robo de datos?",
+     "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/15/6b2118dfe85ece78578b4579.html",
+     "seccion": "economía",
+     "resumen": "Medio millón de usuarios vieron vulnerados los datos de sus tarjetas en el ciberataque a Redsys, y se pregunta por qué no hubo aviso."
+    },
+    {
+     "titular": "Decisión firme para García Ortiz: el Supremo obliga al ex fiscal general condenado a pagar 39.000 en costas",
+     "url": "https://www.elmundo.es/espana/2026/12/15/6b210faee9cf4a982d8b4593.html",
+     "seccion": "Tribunal Supremo",
+     "resumen": "El Supremo obliga a García Ortiz a pagar 39.000 euros en costas por la defensa de González Amador."
+    },
+    {
+     "titular": "La Fiscalía pide 56 años y medio de prisión y una multa de más de 15 millones para José Luis Moreno por delitos de estafa y falsedad documental",
+     "url": "https://www.elmundo.es/espana/2026/12/15/6b212ef7e4d4d8152b8b45ab.html",
+     "seccion": "Artículos Silvia Lorenzo",
+     "resumen": "La Fiscalía pide 56 años y medio de prisión para José Luis Moreno en el caso Titella."
+    },
+    {
+     "titular": "El \"cártel\" del Puerto de Valencia infiltraba a narcos en la estiba a cambio de sobornos de hasta 90.000 euros",
+     "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/15/6b210b8d21efa085578b459d.html",
+     "seccion": "Valencia",
+     "resumen": "Una red en el Puerto de Valencia infiltraba narcos en la estiba a cambio de sobornos de hasta 90.000 euros."
+    },
+    {
+     "titular": "La línea de alta velocidad Madrid-Sevilla reabre 51 días después con el 60% de los trenes que circulaban antes de la tragedia de Urda",
+     "url": "https://www.elmundo.es/economia/empresas/2026/12/15/6b210082fc6c83427b8b456f.html",
+     "seccion": "Accidente tren Toledo",
+     "resumen": "La línea Madrid-Sevilla reabre tras 51 días con el 60% de los trenes previos a la tragedia de Urda."
+    }
+   ]
+  },
+  {
+   "medio": "abc",
+   "nombre": "ABC",
+   "resumen": "Combina temas de consumo y política con foco en la actualidad judicial y en la vida social y de famosos. Destaca la denuncia de Facua y el encuadre de la banca frente al ciberataque.",
+   "noticias": [
+    {
+     "titular": "Delcy Rodríguez indulta a unos 1.200 presos políticos venezolanos",
+     "url": "https://www.abc.es/internacional/delcy-rodriguez-autoriza-1200-indultos-personas-vinculadas-20261215003109-nt.html",
+     "seccion": "",
+     "resumen": "Delcy Rodríguez firma un decreto que indulta a unos 1.200 presos políticos venezolanos condenados o procesados por violencia o desestabilización."
+    },
+    {
+     "titular": "Anticorrupción insiste que las joyas de Zapatero no fueron un «regalo personal» y apunta al delito de malversación",
+     "url": "https://www.abc.es/espana/anticorrupcion-insiste-joyas-zapatero-regalo-personal-apunta-20261215133752-nt.html",
+     "seccion": "",
+     "resumen": "Anticorrupción insiste en investigar a Zapatero por malversación por las joyas recibidas, a las que no considera regalo personal."
+    },
+    {
+     "titular": "El Constitucional suspende la ley de Ayuso del 'concebido no nacido'",
+     "url": "https://www.abc.es/espana/madrid/tc-suspende-ley-ayuso-concedido-nacido-20261215130905-nt.html",
+     "seccion": "",
+     "resumen": "El Pleno del Constitucional admite el recurso del Gobierno contra la ley del concebido no nacido de Madrid, lo que la suspende."
+    },
+    {
+     "titular": "La banca llama a la calma tras el ciberataque a Redsys: «No ha habido fraude y es seguro operar»",
+     "url": "https://www.abc.es/economia/banca-llama-calma-tras-ciberataque-redsys-fraude-20261215115702-nt.html",
+     "seccion": "",
+     "resumen": "La banca asegura que el ciberataque a Redsys afectó a 500.000 tarjetas sin fraude y que operar es seguro."
+    },
+    {
+     "titular": "Facua denuncia el concurso de noches sin dormir para ganar un Fiat 500: «Abochorna, no es ético y vulnera la ley»",
+     "url": "https://www.abc.es/espana/galicia/facua-denuncia-concurso-noches-dormir-ganar-fiat-20261215133841-nt.html",
+     "seccion": "",
+     "resumen": "Facua denuncia el concurso de noches sin dormir del centro comercial de Culleredo por considerarlo no ético y ilegal."
+    },
+    {
+     "titular": "El Gobierno de la extrema derecha de AfD en Sajonia-Anhalt anuncia la creación de una oficina de «remigración»",
+     "url": "https://www.abc.es/internacional/gobierno-extrema-derecha-afd-sajoniaanhalt-anuncia-creacion-20261215134553-nt.html",
+     "seccion": "",
+     "resumen": "El nuevo gobierno de AfD en Sajonia-Anhalt anuncia una oficina de remigración."
+    },
+    {
+     "titular": "El Europarlamento aprueba a De Cos para presidir el Banco Central Europeo",
+     "url": "https://www.abc.es/economia/europarlamento-elige-cos-presidir-banco-central-europeo-20261215131404-nt.html",
+     "seccion": "",
+     "resumen": "El Parlamento Europeo aprueba a Pablo Hernández de Cos para presidir el BCE con 477 votos a favor."
+    },
+    {
+     "titular": "Un nuevo registro nacional centralizará datos de agresores de menores, denuncias o partes de lesiones",
+     "url": "https://www.abc.es/sociedad/nuevo-registro-nacional-centralizara-datos-agresores-menores-20261215130543-nt.html",
+     "seccion": "",
+     "resumen": "El Gobierno aprueba un registro nacional que centraliza datos de agresores de menores y de víctimas."
+    }
+   ]
+  },
+  {
+   "medio": "lavanguardia",
+   "nombre": "La Vanguardia",
+   "resumen": "Dedica casi toda la portada a la muerte de Pasqual Maragall y a su figura política y personal. Deja en segundo plano la actualidad estatal, con la banca, las pensiones y el caso de Andic.",
+   "noticias": [
+    {
+     "titular": "Catalunya despide con un funeral de país a Pasqual Maragall",
+     "url": "https://www.lavanguardia.com/politica/20261215/11708459/catalunya-despide-funeral-pais-pasqual-maragall.html",
+     "seccion": "Política",
+     "resumen": "Cataluña despide a Pasqual Maragall con cuatro días de luto institucional y actos en el Parlament y la Generalitat."
+    },
+    {
+     "titular": "Barcelona apaga las luces de Navidad por la muerte de Pasqual Maragall",
+     "url": "https://www.lavanguardia.com/local/barcelona/20261214/11708462/barcelona-apaga-luces-navidad-muerte-pasqual-maragall.html",
+     "seccion": "Barcelona",
+     "resumen": "Barcelona apaga las luces de Navidad tras la muerte de Maragall, fallecido a los 85 años."
+    },
+    {
+     "titular": "Cómo Pasqual Maragall impulsó la investigación del alzheimer",
+     "url": "https://www.lavanguardia.com/ciencia/20261215/11708413/como-pasqual-maragall-impulso-investigacion-alzheimer.html",
+     "seccion": "Big Vang",
+     "resumen": "Repaso al impulso de Maragall a la investigación del alzheimer, tras su diagnóstico."
+    },
+    {
+     "titular": "La herencia de un alcalde omnipresente",
+     "url": "https://www.lavanguardia.com/politica/20261215/11708460/herencia-alcalde-omnipresente.html",
+     "seccion": "Política",
+     "resumen": "La huella de Maragall en la alcaldía de Barcelona, desde el urbanismo hasta la identidad de la ciudad."
+    },
+    {
+     "titular": "La banca bloquea operaciones “sospechosas” con tarjetas ante el ciberataque a Redsys",
+     "url": "https://www.lavanguardia.com/economia/20261215/11709023/banca-bloquea-operaciones-sospechosas-tarjetas-ciberataque-redsys.html",
+     "seccion": "Economía",
+     "resumen": "La banca bloquea operaciones sospechosas con tarjetas tras el ciberataque a Redsys, con cerca de medio millón de clientes afectados."
+    },
+    {
+     "titular": "Sánchez deja el indulto al ex fiscal general pendiente de su último Consejo de Ministros",
+     "url": "https://www.lavanguardia.com/politica/20261215/11709086/sanchez-deja-indulto-ex-fiscal-general-pendiente-ultimo-consejo-ministros.html",
+     "seccion": "Política",
+     "resumen": "Sánchez deja pendiente el indulto al ex fiscal general hasta el último Consejo de Ministros."
+    },
+    {
+     "titular": "Los Mossos reconstruyen en Montserrat la caída mortal de Isak Andic",
+     "url": "https://www.lavanguardia.com/sucesos/20261215/11708811/mossos-reconstruyen-montserrat-caida-mortal-isak-andic.html",
+     "seccion": "Sucesos",
+     "resumen": "Los Mossos reconstruyen en Montserrat la caída mortal de Isak Andic, a petición de la Fiscalía."
+    },
+    {
+     "titular": "Cómo quedan las pensiones en el 2027 tras la subida del Gobierno",
+     "url": "https://www.lavanguardia.com/economia/20261215/11709032/como-quedan-pensiones-2027-subida-gobierno.html",
+     "seccion": "Economía",
+     "resumen": "La pensión media de jubilación sube 774,5 euros anuales con la revalorización de 2027."
+    }
+   ]
+  }
+ ]
+}

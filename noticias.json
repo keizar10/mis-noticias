@@ -1,257 +1,237 @@
 {
  "fecha": "2026-12-15",
- "franja": "mañana",
- "generada": "2026-12-15T00:40+01:00",
+ "franja": "tarde",
+ "generada": "2026-12-15T14:04+01:00",
  "con_ia": true,
- "resumen_dia": "Vox entrará en las reuniones del traspaso de poderes a petición de Feijóo, mientras el Gobierno en funciones negocia la subida de pensiones de 2027. En el G-20 de Doral, Putin defiende que en Ucrania no hay invasión y los líderes europeos le replican. Muere Pasqual Maragall, expresident de la Generalitat y exalcalde de Barcelona, lo que ha centrado buena parte de la portada catalana. Redsys confirma un ciberataque que afectó a unas 500.000 tarjetas bancarias durante el Cyber Monday.",
+ "resumen_dia": "Los cuatro diarios destacan el ciberataque a Redsys, que afectó a unas 500.000 tarjetas, y el indulto de unos 1.200 presos políticos en Venezuela anunciado por Delcy Rodríguez. También coinciden en la suspensión por el Constitucional de la ley madrileña del concebido no nacido y en la aprobación de Hernández de Cos para presidir el BCE. La muerte de Pasqual Maragall copa la portada de La Vanguardia, y las nominaciones a los Goya de 'La bola negra' aparecen en tres de los cuatro diarios.",
  "temas_comunes": [
   {
-   "titulo": "Traspaso de poderes con Vox incluido",
-   "resumen": "Feijóo ha invitado a Vox al traspaso de poderes con el Gobierno en funciones. Vox ha aceptado, pero condiciona su entrada en un eventual gobierno a que el PP europeo no decida sus políticas.",
+   "titulo": "Ciberataque a Redsys y tarjetas bloqueadas",
+   "resumen": "Un ciberataque a la plataforma de pagos Redsys, ocurrido el 30 de noviembre, afectó a unas 500.000 tarjetas, cerca de 400.000 en España. Los bancos han bloqueado operaciones sospechosas y niegan fraude.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Destaca que Feijóo acepta la 'remigración' que exige Vox, con la definición que da el líder del PP.",
+     "enfoque": "Subraya el bloqueo masivo de tarjetas para evitar un aumento del fraude y el ciberataque a Nuek (Indra) como otro incidente.",
      "noticias": [
       {
-       "titular": "Vox formará parte del traspaso de poderes tras aceptar la invitación de Feijóo",
-       "url": "https://elpais.com/espana/2026-12-14/vox-formara-parte-del-traspaso-de-poderes-tras-aceptar-la-invitacion-de-feijoo.html",
+       "titular": "Los bancos bloquean miles de tarjetas tras el ciberataque del Black Friday para evitar un bum del fraude",
+       "url": "https://elpais.com/economia/2026-12-15/los-bancos-bloquean-miles-de-tarjetas-tras-el-ciberataque-del-black-friday-para-evitar-un-bum-del-fraude.html",
+       "seccion": "Economía"
+      },
+      {
+       "titular": "Nuek (Indra) sufre un ciberataque en su plataforma de pagos que afecta a “varios” de sus clientes",
+       "url": "https://cincodias.elpais.com/companias/2026-12-15/nuek-indra-sufre-un-ciberataque-en-su-plataforma-de-pagos-que-afecta-a-varios-de-sus-clientes.html",
+       "seccion": "Empresas"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Pone el foco en por qué los bancos no avisaron a los clientes afectados.",
+     "noticias": [
+      {
+       "titular": "Ciberataque a Redsys: ¿Por qué los bancos españoles no avisaron a los clientes afectados por el robo de datos?",
+       "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/15/6b2118dfe85ece78578b4579.html",
+       "seccion": "economía"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Recoge el mensaje de calma de la banca, que asegura que no ha habido fraude.",
+     "noticias": [
+      {
+       "titular": "La banca llama a la calma tras el ciberataque a Redsys: «No ha habido fraude y es seguro operar»",
+       "url": "https://www.abc.es/economia/banca-llama-calma-tras-ciberataque-redsys-fraude-20261215115702-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Destaca el bloqueo de operaciones sospechosas y la cifra de clientes afectados.",
+     "noticias": [
+      {
+       "titular": "La banca bloquea operaciones “sospechosas” con tarjetas ante el ciberataque a Redsys",
+       "url": "https://www.lavanguardia.com/economia/20261215/11709023/banca-bloquea-operaciones-sospechosas-tarjetas-ciberataque-redsys.html",
+       "seccion": "Economía"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Indulto a presos políticos en Venezuela",
+   "resumen": "Delcy Rodríguez firmó un decreto de indulto que beneficia a unos 1.200 condenados o procesados por motivos políticos o por hechos de violencia. El PP vincula el anuncio a la postura de Feijóo ante el levantamiento de sanciones de la UE.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca el indulto como histórico y menciona a dos presos españoles, además de atribuir la decisión al aplazamiento de sanciones por petición de Feijóo.",
+     "noticias": [
+      {
+       "titular": "Indulto histórico de presos políticos en Venezuela tras aplazar la UE el levantamiento de sanciones al régimen chavista a petición de Feijóo",
+       "url": "https://www.elmundo.es/internacional/2026/12/15/6b208f9ee85ece4b718b456e.html",
+       "seccion": "Venezuela"
+      },
+      {
+       "titular": "Feijóo celebra la liberación de 300 presos políticos en Venezuela y el PP la atribuye a su \"valentía\"",
+       "url": "https://www.elmundo.es/espana/2026/12/15/6b21058c21efa0fd558b45a1.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Informa de la firma del decreto y de su alcance, con 1.200 beneficiarios.",
+     "noticias": [
+      {
+       "titular": "Delcy Rodríguez indulta a unos 1.200 presos políticos venezolanos",
+       "url": "https://www.abc.es/internacional/delcy-rodriguez-autoriza-1200-indultos-personas-vinculadas-20261215003109-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Constitucional suspende la ley del concebido no nacido",
+   "resumen": "El Tribunal Constitucional admitió a trámite el recurso del Gobierno contra la ley madrileña del concebido no nacido, lo que suspende su vigencia de forma automática.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Enmarca la suspensión dentro de una serie de decisiones del TC, junto a la orden castellanoleonesa de ayudas al cine.",
+     "noticias": [
+      {
+       "titular": "El Constitucional suspende la ley del ‘concebido no nacido’ de Ayuso por el recurso del Gobierno",
+       "url": "https://elpais.com/espana/2026-12-15/el-constitucional-suspende-la-ley-del-concebido-no-nacido-de-ayuso-por-el-recurso-del-gobierno.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "El Constitucional suspende la orden de Castilla y León que vetaba las ayudas al cine por “adoctrinamiento”",
+       "url": "https://elpais.com/espana/2026-12-15/el-constitucional-suspende-la-orden-de-castilla-y-leon-que-vetaba-las-ayudas-al-cine-por-adoctrinamiento.html",
        "seccion": "España"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Pone el foco en la reunión 'cordial' e 'institucional' y en los temas que Feijóo quiere tratar, como Gibraltar, Marruecos o los indultos, y en el aviso de Vox sobre la cartera de Exteriores.",
+     "enfoque": "Señala que la suspensión dura cinco meses.",
      "noticias": [
       {
-       "titular": "Vox avisa al PP tras cuestionar su postura en Bruselas: \"Si el Partido Popular Europeo decide sus políticas, no estaremos en ese gobierno\"",
-       "url": "https://www.elmundo.es/espana/2026/12/14/6b203448fdddffd2478b4573.html",
-       "seccion": "Vox"
-      },
-      {
-       "titular": "Vox participará en las reuniones del traspaso de poder con el Gobierno a petición de Feijóo",
-       "url": "https://www.elmundo.es/espana/2026/12/14/6b1fdf84fdddff42278b456d.html",
-       "seccion": "Pedro Sánchez"
-      },
-      {
-       "titular": "Sánchez atenderá las exigencias de Feijóo \"dentro del marco de la legalidad\" y designa un equipo negociador \"flexible\" comandado por Rubio y Bolaños",
-       "url": "https://www.elmundo.es/espana/2026/12/14/6b1fcf19fc6c833a408b4594.html",
-       "seccion": "Artículos Raúl Piña"
-      },
-      {
-       "titular": "Dos jefes de Gabinete, un ministro y la 'número tres' del PP: los elegidos de Sánchez y Feijóo para pilotar el relevo en La Moncloa, a la espera del nombre de Abascal",
-       "url": "https://www.elmundo.es/espana/2026/12/14/6b1fecb6e4d4d8864e8b4596.html",
-       "seccion": "PP"
+       "titular": "El Constitucional suspende la ley de Ayuso sobre el concebido no nacido",
+       "url": "https://www.elmundo.es/madrid/2026/12/15/6b21305ee4d4d820648b45aa.html",
+       "seccion": "Madrid"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Recoge las seis prioridades que Feijóo trasladó a Sánchez y la invitación a Vox.",
+     "enfoque": "Explica el recurso por el artículo 161.2 de la Constitución.",
      "noticias": [
       {
-       "titular": "Feijóo traslada «seis prioridades» a Sánchez e invita a Vox al traspaso de poderes",
-       "url": "https://www.abc.es/espana/feijoo-traslada-seis-prioridades-sanchez-invita-vox-20261214145001-nt.html",
+       "titular": "El Constitucional suspende la ley de Ayuso del 'concebido no nacido'",
+       "url": "https://www.abc.es/espana/madrid/tc-suspende-ley-ayuso-concedido-nacido-20261215130905-nt.html",
        "seccion": ""
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Subraya la inclusión de una persona de Vox en el equipo de traspaso y la reacción de Vox ante la postura del PP europeo.",
-     "noticias": [
-      {
-       "titular": "Feijóo incluye a Vox en el traspaso de poderes",
-       "url": "https://www.lavanguardia.com/politica/20261214/11708158/feijoo-pide-sanchez-informacion-sobre-europa-marruecos-gibraltar-presupuestos.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "Vox avisa que si el PP europeo “decide las políticas del PP”, no entrarán en el gobierno",
-       "url": "https://www.lavanguardia.com/politica/20261214/11708439/vox-avisa-pp-europeo-decide-politicas-pp-entraran-gobierno.html",
-       "seccion": "Política"
       }
      ]
     }
    ]
   },
   {
-   "titulo": "Putin en el G-20 sobre Ucrania",
-   "resumen": "Putin ha negado en la cumbre del G-20 de Doral que la guerra en Ucrania sea una invasión, y los líderes europeos le han respondido. Trump no ha invitado a Ucrania a la cita.",
+   "titulo": "Nominaciones a los Goya de 'La bola negra'",
+   "resumen": "La bola negra iguala el récord de 20 nominaciones a los Goya, por delante de El ser querido, con 14. La gala se celebrará en Pamplona el 6 de febrero.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Enfatiza que la invitación de Trump rompe casi cinco años de aislamiento de Putin en este foro.",
+     "enfoque": "Destaca el empate con el récord y añade dónde ver las películas nominadas.",
      "noticias": [
       {
-       "titular": "Trump inaugura la cumbre del G-20 en Doral con guiños a Xi y Putin",
-       "url": "https://elpais.com/internacional/2026-12-14/trump-inaugura-la-cumbre-del-g-20-en-doral-con-guinos-a-xi-y-putin.html",
-       "seccion": "Cumbres internacionales"
+       "titular": "‘La bola negra’ iguala el récord histórico con 20 nominaciones a los premios Goya",
+       "url": "https://elpais.com/cultura/premios-goya/2026-12-15/las-nominaciones-a-los-41-premios-goya.html",
+       "seccion": "Premios Goya"
       },
       {
-       "titular": "Putin niega en el G-20 que la guerra en Ucrania sea “una invasión” y los líderes europeos le rebaten",
-       "url": "https://elpais.com/us/2026-12-14/putin-vuelve-al-g-20-para-defender-ante-los-lideres-mundiales-en-doral-que-la-guerra-en-ucrania-no-es-una-invasion-ilegal.html",
-       "seccion": "Estados Unidos"
+       "titular": "Dónde ver las películas nominadas a los Goya 2027: de ‘La bola negra’ a ‘El ser querido’",
+       "url": "https://elpais.com/cultura/premios-goya/2026-12-15/donde-ver-las-peliculas-nominadas-a-los-goya-2027-de-la-bola-negra-a-el-ser-querido.html",
+       "seccion": "Premios Goya"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Destaca la respuesta de Meloni y el tono de la cumbre, más centrada en lo económico y el proteccionismo.",
+     "enfoque": "Subraya la posible candidatura a los Oscar y las nominaciones a los Globos de Oro.",
      "noticias": [
       {
-       "titular": "Putin aprovecha el altavoz que le ofrece Trump en el G-20 para hacer revisionismo sobre Ucrania: \"No es una invasión\"",
-       "url": "https://www.elmundo.es/internacional/2026/12/14/6b201ca1e4d4d84b258b4591.html",
-       "seccion": "Estados Unidos"
-      },
-      {
-       "titular": "Cuerpo evita fricciones con Trump en el G20 pero llama a \"valorar y fortalecer el orden multilateral y el derecho internacional\"",
-       "url": "https://www.elmundo.es/internacional/2026/12/14/6b204d37e4d4d8864e8b45b9.html",
-       "seccion": "Donald Trump"
+       "titular": "La bola negra continúa su idilio con la hipérbole e iguala el récord de 20 nominaciones a los Goya",
+       "url": "https://www.elmundo.es/cultura/cine/2026/12/15/6b21054de4d4d8152b8b458c.html",
+       "seccion": "cine"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Presenta la intervención de Putin como fuente de tensión y resalta la guerra comercial y los acuerdos de Trump.",
+     "enfoque": "Recuerda que iguala el récord de El buen patrón y que optaba a 21 premios.",
      "noticias": [
       {
-       "titular": "La intervención de Putin desata las tensiones sobre Ucrania en el G20",
-       "url": "https://www.abc.es/internacional/g20-miami-20261214210903-nt.html",
+       "titular": "'La bola negra' hace historia en los premios Goya con 20 nominaciones e iguala el récord de 'El buen patrón'",
+       "url": "https://www.abc.es/play/cine/noticias/bola-negra-historia-premios-goya-nominaciones-iguala-20261215115011-nt.html",
        "seccion": ""
-      },
-      {
-       "titular": "Entre acuerdos y pellizcos a Trump, la guerra comercial gana protagonismo en Miami",
-       "url": "https://www.abc.es/internacional/comercio-20261214213626-nt.html",
-       "seccion": ""
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Recoge el intento de Putin de justificar la invasión y que Trump excluyó a Zelenski.",
-     "noticias": [
-      {
-       "titular": "Putin intenta justificar la invasión de Ucrania ante la cumbre del G-20",
-       "url": "https://www.lavanguardia.com/internacional/20261214/11708451/putin-intenta-justificar-la-invasion-de-ucrania-ante-la-cumbre-del-g20.html",
-       "seccion": "Internacional"
       }
      ]
     }
    ]
   },
   {
-   "titulo": "Muerte de Pasqual Maragall",
-   "resumen": "Pasqual Maragall, expresident de la Generalitat y exalcalde de Barcelona, ha muerto a los 85 años. El Govern ha decretado luto institucional y han llegado mensajes de los Reyes y de Pujol.",
+   "titulo": "Hernández de Cos, presidente del BCE",
+   "resumen": "El Parlamento Europeo aprobó el nombramiento de Pablo Hernández de Cos para presidir el Banco Central Europeo, en sustitución de Christine Lagarde, con 477 votos a favor.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Repasa su etapa como alcalde olímpico y como impulsor del Estatuto, con varias piezas de opinión y homenaje.",
+     "enfoque": "Presenta la votación como respaldo mayoritario, con las cifras de votos.",
      "noticias": [
       {
-       "titular": "Muere Pasqual Maragall, el político olímpico que quiso cambiar España",
-       "url": "https://elpais.com/espana/catalunya/2026-12-13/fallece-pasqual-maragall-el-politico-olimpico-que-quiso-cambiar-espana.html",
-       "seccion": "Pasqual Maragall"
-      },
-      {
-       "titular": "Pasqual Maragall, una manera de entender la convivencia, un ejemplo a seguir",
-       "url": "https://elpais.com/opinion/2026-12-13/pasqual-maragall-una-manera-de-entender-la-convivencia-un-ejemplo-a-seguir.html",
-       "seccion": "Opinión"
-      },
-      {
-       "titular": "La excepcionalidad deportiva de Maragall",
-       "url": "https://elpais.com/deportes/2026-12-14/la-excepcionalidad-deportiva-de-maragall.html",
-       "seccion": "Deportes"
-      },
-      {
-       "titular": "El arquitecto de la España plural",
-       "url": "https://elpais.com/opinion/2026-12-14/el-arquitecto-de-la-espana-plural.html",
-       "seccion": "Opinión"
-      },
-      {
-       "titular": "Cuatro momentos para recordar a Pasqual Maragall",
-       "url": "https://elpais.com/espana/catalunya/2026-12-14/cuatro-momentos-para-recordar-a-pasqual-maragall.html",
-       "seccion": "Cataluña"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Apenas recoge la noticia en su portada de hoy.",
-     "noticias": []
-    },
-    {
-     "medio": "abc",
-     "enfoque": "No recoge la noticia en su portada.",
-     "noticias": []
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Dedica gran parte de su portada al funeral de Estado catalán, la reacción institucional y el legado, incluida su etapa como president.",
-     "noticias": [
-      {
-       "titular": "Catalunya despide con un funeral de país a Pasqual Maragall",
-       "url": "https://www.lavanguardia.com/politica/20261215/11708459/catalunya-despide-funeral-pais-pasqual-maragall.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "Illa enarbola el patriotismo de Maragall y su papel en la transformación de Barcelona y de Catalunya",
-       "url": "https://www.lavanguardia.com/politica/20261214/11707805/illa-enarbola-patriotismo-maragall-papel-transformacion-barcelona-catalunya.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "Los Reyes destacan el “carisma y entusiasmo” de Maragall en un telegrama de pésame a su familia",
-       "url": "https://www.lavanguardia.com/politica/20261214/11708470/reyes-destacan-carisma-entusiasmo-maragall-telegrama-pesame-familia.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "Jordi Pujol despide a Maragall: “un catalán fuera de lo común: genial”",
-       "url": "https://www.lavanguardia.com/politica/20261214/11707968/pujol-despide-maragall-catalan-fuera-comun-genial.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "Maragall president, el político que no fue feliz",
-       "url": "https://www.lavanguardia.com/politica/20261213/11706962/maragall-president-politico-feliz.html",
-       "seccion": "Política"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Ciberataque a Redsys en el Cyber Monday",
-   "resumen": "La plataforma de pagos Redsys ha reconocido un ciberataque que afectó a unas 500.000 tarjetas bancarias el 30 de noviembre. Según la entidad, no afectó a pagos en comercios físicos ni a Bizum.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Precisa que la plataforma, propiedad de las entidades financieras, descarta efectos en pagos presenciales y Bizum.",
-     "noticias": [
-      {
-       "titular": "Redsys reconoce un ciberataque durante el Cyber Monday sobre medio millón de tarjetas bancarias",
-       "url": "https://elpais.com/economia/2026-12-14/redsys-reconoce-un-ciberataque-que-habria-comprometido-los-datos-de-hasta-tres-millones-de-tarjetas-bancarias.html",
+       "titular": "El Parlamento Europeo respalda con una sólida mayoría el nombramiento de Hernández de Cos para la presidencia del BCE",
+       "url": "https://elpais.com/economia/2026-12-15/el-parlamento-europeo-respalda-con-una-solida-mayoria-el-nombramiento-de-hernandez-de-cos-para-la-presidencia-del-bce.html",
        "seccion": "Economía"
       }
      ]
     },
     {
-     "medio": "elmundo",
-     "enfoque": "Subraya el robo de datos en pleno Black Friday y que, por ahora, no se han detectado operaciones fraudulentas.",
+     "medio": "abc",
+     "enfoque": "Destaca el perfil de De Cos, de 55 años, y su cargo actual en el BPI.",
      "noticias": [
       {
-       "titular": "Un ciberataque a Redsys roba los datos de 500.000 tarjetas de bancos españoles en pleno Black Friday",
-       "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/14/6b204802e4d4d84d4b8b45bd.html",
-       "seccion": "Artículos María Hernández"
+       "titular": "El Europarlamento aprueba a De Cos para presidir el Banco Central Europeo",
+       "url": "https://www.abc.es/economia/europarlamento-elige-cos-presidir-banco-central-europeo-20261215131404-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Caso Zapatero, Redsys y pensiones: otros asuntos",
+   "resumen": "Las pensiones suben un 3,5% en 2027 tras una inflación del 4% en noviembre, y la fiscalía de Plus Ultra insiste en investigar a Zapatero por malversación.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Sitúa la subida de pensiones en el contexto de la inflación de noviembre.",
+     "noticias": [
+      {
+       "titular": "Las pensiones subirán un 3,5% en 2027 tras confirmar el INE una inflación del 4% en noviembre",
+       "url": "https://elpais.com/economia/2026-12-15/las-pensiones-subiran-un-35-en-2027-tras-confirmar-el-ine-una-inflacion-del-4-en-noviembre.html",
+       "seccion": "Economía"
       }
      ]
     },
     {
-     "medio": "abc",
-     "enfoque": "Recoge el reconocimiento de la plataforma a EFE y el riesgo de exposición de datos.",
+     "medio": "lavanguardia",
+     "enfoque": "Se centra en cómo quedan las pensiones medias tras la subida.",
      "noticias": [
       {
-       "titular": "Redsys reconoce un ciberataque que afectó a cientos de miles de tarjetas de crédito",
-       "url": "https://www.abc.es/economia/redsys-reconoce-ciberataque-afecto-cientos-miles-tarjetas-20261214224856-nt.html",
-       "seccion": ""
+       "titular": "Cómo quedan las pensiones en el 2027 tras la subida del Gobierno",
+       "url": "https://www.lavanguardia.com/economia/20261215/11709032/como-quedan-pensiones-2027-subida-gobierno.html",
+       "seccion": "Economía"
       }
      ]
     }
@@ -262,220 +242,220 @@
   {
    "medio": "elpais",
    "nombre": "El País",
-   "resumen": "Prioriza la política nacional con el acuerdo sobre el traspaso de poderes y la muerte de Maragall, a quien dedica varias piezas de análisis. También incluye la economía y la cumbre del G-20.",
+   "resumen": "Prioriza la economía con el ciberataque a Redsys y la subida de pensiones, junto a la política nacional con las decisiones del Constitucional y las palabras del Gobierno sobre la remigración de Vox. También incluye la cultura con los Goya y la televisión pública.",
    "noticias": [
     {
-     "titular": "Vox formará parte del traspaso de poderes tras aceptar la invitación de Feijóo",
-     "url": "https://elpais.com/espana/2026-12-14/vox-formara-parte-del-traspaso-de-poderes-tras-aceptar-la-invitacion-de-feijoo.html",
-     "seccion": "España",
-     "resumen": "Vox participará en el traspaso de poderes tras la invitación de Feijóo, que ha aceptado la exigencia de 'remigración' de Vox, definida como expulsión de inmigrantes que delincan."
-    },
-    {
-     "titular": "Muere Pasqual Maragall, el político olímpico que quiso cambiar España",
-     "url": "https://elpais.com/espana/catalunya/2026-12-13/fallece-pasqual-maragall-el-politico-olimpico-que-quiso-cambiar-espana.html",
-     "seccion": "Pasqual Maragall",
-     "resumen": "Muere a los 85 años Pasqual Maragall, expresident de la Generalitat y exalcalde de Barcelona, figura clave de los Juegos de 1992 y del Estatuto."
-    },
-    {
-     "titular": "Putin niega en el G-20 que la guerra en Ucrania sea “una invasión” y los líderes europeos le rebaten",
-     "url": "https://elpais.com/us/2026-12-14/putin-vuelve-al-g-20-para-defender-ante-los-lideres-mundiales-en-doral-que-la-guerra-en-ucrania-no-es-una-invasion-ilegal.html",
-     "seccion": "Estados Unidos",
-     "resumen": "Putin niega en el G-20 que la guerra en Ucrania sea una invasión y los líderes europeos le replican; la invitación de Trump rompe su aislamiento en el foro."
-    },
-    {
-     "titular": "El Gobierno en funciones aprobará este martes la subida de las pensiones de 2027",
-     "url": "https://elpais.com/economia/2026-12-14/el-gobierno-en-funciones-aprobara-este-martes-la-subida-de-las-pensiones-de-2027.html",
+     "titular": "Los bancos bloquean miles de tarjetas tras el ciberataque del Black Friday para evitar un bum del fraude",
+     "url": "https://elpais.com/economia/2026-12-15/los-bancos-bloquean-miles-de-tarjetas-tras-el-ciberataque-del-black-friday-para-evitar-un-bum-del-fraude.html",
      "seccion": "Economía",
-     "resumen": "El Gobierno en funciones aprobará la subida de las pensiones de 2027, con un aumento general del 3,5% y del 8,8% al 14,2% en las mínimas y no contributivas."
+     "resumen": "Los bancos han bloqueado miles de tarjetas tras el ciberataque a Redsys, que la plataforma admite durante los últimos días de noviembre."
     },
     {
-     "titular": "Redsys reconoce un ciberataque durante el Cyber Monday sobre medio millón de tarjetas bancarias",
-     "url": "https://elpais.com/economia/2026-12-14/redsys-reconoce-un-ciberataque-que-habria-comprometido-los-datos-de-hasta-tres-millones-de-tarjetas-bancarias.html",
+     "titular": "El Constitucional suspende la ley del ‘concebido no nacido’ de Ayuso por el recurso del Gobierno",
+     "url": "https://elpais.com/espana/2026-12-15/el-constitucional-suspende-la-ley-del-concebido-no-nacido-de-ayuso-por-el-recurso-del-gobierno.html",
+     "seccion": "España",
+     "resumen": "El Constitucional suspende la ley madrileña del concebido no nacido al admitir el recurso del Gobierno, lo que la deja sin vigencia."
+    },
+    {
+     "titular": "Última hora de la actualidad política, en directo | El Gobierno tacha de “abominable” la “remigración” que defiende Vox: “Es limpieza étnica”",
+     "url": "https://elpais.com/espana/2026-12-15/ultima-hora-de-la-actualidad-politica-en-directo.html",
+     "seccion": "España",
+     "resumen": "El Gobierno califica de abominable la remigración que defiende Vox, mientras el PP la matiza sin hablar de deportaciones masivas."
+    },
+    {
+     "titular": "Las pensiones subirán un 3,5% en 2027 tras confirmar el INE una inflación del 4% en noviembre",
+     "url": "https://elpais.com/economia/2026-12-15/las-pensiones-subiran-un-35-en-2027-tras-confirmar-el-ine-una-inflacion-del-4-en-noviembre.html",
      "seccion": "Economía",
-     "resumen": "Redsys reconoce un ciberataque durante el Cyber Monday que afectó a medio millón de tarjetas, sin impacto declarado en pagos físicos ni en Bizum."
+     "resumen": "Las pensiones subirán un 3,5% en 2027, con la inflación de noviembre en el 4%, y el Consejo de Ministros lo aprobará este martes."
     },
     {
-     "titular": "Bruselas busca una solución para que no decaigan las sanciones contra casi 70 dirigentes del régimen venezolano",
-     "url": "https://elpais.com/espana/2026-12-14/bruselas-acepta-la-peticion-de-espana-de-posponer-la-votacion-sobre-las-sanciones-contra-delcy-rodriguez.html",
+     "titular": "El Parlamento Europeo respalda con una sólida mayoría el nombramiento de Hernández de Cos para la presidencia del BCE",
+     "url": "https://elpais.com/economia/2026-12-15/el-parlamento-europeo-respalda-con-una-solida-mayoria-el-nombramiento-de-hernandez-de-cos-para-la-presidencia-del-bce.html",
+     "seccion": "Economía",
+     "resumen": "El Parlamento Europeo aprueba a Hernández de Cos para presidir el BCE con 477 votos a favor."
+    },
+    {
+     "titular": "‘La bola negra’ iguala el récord histórico con 20 nominaciones a los premios Goya",
+     "url": "https://elpais.com/cultura/premios-goya/2026-12-15/las-nominaciones-a-los-41-premios-goya.html",
+     "seccion": "Premios Goya",
+     "resumen": "La bola negra iguala el récord de 20 nominaciones a los Goya, seguida de El ser querido con 14."
+    },
+    {
+     "titular": "El Constitucional suspende la orden de Castilla y León que vetaba las ayudas al cine por “adoctrinamiento”",
+     "url": "https://elpais.com/espana/2026-12-15/el-constitucional-suspende-la-orden-de-castilla-y-leon-que-vetaba-las-ayudas-al-cine-por-adoctrinamiento.html",
      "seccion": "España",
-     "resumen": "Bruselas busca fórmula para que no caduquen las sanciones a casi 70 dirigentes venezolanos, con el PP forzando el aplazamiento de la decisión sobre Delcy Rodríguez."
+     "resumen": "El Constitucional suspende también la orden de Castilla y León que vetaba ayudas al cine por adoctrinamiento."
     },
     {
-     "titular": "Trump inaugura la cumbre del G-20 en Doral con guiños a Xi y Putin",
-     "url": "https://elpais.com/internacional/2026-12-14/trump-inaugura-la-cumbre-del-g-20-en-doral-con-guinos-a-xi-y-putin.html",
-     "seccion": "Cumbres internacionales",
-     "resumen": "Trump inaugura en Doral una cumbre del G-20 con muchos asistentes pero pocas expectativas de acuerdos concretos."
-    },
-    {
-     "titular": "53 horas con la mano pegada a un coche: el sufrimiento de tres mujeres en A Coruña para ganar un Fiat 500",
-     "url": "https://elpais.com/espana/2026-12-14/mas-de-50-horas-con-la-mano-pegada-a-un-coche-el-sufrimiento-de-tres-mujeres-en-a-coruna-para-ganarse-un-fiat-500.html",
-     "seccion": "España",
-     "resumen": "Tres mujeres en A Coruña pasan 53 horas con la mano pegada a un coche en un reto comercial; Sumar lo califica de denigrante."
+     "titular": "Nuek (Indra) sufre un ciberataque en su plataforma de pagos que afecta a “varios” de sus clientes",
+     "url": "https://cincodias.elpais.com/companias/2026-12-15/nuek-indra-sufre-un-ciberataque-en-su-plataforma-de-pagos-que-afecta-a-varios-de-sus-clientes.html",
+     "seccion": "Empresas",
+     "resumen": "Un ciberataque a la plataforma de pagos de Nuek (Indra) afecta a varios de sus clientes, según la compañía."
     }
    ]
   },
   {
    "medio": "elmundo",
    "nombre": "El Mundo",
-   "resumen": "Destaca la preparación del traspaso de poderes, con el equipo negociador de Sánchez y las críticas de Vox a la postura del PP europeo. También lleva casos judiciales y de corrupción en Aragón y la cumbre del G-20.",
+   "resumen": "Prioriza la política nacional y el PP, con la posición de Feijóo sobre Venezuela y la remigración, además de la causa del ex fiscal general. También da espacio a sucesos y a la gestión del Redsys y del AVE.",
    "noticias": [
     {
-     "titular": "Vox avisa al PP tras cuestionar su postura en Bruselas: \"Si el Partido Popular Europeo decide sus políticas, no estaremos en ese gobierno\"",
-     "url": "https://www.elmundo.es/espana/2026/12/14/6b203448fdddffd2478b4573.html",
-     "seccion": "Vox",
-     "resumen": "Vox advierte al PP que no entrará en el gobierno si el Partido Popular Europeo decide sus políticas, tras conocerse el rechazo de los populares europeos a que Vox ocupe Exteriores."
+     "titular": "Indulto histórico de presos políticos en Venezuela tras aplazar la UE el levantamiento de sanciones al régimen chavista a petición de Feijóo",
+     "url": "https://www.elmundo.es/internacional/2026/12/15/6b208f9ee85ece4b718b456e.html",
+     "seccion": "Venezuela",
+     "resumen": "Indulto a unos 1.200 presos políticos en Venezuela, con dos españoles entre los más de 300 presos incluidos."
     },
     {
-     "titular": "Sánchez atenderá las exigencias de Feijóo \"dentro del marco de la legalidad\" y designa un equipo negociador \"flexible\" comandado por Rubio y Bolaños",
-     "url": "https://www.elmundo.es/espana/2026/12/14/6b1fcf19fc6c833a408b4594.html",
-     "seccion": "Artículos Raúl Piña",
-     "resumen": "Sánchez atenderá las peticiones de Feijóo dentro de la legalidad, con un equipo negociador encabezado por Rubio y Bolaños."
-    },
-    {
-     "titular": "La Guardia Civil detiene a dos altos cargos del PSOE aragonés por cobrar 3,2 millones de soborno por parte de Forestalia",
-     "url": "https://www.elmundo.es/aragon/2026/12/14/6b1fc974fdddffdf568b4599.html",
-     "seccion": "Aragón",
-     "resumen": "La Guardia Civil detiene a dos altos cargos del PSOE aragonés por presunto cohecho de 3,2 millones vinculado a permisos de renovables de Forestalia."
-    },
-    {
-     "titular": "Putin aprovecha el altavoz que le ofrece Trump en el G-20 para hacer revisionismo sobre Ucrania: \"No es una invasión\"",
-     "url": "https://www.elmundo.es/internacional/2026/12/14/6b201ca1e4d4d84b258b4591.html",
-     "seccion": "Estados Unidos",
-     "resumen": "Putin afirma que en Ucrania no hay invasión; Meloni le responde que la mayor contribución de Moscú a la paz es poner fin a la guerra."
-    },
-    {
-     "titular": "Un ciberataque a Redsys roba los datos de 500.000 tarjetas de bancos españoles en pleno Black Friday",
-     "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/14/6b204802e4d4d84d4b8b45bd.html",
-     "seccion": "Artículos María Hernández",
-     "resumen": "Un ciberataque a Redsys expone datos de 500.000 tarjetas en el Black Friday; por ahora no se han identificado operaciones fraudulentas."
-    },
-    {
-     "titular": "Dos jefes de Gabinete, un ministro y la 'número tres' del PP: los elegidos de Sánchez y Feijóo para pilotar el relevo en La Moncloa, a la espera del nombre de Abascal",
-     "url": "https://www.elmundo.es/espana/2026/12/14/6b1fecb6e4d4d8864e8b4596.html",
+     "titular": "Feijóo encaja la \"remigración\" para atar a Abascal a la coalición pero Vox también exige el \"retorno de los que vivan de subsidios\"",
+     "url": "https://www.elmundo.es/espana/2026/12/14/6b2054ccfc6c83a10b8b45a5.html",
      "seccion": "PP",
-     "resumen": "Sánchez y Feijóo designan a sus jefes de Gabinete y otros perfiles para el relevo, a la espera del nombre que proponga Vox."
+     "resumen": "Feijóo acepta el término remigración, mientras Vox pide también el retorno de quienes vivan de subsidios."
     },
     {
-     "titular": "Feijóo, \"sin ninguna información\" a un mes de la cumbre europea en la que tendrá que defender 12.000 millones anuales para España hasta 2034",
-     "url": "https://www.elmundo.es/espana/2026/12/14/6b2036df21efa001438b4594.html",
-     "seccion": "Artículos Carlos Segovia",
-     "resumen": "Feijóo afirma no tener información a un mes de la cumbre europea sobre los 12.000 millones anuales para España hasta 2034."
+     "titular": "El Constitucional suspende la ley de Ayuso sobre el concebido no nacido",
+     "url": "https://www.elmundo.es/madrid/2026/12/15/6b21305ee4d4d820648b45aa.html",
+     "seccion": "Madrid",
+     "resumen": "El Constitucional suspende durante cinco meses la ley de Ayuso sobre el concebido no nacido."
     },
     {
-     "titular": "Factura de 61.000 euros y \"en plena Navidad\": la lucha vecinal contra el Gobierno para evitar el derribo 'in extremis' de casas en la playa",
-     "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/14/6b1e6b61fdddffce1d8b4596.html",
-     "seccion": "Alicante",
-     "resumen": "Vecinos de la playa de Babilonia en Guardamar luchan contra la orden de derribo de sus casas, que consideran precipitada por parte del Ejecutivo en funciones."
+     "titular": "Ciberataque a Redsys: ¿Por qué los bancos españoles no avisaron a los clientes afectados por el robo de datos?",
+     "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/15/6b2118dfe85ece78578b4579.html",
+     "seccion": "economía",
+     "resumen": "Medio millón de usuarios vieron vulnerados los datos de sus tarjetas en el ciberataque a Redsys, y se pregunta por qué no hubo aviso."
+    },
+    {
+     "titular": "Decisión firme para García Ortiz: el Supremo obliga al ex fiscal general condenado a pagar 39.000 en costas",
+     "url": "https://www.elmundo.es/espana/2026/12/15/6b210faee9cf4a982d8b4593.html",
+     "seccion": "Tribunal Supremo",
+     "resumen": "El Supremo obliga a García Ortiz a pagar 39.000 euros en costas por la defensa de González Amador."
+    },
+    {
+     "titular": "La Fiscalía pide 56 años y medio de prisión y una multa de más de 15 millones para José Luis Moreno por delitos de estafa y falsedad documental",
+     "url": "https://www.elmundo.es/espana/2026/12/15/6b212ef7e4d4d8152b8b45ab.html",
+     "seccion": "Artículos Silvia Lorenzo",
+     "resumen": "La Fiscalía pide 56 años y medio de prisión para José Luis Moreno en el caso Titella."
+    },
+    {
+     "titular": "El \"cártel\" del Puerto de Valencia infiltraba a narcos en la estiba a cambio de sobornos de hasta 90.000 euros",
+     "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/15/6b210b8d21efa085578b459d.html",
+     "seccion": "Valencia",
+     "resumen": "Una red en el Puerto de Valencia infiltraba narcos en la estiba a cambio de sobornos de hasta 90.000 euros."
+    },
+    {
+     "titular": "La línea de alta velocidad Madrid-Sevilla reabre 51 días después con el 60% de los trenes que circulaban antes de la tragedia de Urda",
+     "url": "https://www.elmundo.es/economia/empresas/2026/12/15/6b210082fc6c83427b8b456f.html",
+     "seccion": "Accidente tren Toledo",
+     "resumen": "La línea Madrid-Sevilla reabre tras 51 días con el 60% de los trenes previos a la tragedia de Urda."
     }
    ]
   },
   {
    "medio": "abc",
    "nombre": "ABC",
-   "resumen": "Pone en portada la reunión entre Feijóo y Sánchez y el G-20 de Trump, con un tono centrado en la guerra comercial. Mezcla la actualidad con contenidos de servicio y gastronomía navideña.",
+   "resumen": "Combina temas de consumo y política con foco en la actualidad judicial y en la vida social y de famosos. Destaca la denuncia de Facua y el encuadre de la banca frente al ciberataque.",
    "noticias": [
     {
-     "titular": "Feijóo traslada «seis prioridades» a Sánchez e invita a Vox al traspaso de poderes",
-     "url": "https://www.abc.es/espana/feijoo-traslada-seis-prioridades-sanchez-invita-vox-20261214145001-nt.html",
+     "titular": "Delcy Rodríguez indulta a unos 1.200 presos políticos venezolanos",
+     "url": "https://www.abc.es/internacional/delcy-rodriguez-autoriza-1200-indultos-personas-vinculadas-20261215003109-nt.html",
      "seccion": "",
-     "resumen": "Feijóo traslada a Sánchez seis prioridades tras una reunión de más de dos horas que describe como cordial e institucional, e invita a Vox al traspaso de poderes."
+     "resumen": "Delcy Rodríguez firma un decreto que indulta a unos 1.200 presos políticos venezolanos condenados o procesados por violencia o desestabilización."
     },
     {
-     "titular": "La intervención de Putin desata las tensiones sobre Ucrania en el G20",
-     "url": "https://www.abc.es/internacional/g20-miami-20261214210903-nt.html",
+     "titular": "Anticorrupción insiste que las joyas de Zapatero no fueron un «regalo personal» y apunta al delito de malversación",
+     "url": "https://www.abc.es/espana/anticorrupcion-insiste-joyas-zapatero-regalo-personal-apunta-20261215133752-nt.html",
      "seccion": "",
-     "resumen": "La intervención de Putin en el G-20 de Doral tensiona el debate sobre Ucrania en una cumbre que Trump concibió como celebración de su gestión."
+     "resumen": "Anticorrupción insiste en investigar a Zapatero por malversación por las joyas recibidas, a las que no considera regalo personal."
     },
     {
-     "titular": "Entre acuerdos y pellizcos a Trump, la guerra comercial gana protagonismo en Miami",
-     "url": "https://www.abc.es/internacional/comercio-20261214213626-nt.html",
+     "titular": "El Constitucional suspende la ley de Ayuso del 'concebido no nacido'",
+     "url": "https://www.abc.es/espana/madrid/tc-suspende-ley-ayuso-concedido-nacido-20261215130905-nt.html",
      "seccion": "",
-     "resumen": "Trump firma acuerdos comerciales con dos países exportadores en la primera jornada del G-20, donde la guerra comercial gana protagonismo."
+     "resumen": "El Pleno del Constitucional admite el recurso del Gobierno contra la ley del concebido no nacido de Madrid, lo que la suspende."
     },
     {
-     "titular": "Redsys reconoce un ciberataque que afectó a cientos de miles de tarjetas de crédito",
-     "url": "https://www.abc.es/economia/redsys-reconoce-ciberataque-afecto-cientos-miles-tarjetas-20261214224856-nt.html",
+     "titular": "La banca llama a la calma tras el ciberataque a Redsys: «No ha habido fraude y es seguro operar»",
+     "url": "https://www.abc.es/economia/banca-llama-calma-tras-ciberataque-redsys-fraude-20261215115702-nt.html",
      "seccion": "",
-     "resumen": "Redsys reconoce a EFE un ciberataque que afectó a unas 500.000 tarjetas de crédito en compras por internet el 30 de noviembre."
+     "resumen": "La banca asegura que el ciberataque a Redsys afectó a 500.000 tarjetas sin fraude y que operar es seguro."
     },
     {
-     "titular": "Louzán identifica a Luis Rubiales como el instigador del escándalo Novanet",
-     "url": "https://www.abc.es/deportes/futbol/louzan-identifica-luis-rubiales-instigador-escandalo-novanet-20261214215204-nt.html",
+     "titular": "Facua denuncia el concurso de noches sin dormir para ganar un Fiat 500: «Abochorna, no es ético y vulnera la ley»",
+     "url": "https://www.abc.es/espana/galicia/facua-denuncia-concurso-noches-dormir-ganar-fiat-20261215133841-nt.html",
      "seccion": "",
-     "resumen": "Louzán señala a Luis Rubiales como instigador del escándalo Novanet en la Real Federación Española de Fútbol."
+     "resumen": "Facua denuncia el concurso de noches sin dormir del centro comercial de Culleredo por considerarlo no ético y ilegal."
     },
     {
-     "titular": "Muere un estudiante de la Universidad de Vigo en una avalancha de nieve en Bulgaria",
-     "url": "https://www.abc.es/espana/galicia/muere-estudiante-universidad-vigo-avalancha-nieve-bulgaria-20261214200254-nt.html",
+     "titular": "El Gobierno de la extrema derecha de AfD en Sajonia-Anhalt anuncia la creación de una oficina de «remigración»",
+     "url": "https://www.abc.es/internacional/gobierno-extrema-derecha-afd-sajoniaanhalt-anuncia-creacion-20261215134553-nt.html",
      "seccion": "",
-     "resumen": "Un estudiante de la Universidad de Vigo muere en Bulgaria tras una avalancha de nieve durante un programa Erasmus+."
+     "resumen": "El nuevo gobierno de AfD en Sajonia-Anhalt anuncia una oficina de remigración."
     },
     {
-     "titular": "El sexo sin consentimiento no es violencia de género para un 11,5% de los jóvenes",
-     "url": "https://www.abc.es/sociedad/empujon-violencia-genero-135-jovenes-tampoco-obliguen-20261214143021-nt.html",
+     "titular": "El Europarlamento aprueba a De Cos para presidir el Banco Central Europeo",
+     "url": "https://www.abc.es/economia/europarlamento-elige-cos-presidir-banco-central-europeo-20261215131404-nt.html",
      "seccion": "",
-     "resumen": "Una encuesta indica que un 11,5% de jóvenes de 16 a 21 años no considera violencia de género obligar a mantener relaciones sexuales."
+     "resumen": "El Parlamento Europeo aprueba a Pablo Hernández de Cos para presidir el BCE con 477 votos a favor."
     },
     {
-     "titular": "España da la cara ante la todopoderosa Noruega",
-     "url": "https://www.abc.es/deportes/espana-cae-dignidad-ante-todopoderosa-noruega-20261214190827-nt.html",
+     "titular": "Un nuevo registro nacional centralizará datos de agresores de menores, denuncias o partes de lesiones",
+     "url": "https://www.abc.es/sociedad/nuevo-registro-nacional-centralizara-datos-agresores-menores-20261215130543-nt.html",
      "seccion": "",
-     "resumen": "La selección española se enfrenta a Noruega en el Europeo, líder del grupo con victorias en todos sus partidos."
+     "resumen": "El Gobierno aprueba un registro nacional que centraliza datos de agresores de menores y de víctimas."
     }
    ]
   },
   {
    "medio": "lavanguardia",
    "nombre": "La Vanguardia",
-   "resumen": "Vuelca su portada en la muerte de Maragall, con luto institucional y homenajes, y en el traspaso de poderes en Madrid. Incluye también la cumbre del G-20 y la votación europea sobre Venezuela.",
+   "resumen": "Dedica casi toda la portada a la muerte de Pasqual Maragall y a su figura política y personal. Deja en segundo plano la actualidad estatal, con la banca, las pensiones y el caso de Andic.",
    "noticias": [
     {
      "titular": "Catalunya despide con un funeral de país a Pasqual Maragall",
      "url": "https://www.lavanguardia.com/politica/20261215/11708459/catalunya-despide-funeral-pais-pasqual-maragall.html",
      "seccion": "Política",
-     "resumen": "El Govern decreta cuatro días de luto institucional por Maragall, con actos en el Parlament y la Generalitat."
-    },
-    {
-     "titular": "Illa enarbola el patriotismo de Maragall y su papel en la transformación de Barcelona y de Catalunya",
-     "url": "https://www.lavanguardia.com/politica/20261214/11707805/illa-enarbola-patriotismo-maragall-papel-transformacion-barcelona-catalunya.html",
-     "seccion": "Política",
-     "resumen": "Illa destaca la vida de servicio público de Maragall, su lucha contra el alzhéimer y su apuesta por una España plural y una Europa federal."
-    },
-    {
-     "titular": "Feijóo incluye a Vox en el traspaso de poderes",
-     "url": "https://www.lavanguardia.com/politica/20261214/11708158/feijoo-pide-sanchez-informacion-sobre-europa-marruecos-gibraltar-presupuestos.html",
-     "seccion": "Política",
-     "resumen": "Feijóo incluye a Vox en el traspaso de poderes; Alma Ezcurra y Marta Varela lideran el equipo negociador del PP."
-    },
-    {
-     "titular": "Vox avisa que si el PP europeo “decide las políticas del PP”, no entrarán en el gobierno",
-     "url": "https://www.lavanguardia.com/politica/20261214/11708439/vox-avisa-pp-europeo-decide-politicas-pp-entraran-gobierno.html",
-     "seccion": "Política",
-     "resumen": "Vox advierte que no entrará en el gobierno si el PP europeo decide las políticas del PP, y niega haber pedido ningún ministerio."
-    },
-    {
-     "titular": "Kallas indica que levantar las sanciones a Delcy Rodríguez facilitaría la liberación de presos",
-     "url": "https://www.lavanguardia.com/politica/20261214/11707789/kallas-pospone-votacion-sobre-sanciones-delcy-rodriguez-peticion-espana.html",
-     "seccion": "Política",
-     "resumen": "Kallas sostiene que levantar sanciones a Delcy Rodríguez facilitaría la liberación de presos; la votación de Exteriores se aplaza a petición de España."
-    },
-    {
-     "titular": "Putin intenta justificar la invasión de Ucrania ante la cumbre del G-20",
-     "url": "https://www.lavanguardia.com/internacional/20261214/11708451/putin-intenta-justificar-la-invasion-de-ucrania-ante-la-cumbre-del-g20.html",
-     "seccion": "Internacional",
-     "resumen": "Putin justifica la invasión de Ucrania ante el G-20 que preside Trump, del que ha quedado excluido Zelenski."
-    },
-    {
-     "titular": "Los Reyes destacan el “carisma y entusiasmo” de Maragall en un telegrama de pésame a su familia",
-     "url": "https://www.lavanguardia.com/politica/20261214/11708470/reyes-destacan-carisma-entusiasmo-maragall-telegrama-pesame-familia.html",
-     "seccion": "Política",
-     "resumen": "Los Reyes envían un telegrama de pésame a la familia de Maragall destacando su vocación de servicio público."
+     "resumen": "Cataluña despide a Pasqual Maragall con cuatro días de luto institucional y actos en el Parlament y la Generalitat."
     },
     {
      "titular": "Barcelona apaga las luces de Navidad por la muerte de Pasqual Maragall",
      "url": "https://www.lavanguardia.com/local/barcelona/20261214/11708462/barcelona-apaga-luces-navidad-muerte-pasqual-maragall.html",
      "seccion": "Barcelona",
-     "resumen": "Barcelona apaga las luces navideñas tras la muerte de Maragall, fallecido el domingo a los 85 años."
+     "resumen": "Barcelona apaga las luces de Navidad tras la muerte de Maragall, fallecido a los 85 años."
+    },
+    {
+     "titular": "Cómo Pasqual Maragall impulsó la investigación del alzheimer",
+     "url": "https://www.lavanguardia.com/ciencia/20261215/11708413/como-pasqual-maragall-impulso-investigacion-alzheimer.html",
+     "seccion": "Big Vang",
+     "resumen": "Repaso al impulso de Maragall a la investigación del alzheimer, tras su diagnóstico."
+    },
+    {
+     "titular": "La herencia de un alcalde omnipresente",
+     "url": "https://www.lavanguardia.com/politica/20261215/11708460/herencia-alcalde-omnipresente.html",
+     "seccion": "Política",
+     "resumen": "La huella de Maragall en la alcaldía de Barcelona, desde el urbanismo hasta la identidad de la ciudad."
+    },
+    {
+     "titular": "La banca bloquea operaciones “sospechosas” con tarjetas ante el ciberataque a Redsys",
+     "url": "https://www.lavanguardia.com/economia/20261215/11709023/banca-bloquea-operaciones-sospechosas-tarjetas-ciberataque-redsys.html",
+     "seccion": "Economía",
+     "resumen": "La banca bloquea operaciones sospechosas con tarjetas tras el ciberataque a Redsys, con cerca de medio millón de clientes afectados."
+    },
+    {
+     "titular": "Sánchez deja el indulto al ex fiscal general pendiente de su último Consejo de Ministros",
+     "url": "https://www.lavanguardia.com/politica/20261215/11709086/sanchez-deja-indulto-ex-fiscal-general-pendiente-ultimo-consejo-ministros.html",
+     "seccion": "Política",
+     "resumen": "Sánchez deja pendiente el indulto al ex fiscal general hasta el último Consejo de Ministros."
+    },
+    {
+     "titular": "Los Mossos reconstruyen en Montserrat la caída mortal de Isak Andic",
+     "url": "https://www.lavanguardia.com/sucesos/20261215/11708811/mossos-reconstruyen-montserrat-caida-mortal-isak-andic.html",
+     "seccion": "Sucesos",
+     "resumen": "Los Mossos reconstruyen en Montserrat la caída mortal de Isak Andic, a petición de la Fiscalía."
+    },
+    {
+     "titular": "Cómo quedan las pensiones en el 2027 tras la subida del Gobierno",
+     "url": "https://www.lavanguardia.com/economia/20261215/11709032/como-quedan-pensiones-2027-subida-gobierno.html",
+     "seccion": "Economía",
+     "resumen": "La pensión media de jubilación sube 774,5 euros anuales con la revalorización de 2027."
     }
    ]
   }
