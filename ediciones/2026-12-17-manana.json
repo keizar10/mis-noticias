@@ -1,0 +1,532 @@
+{
+ "fecha": "2026-12-17",
+ "franja": "mañana",
+ "generada": "2026-12-17T00:16+01:00",
+ "con_ia": true,
+ "resumen_dia": "La Fiscalía Europea pide levantar la inmunidad del eurodiputado de Vox Jorge Buxadé para investigarlo por presuntas irregularidades en contratos. La sentencia del caso Kitchen, con condena a la cúpula de Interior de Rajoy, marca la jornada, junto a la reacción del expresidente. La ONU sigue sin relevo para Guterres tras un nuevo fracaso en la votación del Consejo de Seguridad. El Banco de España pide medidas al sector tras el ciberataque a las tarjetas, mientras Aena confirma otro ciberataque con robo de datos.",
+ "temas_comunes": [
+  {
+   "titulo": "Sentencia del caso Kitchen",
+   "resumen": "La Audiencia Nacional condena a la cúpula de Interior del Gobierno de Rajoy en el caso Kitchen. Rajoy declara que respeta el fallo y que el proceso penal no ha terminado, pendiente de recursos.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Combina la reacción de Rajoy con piezas explicativas sobre los argumentos jurídicos de la sentencia y una columna que la vincula al regreso del PP al Gobierno.",
+     "noticias": [
+      {
+       "titular": "Rajoy, tras la sentencia del ‘caso Kitchen’: “Respeto las decisiones de los tribunales, me parezcan bien o mal”",
+       "url": "https://elpais.com/espana/2026-12-16/rajoy-tras-la-sentencia-del-caso-kitchen-respeto-las-decisiones-de-los-tribunales-me-parezcan-bien-o-mal.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "Radiografía paso a paso de la sentencia del ‘caso Kitchen’: claves, detalles y argumentos jurídicos",
+       "url": "https://elpais.com/espana/2026-12-16/radiografia-paso-a-paso-de-la-sentencia-del-caso-kitchen-claves-detalles-y-argumentos-juridicos.html",
+       "seccion": "Operación Kitchen"
+      },
+      {
+       "titular": "Kitchen, perversión de Estado",
+       "url": "https://elpais.com/opinion/2026-12-16/kitchen-perversion-de-estado.html",
+       "seccion": "Opinión"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Sitúa a Rajoy como testigo y como beneficiario de la operación delictiva que describe la sentencia, y recoge sus palabras sobre responsabilidades políticas.",
+     "noticias": [
+      {
+       "titular": "Rajoy, testigo en el juicio y telón de fondo en la sentencia de 'Kitchen'",
+       "url": "https://www.elmundo.es/espana/2026/12/16/6b22efa2e4d4d8af348b4591.html",
+       "seccion": "Mariano Rajoy"
+      },
+      {
+       "titular": "Rajoy asegura \"respetar\" la sentencia de la 'operación Kitchen': \"Las responsabilidades políticas se sustanciaron hace unos cuantos años\"",
+       "url": "https://www.elmundo.es/espana/2026/12/16/6b227712e9cf4aaf198b45a6.html",
+       "seccion": "Mariano Rajoy"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Destaca la declaración de Rajoy respetando las sentencias y su aviso de que el proceso no ha terminado.",
+     "noticias": [
+      {
+       "titular": "Rajoy, tras la condena a Fernández Díaz: «Respeto las sentencias, me parezcan bien o mal»",
+       "url": "https://www.abc.es/espana/rajoy-tras-condena-fernandez-diaz-kitchen-respeto-20261216125227-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Recoge la defensa del PP sobre la falta de dudas en la instrucción y la petición del PSOE de imputar a Rajoy y Cospedal.",
+     "noticias": [
+      {
+       "titular": "Rajoy, sobre la sentencia de Kitchen: “Respeto las decisiones de los tribunales, me parezcan bien o mal”",
+       "url": "https://www.lavanguardia.com/politica/20261216/11709873/pp-defiende-sentencia-kitchen-despeja-vinculo-rajoy-trama.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "El PSOE estudia pedir las imputaciones de Rajoy, Cospedal y el PP tras el fallo del caso Kitchen",
+       "url": "https://www.lavanguardia.com/politica/20261216/11710337/psoe-estudia-pedir-imputaciones-rajoy-cospedal-pp-fallo-caso-kitchen.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "¿Acabará Fernández Díaz en la cárcel?",
+       "url": "https://www.lavanguardia.com/politica/20261216/11710109/acabara-fernandez-diaz-carcel.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Fiscalía Europea pide levantar inmunidad a Buxadé",
+   "resumen": "La Fiscalía Europea solicita al Parlamento Europeo retirar la inmunidad del eurodiputado de Vox Jorge Buxadé para investigarlo por presuntos fraude y malversación en contratos de asistentes.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Pone el foco en la defensa de Vox, que niega irregularidades y atribuye la petición a una persecución del Gobierno.",
+     "noticias": [
+      {
+       "titular": "La Fiscalía Europea pide a la Eurocámara que levante la inmunidad de Buxadé para investigarlo por fraude y malversación",
+       "url": "https://elpais.com/espana/2026-12-16/la-fiscalia-europea-pide-a-la-eurocamara-que-levante-la-inmunidad-de-buxade.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Incluye la confirmación de la presidenta del Parlamento Europeo y la postura de Vox de que los contratos fueron legales.",
+     "noticias": [
+      {
+       "titular": "La Fiscalía Europea pide levantar la inmunidad de Buxadé para ser investigado y Vox responde: \"El último coletazo de persecución del Gobierno de Sánchez\"",
+       "url": "https://www.elmundo.es/espana/2026/12/16/6b22517fe85ece38758b459e.html",
+       "seccion": "Vox"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Se centra en los contratos de asistentes locales de la formación investigados por la Fiscalía.",
+     "noticias": [
+      {
+       "titular": "La Fiscalía Europea pide levantar la inmunidad de Jorge Buxadé",
+       "url": "https://www.lavanguardia.com/politica/20261216/11709798/fiscalia-europea-fraude-pide-levantar-inmunidad-jorge-buxade-vox.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "ONU sin secretario general y con liderazgo interino",
+   "resumen": "Una nueva votación del Consejo de Seguridad para sustituir a Guterres fracasa por vetos cruzados. La organización se encamina a un liderazgo interino antes del 31 de diciembre.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Explica el bloqueo por el veto británico a la candidata emiratí y el de EEUU y Rusia a la costarricense.",
+     "noticias": [
+      {
+       "titular": "La ONU se dirige a un liderazgo interino tras fracasar una nueva votación para sustituir a Guterres",
+       "url": "https://elpais.com/internacional/2026-12-16/la-onu-camina-hacia-un-liderazgo-interino-tras-fracasar-la-undecima-votacion-para-sustituir-a-guterres.html",
+       "seccion": "ONU"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Subraya que sería la primera vez que la ONU tiene un líder interino en su historia.",
+     "noticias": [
+      {
+       "titular": "Reino Unido mantiene su veto a la emiratí Lana Nusseibeh y la ONU se encamina a un líder interino por primera vez en su historia",
+       "url": "https://www.elmundo.es/internacional/2026/12/16/6b230d54fc6c83f3518b45a1.html",
+       "seccion": "internacional"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Pone el acento en que la organización podría quedar sin secretario general al comenzar el año.",
+     "noticias": [
+      {
+       "titular": "El bloqueo en el Consejo de Seguridad deja a la ONU al borde de iniciar el año sin secretario general",
+       "url": "https://www.abc.es/internacional/consejo-seguridad-onu-vota-desbloquear-nombramiento-nuevo-20261216225450-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Ciberataques a instituciones y datos financieros",
+   "resumen": "El Banco de España exige medidas al sector tras el ciberataque a las tarjetas. Aena confirma un acceso no autorizado con filtración de datos de clientes y matrículas.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Recoge las seis medidas que el supervisor reclama a las entidades y una oleada de ataques con IA contra agencias de EEUU.",
+     "noticias": [
+      {
+       "titular": "El Banco de España exige seis medidas al sector ante el ciberataque a las tarjetas",
+       "url": "https://elpais.com/economia/2026-12-16/el-banco-de-espana-exige-seis-medidas-al-sector-ante-el-ciberataque-a-las-tarjetas.html",
+       "seccion": "Economía"
+      },
+      {
+       "titular": "La NASA y los Departamentos de Justicia y de Energía, víctimas de una oleada de ciberataques impulsados con IA",
+       "url": "https://elpais.com/us/2026-12-16/la-nasa-y-los-departamentos-de-justicia-y-de-energia-victimas-de-una-oleada-de-ciberataques-impulsados-con-ia.html",
+       "seccion": "Estados Unidos"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Refiere la orientación del regulador sobre informar a clientes sin alarma y el hackeo a Aena con datos de salas VIP y parkings.",
+     "noticias": [
+      {
+       "titular": "El Banco de España pide una respuesta \"rápida y proporcionada\" a las entidades tras el ciberataque a Redsys",
+       "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/16/6b22ebfce85ece3e188b4570.html",
+       "seccion": "economía"
+      },
+      {
+       "titular": "Aena advierte de que un hackeo a sus datos el pasado 14 de diciembre robó información personal de sus clientes",
+       "url": "https://www.elmundo.es/economia/empresas/2026/12/16/6b22dd6621efa0a3208b4596.html",
+       "seccion": "Aena"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Destaca que el ciberataque a Aena no ha afectado a la operativa de los aeropuertos.",
+     "noticias": [
+      {
+       "titular": "Aena informa de un ciberataque: sufrió un acceso no autorizado y la filtración de datos",
+       "url": "https://www.abc.es/economia/aena-informa-ciberataque-sufrio-acceso-autorizado-filtracion-20261216200733-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Enfoca la petición del regulador de revisar actuaciones y el ataque a Aena que no afecta a los aeropuertos.",
+     "noticias": [
+      {
+       "titular": "El Banco de España pide al sector que “revisen sus actuaciones” tras el ciberataque a las tarjetas",
+       "url": "https://www.lavanguardia.com/economia/20261216/11710369/banco-espana-pide-sector-revisen-actuaciones-ciberataque-tarjetas.html",
+       "seccion": "Economía"
+      },
+      {
+       "titular": "Aena sufre un ciberataque y asegura que no afecta a la operativa de los aeropuertos",
+       "url": "https://www.lavanguardia.com/economia/20261216/11710390/aena-sufre-ciberataque-asegura-afecta-operativa-aeropuertos.html",
+       "seccion": "Economía"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Hernández de Cos, presidente del BCE",
+   "resumen": "La UE ratifica el nombramiento del español Pablo Hernández de Cos como presidente del BCE, en sustitución de Christine Lagarde. Tomará posesión en febrero.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Lo presenta como una decisión formalizada por el Consejo Europeo.",
+     "noticias": [
+      {
+       "titular": "La UE ratifica a Hernández de Cos como próximo presidente del BCE a partir de febrero",
+       "url": "https://elpais.com/economia/2026-12-16/la-ue-ratifica-a-hernandez-de-cos-como-proximo-presidente-del-bce-a-partir-de-febrero.html",
+       "seccion": "Economía"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Recoge la cita del nuevo presidente sobre el euro y la fecha de toma de posesión.",
+     "noticias": [
+      {
+       "titular": "Pablo Hernández de Cos es ya oficialmente el próximo presidente del BCE: \"El euro está en buenas manos\"",
+       "url": "https://www.elmundo.es/economia/2026/12/16/6b230735fc6c8312718b457c.html",
+       "seccion": "Artículos Daniel Viaña"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Lo enmarca en la cumbre en la que la UE e India cierran un acuerdo comercial.",
+     "noticias": [
+      {
+       "titular": "La UE e India ratifican “la madre de todos los acuerdos” comerciales",
+       "url": "https://www.lavanguardia.com/economia/20261216/11710328/ue-e-india-ratifican-madre-todos-acuerdos-comerciales.html",
+       "seccion": "Economía"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Despedida a Pasqual Maragall en Barcelona",
+   "resumen": "Más de 8.000 personas pasan por la capilla ardiente de Pasqual Maragall en el Palau de la Generalitat, con el horario ampliado. Asisten dirigentes políticos como Sánchez y Armengol.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Destaca las largas colas y la afluencia de ciudadanos, con una cita de un asistente.",
+     "noticias": [
+      {
+       "titular": "Largas colas para despedir a Pasqual Maragall: “Este gentío es el ejemplo de que no todos los políticos son iguales”",
+       "url": "https://elpais.com/espana/catalunya/2026-12-16/largas-colas-para-despedir-a-pasqual-maragall-en-la-capilla-ardiente-instalada-en-el-palau.html",
+       "seccion": "Cataluña"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Incluye la presencia de Pedro Sánchez y de Armengol y la Infanta Cristina entre los asistentes.",
+     "noticias": [
+      {
+       "titular": "Largas colas en Barcelona para despedir a Pasqual Maragall en el Palau de la Generalitat: \"El mejor alcalde y un gigante de la política\"",
+       "url": "https://www.elmundo.es/cataluna/2026/12/16/6b225d73fc6c836c608b459b.html",
+       "seccion": "Artículos Gerard Melgar"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Recoge la cifra de asistentes y el homenaje institucional del Ayuntamiento de Barcelona.",
+     "noticias": [
+      {
+       "titular": "Catalunya se vuelca en el último adiós a Pasqual Maragall",
+       "url": "https://www.lavanguardia.com/politica/20261216/11710436/catalunya-vuelca-ultimo-adios-pasqual-maragall.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "Barcelona honra a Maragall, “el alcalde que nos enseñó a pensar en grande y a no resignarnos”",
+       "url": "https://www.lavanguardia.com/local/barcelona/20261216/11710059/pleno-extraordinario-barcelona-honra-maragall-alcalde-leccion-pensar-grande.html",
+       "seccion": "Barcelona"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "medios": [
+  {
+   "medio": "elpais",
+   "nombre": "El País",
+   "resumen": "Abre con la sentencia de Kitchen en varias piezas, incluida la reacción de Rajoy y una columna de opinión. Completa la portada con la ONU, el ciberataque a las tarjetas y la designación de Hernández de Cos en el BCE.",
+   "noticias": [
+    {
+     "titular": "Rajoy, tras la sentencia del ‘caso Kitchen’: “Respeto las decisiones de los tribunales, me parezcan bien o mal”",
+     "url": "https://elpais.com/espana/2026-12-16/rajoy-tras-la-sentencia-del-caso-kitchen-respeto-las-decisiones-de-los-tribunales-me-parezcan-bien-o-mal.html",
+     "seccion": "España",
+     "resumen": "Rajoy respalda a la cúpula de Interior y dice respetar las decisiones judiciales, aunque no las comparta."
+    },
+    {
+     "titular": "La Fiscalía Europea pide a la Eurocámara que levante la inmunidad de Buxadé para investigarlo por fraude y malversación",
+     "url": "https://elpais.com/espana/2026-12-16/la-fiscalia-europea-pide-a-la-eurocamara-que-levante-la-inmunidad-de-buxade.html",
+     "seccion": "España",
+     "resumen": "La Fiscalía Europea pide quitar la inmunidad a Buxadé por presunto fraude y malversación; Vox lo atribuye a persecución."
+    },
+    {
+     "titular": "Radiografía paso a paso de la sentencia del ‘caso Kitchen’: claves, detalles y argumentos jurídicos",
+     "url": "https://elpais.com/espana/2026-12-16/radiografia-paso-a-paso-de-la-sentencia-del-caso-kitchen-claves-detalles-y-argumentos-juridicos.html",
+     "seccion": "Operación Kitchen",
+     "resumen": "Guía por los pasajes y fundamentos jurídicos de la sentencia de Kitchen de la Audiencia Nacional."
+    },
+    {
+     "titular": "La ONU se dirige a un liderazgo interino tras fracasar una nueva votación para sustituir a Guterres",
+     "url": "https://elpais.com/internacional/2026-12-16/la-onu-camina-hacia-un-liderazgo-interino-tras-fracasar-la-undecima-votacion-para-sustituir-a-guterres.html",
+     "seccion": "ONU",
+     "resumen": "La ONU se encamina a un liderazgo interino por el veto de Reino Unido y el bloqueo de EEUU y Rusia."
+    },
+    {
+     "titular": "El Banco de España exige seis medidas al sector ante el ciberataque a las tarjetas",
+     "url": "https://elpais.com/economia/2026-12-16/el-banco-de-espana-exige-seis-medidas-al-sector-ante-el-ciberataque-a-las-tarjetas.html",
+     "seccion": "Economía",
+     "resumen": "El Banco de España exige seis medidas al sector por el ciberataque a las tarjetas, incluida la información a clientes."
+    },
+    {
+     "titular": "La NASA y los Departamentos de Justicia y de Energía, víctimas de una oleada de ciberataques impulsados con IA",
+     "url": "https://elpais.com/us/2026-12-16/la-nasa-y-los-departamentos-de-justicia-y-de-energia-victimas-de-una-oleada-de-ciberataques-impulsados-con-ia.html",
+     "seccion": "Estados Unidos",
+     "resumen": "Varias agencias estadounidenses, como la NASA, sufren ciberataques impulsados con IA que exponen datos y credenciales."
+    },
+    {
+     "titular": "La UE ratifica a Hernández de Cos como próximo presidente del BCE a partir de febrero",
+     "url": "https://elpais.com/economia/2026-12-16/la-ue-ratifica-a-hernandez-de-cos-como-proximo-presidente-del-bce-a-partir-de-febrero.html",
+     "seccion": "Economía",
+     "resumen": "La UE ratifica a Hernández de Cos como próximo presidente del BCE, que sustituirá a Lagarde desde febrero."
+    },
+    {
+     "titular": "Kitchen, perversión de Estado",
+     "url": "https://elpais.com/opinion/2026-12-16/kitchen-perversion-de-estado.html",
+     "seccion": "Opinión",
+     "resumen": "Columna que vincula la condena de Kitchen con la vuelta del PP al Gobierno."
+    }
+   ]
+  },
+  {
+   "medio": "elmundo",
+   "nombre": "El Mundo",
+   "resumen": "Pone el foco en el caso Kitchen desde la perspectiva de Rajoy y en la política nacional. Incluye también la crisis internacional en Oriente Medio y la ONU.",
+   "noticias": [
+    {
+     "titular": "Rajoy, testigo en el juicio y telón de fondo en la sentencia de 'Kitchen'",
+     "url": "https://www.elmundo.es/espana/2026/12/16/6b22efa2e4d4d8af348b4591.html",
+     "seccion": "Mariano Rajoy",
+     "resumen": "Rajoy figura en la sentencia de Kitchen como beneficiario de la operación, y declaró como testigo."
+    },
+    {
+     "titular": "Rajoy asegura \"respetar\" la sentencia de la 'operación Kitchen': \"Las responsabilidades políticas se sustanciaron hace unos cuantos años\"",
+     "url": "https://www.elmundo.es/espana/2026/12/16/6b227712e9cf4aaf198b45a6.html",
+     "seccion": "Mariano Rajoy",
+     "resumen": "Rajoy afirma respetar el fallo y señala que la Justicia debe resolver todavía los recursos."
+    },
+    {
+     "titular": "La Fiscalía Europea pide levantar la inmunidad de Buxadé para ser investigado y Vox responde: \"El último coletazo de persecución del Gobierno de Sánchez\"",
+     "url": "https://www.elmundo.es/espana/2026/12/16/6b22517fe85ece38758b459e.html",
+     "seccion": "Vox",
+     "resumen": "Fiscalía Europea pide levantar la inmunidad de Buxadé; Vox denuncia persecución y defiende la legalidad de los contratos."
+    },
+    {
+     "titular": "Las 12 horas de terror a bordo de un buque cisterna atacado dos veces por Irán",
+     "url": "https://www.elmundo.es/internacional/2026/12/15/6b21607ffc6c83083a8b45a9.html",
+     "seccion": "Irán",
+     "resumen": "Relato de los ataques con misiles a un buque cisterna en el Golfo atribuidos a Irán."
+    },
+    {
+     "titular": "Reino Unido mantiene su veto a la emiratí Lana Nusseibeh y la ONU se encamina a un líder interino por primera vez en su historia",
+     "url": "https://www.elmundo.es/internacional/2026/12/16/6b230d54fc6c83f3518b45a1.html",
+     "seccion": "internacional",
+     "resumen": "Reino Unido mantiene el veto a la candidata emiratí y la ONU se encamina a un líder interino."
+    },
+    {
+     "titular": "Un ataque del ejército israelí alcanza una posición de la ONU en Siria y mata a cuatro cascos azules",
+     "url": "https://www.elmundo.es/internacional/2026/12/16/6b22b838e9cf4ad2558b457c.html",
+     "seccion": "ONU",
+     "resumen": "Un proyectil israelí impacta por error en una posición de la ONU en Siria y mata a cuatro cascos azules."
+    },
+    {
+     "titular": "El Banco de España pide una respuesta \"rápida y proporcionada\" a las entidades tras el ciberataque a Redsys",
+     "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/16/6b22ebfce85ece3e188b4570.html",
+     "seccion": "economía",
+     "resumen": "El Banco de España pide respuesta rápida y proporcionada a las entidades tras el ciberataque a Redsys."
+    },
+    {
+     "titular": "Aena advierte de que un hackeo a sus datos el pasado 14 de diciembre robó información personal de sus clientes",
+     "url": "https://www.elmundo.es/economia/empresas/2026/12/16/6b22dd6621efa0a3208b4596.html",
+     "seccion": "Aena",
+     "resumen": "Aena confirma que un hackeo robó datos identificativos de clientes de salas VIP y parking, incluidas matrículas."
+    }
+   ]
+  },
+  {
+   "medio": "abc",
+   "nombre": "ABC",
+   "resumen": "Combina la política y la actualidad judicial con temas de sociedad y deporte. Incluye también varias recetas de Navidad en la portada.",
+   "noticias": [
+    {
+     "titular": "El bloqueo en el Consejo de Seguridad deja a la ONU al borde de iniciar el año sin secretario general",
+     "url": "https://www.abc.es/internacional/consejo-seguridad-onu-vota-desbloquear-nombramiento-nuevo-20261216225450-nt.html",
+     "seccion": "",
+     "resumen": "La votación para elegir sucesor de Guterres vuelve a fracasar y la ONU podría empezar el año sin secretario general."
+    },
+    {
+     "titular": "Rajoy, tras la condena a Fernández Díaz: «Respeto las sentencias, me parezcan bien o mal»",
+     "url": "https://www.abc.es/espana/rajoy-tras-condena-fernandez-diaz-kitchen-respeto-20261216125227-nt.html",
+     "seccion": "",
+     "resumen": "Rajoy respeta la condena a Fernández Díaz en el caso Kitchen y dice que el proceso penal no ha terminado."
+    },
+    {
+     "titular": "Los socios de Colau le exigen «no repetir la experiencia de Sumar» para quedarse en la coalición",
+     "url": "https://www.abc.es/espana/socios-colau-exigen-repetir-experiencia-sumar-quedarse-20261216011714-nt.html",
+     "seccion": "",
+     "resumen": "Los socios del Frente Amplio de Ada Colau piden no repetir la experiencia de Sumar para seguir en la coalición."
+    },
+    {
+     "titular": "Aena informa de un ciberataque: sufrió un acceso no autorizado y la filtración de datos",
+     "url": "https://www.abc.es/economia/aena-informa-ciberataque-sufrio-acceso-autorizado-filtracion-20261216200733-nt.html",
+     "seccion": "",
+     "resumen": "Aena sufre un acceso no autorizado con filtración de información de repositorios; no afecta a la operativa aeroportuaria."
+    },
+    {
+     "titular": "Repsol y Venezuela alcanzan un nuevo acuerdo petrolero en plena tensión con Delcy Rodríguez por las sanciones",
+     "url": "https://www.abc.es/economia/repsol-recupera-normalidad-negocio-petrolero-venezuela-tras-20261217193435-nt.html",
+     "seccion": "",
+     "resumen": "Repsol firma un nuevo acuerdo petrolero en Venezuela en medio de tensiones por las sanciones."
+    },
+    {
+     "titular": "La revista 'Nature' se retracta y retira la investigación que ocultó la muerte de una niña tras un tratamiento de edición génica",
+     "url": "https://www.abc.es/salud/revista-nature-retracta-retira-investigacion-oculto-muerte-20261216204244-nt.html",
+     "seccion": "",
+     "resumen": "Nature se retracta de un estudio de terapia genética que ocultó la muerte de una niña en un ensayo."
+    },
+    {
+     "titular": "Telefónica reorganiza el negocio en España y aparta a Ocaña de una comisión clave",
+     "url": "https://www.abc.es/economia/telefonica-reorganiza-negocio-espana-aparta-ocana-comision-20261216174501-nt.html",
+     "seccion": "",
+     "resumen": "Telefónica aparta al consejero de la SEPI Carlos Ocaña de la comisión de Nombramientos y Retribuciones."
+    },
+    {
+     "titular": "17 meses, 170 operarios y 2.000 pilotes: el túnel de la Castellana abre este jueves para meter bajo tierra 90.000 coches al día",
+     "url": "https://www.abc.es/espana/madrid/tunel-castellana-norte-abre-jueves-tras-meses-20261216182038-nt.html",
+     "seccion": "",
+     "resumen": "El túnel de la Castellana abrirá al tráfico tras 17 meses de obras, con capacidad para 90.000 coches diarios."
+    }
+   ]
+  },
+  {
+   "medio": "lavanguardia",
+   "nombre": "La Vanguardia",
+   "resumen": "Dedica gran parte de la portada a la despedida de Pasqual Maragall y a sus homenajes en Cataluña. Completa con la política judicial, la UE y la actualidad internacional.",
+   "noticias": [
+    {
+     "titular": "Catalunya se vuelca en el último adiós a Pasqual Maragall",
+     "url": "https://www.lavanguardia.com/politica/20261216/11710436/catalunya-vuelca-ultimo-adios-pasqual-maragall.html",
+     "seccion": "Política",
+     "resumen": "Más de 8.000 personas despiden a Maragall en la capilla ardiente del Palau de la Generalitat."
+    },
+    {
+     "titular": "Rajoy, sobre la sentencia de Kitchen: “Respeto las decisiones de los tribunales, me parezcan bien o mal”",
+     "url": "https://www.lavanguardia.com/politica/20261216/11709873/pp-defiende-sentencia-kitchen-despeja-vinculo-rajoy-trama.html",
+     "seccion": "Política",
+     "resumen": "El PP sostiene que la instrucción de Kitchen no encontró dudas sobre Rajoy, tras la sentencia."
+    },
+    {
+     "titular": "El PSOE estudia pedir las imputaciones de Rajoy, Cospedal y el PP tras el fallo del caso Kitchen",
+     "url": "https://www.lavanguardia.com/politica/20261216/11710337/psoe-estudia-pedir-imputaciones-rajoy-cospedal-pp-fallo-caso-kitchen.html",
+     "seccion": "Política",
+     "resumen": "El PSOE estudia pedir la imputación de Rajoy, Cospedal y el PP por la sentencia de Kitchen."
+    },
+    {
+     "titular": "¿Acabará Fernández Díaz en la cárcel?",
+     "url": "https://www.lavanguardia.com/politica/20261216/11710109/acabara-fernandez-diaz-carcel.html",
+     "seccion": "Política",
+     "resumen": "La Audiencia Nacional debe decidir si envía a prisión preventiva a Fernández Díaz, a petición del PSOE."
+    },
+    {
+     "titular": "La Fiscalía Europea pide levantar la inmunidad de Jorge Buxadé",
+     "url": "https://www.lavanguardia.com/politica/20261216/11709798/fiscalia-europea-fraude-pide-levantar-inmunidad-jorge-buxade-vox.html",
+     "seccion": "Política",
+     "resumen": "La Fiscalía Europea pide quitar la inmunidad a Buxadé para investigar contratos de asistentes de Vox."
+    },
+    {
+     "titular": "Israel mata “por error” a cuatro cascos azules de la ONU durante un operativo en Siria",
+     "url": "https://www.lavanguardia.com/internacional/20261216/11710261/israel-mata-error-dos-cascos-azules-onu-operativo-siria-ocupa.html",
+     "seccion": "Internacional",
+     "resumen": "Israel mata por error a cuatro cascos azules de la ONU en Siria durante una operación militar."
+    },
+    {
+     "titular": "El Banco de España pide al sector que “revisen sus actuaciones” tras el ciberataque a las tarjetas",
+     "url": "https://www.lavanguardia.com/economia/20261216/11710369/banco-espana-pide-sector-revisen-actuaciones-ciberataque-tarjetas.html",
+     "seccion": "Economía",
+     "resumen": "El Banco de España pide revisar actuaciones y respuesta rápida tras el ciberataque a las tarjetas."
+    },
+    {
+     "titular": "La UE e India ratifican “la madre de todos los acuerdos” comerciales",
+     "url": "https://www.lavanguardia.com/economia/20261216/11710328/ue-e-india-ratifican-madre-todos-acuerdos-comerciales.html",
+     "seccion": "Economía",
+     "resumen": "La UE ratifica a Hernández de Cos como presidente del BCE, en la misma cumbre que el acuerdo comercial con India."
+    }
+   ]
+  }
+ ]
+}
