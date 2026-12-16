@@ -1,0 +1,230 @@
+{
+ "fecha": "2026-12-16",
+ "franja": "tarde",
+ "generada": "2026-12-16T17:23+01:00",
+ "con_ia": true,
+ "resumen_dia": "La sentencia del caso Kitchen centra la jornada: la Audiencia Nacional condena a la cúpula de Interior de Rajoy y el expresidente declara que respeta la decisión, mientras el PSOE pide el ingreso en prisión de Fernández Díaz y Martínez. Al mismo tiempo, la Fiscalía Europea pide levantar la inmunidad del eurodiputado de Vox Jorge Buxadé, y el PP y el Gobierno en funciones preparan el traspaso de poderes. En el plano internacional destacan el ataque israelí que mata a dos cascos azules en Siria y las colas para despedir a Pasqual Maragall en Barcelona.</resumen_dia>\n<parameter name=\"temas_comunes\">[{\"titulo\": \"Sentencia del caso Kitchen\", \"resumen\": \"La Audiencia Nacional ha condenado a la cúpula de Interior de la etapa de Rajoy. El expresidente, citado como testigo, dice respetar la decisión y sostiene que las responsabilidades políticas ya se dirimieron; el PP recalca que no hubo indicios sobre él.\", \"medios\": [{\"medio\": \"elpais\", \"enfoque\": \"Destaca la sentencia como tal, con una radiografía de sus argumentos jurídicos y una columna de opinión que la califica de perversión de Estado.\", \"ids\": [\"elpais-1\", \"elpais-2\", \"elpais-6\"]}, {\"medio\": \"elmundo\", \"enfoque\": \"Centra el foco en Rajoy y en el PP, que lo aísla de la trama, y en el relato de la sentencia sobre Bárcenas.\", \"ids\": [\"elmundo-0\", \"elmundo-1\", \"elmundo-2\"]}, {\"medio\": \"abc\", \"enfoque\": \"Recoge las declaraciones de Rajoy tras la condena y el mensaje de Vicente Vallés sobre la investidura de Feijóo.\", \"ids\": [\"abc-0\", \"abc-15\"]}, {\"medio\": \"lavanguardia\", \"enfoque\": \"Recoge la reacción de Rajoy y del PP y la petición del PSOE de prisión preventiva para Fernández Díaz y Martínez.\", \"ids\": [\"lavanguardia-8\", \"lavanguardia-9\", \"lavanguardia-7\"]}]}, {\"titulo\": \"Fiscalía Europea pide levantar la inmunidad de Buxadé\", \"resumen\": \"La Fiscalía Europea ha pedido al Parlamento Europeo que retire la inmunidad al jefe de la delegación de Vox, para investigar presuntas irregularidades en contrataciones de asistentes. Vox niega irregularidades y habla de persecución.\", \"medios\": [{\"medio\": \"elpais\", \"enfoque\": \"Recoge la postura de Vox, que defiende la inocencia del eurodiputado y ve persecución del Gobierno.\", \"ids\": [\"elpais-0\"]}, {\"medio\": \"elmundo\", \"enfoque\": \"Subraya la respuesta de Vox y que Metsola ha informado de la petición; detalla que los contratos se investigan y Vox sostiene que fueron legales.\", \"ids\": [\"elmundo-4\"]}, {\"medio\": \"abc\", \"enfoque\": \"Señala que la investigación se refiere a dos contrataciones de asistentes y que la Fiscalía no prejuzga el resultado.\", \"ids\": [\"abc-6\"]}, {\"medio\": \"lavanguardia\", \"enfoque\": \"Destaca el objeto de la investigación: contratos de asistentes locales del partido en Europa.\", \"ids\": [\"lavanguardia-12\"]}]}, {\"titulo\": \"Despedida a Pasqual Maragall en Barcelona\", \"resumen\": \"Miles de personas hacen cola en el Palau de la Generalitat para despedir al expresident y exalcalde. Pedro Sánchez ha visitado la capilla ardiente, que permanecerá abierta hasta las 21.00 horas.\", \"medios\": [{\"medio\": \"elpais\", \"enfoque\": \"Recoge testimonios de los asistentes en las largas colas y el horario de la capilla ardiente.\", \"ids\": [\"elpais-4\"]}, {\"medio\": \"elmundo\", \"enfoque\": \"Destaca las colas y la visita de Sánchez antes de viajar a Bruselas.\", \"ids\": [\"elmundo-15\"]}, {\"medio\": \"abc\", \"enfoque\": \"Pone el foco en la visita de Sánchez y en la labor de Maragall contra el Alzhéimer.\", \"ids\": [\"abc-7\"]}, {\"medio\": \"lavanguardia\", \"enfoque\": \"Cubre la despedida con las colas, que superan los 600 metros, y el homenaje institucional del Ayuntamiento de Barcelona.\", \"ids\": [\"lavanguardia-0\", \"lavanguardia-1\", \"lavanguardia-3\"]}]}, {\"titulo\": \"Traspaso de poderes entre Gobierno en funciones y PP\", \"resumen\": \"Gobierno en funciones y PP fijan reuniones para el traspaso de poderes, y Vox tendrá una interlocutora en el proceso. Las citas se producen en la antesala de la investidura de Feijóo.\", \"medios\": [{\"medio\": \"elmundo\", \"enfoque\": \"Destaca que Vox ha elegido a Montserrat Lluis como interlocutora y que será la primera vez que el partido entra en La Moncloa.\", \"ids\": [\"elmundo-5\"]}, {\"medio\": \"abc\", \"enfoque\": \"Detalla la reunión del jueves entre Bolaños y Rubio con Ezcurra y Varela para ordenar la documentación.\", \"ids\": [\"abc-10\"]}, {\"medio\": \"lavanguardia\", \"enfoque\": \"Señala que los equipos de Feijóo y Sánchez se citan al día siguiente y que Vox confirma su presencia.\", \"ids\": [\"lavanguardia-11\"]}]}, {\"titulo\": \"Ataque israelí contra la ONU en Siria\", \"resumen\": \"Un proyectil del ejército israelí impacta por error en una instalación de la ONU en el sur de Siria y mata a dos cascos azules. Israel admite el error y anuncia una investigación.\", \"medios\": [{\"medio\": \"elpais\", \"enfoque\": \"Recoge la versión de los portavoces militares sobre el impacto por error de un proyectil de artillería.\", \"ids\": [\"elpais-15\"]}, {\"medio\": \"elmundo\", \"enfoque\": \"Subraya que el Ejército israelí reconoce el error y anuncia una investigación.\", \"ids\": [\"elmundo-17\"]}, {\"medio\": \"abc\", \"enfoque\": \"Destaca el número de muertos según medios locales y Reuters, y la admisión del impacto involuntario.\", \"ids\": [\"abc-4\"]}]}, {\"titulo\": \"Temporalidad en el sector público: Bruselas denuncia a España\", \"resumen\": \"La Comisión Europea lleva a España ante el Tribunal de Justicia de la UE por el abuso de contratos temporales en el sector público.\", \"medios\": [{\"medio\": \"elmundo\", \"enfoque\": \"Señala que Bruselas eleva dos expedientes abiertos contra España por discriminación de trabajadores temporales y protección insuficiente.\", \"ids\": [\"elmundo-8\"]}, {\"medio\": \"lavanguardia\", \"enfoque\": \"Recoge que la Comisión considera la normativa española contraria a la europea.\", \"ids\": [\"lavanguardia-10\"]}]}, {\"titulo\": \"Sanciones a Delcy Rodríguez prorrogadas\", \"resumen\": \"La UE prorroga hasta el 31 de enero las sanciones al régimen venezolano de Delcy Rodríguez para evitar que caduquen antes de la formación del nuevo Gobierno español.\", \"medios\": [{\"medio\": \"elmundo\", \"enfoque\": \"Explica que el Gobierno en funciones pidió no tratar el asunto en el último Consejo de Asuntos Exteriores, lo que generaba riesgo de caducidad.\", \"ids\": [\"elmundo-7\"]}, {\"medio\": \"abc\", \"enfoque\": \"Destaca que la prórroga evita que las sanciones caduquen el 10 de enero y deja la decisión al nuevo Gobierno.\", \"ids\": [\"abc-12\"]}]}]",
+ "temas_comunes": [],
+ "medios": [
+  {
+   "medio": "elpais",
+   "nombre": "El País",
+   "resumen": "Prioriza el caso Kitchen con una radiografía de la sentencia y opinión crítica, junto con la despedida a Maragall y la política catalana. Mantiene también temas de sociedad, cultura y extrema derecha europea.",
+   "noticias": [
+    {
+     "titular": "Rajoy, tras la sentencia del ‘caso Kitchen’: “Respeto las decisiones de los tribunales, me parezcan bien o mal”",
+     "url": "https://elpais.com/espana/2026-12-16/rajoy-tras-la-sentencia-del-caso-kitchen-respeto-las-decisiones-de-los-tribunales-me-parezcan-bien-o-mal.html",
+     "seccion": "España",
+     "resumen": "Rajoy declara como testigo en el juicio y, tras la sentencia, afirma respetar las decisiones judiciales y apoya a la cúpula de Interior que fue condenada."
+    },
+    {
+     "titular": "Radiografía paso a paso de la sentencia del ‘caso Kitchen’: claves, detalles y argumentos jurídicos",
+     "url": "https://elpais.com/espana/2026-12-16/radiografia-paso-a-paso-de-la-sentencia-del-caso-kitchen-claves-detalles-y-argumentos-juridicos.html",
+     "seccion": "Operación Kitchen",
+     "resumen": "Guía por los pasajes y argumentos jurídicos de la sentencia de la Audiencia Nacional que sustentan la condena."
+    },
+    {
+     "titular": "La Fiscalía Europea pide a la Eurocámara que levante la inmunidad de Buxadé",
+     "url": "https://elpais.com/espana/2026-12-16/la-fiscalia-europea-pide-a-la-eurocamara-que-levante-la-inmunidad-de-buxade.html",
+     "seccion": "España",
+     "resumen": "La Fiscalía Europea pide retirar la inmunidad a Buxadé; Vox sostiene que es una persecución del Gobierno."
+    },
+    {
+     "titular": "El ejército israelí mata a dos cascos azules en un ataque contra la misión de la ONU en el sur de Siria",
+     "url": "https://elpais.com/internacional/2026-12-16/el-ejercito-israeli-mata-a-dos-cascos-azules-en-un-ataque-contra-la-mision-de-la-onu-en-el-sur-de-siria.html",
+     "seccion": "ONU",
+     "resumen": "Un proyectil de artillería del ejército israelí impacta por error en una instalación de la ONU en Siria y mata a dos cascos azules."
+    },
+    {
+     "titular": "Así subirán todas las pensiones en 2027, según el tipo de prestación y de los familiares a cargo",
+     "url": "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html",
+     "seccion": "Economía",
+     "resumen": "El BOE fija las subidas de las pensiones para 2027 según tipo de prestación y familiares a cargo, y prorroga las cuotas de autónomos."
+    },
+    {
+     "titular": "Largas colas para despedir a Pasqual Maragall: “Este gentío es el ejemplo de que no todos los políticos son iguales”",
+     "url": "https://elpais.com/espana/catalunya/2026-12-16/largas-colas-para-despedir-a-pasqual-maragall-en-la-capilla-ardiente-instalada-en-el-palau.html",
+     "seccion": "Cataluña",
+     "resumen": "Largas colas en el Palau de la Generalitat para despedir a Maragall, con la capilla ardiente abierta hasta las 21.00."
+    },
+    {
+     "titular": "Los secuestradores de la AP-7, unos especialistas en ‘vuelcos’ con chalecos antibalas, pistolas y equipos de transmisión",
+     "url": "https://elpais.com/espana/catalunya/2026-12-16/los-secuestradores-de-la-ap-7-unos-especialistas-en-vuelcos-con-chalecos-antibalas-pistolas-y-equipos-de-transmision.html",
+     "seccion": "Cataluña",
+     "resumen": "Detalla el modo de actuación de la banda que secuestró a un conductor en la AP-7 y lo torturó por una pérdida de hachís."
+    },
+    {
+     "titular": "La española María Jesús Lamas, elegida para dirigir la Agencia Europea del Medicamento",
+     "url": "https://elpais.com/sociedad/2026-12-16/la-espanola-maria-jesus-lamas-sera-la-nueva-directiva-ejecutiva-de-la-agencia-europea-del-medicamento.html",
+     "seccion": "Sociedad",
+     "resumen": "La actual responsable de la AEMPS, María Jesús Lamas, es elegida para dirigir la Agencia Europea del Medicamento."
+    }
+   ]
+  },
+  {
+   "medio": "elmundo",
+   "nombre": "El Mundo",
+   "resumen": "Pone el foco en la sentencia Kitchen desde la óptica de Rajoy, el PP y Bárcenas, y da espacio a la nacionalidad de hispano-marroquíes tras el escándalo de Melilla. Incluye también asuntos internacionales y sucesos.",
+   "noticias": [
+    {
+     "titular": "Rajoy asegura \"respetar\" la sentencia de la 'operación Kitchen': \"Las responsabilidades políticas se sustanciaron hace unos cuantos años\"",
+     "url": "https://www.elmundo.es/espana/2026/12/16/6b227712e9cf4aaf198b45a6.html",
+     "seccion": "Mariano Rajoy",
+     "resumen": "Rajoy dice respetar la sentencia y afirma que el procedimiento penal sigue abierto por los recursos que presentarán los afectados."
+    },
+    {
+     "titular": "El PP aísla a Rajoy del 'caso Kitchen': \"Nos habríamos enterado, y no es el caso\"",
+     "url": "https://www.elmundo.es/espana/2026/12/16/6b22550ee4d4d84d4b8b45b0.html",
+     "seccion": "Mariano Rajoy",
+     "resumen": "El PP se distancia de Rajoy en el caso Kitchen; Ezcurra dice que la sentencia no deja dudas sobre su implicación."
+    },
+    {
+     "titular": "La Fiscalía Europea pide levantar la inmunidad de Buxadé para ser investigado y Vox responde: \"El último coletazo de persecución del Gobierno de Sánchez\"",
+     "url": "https://www.elmundo.es/espana/2026/12/16/6b22517fe85ece38758b459e.html",
+     "seccion": "Vox",
+     "resumen": "La Fiscalía Europea pide levantar la inmunidad de Buxadé; Metsola confirma la recepción de la petición y Vox defiende que los contratos fueron legales."
+    },
+    {
+     "titular": "Las 12 horas de terror a bordo de un buque cisterna atacado dos veces por Irán",
+     "url": "https://www.elmundo.es/internacional/2026/12/15/6b21607ffc6c83083a8b45a9.html",
+     "seccion": "Irán",
+     "resumen": "Un buque cisterna atacado dos veces por Irán en el Golfo relata las horas de angustia a bordo."
+    },
+    {
+     "titular": "El escándalo de Melilla deja en el limbo a miles de supuestos hispano-marroquíes: \"Quitar las nacionalidades es complejo, pero es posible\"",
+     "url": "https://www.elmundo.es/cronica/2026/12/15/6b216030fc6c836e768b4592.html",
+     "seccion": "NLPremium",
+     "resumen": "Miles de hispano-marroquíes que obtuvieron la nacionalidad española conservan la marroquí, lo que deja en el limbo la situación tras el escándalo de Melilla."
+    },
+    {
+     "titular": "Bruselas denuncia a España ante la Justicia europea por el reiterado abuso de temporalidad en el sector público",
+     "url": "https://www.elmundo.es/economia/2026/12/16/6b22af8c21efa01d198b459a.html",
+     "seccion": "",
+     "resumen": "Bruselas lleva a España ante la justicia europea por el abuso de la temporalidad en el sector público."
+    },
+    {
+     "titular": "Un ataque del ejército israelí mata a dos cascos azules en una instalación de la ONU en Siria",
+     "url": "https://www.elmundo.es/internacional/2026/12/16/6b22b838e9cf4ad2558b457c.html",
+     "seccion": "ONU",
+     "resumen": "El Ejército israelí reconoce el impacto por error y abre una investigación tras la muerte de dos cascos azules en Siria."
+    },
+    {
+     "titular": "Vox elige a Montserrat Lluis como interlocutora en el traspaso de poderes y le confía la primera vez del partido en La Moncloa",
+     "url": "https://www.elmundo.es/espana/2026/12/16/6b22adcbfdddffff2a8b4572.html",
+     "seccion": "Vox",
+     "resumen": "Vox designa a Montserrat Lluis como interlocutora en el traspaso de poderes, primera vez que el partido entra en La Moncloa."
+    }
+   ]
+  },
+  {
+   "medio": "abc",
+   "nombre": "ABC",
+   "resumen": "Combina la sentencia Kitchen y el mensaje de Rajoy con temas de política nacional de cara a la investidura de Feijóo. Dedica también atención a deportes y a la información internacional.",
+   "noticias": [
+    {
+     "titular": "Rajoy, tras la condena a Fernández Díaz: «Respeto las decisiones judiciales, me parezcan bien o mal»",
+     "url": "https://www.abc.es/espana/rajoy-tras-condena-fernandez-diaz-kitchen-respeto-20261216125227-nt.html",
+     "seccion": "",
+     "resumen": "Rajoy respeta las decisiones judiciales y afirma que las responsabilidades políticas ya se dirimieron, aunque el procedimiento penal sigue abierto."
+    },
+    {
+     "titular": "La UE acuerda prorrogar hasta el 31 de enero las sanciones a Delcy Rodríguez a la espera del nuevo Gobierno en España",
+     "url": "https://www.abc.es/internacional/ue-acuerda-prorrogar-enero-sanciones-delcy-rodriguez-20261216130812-nt.html",
+     "seccion": "",
+     "resumen": "Los embajadores de la UE prorrogan hasta el 31 de enero las sanciones al régimen venezolano para evitar que caduquen el 10 de enero."
+    },
+    {
+     "titular": "Al menos dos muertos en un ataque «por error» del Ejército de Israel a unas instalaciones de la ONU en Siria",
+     "url": "https://www.abc.es/internacional/dos-muertos-ataque-error-ejercito-israel-instalaciones-20261216163059-nt.html",
+     "seccion": "",
+     "resumen": "Al menos dos cascos azules muertos en un impacto del ejército israelí en la zona de seguridad del sur de Siria, según medios locales y Reuters."
+    },
+    {
+     "titular": "La Fiscalía Europea pide a la Eurocámara levantar la inmunidad de Buxadé para ser investigado",
+     "url": "https://www.abc.es/espana/fiscalia-europea-pide-eurocamara-levantar-inmunidad-buxade-20261216103026-nt.html",
+     "seccion": "",
+     "resumen": "La Fiscalía Europea pide levantar la inmunidad a Buxadé por presuntas irregularidades en dos contrataciones de asistentes."
+    },
+    {
+     "titular": "El Gobierno y el PP se reunirán el jueves para «avanzar» en el traspaso",
+     "url": "https://www.abc.es/espana/gobierno-pp-reuniran-jueves-primera-vez-avanzar-20261216135138-nt.html",
+     "seccion": "",
+     "resumen": "Félix Bolaños y Diego Rubio se reúnen el jueves con los representantes del PP para ordenar la documentación del traspaso."
+    },
+    {
+     "titular": "Vicente Vallés: «Feijóo será investido presidente del Gobierno tras haber sido resuelto judicialmente el caso Kitchen»",
+     "url": "https://www.abc.es/play/television/noticias/vicente-valles-previsible-pocas-semanas-feijoo-investido-20261216160202-nt.html",
+     "seccion": "",
+     "resumen": "Vicente Vallés afirma que Feijóo será investido tras la resolución judicial del caso Kitchen, a la espera de apoyos."
+    },
+    {
+     "titular": "México, Brasil y Canadá quieren lanzar su propia versión del Escudo de las Américas contra el crimen organizado",
+     "url": "https://www.abc.es/internacional/mexico-brasil-canada-quieren-lanzar-propia-version-20261216163628-nt.html",
+     "seccion": "",
+     "resumen": "Lula, Sheinbaum y Canadá buscan una versión propia del Escudo de las Américas contra el crimen organizado tras la cumbre del G20 en Miami."
+    },
+    {
+     "titular": "Picardo, en su adiós como ministro principal de Gibraltar: «Si no se ratifica el tratado, la frontera tendrá que ponerla España»",
+     "url": "https://www.abc.es/espana/andalucia/fabian-picardo-despedida-ministro-principal-gibraltar-ratifica-20261216153041-nts.html",
+     "seccion": "",
+     "resumen": "Picardo, al dejar el cargo de ministro principal de Gibraltar, advierte de que España tendría que poner frontera si no se ratifica el tratado."
+    }
+   ]
+  },
+  {
+   "medio": "lavanguardia",
+   "nombre": "La Vanguardia",
+   "resumen": "Dedica gran parte de su portada a la despedida de Maragall en Barcelona y a la sentencia Kitchen con la reacción del PSOE. Incluye también temas europeos e internacionales como la AfD y el ciberataque a Redsys.",
+   "noticias": [
+    {
+     "titular": "La ciudadanía da su último adiós a Maragall, “el alcalde excepcional y el president humanista”",
+     "url": "https://www.lavanguardia.com/politica/20261216/11710102/ciudadania-da-ultimo-adios-pasqual-maragall-alcalde-excepcional-president-humanista.html",
+     "seccion": "Política",
+     "resumen": "Las colas para despedir a Maragall superan los 600 metros y llegan hasta la calle dels Arcs."
+    },
+    {
+     "titular": "Rajoy, sobre la sentencia de Kitchen: “Respeto las decisiones de los tribunales, me parezcan bien o mal”",
+     "url": "https://www.lavanguardia.com/politica/20261216/11709873/pp-defiende-sentencia-kitchen-despeja-vinculo-rajoy-trama.html",
+     "seccion": "Política",
+     "resumen": "Rajoy respeta las decisiones judiciales; el PP sostiene que de haber existido dudas sobre él se habría sabido."
+    },
+    {
+     "titular": "El PSOE pide el ingreso inmediato en prisión de Jorge Fernández Díaz y Francisco Martínez",
+     "url": "https://www.lavanguardia.com/politica/20261216/11709816/psoe-pide-ingreso-inmediato-prision-jorge-fernandez-diaz-francisco-martinez.html",
+     "seccion": "Política",
+     "resumen": "El PSOE pide el ingreso inmediato en prisión de Fernández Díaz y Francisco Martínez y exige a Feijóo que pida perdón."
+    },
+    {
+     "titular": "¿Acabará Fernández Díaz en la cárcel?",
+     "url": "https://www.lavanguardia.com/politica/20261216/11710109/acabara-fernandez-diaz-carcel.html",
+     "seccion": "Política",
+     "resumen": "La Audiencia Nacional deberá resolver la petición del PSOE de prisión preventiva para el exministro Fernández Díaz."
+    },
+    {
+     "titular": "La Fiscalía Europea pide levantar la inmunidad de Buxadé",
+     "url": "https://www.lavanguardia.com/politica/20261216/11709798/fiscalia-europea-fraude-pide-levantar-inmunidad-jorge-buxade-vox.html",
+     "seccion": "Política",
+     "resumen": "La Fiscalía Europea quiere investigar contratos de asistentes locales de Vox en Europa y pide levantar la inmunidad de Buxadé."
+    },
+    {
+     "titular": "El Parlamento de Sajonia-Anhalt aprueba el plan de la AfD contra la radiotelevisión pública",
+     "url": "https://www.lavanguardia.com/internacional/20261216/11710033/parlamento-sajonia-anhalt-radiotelevision-publica.html",
+     "seccion": "Internacional",
+     "resumen": "El Parlamento de Sajonia-Anhalt aprueba el plan de la AfD para rescindir los contratos con la radiotelevisión pública."
+    },
+    {
+     "titular": "Bruselas denuncia a España por el abuso de la temporalidad en el sector público",
+     "url": "https://www.lavanguardia.com/economia/20261216/11710141/bruselas-denuncia-espana-justicia-europea-abuso-temporalidad-sector-publico.html",
+     "seccion": "Economía",
+     "resumen": "La Comisión Europea considera que la normativa española sobre temporalidad en el sector público es contraria a la europea."
+    },
+    {
+     "titular": "¿Tu tarjeta está afectada por el ciberataque sufrido por Redsys?",
+     "url": "https://www.lavanguardia.com/economia/20261216/11709750/tarjeta-afectada-ciberataque-redsys.html",
+     "seccion": "Economía",
+     "resumen": "El ciberataque sufrido por Redsys no ha provocado por ahora operaciones fraudulentas identificadas."
+    }
+   ]
+  }
+ ]
+}
