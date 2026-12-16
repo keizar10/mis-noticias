@@ -1,53 +1,48 @@
 {
  "fecha": "2026-12-16",
  "franja": "mañana",
- "generada": "2026-12-16T02:40+01:00",
+ "generada": "2026-12-16T08:48+01:00",
  "con_ia": true,
- "resumen_dia": "La Audiencia Nacional condena a 12 años y 3 meses de prisión al exministro del Interior Jorge Fernández Díaz y a Francisco Martínez por la operación Kitchen, que el tribunal considera probado que se orquestó desde Interior para recabar documentos del extesorero del PP Luis Bárcenas. Los cuatro diarios siguen la sentencia, con reacciones del PP y el Gobierno. Otros asuntos destacados son la vuelta del AVE Madrid-Sevilla tras el accidente de Urda, la transición en Venezuela y el G20 celebrado en Doral.",
+ "resumen_dia": "La Audiencia Nacional ha condenado en la sentencia del 'caso Kitchen' a exmiembros de la cúpula de Interior del Gobierno de Rajoy, entre ellos Jorge Fernández Díaz, y declara probado que se intentó frenar ilegalmente el alcance de 'Gürtel'. En paralelo, el Gobierno ha publicado la subida de las pensiones para 2027 y el PP y Vox negocian la investidura de Feijóo, con Delcy Rodríguez y Venezuela como foco de tensión. Internacionalmente, el G20 de Miami cierra con una declaración de mínimos y la ciudad centra atención por los intereses de Trump.",
  "temas_comunes": [
   {
-   "titulo": "Condena a Fernández Díaz en el caso Kitchen",
-   "resumen": "La Audiencia Nacional condena a 12 años y 3 meses de cárcel al exministro del Interior Jorge Fernández Díaz y a Francisco Martínez por la trama para recuperar información del extesorero Bárcenas. La sentencia no es firme y los condenados recurrirán.",
+   "titulo": "Sentencia del caso Kitchen y condena a Fernández Díaz",
+   "resumen": "La Audiencia Nacional condena a exaltos cargos de Interior, entre ellos el exministro Jorge Fernández Díaz, por la operación para obtener información de Bárcenas. La sentencia no es firme y se plantea si los condenados entrarán en prisión.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Subraya el papel del periódico en el detonante de la operación, la mención de Rajoy en la sentencia y las consecuencias para el PP, con Feijóo recordando que las sentencias se acatan.",
+     "enfoque": "Pone el foco en los hechos probados sobre el Gobierno de Rajoy, en el trato al inspector Morocho y en la trayectoria política de Fernández Díaz, con una columna que vincula la condena al PP.",
      "noticias": [
       {
-       "titular": "La Audiencia Nacional condena a 12 años de cárcel al exministro Jorge Fernández Díaz por el ‘caso Kitchen’",
-       "url": "https://elpais.com/espana/2026-12-15/la-audiencia-nacional-condena-a-12-anos-de-carcel-al-exministro-fernandez-diaz-por-kitchen.html",
+       "titular": "La Audiencia declara “probado” que el Gobierno de Rajoy trató de “evitar” ilegalmente que ‘Gürtel’ afectara a más altos cargos del PP",
+       "url": "https://elpais.com/espana/2026-12-16/la-audiencia-declara-probado-que-el-gobierno-de-rajoy-trato-de-evitar-ilegalmente-que-gurtel-afectara-a-mas-altos-cargos-del-pp.html",
        "seccion": "España"
       },
       {
-       "titular": "Feijóo, sobre la sentencia: “Las decisiones judiciales se acatan. En España hay independencia judicial”",
-       "url": "https://elpais.com/espana/2026-12-15/el-pp-respeta-el-fallo-de-fernandez-diaz-mientras-el-psoe-exige-explicaciones-a-feijoo.html",
+       "titular": "El “crédito sin fisuras” a Manuel Morocho, el inspector jefe al que el PP trató de destruir",
+       "url": "https://elpais.com/espana/2026-12-16/el-credito-sin-fisuras-a-manuel-morocho-el-inspector-jefe-al-que-el-pp-trato-de-destruir.html",
        "seccion": "España"
       },
       {
-       "titular": "Los papeles de Bárcenas: la exclusiva de EL PAÍS que desató la trama del caso Kitchen, según la sentencia",
-       "url": "https://elpais.com/espana/2026-12-15/los-papeles-de-barcenas-la-exclusiva-de-el-pais-que-desato-la-trama-del-caso-kitchen-segun-la-sentencia.html",
+       "titular": "Kitchen, perversión de Estado",
+       "url": "https://elpais.com/opinion/2026-12-16/kitchen-perversion-de-estado.html",
+       "seccion": "Opinión"
+      },
+      {
+       "titular": "Ascenso y caída de Jorge Fernández Díaz, el hombre para todo de Rajoy",
+       "url": "https://elpais.com/espana/2026-12-16/ascenso-y-caida-de-jorge-fernandez-diaz-el-hombre-para-todo-de-rajoy.html",
        "seccion": "España"
       },
       {
        "titular": "Un comisario de ‘Kitchen’ buscaba audios de Bárcenas con Rajoy: la sentencia cita 41 veces al expresidente",
        "url": "https://elpais.com/espana/2026-12-15/un-comisario-de-kitchen-buscaba-audios-de-barcenas-con-rajoy-la-sentencia-cita-41-veces-al-expresidente.html",
        "seccion": "España"
-      },
-      {
-       "titular": "De Fernández Díaz a Villarejo: los condenados por la Operación Kitchen, uno a uno",
-       "url": "https://elpais.com/espana/2026-12-15/de-fernandez-diaz-a-villarejo-los-condenados-por-la-operacion-kitchen-uno-a-uno.html",
-       "seccion": "España"
-      },
-      {
-       "titular": "¿Qué pasa ahora con los condenados de la Kitchen? ¿Entrarán en prisión?",
-       "url": "https://elpais.com/espana/2026-12-15/claves-que-pasa-ahora-con-los-condenados-de-la-kitchen-entraran-en-prision.html",
-       "seccion": "España"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Enmarca la condena en una lista de sentencias históricas a ministros y destaca el episodio en que Bárcenas se sorprendió al ver su clave de Movistar en manos de este diario.",
+     "enfoque": "Destaca el relato de la sentencia sobre Bárcenas y la clave de Movistar, y sitúa la condena en una lista de condenas a altos cargos.",
      "noticias": [
       {
        "titular": "De Barrionuevo a Ábalos, pasando por Rato y García Ortiz: cuando los jueces han llegado a lo más alto con condenas históricas",
@@ -62,88 +57,118 @@
      ]
     },
     {
-     "medio": "abc",
-     "enfoque": "Centra el titular en el objetivo de recuperar las pruebas de Bárcenas y en el uso de fondos reservados, con un perfil crítico del exministro.",
-     "noticias": [
-      {
-       "titular": "El objetivo era recuperar las pruebas de Bárcenas",
-       "url": "https://www.abc.es/espana/claves-kitchen-objetivo-recuperar-pruebas-barcenas-20261215172118-nt.html",
-       "seccion": ""
-      },
-      {
-       "titular": "Jorge Fernández Díaz, el ministro que 'pecaba' con los fondos reservados",
-       "url": "https://www.abc.es/espana/jorge-fernandez-diaz-ministro-pecaba-fondos-reservados-20261216012559-nt.html",
-       "seccion": ""
-      }
-     ]
-    },
-    {
      "medio": "lavanguardia",
-     "enfoque": "Ofrece la pena impuesta a Martínez, las reacciones del PP y del PSOE y los SMS y pagos de fondos reservados citados en la sentencia.",
+     "enfoque": "Titula con la condena a Fernández Díaz como plan para proteger al PP de sus causas por corrupción y subraya la condena a un ministro del PP.",
      "noticias": [
       {
-       "titular": "Condenado el exministro Fernández Díaz a 12 años de prisión por la operación Kitchen",
-       "url": "https://www.lavanguardia.com/politica/20261215/11709179/condenado-exministro-fernandez-diaz-12-anos-prision-operacion-kitchen.html",
+       "titular": "La condena a Fernández Díaz certifica el plan para proteger al PP de sus causas por corrupción",
+       "url": "https://www.lavanguardia.com/politica/20261216/11709438/audiencia-da-probado-cupula-interior-rajoy-orquesto-operacion-kitchen.html",
        "seccion": "Política"
       },
       {
-       "titular": "Documento | La condena al exministro Fernández Díaz por la operación Kitchen",
-       "url": "https://www.lavanguardia.com/politica/20261215/11709211/documento-condena-exministro-fernandez-diaz-operacion-kitchen.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "¿Qué fue la trama Kitchen? Sus protagonistas y sus actividades ilícitas",
-       "url": "https://www.lavanguardia.com/politica/20261215/11709309/que-trama-kitchen-protagonistas-actividades.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "El PP afirma tras la condena a Fernández Díaz que “no somos el partido del 'lawfare'” y el PSOE pide explicaciones",
-       "url": "https://www.lavanguardia.com/politica/20261215/11709231/psoe-exige-feijoo-pp-explicaciones-necesarias-condena-fernandez-diaz.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "Los SMS y pagos de fondos reservados que apuntalan la condena a Fernández Díaz",
-       "url": "https://www.lavanguardia.com/politica/20261215/11709301/sms-pagos-fondos-reservados-apuntalan-condena-fernandez-diaz.html",
-       "seccion": "Política"
+       "titular": "Lo de la viga en el ojo propio",
+       "url": "https://www.lavanguardia.com/opinion/20261216/11709471/viga-ojo-propio.html",
+       "seccion": "Opinión"
       }
      ]
     }
    ]
   },
   {
-   "titulo": "Transición en Venezuela y reacción del PP",
-   "resumen": "Tras la liberación de presos políticos, comienza una transición en Venezuela que el PP interpreta como respaldo a su postura frente a Delcy Rodríguez, mientras Estados Unidos celebra el proceso.",
+   "titulo": "Subida de pensiones en 2027",
+   "resumen": "El BOE detalla las cuantías mínimas y máximas de las pensiones para 2027 y prorroga las cuotas de autónomos. El gasto en pensiones públicas alcanzará 247.015 millones el próximo año.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Explica cómo se aplicará la subida según tipo de prestación y familiares a cargo, y añade un podcast sobre quién paga el sistema y el papel de la inmigración.",
+     "noticias": [
+      {
+       "titular": "Así subirán todas las pensiones en 2027, según el tipo de prestación y de los familiares a cargo",
+       "url": "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html",
+       "seccion": "Economía"
+      },
+      {
+       "titular": "Cuánto van a subir las pensiones y quién las va a pagar: “Sin los inmigrantes es muy difícil que podamos sostener el sistema de protección social”",
+       "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-16/cuanto-van-a-subir-las-pensiones-y-quien-las-va-a-pagar-sin-los-inmigrantes-es-muy-dificil-que-podamos-sostener-el-sistema-de-proteccion-social.html",
+       "seccion": "Podcast"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Cuantifica el coste diario de la subida y el gasto total previsto para el año próximo.",
+     "noticias": [
+      {
+       "titular": "La subida de las pensiones aprobada por el Gobierno costará más de 17 millones de euros al día solo para elevar la nómina de los jubilados actuales",
+       "url": "https://www.elmundo.es/economia/2026/12/16/6b2149d9e4d4d887108b458b.html",
+       "seccion": "Artículos Daniela Saltos"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Pesca: cuotas de la UE para 2027",
+   "resumen": "Los ministros de Pesca de la UE han acordado las posibilidades de pesca para 2027. Los pescadores del Mediterráneo dispondrán de unos 140 días de actividad, y España ha votado en contra de la propuesta para el Atlántico.",
    "medios": [
     {
      "medio": "elmundo",
-     "enfoque": "Recoge testimonios de presos políticos indultados y la valoración de Marco Rubio sobre el primer día de transición.",
+     "enfoque": "Recoge el carácter agridulce del acuerdo para España y el voto en contra en la propuesta del Atlántico.",
      "noticias": [
       {
-       "titular": "\"Me dejaron ciego de un ojo y me partieron dos costillas, pero hay cicatrices que duelen más\": las estremecedoras torturas de los presos políticos indultados en Venezuela",
-       "url": "https://www.elmundo.es/internacional/2026/12/15/6b219b05fc6c83d6698b45c5.html",
-       "seccion": "Venezuela"
-      },
-      {
-       "titular": "Día 1 de la transición en Venezuela: \"Está en marcha\"",
-       "url": "https://www.elmundo.es/internacional/2026/12/15/6b218dc8e9cf4a2d508b4581.html",
-       "seccion": "Venezuela"
+       "titular": "La UE acuerda las cuotas de pesca para 2027 \"con sabor agridulce\" para España",
+       "url": "https://www.elmundo.es/economia/2026/12/16/6b222d46e4d4d84f788b45a2.html",
+       "seccion": ""
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Vincula la amnistía anunciada por Delcy Rodríguez con la estrategia del PP frente a Pedro Sánchez.",
+     "enfoque": "Enfatiza los 140 días de faena en el Mediterráneo, tres menos que este año, y el matiz agridulce.",
      "noticias": [
       {
-       "titular": "El PP cree que la amnistía anunciada por Delcy es un espaldarazo a Feijóo ante Europa",
-       "url": "https://www.abc.es/espana/pp-cree-amnistia-anunciada-delcy-espaldarazo-feijoo-20261216011752-nt.html",
+       "titular": "La UE acuerda las cuotas pesqueras para 2027 con 140 días de faena en el Mediterráneo y sabor «agridulce» para España",
+       "url": "https://www.abc.es/economia/ue-acuerda-cuotas-pesqueras-2027-140-dias-20261216072751-nt.html",
        "seccion": ""
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Recoge la respuesta de Feijóo a Delcy Rodríguez y la liberación de 300 presos políticos.",
+     "enfoque": "Destaca que España ha amortiguado el recorte del 32% propuesto inicialmente por la Comisión.",
+     "noticias": [
+      {
+       "titular": "La UE acuerda que los pescadores del Mediterráneo puedan faenar unos 140 días",
+       "url": "https://www.lavanguardia.com/economia/20261216/11709671/ue-acuerda-pescadores-mediterraneo-puedan-faenar-140-dias.html",
+       "seccion": "Economía"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Venezuela y tensión PP-Delcy Rodríguez",
+   "resumen": "Delcy Rodríguez ha advertido a Feijóo sobre las inversiones españolas en Venezuela, mientras el líder del PP reclama elecciones libres tras la liberación de presos políticos.",
+   "medios": [
+    {
+     "medio": "abc",
+     "enfoque": "Recoge la advertencia de Delcy Rodríguez a Feijóo y la lectura del PP de que la amnistía anunciada es un respaldo a su liderazgo.",
+     "noticias": [
+      {
+       "titular": "El PP cree que la amnistía anunciada por Delcy es un espaldarazo a Feijóo ante Europa",
+       "url": "https://www.abc.es/espana/pp-cree-amnistia-anunciada-delcy-espaldarazo-feijoo-20261216011752-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Delcy Rodríguez amenaza a Feijóo: «No ponga en riesgo las inversiones españolas en Venezuela»",
+       "url": "https://www.abc.es/espana/delcy-rodriguez-amenaza-feijoo-ponga-riesgo-inversiones-20261215200529-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Recoge la respuesta de Feijóo y su objetivo de elecciones libres en Venezuela.",
      "noticias": [
       {
        "titular": "Feijóo replica a Delcy Rodríguez: “Mantengo mi compromiso con una Venezuela libre”",
@@ -151,85 +176,54 @@
        "seccion": "Política"
       }
      ]
-    }
-   ]
-  },
-  {
-   "titulo": "Muerte de Pasqual Maragall",
-   "resumen": "Cataluña despide al expresident Pasqual Maragall, cuya capilla ardiente se ha instalado en el Palau de la Generalitat.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Destaca el acto de despedida con los máximos honores en la sede de la Generalitat, con la presencia de Illa y Collboni.",
-     "noticias": [
-      {
-       "titular": "Cataluña despide con los máximos honores a Pasqual Maragall",
-       "url": "https://elpais.com/espana/catalunya/2026-12-15/el-traslado-del-feretro-de-pasquall-maragall-del-parlament-a-la-generalitat.html",
-       "seccion": "Pasqual Maragall"
-      }
-     ]
     },
     {
-     "medio": "lavanguardia",
-     "enfoque": "Dedica varias piezas a su figura: el alzheimer, su huella en Barcelona y el archivo personal, además de la capilla ardiente.",
+     "medio": "elmundo",
+     "enfoque": "Pone el foco en los presos políticos indultados y sus testimonios de tortura.",
      "noticias": [
       {
-       "titular": "La capilla ardiente con los restos de Maragall queda instalada en el Palau de la Generalitat",
-       "url": "https://www.lavanguardia.com/politica/20261215/11709292/recepcion-feretro-maragall-parlament-abre-actos-despedida.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "Cómo Pasqual Maragall impulsó la investigación del alzheimer",
-       "url": "https://www.lavanguardia.com/ciencia/20261215/11708413/como-pasqual-maragall-impulso-investigacion-alzheimer.html",
-       "seccion": "Big Vang"
-      },
-      {
-       "titular": "Pasqual Maragall, el hombre que quiso ser cartero",
-       "url": "https://www.lavanguardia.com/politica/20261215/11708432/pascual-maragall-hombre-quiso-cartero.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "La herencia de un alcalde omnipresente",
-       "url": "https://www.lavanguardia.com/politica/20261215/11708460/herencia-alcalde-omnipresente.html",
-       "seccion": "Política"
+       "titular": "\"Me dejaron ciego de un ojo y me partieron dos costillas, pero hay cicatrices que duelen más\": las estremecedoras torturas de los presos políticos indultados en Venezuela",
+       "url": "https://www.elmundo.es/internacional/2026/12/15/6b219b05fc6c83d6698b45c5.html",
+       "seccion": "Venezuela"
       }
      ]
     }
    ]
   },
   {
-   "titulo": "La bola negra en los Goya y los Oscar",
-   "resumen": "La película de Javier Calvo y Javier Ambrossi lidera las candidaturas a los Goya con 20 nominaciones y avanza en la preselección de los Oscar en cinco categorías.",
+   "titulo": "Cumbre del G20 en Miami y Trump",
+   "resumen": "El G20 celebrado en un campo de golf de Trump cierra con una declaración final de mínimos. Se cuestionan los conflictos de intereses del presidente estadounidense.",
    "medios": [
     {
-     "medio": "elpais",
-     "enfoque": "Subraya el récord de 20 nominaciones a los Goya y la presencia de Sorogoyen y Almodóvar en las candidaturas.",
+     "medio": "elmundo",
+     "enfoque": "Pone el foco en los negocios de Trump durante la cumbre, como resort, productos de marca y tarifas de alojamiento.",
      "noticias": [
       {
-       "titular": "‘La bola negra’ allana su camino hacia los Oscar al ser preseleccionada en cinco categorías",
-       "url": "https://elpais.com/us/entretenimiento/2026-12-15/la-bola-negra-allana-su-camino-hacia-los-oscar-al-ser-preseleccionada-en-cinco-categorias.html",
-       "seccion": "Estados Unidos"
-      },
+       "titular": "Agua de marca Trump y suites a 900 dólares la noche en su resort: así se lucra el presidente de Estados Unidos con el G-20",
+       "url": "https://www.elmundo.es/internacional/2026/12/16/6b217af7e9cf4a46308b4594.html",
+       "seccion": "Donald Trump"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Destaca que la declaración final salió adelante por la mínima, con la división entre potencias.",
+     "noticias": [
       {
-       "titular": "‘La bola negra’ iguala el récord histórico con 20 nominaciones a los premios Goya",
-       "url": "https://elpais.com/cultura/premios-goya/2026-12-15/las-nominaciones-a-los-41-premios-goya.html",
-       "seccion": "Premios Goya"
+       "titular": "El G20 se cierra con una declaración blanda que esquiva los grandes debates y guiños a Trump",
+       "url": "https://www.abc.es/internacional/g20-publica-declaracion-apoyo-brasil-mencionar-guerras-20261215223422-nt.html",
+       "seccion": ""
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Informa de la preselección en los Oscar y de las 20 nominaciones a los Goya.",
+     "enfoque": "Recoge la reacción de Trump al ser preguntado por corrupción durante la cumbre.",
      "noticias": [
       {
-       "titular": "'La bola negra' pasa el primer corte de los Oscar en cinco categorías",
-       "url": "https://www.lavanguardia.com/cultura/20261215/11709424/bola-negra-pasa-primer-corte-oscar-cinco-categorias.html",
-       "seccion": "Cultura"
-      },
-      {
-       "titular": "'La bola negra' rueda hacia los Goya con 20 nominaciones, la gran favorita",
-       "url": "https://www.lavanguardia.com/cultura/20261215/11708253/bola-negra-rueda-goya-20-nominaciones-gran-favorita.html",
-       "seccion": "Cultura"
+       "titular": "El enfado de Trump al ser preguntado por corrupción en el G-20: “Hablas de una miseria”",
+       "url": "https://www.lavanguardia.com/internacional/20261216/11709692/enfado-trump-preguntado-corrupcion-g-20-club-golf-hablas-miseria.html",
+       "seccion": "Internacional"
       }
      ]
     }
@@ -240,220 +234,220 @@
   {
    "medio": "elpais",
    "nombre": "El País",
-   "resumen": "Prioriza la sentencia del caso Kitchen y el papel de su exclusiva sobre los papeles de Bárcenas. También incluye la cena navideña del PP madrileño, el caso Redsys y la muerte de Maragall.",
+   "resumen": "Prioriza la sentencia de Kitchen con varias piezas explicativas y de opinión, y sitúa la condena en el contexto del PP a las puertas de volver al Gobierno. Incluye también la subida de pensiones y un debate sobre inmigración y despoblación.",
    "noticias": [
     {
-     "titular": "La Audiencia Nacional condena a 12 años de cárcel al exministro Jorge Fernández Díaz por el ‘caso Kitchen’",
-     "url": "https://elpais.com/espana/2026-12-15/la-audiencia-nacional-condena-a-12-anos-de-carcel-al-exministro-fernandez-diaz-por-kitchen.html",
+     "titular": "La Audiencia declara “probado” que el Gobierno de Rajoy trató de “evitar” ilegalmente que ‘Gürtel’ afectara a más altos cargos del PP",
+     "url": "https://elpais.com/espana/2026-12-16/la-audiencia-declara-probado-que-el-gobierno-de-rajoy-trato-de-evitar-ilegalmente-que-gurtel-afectara-a-mas-altos-cargos-del-pp.html",
      "seccion": "España",
-     "resumen": "La Audiencia Nacional condena a Fernández Díaz a 12 años de cárcel y declara probado que el Gobierno de Rajoy activó una operación ilegal contra Bárcenas."
+     "resumen": "La sentencia considera probado que el Gobierno de Rajoy intentó evitar ilegalmente que Gürtel alcanzara a más altos cargos del PP, con una trama para sustraer material a Bárcenas."
     },
     {
-     "titular": "Feijóo, sobre la sentencia: “Las decisiones judiciales se acatan. En España hay independencia judicial”",
-     "url": "https://elpais.com/espana/2026-12-15/el-pp-respeta-el-fallo-de-fernandez-diaz-mientras-el-psoe-exige-explicaciones-a-feijoo.html",
+     "titular": "El “crédito sin fisuras” a Manuel Morocho, el inspector jefe al que el PP trató de destruir",
+     "url": "https://elpais.com/espana/2026-12-16/el-credito-sin-fisuras-a-manuel-morocho-el-inspector-jefe-al-que-el-pp-trato-de-destruir.html",
      "seccion": "España",
-     "resumen": "Feijóo afirma que las sentencias se acatan y recuerda que los estatutos del PP prevén la expulsión de condenados firmes por corrupción."
-    },
-    {
-     "titular": "Los papeles de Bárcenas: la exclusiva de EL PAÍS que desató la trama del caso Kitchen, según la sentencia",
-     "url": "https://elpais.com/espana/2026-12-15/los-papeles-de-barcenas-la-exclusiva-de-el-pais-que-desato-la-trama-del-caso-kitchen-segun-la-sentencia.html",
-     "seccion": "España",
-     "resumen": "La sentencia sitúa en la exclusiva de este diario sobre los papeles de Bárcenas el detonante de la operación policial."
-    },
-    {
-     "titular": "Un comisario de ‘Kitchen’ buscaba audios de Bárcenas con Rajoy: la sentencia cita 41 veces al expresidente",
-     "url": "https://elpais.com/espana/2026-12-15/un-comisario-de-kitchen-buscaba-audios-de-barcenas-con-rajoy-la-sentencia-cita-41-veces-al-expresidente.html",
-     "seccion": "España",
-     "resumen": "La sentencia cita 41 veces a Rajoy y recoge que un comisario buscaba audios de Bárcenas con el expresidente."
-    },
-    {
-     "titular": "De Fernández Díaz a Villarejo: los condenados por la Operación Kitchen, uno a uno",
-     "url": "https://elpais.com/espana/2026-12-15/de-fernandez-diaz-a-villarejo-los-condenados-por-la-operacion-kitchen-uno-a-uno.html",
-     "seccion": "España",
-     "resumen": "Repaso de los condenados por la operación, con las penas más altas para Fernández Díaz y Villarejo."
+     "resumen": "La sentencia respalda el testimonio del inspector Manuel Morocho, principal investigador de Gürtel y objetivo de ataques del PP."
     },
     {
      "titular": "¿Qué pasa ahora con los condenados de la Kitchen? ¿Entrarán en prisión?",
      "url": "https://elpais.com/espana/2026-12-15/claves-que-pasa-ahora-con-los-condenados-de-la-kitchen-entraran-en-prision.html",
      "seccion": "España",
-     "resumen": "La sentencia no es firme y solo el riesgo de fuga justificaría el ingreso inmediato en prisión de los condenados."
+     "resumen": "La sentencia no es firme; solo el riesgo de fuga justificaría el ingreso inmediato en prisión provisional de los condenados."
     },
     {
-     "titular": "Los bancos bloquean miles de tarjetas tras el ciberataque del Black Friday para evitar un bum del fraude",
-     "url": "https://elpais.com/economia/2026-12-15/los-bancos-bloquean-miles-de-tarjetas-tras-el-ciberataque-del-black-friday-para-evitar-un-bum-del-fraude.html",
+     "titular": "Ascenso y caída de Jorge Fernández Díaz, el hombre para todo de Rajoy",
+     "url": "https://elpais.com/espana/2026-12-16/ascenso-y-caida-de-jorge-fernandez-diaz-el-hombre-para-todo-de-rajoy.html",
+     "seccion": "España",
+     "resumen": "Repaso a la trayectoria de Jorge Fernández Díaz, exministro del Interior muy cercano a Rajoy y manchado por varias operaciones."
+    },
+    {
+     "titular": "Un comisario de ‘Kitchen’ buscaba audios de Bárcenas con Rajoy: la sentencia cita 41 veces al expresidente",
+     "url": "https://elpais.com/espana/2026-12-15/un-comisario-de-kitchen-buscaba-audios-de-barcenas-con-rajoy-la-sentencia-cita-41-veces-al-expresidente.html",
+     "seccion": "España",
+     "resumen": "La sentencia cita 41 veces a Rajoy y alude en los hechos probados a supuestas grabaciones de conversaciones con Bárcenas que buscaban los implicados."
+    },
+    {
+     "titular": "Así subirán todas las pensiones en 2027, según el tipo de prestación y de los familiares a cargo",
+     "url": "https://elpais.com/economia/2026-12-16/asi-subiran-todas-las-pensiones-en-2027-segun-el-tipo-de-prestacion-y-de-los-familiares-a-cargo.html",
      "seccion": "Economía",
-     "resumen": "Los bancos bloquean miles de tarjetas tras el ciberataque a Redsys durante finales de noviembre."
+     "resumen": "El BOE fija la subida de cada tipo de pensión en 2027 y prorroga las cuotas de autónomos aplicadas en 2025 y 2026."
     },
     {
-     "titular": "Cataluña despide con los máximos honores a Pasqual Maragall",
-     "url": "https://elpais.com/espana/catalunya/2026-12-15/el-traslado-del-feretro-de-pasquall-maragall-del-parlament-a-la-generalitat.html",
-     "seccion": "Pasqual Maragall",
-     "resumen": "La capilla ardiente de Pasqual Maragall se instala en la sede de la Generalitat con honores oficiales."
+     "titular": "Nace el PDU, el partido de los ricos de La Moraleja para luchar contra el “abandono” del PP",
+     "url": "https://elpais.com/espana/madrid/2026-12-16/nace-el-pdu-el-partido-de-los-ricos-de-la-moraleja-para-luchar-contra-el-abandono-del-pp.html",
+     "seccion": "PP Madrid",
+     "resumen": "Nace el PDU en Alcobendas, formación local que desafía al PP en las elecciones municipales de mayo."
+    },
+    {
+     "titular": "El PP de Ayuso celebra su cena de Navidad con Feijóo a un paso de La Moncloa: “Aplicamos la prioridad humana”",
+     "url": "https://elpais.com/espana/2026-12-15/el-pp-de-ayuso-celebra-su-cena-de-navidad-con-feijoo-a-un-paso-de-la-moncloa-aplicamos-la-prioridad-humana.html",
+     "seccion": "España",
+     "resumen": "Ayuso celebra con Feijóo la cena de Navidad del PP madrileño y responde a Vox con el lema de la prioridad humana."
     }
    ]
   },
   {
    "medio": "elmundo",
    "nombre": "El Mundo",
-   "resumen": "Pone el foco en la sentencia del caso Kitchen con un enfoque histórico, y en la transición en Venezuela. Incluye también la negociación de Vox con el PP y la subida de pensiones.",
+   "resumen": "Destaca la sentencia de Kitchen a través de la figura de Bárcenas y de las condenas a altos cargos a lo largo de la democracia. Cubre además la negociación de Vox con el PP y asuntos de política internacional y económica.",
    "noticias": [
+    {
+     "titular": "Vox no decidirá si entra en el Gobierno hasta cerrar el pacto programático con Feijóo",
+     "url": "https://www.elmundo.es/espana/2026/12/15/6b2173d621efa073148b4587.html",
+     "seccion": "Vox",
+     "resumen": "Vox condiciona su entrada en el Gobierno al cierre de un pacto programático con el PP, según el partido de Abascal."
+    },
     {
      "titular": "De Barrionuevo a Ábalos, pasando por Rato y García Ortiz: cuando los jueces han llegado a lo más alto con condenas históricas",
      "url": "https://www.elmundo.es/espana/2026/12/15/6b217aa3e9cf4ac8728b45c9.html",
      "seccion": "Jorge Fernández Díaz",
-     "resumen": "Repaso de condenas históricas a ministros, expresidentes autonómicos y otros cargos públicos desde la democracia."
+     "resumen": "Recopilación de condenas judiciales a ministros y exmiembros de gobiernos del PP y del PSOE."
     },
     {
      "titular": "El día que Bárcenas \"se quedó estupefacto\" al exhibirle EL MUNDO su clave de Movistar",
      "url": "https://www.elmundo.es/espana/2026/12/15/6b21a6b9fdddffb07f8b45a7.html",
      "seccion": "Luis Bárcenas",
-     "resumen": "Relata cómo Bárcenas se sorprendió al ver su clave de Movistar, dato recogido en la sentencia."
+     "resumen": "La sentencia de Kitchen relata la sorpresa de Bárcenas al conocer por este diario la existencia de su clave de Movistar."
     },
     {
-     "titular": "Día 1 de la transición en Venezuela: \"Está en marcha\"",
-     "url": "https://www.elmundo.es/internacional/2026/12/15/6b218dc8e9cf4a2d508b4581.html",
-     "seccion": "Venezuela",
-     "resumen": "Marco Rubio valora el primer día de la transición en Venezuela como un paso hacia la paz y la reconciliación."
-    },
-    {
-     "titular": "\"Me dejaron ciego de un ojo y me partieron dos costillas, pero hay cicatrices que duelen más\": las estremecedoras torturas de los presos políticos indultados en Venezuela",
-     "url": "https://www.elmundo.es/internacional/2026/12/15/6b219b05fc6c83d6698b45c5.html",
-     "seccion": "Venezuela",
-     "resumen": "Testimonios de presos políticos indultados en Venezuela sobre las torturas sufridas en El Rodeo 1."
-    },
-    {
-     "titular": "Vox no decidirá si entra en el Gobierno hasta cerrar el pacto programático con Feijóo",
-     "url": "https://www.elmundo.es/espana/2026/12/15/6b2173d621efa073148b4587.html",
-     "seccion": "Vox",
-     "resumen": "Vox no decidirá si entra en el Gobierno hasta cerrar el pacto programático con el PP."
-    },
-    {
-     "titular": "La subida de las pensiones aprobada por el Gobierno costará más de 17 millones de euros al día solo para elevar la nómina de los jubilados actuales",
-     "url": "https://www.elmundo.es/economia/2026/12/16/6b2149d9e4d4d887108b458b.html",
-     "seccion": "Artículos Daniela Saltos",
-     "resumen": "La subida de pensiones aprobada por el Gobierno costará más de 17 millones de euros diarios solo para los jubilados actuales."
-    },
-    {
-     "titular": "Agua de marca Trump y suites a 900 dólares la noche en su resort: así se lucra el presidente de Estados Unidos con el G-20",
-     "url": "https://www.elmundo.es/internacional/2026/12/16/6b217af7e9cf4a46308b4594.html",
-     "seccion": "Donald Trump",
-     "resumen": "El G20 celebrado en propiedades de Trump reaviva las dudas sobre sus conflictos de intereses."
+     "titular": "Defensa restringió el espacio aéreo de Ceuta desde el 1 de julio",
+     "url": "https://www.elmundo.es/espana/2026/12/15/6b217658fc6c83e05e8b4593.html",
+     "seccion": "Ceuta",
+     "resumen": "Defensa restringió el espacio aéreo de Ceuta desde el 1 de julio para que drones militares vigilaran la zona de la entrada masiva."
     },
     {
      "titular": "El 'topo' ministerial que cobró 5,2 millones de Forestalia forzó otro permiso para Red Eléctrica que ahora la Justicia tumba",
      "url": "https://www.elmundo.es/espana/2026/12/15/6b216137e9cf4a91118b4590.html",
      "seccion": "Aragón",
-     "resumen": "Un permiso para Red Eléctrica en Teruel, otorgado por un ministerio sobre una autorización caducada, es anulado por la Justicia."
+     "resumen": "Un exfuncionario ministerial aprobó en 2019 el uso de un permiso caducado para una línea eléctrica en Teruel, decisión que ahora tumba la Justicia."
+    },
+    {
+     "titular": "La subida de las pensiones aprobada por el Gobierno costará más de 17 millones de euros al día solo para elevar la nómina de los jubilados actuales",
+     "url": "https://www.elmundo.es/economia/2026/12/16/6b2149d9e4d4d887108b458b.html",
+     "seccion": "Artículos Daniela Saltos",
+     "resumen": "La subida de pensiones costará más de 17 millones diarios y el gasto público en pensiones llegará a 247.015 millones en 2027."
+    },
+    {
+     "titular": "Agua de marca Trump y suites a 900 dólares la noche en su resort: así se lucra el presidente de Estados Unidos con el G-20",
+     "url": "https://www.elmundo.es/internacional/2026/12/16/6b217af7e9cf4a46308b4594.html",
+     "seccion": "Donald Trump",
+     "resumen": "La cumbre del G20 en las propiedades de Trump reaviva las dudas sobre sus conflictos de intereses."
+    },
+    {
+     "titular": "La CNMC lanza una oleada de expedientes sancionadores contra gasolineras de toda España por 'ocultar' sus precios",
+     "url": "https://www.elmundo.es/economia/empresas/2026/12/15/6b1ff189e4d4d827388b45aa.html",
+     "seccion": "Gasolina",
+     "resumen": "La CNMC incoa una decena de expedientes a gasolineras por no publicar correctamente sus precios."
     }
    ]
   },
   {
    "medio": "abc",
    "nombre": "ABC",
-   "resumen": "Destaca la condena a Fernández Díaz y la reapertura del AVE Madrid-Sevilla tras el accidente de Urda. Dedica también espacio a la política nacional y a la transición en Venezuela.",
+   "resumen": "Abre con la política exterior vinculada a Venezuela y el PP, y con sucesos internacionales como el tiroteo en Carolina del Sur y el ataque ruso a Kiev. Incluye numerosos contenidos de salud, estilo de vida y entrevistas.",
    "noticias": [
-    {
-     "titular": "El objetivo era recuperar las pruebas de Bárcenas",
-     "url": "https://www.abc.es/espana/claves-kitchen-objetivo-recuperar-pruebas-barcenas-20261215172118-nt.html",
-     "seccion": "",
-     "resumen": "Fernández Díaz es condenado a 12 años y 3 meses por el caso Kitchen, con un operativo para recuperar pruebas de Bárcenas."
-    },
-    {
-     "titular": "Jorge Fernández Díaz, el ministro que 'pecaba' con los fondos reservados",
-     "url": "https://www.abc.es/espana/jorge-fernandez-diaz-ministro-pecaba-fondos-reservados-20261216012559-nt.html",
-     "seccion": "",
-     "resumen": "Perfil del exministro y el uso de fondos reservados que, según la sentencia, consintió."
-    },
-    {
-     "titular": "Desconfianza y cautela ante la reapertura del AVE Madrid-Sevilla",
-     "url": "https://www.abc.es/espana/desconfianza-cautela-ante-reapertura-ave-madridsevilla-20261216012548-nt.html",
-     "seccion": "",
-     "resumen": "El AVE Madrid-Sevilla recupera el 60% de sus circulaciones tras 50 días cerrado por el accidente de Urda."
-    },
-    {
-     "titular": "El G20 de Trump se cierra con una declaración blanda, que esquiva los grandes debates y con guiños amables al presidente de EE.UU.",
-     "url": "https://www.abc.es/internacional/g20-publica-declaracion-apoyo-brasil-mencionar-guerras-20261215223422-nt.html",
-     "seccion": "",
-     "resumen": "El G20 de Doral cierra con una declaración final de perfil bajo que esquiva los grandes debates."
-    },
-    {
-     "titular": "El Gobierno lleva al límite el indulto al ex fiscal general del Estado",
-     "url": "https://www.abc.es/espana/gobierno-lleva-limite-indulto-exfiscal-general-estado-20261216011938-nt.html",
-     "seccion": "",
-     "resumen": "El Gobierno no descarta el indulto al exfiscal general del Estado y el debate gira sobre el momento de concederlo."
-    },
     {
      "titular": "El PP cree que la amnistía anunciada por Delcy es un espaldarazo a Feijóo ante Europa",
      "url": "https://www.abc.es/espana/pp-cree-amnistia-anunciada-delcy-espaldarazo-feijoo-20261216011752-nt.html",
      "seccion": "",
-     "resumen": "El PP interpreta la amnistía anunciada por Delcy Rodríguez como un respaldo a la firmeza de Feijóo frente a Sánchez."
+     "resumen": "El PP considera que la amnistía anunciada por Delcy Rodríguez fortalece a Feijóo frente a Europa tras el pulso sobre las sanciones."
     },
     {
-     "titular": "Adelantar la jubilación tres meses evita la penalización de la Seguridad Social",
-     "url": "https://www.abc.es/economia/cuentas-corrientes/jubilarse-tres-meses-recta-final-ano-evita-20261216011721-nt.html",
+     "titular": "Delcy Rodríguez amenaza a Feijóo: «No ponga en riesgo las inversiones españolas en Venezuela»",
+     "url": "https://www.abc.es/espana/delcy-rodriguez-amenaza-feijoo-ponga-riesgo-inversiones-20261215200529-nt.html",
      "seccion": "",
-     "resumen": "La inflación de noviembre confirma una subida del 3,5% de las pensiones en 2027."
+     "resumen": "Delcy Rodríguez advierte a Feijóo de que su postura sobre Venezuela puede poner en riesgo las inversiones españolas."
     },
     {
-     "titular": "El Gobierno de Cuba anuncia el indulto de 709 presos con motivo de la Navidad",
-     "url": "https://www.abc.es/internacional/cuba-anuncia-indulto-709-presos-motivo-navidad-20261216015940-nt.html",
+     "titular": "El G20 se cierra con una declaración blanda que esquiva los grandes debates y guiños a Trump",
+     "url": "https://www.abc.es/internacional/g20-publica-declaracion-apoyo-brasil-mencionar-guerras-20261215223422-nt.html",
      "seccion": "",
-     "resumen": "El Gobierno cubano concede un indulto a 709 presos con motivo de la Navidad."
+     "resumen": "El G20 cierra con una declaración final de mínimos que evita los debates de fondo."
+    },
+    {
+     "titular": "Al menos siete muertos en Kiev tras un ataque ruso con misiles balísticos",
+     "url": "https://www.abc.es/internacional/siete-muertos-kiev-tras-ataque-ruso-misiles-20261216073531-nt.html",
+     "seccion": "",
+     "resumen": "Un ataque ruso con misiles balísticos contra Kiev deja al menos siete muertos y cortes de calefacción."
+    },
+    {
+     "titular": "Al menos dos muertos y dos heridos graves en un tiroteo en un centro comercial de Carolina del Sur",
+     "url": "https://www.abc.es/internacional/dos-muertos-dos-heridos-graves-tiroteo-centro-20261216074538-nt.html",
+     "seccion": "",
+     "resumen": "Al menos dos muertos y dos heridos graves en un tiroteo en el aparcamiento de un centro comercial de Carolina del Sur."
+    },
+    {
+     "titular": "La UE acuerda las cuotas pesqueras para 2027 con 140 días de faena en el Mediterráneo y sabor «agridulce» para España",
+     "url": "https://www.abc.es/economia/ue-acuerda-cuotas-pesqueras-2027-140-dias-20261216072751-nt.html",
+     "seccion": "",
+     "resumen": "Acuerdo de la UE sobre pesca con unos 140 días de actividad en el Mediterráneo para España, tres menos que este año."
+    },
+    {
+     "titular": "La Aemet avisa de la llegada de fuertes lluvias, frío y nieve a España: ocho comunidades en alerta",
+     "url": "https://www.abc.es/sociedad/aemet-avisa-llegada-fuertes-lluvias-frio-nieve-20261216053000-nt.html",
+     "seccion": "",
+     "resumen": "La Aemet avisa de lluvias fuertes, frío y nieve en España, con ocho comunidades en alerta."
+    },
+    {
+     "titular": "Jensen Huang tuvo relaciones sexuales con más mujeres extranjeras, pese a que lo cuestionó bajo juramento",
+     "url": "https://www.abc.es/internacional/jensen-huang-relaciones-sexuales-mujeres-extranjeras-pese-20261216025809-nt.html",
+     "seccion": "",
+     "resumen": "Jensen Huang reconoce ante el Congreso, en una comparecencia a puerta cerrada, relaciones con más mujeres extranjeras que la presunta espía china investigada."
     }
    ]
   },
   {
    "medio": "lavanguardia",
    "nombre": "La Vanguardia",
-   "resumen": "Abre con la condena a Fernández Díaz y su contexto, y dedica gran parte de la portada a la figura de Pasqual Maragall. También recoge la respuesta de Feijóo sobre Venezuela.",
+   "resumen": "Dedica gran parte de la portada a la muerte del expresidente Pasqual Maragall y a la condena de Fernández Díaz. Incluye también la cumbre del G20, la pesca y el caso Andic.",
    "noticias": [
     {
-     "titular": "Condenado el exministro Fernández Díaz a 12 años de prisión por la operación Kitchen",
-     "url": "https://www.lavanguardia.com/politica/20261215/11709179/condenado-exministro-fernandez-diaz-12-anos-prision-operacion-kitchen.html",
+     "titular": "La condena a Fernández Díaz certifica el plan para proteger al PP de sus causas por corrupción",
+     "url": "https://www.lavanguardia.com/politica/20261216/11709438/audiencia-da-probado-cupula-interior-rajoy-orquesto-operacion-kitchen.html",
      "seccion": "Política",
-     "resumen": "Fernández Díaz y el exsecretario de Estado Francisco Martínez son condenados a 12 años de prisión por la operación Kitchen."
+     "resumen": "La condena a doce años de prisión a Fernández Díaz por favorecer al PP se presenta como un plan para proteger al partido de sus causas por corrupción."
     },
     {
-     "titular": "¿Qué fue la trama Kitchen? Sus protagonistas y sus actividades ilícitas",
-     "url": "https://www.lavanguardia.com/politica/20261215/11709309/que-trama-kitchen-protagonistas-actividades.html",
+     "titular": "La sociedad catalana se despide este miércoles de Pasqual Maragall en la Generalitat",
+     "url": "https://www.lavanguardia.com/politica/20261216/11709428/sociedad-catalana-despide-miercoles-pasqual-maragall-generalitat.html",
      "seccion": "Política",
-     "resumen": "Explica los protagonistas y las actividades de la trama parapolicial orquestada desde Interior."
+     "resumen": "La capilla ardiente de Pasqual Maragall se instala en la sede del Govern para el velatorio del expresidente."
     },
     {
-     "titular": "El PP afirma tras la condena a Fernández Díaz que “no somos el partido del 'lawfare'” y el PSOE pide explicaciones",
-     "url": "https://www.lavanguardia.com/politica/20261215/11709231/psoe-exige-feijoo-pp-explicaciones-necesarias-condena-fernandez-diaz.html",
-     "seccion": "Política",
-     "resumen": "El PP niega ser un partido de lawfare y el PSOE pide explicaciones tras la condena."
+     "titular": "La UE acuerda que los pescadores del Mediterráneo puedan faenar unos 140 días",
+     "url": "https://www.lavanguardia.com/economia/20261216/11709671/ue-acuerda-pescadores-mediterraneo-puedan-faenar-140-dias.html",
+     "seccion": "Economía",
+     "resumen": "La UE fija unos 140 días de pesca para los pescadores del Mediterráneo y España modera el recorte del 32% propuesto por la Comisión."
     },
     {
-     "titular": "Los SMS y pagos de fondos reservados que apuntalan la condena a Fernández Díaz",
-     "url": "https://www.lavanguardia.com/politica/20261215/11709301/sms-pagos-fondos-reservados-apuntalan-condena-fernandez-diaz.html",
+     "titular": "El enfado de Trump al ser preguntado por corrupción en el G-20: “Hablas de una miseria”",
+     "url": "https://www.lavanguardia.com/internacional/20261216/11709692/enfado-trump-preguntado-corrupcion-g-20-club-golf-hablas-miseria.html",
+     "seccion": "Internacional",
+     "resumen": "Trump responde con enfado a una pregunta sobre corrupción durante el G20 y se define como el político más honesto."
+    },
+    {
+     "titular": "Sánchez adopta un perfil discreto en su adiós como jefe del Ejecutivo",
+     "url": "https://www.lavanguardia.com/politica/20261216/11709439/sanchez-adopta-perfil-discreto-adios-jefe-ejecutivo.html",
      "seccion": "Política",
-     "resumen": "Los SMS y los pagos de fondos reservados citados en la sentencia sostienen la condena de Fernández Díaz."
+     "resumen": "Sánchez tendrá un perfil discreto en su despedida como jefe del Ejecutivo y reaparecerá en la investidura de Feijóo."
     },
     {
      "titular": "Feijóo replica a Delcy Rodríguez: “Mantengo mi compromiso con una Venezuela libre”",
      "url": "https://www.lavanguardia.com/politica/20261215/11709468/feijoo-replica-delcy-rodriguez-mantengo-mi-compromiso-venezuela-libre.html",
      "seccion": "Política",
-     "resumen": "Feijóo reclama elecciones libres en Venezuela tras la liberación de 300 presos políticos."
+     "resumen": "Feijóo responde a Delcy Rodríguez y reclama elecciones libres en Venezuela tras la liberación de 300 presos políticos."
     },
     {
-     "titular": "Los Mossos reconstruyen en Montserrat la caída mortal de Isak Andic",
-     "url": "https://www.lavanguardia.com/sucesos/20261215/11708811/mossos-reconstruyen-montserrat-caida-mortal-isak-andic.html",
+     "titular": "La pericial de Montserrat se limita a documentar la trayectoria de la caída de Isak Andic",
+     "url": "https://www.lavanguardia.com/sucesos/20261216/11709403/pericial-montserrat-limita-documentar-trayectoria-caida-isak-andic.html",
      "seccion": "Sucesos",
-     "resumen": "Los Mossos reconstruyen en Montserrat la caída mortal de Isak Andic, fundador de Mango."
+     "resumen": "La pericial de Montserrat documenta la trayectoria de la caída de Isak Andic en el barranco."
     },
     {
-     "titular": "El Consejo de Europa reitera que imponer el 25% de castellano va contra la protección del catalán",
-     "url": "https://www.lavanguardia.com/vida/20261215/11708974/consejo-de-europa-porcentaje-cuota-castellano-catalan-escuelas-institutos.html",
-     "seccion": "Sociedad",
-     "resumen": "El Consejo de Europa advierte que imponer el 25% de castellano va contra la protección del catalán."
-    },
-    {
-     "titular": "La capilla ardiente con los restos de Maragall queda instalada en el Palau de la Generalitat",
-     "url": "https://www.lavanguardia.com/politica/20261215/11709292/recepcion-feretro-maragall-parlament-abre-actos-despedida.html",
-     "seccion": "Política",
-     "resumen": "La capilla ardiente de Maragall se instala en el Palau de la Generalitat tras un acto ante el Parlament."
+     "titular": "El CEO de Mango ratifica que Jonathan Andic sabía que iba a dejar la gestión de la empresa",
+     "url": "https://www.lavanguardia.com/sucesos/20261214/11707998/consejero-delegado-mango-declara-segundo-aniversario-muerte-isak-andic.html",
+     "seccion": "Sucesos",
+     "resumen": "El CEO de Mango declara que Jonathan Andic sabía que iba a dejar la gestión de la empresa."
     }
    ]
   }
