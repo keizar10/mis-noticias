@@ -1,21 +1,31 @@
 {
  "fecha": "2026-12-17",
- "franja": "mañana",
- "generada": "2026-12-17T12:59+01:00",
+ "franja": "tarde",
+ "generada": "2026-12-17T21:51+01:00",
  "con_ia": true,
- "resumen_dia": "La Fiscalía Europea investiga a Jorge Buxadé, eurodiputado de Vox, por un presunto fraude con fondos comunitarios, y la UDEF ha entrado en la sede del partido para buscar documentación. En paralelo, la condena a 12 años de cárcel al exministro Jorge Fernández Díaz en el caso Kitchen centra el debate político, mientras el PP perfila su equipo de gobierno. En Europa, Bruselas ha multado a TikTok con 1.910 millones de euros por su diseño adictivo.",
+ "resumen_dia": "La Fiscalía Europea, con apoyo de la UDEF, ha entrado en la sede de Vox en Madrid para buscar documentación sobre contratos de asistentes del Parlamento Europeo que investiga como posible fraude, y que afecta al eurodiputado Jorge Buxadé. En paralelo, Gobierno en funciones, PP y Vox mantienen reuniones técnicas para el traspaso de poderes. Otros asuntos destacados son la subida de tipos del BCE al 2,75%, el veto de Trump al caso Epstein anulado por el Congreso de EE UU y la orden de detención de la Corte Penal Internacional contra dos militares venezolanos.",
  "temas_comunes": [
   {
-   "titulo": "Investigación a Buxadé en la sede de Vox",
-   "resumen": "La Fiscalía Europea pide levantar la inmunidad de Jorge Buxadé y, con apoyo de la UDEF, entra en la sede de Vox en Madrid para buscar documentación sobre un presunto fraude con fondos del Parlamento Europeo. Se investigan también contratos de asistentes por posible malversación y falsedad documental.",
+   "titulo": "Registro de la UDEF en la sede de Vox",
+   "resumen": "La Fiscalía Europea investiga un presunto fraude con fondos del Parlamento Europeo relacionado con asistentes, y la UDEF ha acudido a la sede de Vox en Madrid para buscar documentación. El caso afecta al eurodiputado Jorge Buxadé, cuya inmunidad la Fiscalía ha pedido levantar.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Destaca el encuadre político de Buxadé como posible ministrable y el peso que tendría en un futuro Gobierno.",
+     "enfoque": "Subraya la reacción de Vox, que acusa a la fiscalía de ser la de Sánchez y dice que colaborará, y el perfil de Buxadé como posible ministrable.",
      "noticias": [
       {
        "titular": "La Fiscalía Europea envía a la Policía a la sede de Vox en busca de documentación sobre el supuesto fraude del Parlamento Europeo",
        "url": "https://elpais.com/espana/2026-12-17/la-fiscalia-europea-envia-a-la-policia-a-la-sede-de-vox-en-busca-de-documentacion-sobre-el-supuesto-fraude-del-parlamento-europeo.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "La Policía ya requirió a la empresa que tramita los pagos de Vox documentación sobre los asesores del Parlamento Europeo",
+       "url": "https://elpais.com/espana/2026-12-17/la-policia-requirio-a-la-empresa-que-tramita-los-pagos-de-vox-informacion-sobre-los-asesores-del-parlamento-europeo.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "Vox carga contra “la fiscalía que Sánchez puso en Bruselas” tras la entrada de la UDEF en su sede central",
+       "url": "https://elpais.com/espana/2026-12-17/vox-carga-contra-la-fiscalia-que-sanchez-puso-en-bruselas-tras-la-entrada-de-la-udef-en-su-sede-central.html",
        "seccion": "España"
       },
       {
@@ -27,10 +37,10 @@
     },
     {
      "medio": "elmundo",
-     "enfoque": "Plantea los interrogantes del caso y si puede afectar a la negociación del futuro ejecutivo, con comparación con el caso Le Pen.",
+     "enfoque": "Se centra en la búsqueda de correos y documentos y en las implicaciones políticas del caso para la futura negociación de gobierno.",
      "noticias": [
       {
-       "titular": "La Udef entra en la sede de Vox en busca de documentación y correos por el supuesto fraude de Buxadé con fondos de la UE que investiga la Fiscalía Europea",
+       "titular": "La Udef se persona en la sede de Vox en busca de documentación y correos por el supuesto fraude de Buxadé con fondos de la UE que investiga la Fiscalía Europea",
        "url": "https://www.elmundo.es/espana/2026/12/17/6b239d0be85ece6c3d8b4585.html",
        "seccion": "UDEF"
       },
@@ -43,7 +53,7 @@
     },
     {
      "medio": "abc",
-     "enfoque": "Recoge la petición de la Fiscalía Europea a la Eurocámara y la actuación de la UDEF en la sede de Vox.",
+     "enfoque": "Describe la actuación de la Fiscalía Europea en la sede de Bambú y la petición de levantar la inmunidad de Buxadé.",
      "noticias": [
       {
        "titular": "La Fiscalía Europea envía a la UDEF a la sede de Vox tras pedir investigar a Buxadé",
@@ -54,10 +64,10 @@
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Subraya la investigación de varios contratos de asistentes y la vinculación con el PSOE en el momento de la negociación.",
+     "enfoque": "Destaca los contratos de asistentes investigados como posible malversación y falsedad, y la reacción del PSOE y Frente Amplio.",
      "noticias": [
       {
-       "titular": "La Fiscalía Europea envía a la UDEF a la sede de Vox por el presunto fraude de varios contratos",
+       "titular": "La Fiscalía Europea envía a la UDEF a la sede de Vox por el presunto fraude de contratos",
        "url": "https://www.lavanguardia.com/politica/20261217/11710737/fiscalia-europea-envia-udef-sede-vox-presunto-fraude-contratos.html",
        "seccion": "Política"
       },
@@ -67,7 +77,7 @@
        "seccion": "Política"
       },
       {
-       "titular": "El PSOE resalta que la UDEF entra en Vox el día en que Feijóo le abre las puertas de la Moncloa",
+       "titular": "El PSOE y Frente Amplio resaltan que la UDEF entra en Vox el día en que Feijóo le abre las puertas de la Moncloa",
        "url": "https://www.lavanguardia.com/politica/20261217/11710818/psoe-resalta-udef-entra-vox-dia-feijoo-le-abre-puertas-moncloa.html",
        "seccion": "Política"
       }
@@ -76,74 +86,54 @@
    ]
   },
   {
-   "titulo": "Condena a Fernández Díaz en el caso Kitchen",
-   "resumen": "La Audiencia Nacional ha condenado al exministro del Interior Jorge Fernández Díaz a 12 años de prisión por el caso Kitchen. Las reacciones se centran en la responsabilidad política y en el papel de Mariano Rajoy, al que el PP no exigirá que pida perdón.",
+   "titulo": "Reuniones de traspaso de poderes PP, Vox y Gobierno",
+   "resumen": "El Gobierno en funciones, PP y Vox han celebrado reuniones técnicas sobre economía y política exterior de cara al traspaso de poderes. Además, el Gobierno no se ha comprometido a no indultar al exfiscal general del Estado Álvaro García Ortiz.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Enfoca la fiscalía sobre la prisión del exministro, las declaraciones de la abogada de Bárcenas y la figura de Rajoy.",
+     "enfoque": "Destaca el emplazamiento a nuevas reuniones y la petición del PP de no indultar a García Ortiz, con Bolaños dejando la cuestión en el aire.",
      "noticias": [
       {
-       "titular": "La Fiscalía sopesa no pedir prisión para el exministro del Interior hasta que la sentencia de Kitchen sea firme",
-       "url": "https://elpais.com/espana/2026-12-17/la-fiscalia-sopesa-no-pedir-prision-para-el-exministro-del-interior-hasta-que-la-sentencia-de-kitchen-sea-firme.html",
+       "titular": "Gobierno, PP y Vox se emplazan a nuevas reuniones sobre economía y política exterior para el traspaso de poderes",
+       "url": "https://elpais.com/espana/2026-12-17/gobierno-pp-y-vox-se-emplazan-a-nuevas-reuniones-sobre-economia-y-politica-exterior-para-el-traspaso-de-poderes.html",
        "seccion": "España"
-      },
-      {
-       "titular": "De ‘Gürtel’ a Kitchen: Mariano Rajoy declaró tres veces por la corrupción de su Gobierno y de su partido eludiendo la imputación",
-       "url": "https://elpais.com/espana/2026-12-17/de-gurtel-a-kitchen-mariano-rajoy-declaro-tres-veces-por-la-corrupcion-de-su-gobierno-y-de-su-partido-eludiendo-la-imputacion.html",
-       "seccion": "España"
-      },
-      {
-       "titular": "La abogada de Bárcenas: “Me parece injusto que Cospedal no esté en Kitchen. Tenía más implicación que Fernández Díaz”",
-       "url": "https://elpais.com/espana/2026-12-17/la-abogada-de-barcenas-que-no-este-cospedal-me-parece-injusto-tenia-mas-implicacion-que-fernandez-diaz.html",
-       "seccion": "España"
-      },
-      {
-       "titular": "¿Quién va a asumir las responsabilidades políticas del ‘caso Kitchen’?",
-       "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-17/quien-va-a-asumir-las-responsabilidades-politicas-del-caso-kitchen.html",
-       "seccion": "Podcast"
-      },
-      {
-       "titular": "Lecciones sobre la Kitchen",
-       "url": "https://elpais.com/opinion/2026-12-17/lecciones-sobre-la-kitchen.html",
-       "seccion": "Opinión"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Recoge la posición del PP de cerrar filas con Rajoy y la defensa del presidente de la Audiencia Nacional sobre los tiempos de la sentencia.",
+     "enfoque": "Recoge que el Gobierno en funciones prepara dosieres y un documento con 93 peticiones.",
      "noticias": [
       {
-       "titular": "El PP cierra filas con Rajoy y no le exigirá que pida perdón por Kitchen",
-       "url": "https://www.elmundo.es/espana/2026/12/16/6b22dcfce85ecef9368b4581.html",
-       "seccion": "PP"
-      },
-      {
-       "titular": "El presidente de la Audiencia Nacional: \"Niego tajantemente que haya habido interés en sacar la sentencia de Kitchen tras las elecciones\"",
-       "url": "https://www.elmundo.es/espana/2026/12/16/6b22dd35e85ece56598b4597.html",
-       "seccion": "Audiencia Nacional"
+       "titular": "PP y Vox salen de La Moncloa con las manos vacías mientras acuerdan dividir el traspaso de poderes en reuniones técnicas sobre economía y política exterior",
+       "url": "https://www.elmundo.es/espana/2026/12/17/6b24175e21efa0c8088b457d.html",
+       "seccion": "Artículos Juanma Lamet"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Destaca las reacciones políticas y mediáticas a la sentencia, con foco en el PSOE.",
+     "enfoque": "Subraya el clima cordial de la primera reunión de 80 minutos y la queja del PP por falta de información prometida.",
      "noticias": [
       {
-       "titular": "Carlos Herrera pone en alerta a las filas del PSOE tras ver su actitud ante la condena del exministro Fernández Díaz",
-       "url": "https://www.abc.es/recreo/carlos-herrera-pone-alerta-filas-psoe-tras-20261217112648-nt.html",
+       "titular": "El PP reprocha que siguen sin recibir la información prometida a pesar de la «reunión cordial»",
+       "url": "https://www.abc.es/espana/pp-reprocha-moncloa-siguen-recibir-informacion-prometida-20261217182355-nt.html",
        "seccion": ""
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Pone el foco en la crítica del PSOE al silencio de Feijóo tras la sentencia.",
+     "enfoque": "Se centra en la falta de respuesta de Bolaños sobre el indulto a García Ortiz pedido por PP y Vox.",
      "noticias": [
       {
-       "titular": "El PSOE resalta que la UDEF entra en Vox el día en que Feijóo le abre las puertas de la Moncloa",
-       "url": "https://www.lavanguardia.com/politica/20261217/11710818/psoe-resalta-udef-entra-vox-dia-feijoo-le-abre-puertas-moncloa.html",
+       "titular": "El Gobierno en funciones evita comprometerse a no indultar al ex fiscal general",
+       "url": "https://www.lavanguardia.com/politica/20261217/11711369/gobierno-funciones-evita-comprometerse-indultar-ex-fiscal-general.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "Los seis retos en política exterior tras el relevo en la Moncloa, según el último informe de Elcano",
+       "url": "https://www.lavanguardia.com/politica/20261217/11711111/seis-retos-politica-exterior-relevo-moncloa-ultimo-informe-elcano.html",
        "seccion": "Política"
       }
      ]
@@ -151,145 +141,122 @@
    ]
   },
   {
-   "titulo": "Traspaso de poder y equipo de Feijóo",
-   "resumen": "Feijóo prepara su futuro Gobierno y busca ministros entre gestores del PP, condicionado a la entrada de Vox. Los equipos de PP y PSOE se reúnen para el traspaso, con Vox presente en la cita.",
+   "titulo": "Subida de tipos de interés del BCE",
+   "resumen": "El BCE eleva los tipos de interés un cuarto de punto, hasta el 2,75%, su nivel más alto en dos años, para frenar la inflación. La institución prevé que la inflación no se normalice hasta 2029.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Vincula la subida al encarecimiento de la energía y su posible traslado al conjunto de la economía.",
+     "noticias": [
+      {
+       "titular": "El BCE sube el precio del dinero al 2,75%, el máximo de los últimos dos años, para frenar el avance de la inflación",
+       "url": "https://www.elmundo.es/economia/2026/12/17/6b23ddbf21efa0de548b457d.html",
+       "seccion": "Banco Central Europeo"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Enfoca el impacto práctico en hipotecas y ahorros y lo relaciona con la crisis energética derivada del conflicto en Irán.",
+     "noticias": [
+      {
+       "titular": "El BCE sube los tipos de interés al 2,75%: cómo afecta a tu hipoteca y tus ahorros",
+       "url": "https://www.abc.es/economia/cuentas-corrientes/bce-sube-tipos-interes-275-afecta-hipoteca-20261217144702-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Recoge la previsión de que la inflación no se normalice hasta 2029 y el efecto en el día a día de los hogares.",
+     "noticias": [
+      {
+       "titular": "El BCE prevé que la inflación solo se normalizará a partir del 2029",
+       "url": "https://www.lavanguardia.com/economia/20261217/11711066/bce-vuelve-subir-tipos-cuarto-punto-2-75-pese-descenso-inflacion.html",
+       "seccion": "Economía"
+      },
+      {
+       "titular": "Así te afectará en tu día a día la nueva subida de los tipos de interés oficiales",
+       "url": "https://www.lavanguardia.com/dinero/bolsillo/20261217/11710981/subida-tipos-hipotecas-prestamos-depositos.html",
+       "seccion": "Bolsillo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Hackeo de datos de contribuyentes en la Agencia Tributaria",
+   "resumen": "La Agencia Tributaria ha detectado consultas no autorizadas que dieron acceso a la identidad de contribuyentes asociada al NIF, sin acceso a declaraciones, cuentas ni contraseñas. Hacienda alerta del riesgo de estafas por correo y SMS.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Pone el acento en los nombres que suenan para La Moncloa y en la dependencia de la entrada de Vox en el Gobierno.",
+     "enfoque": "Subraya el riesgo de estafas con correos y SMS fraudulentos derivado de los datos sustraídos entre el 4 y el 9 de diciembre.",
      "noticias": [
       {
-       "titular": "Feijóo perfila a Marta Varela y a Alma Ezcurra para La Moncloa y busca ministros entre gestores del PP",
-       "url": "https://elpais.com/espana/2026-12-17/feijoo-perfila-a-marta-varela-y-a-alma-ezcurra-para-la-moncloa-y-busca-ministros-entre-gestores-del-pp.html",
-       "seccion": "España"
+       "titular": "La Agencia Tributaria alerta de consultas masivas no autorizadas de datos de contribuyentes en su web",
+       "url": "https://elpais.com/economia/2026-12-17/la-agencia-tributaria-alerta-de-consultas-masivas-no-autorizadas-de-datos-de-contribuyentes-en-su-web.html",
+       "seccion": "Economía"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca que el ataque solo permitía acceder a la identidad y no a declaraciones, cuentas o contraseñas.",
+     "noticias": [
+      {
+       "titular": "La Agencia Tributaria se suma a las víctimas de los ciberataques al identificar un acceso no autorizado a datos de contribuyentes",
+       "url": "https://www.elmundo.es/economia/ahorro-y-consumo/2026/12/17/6b241d1de4d4d8920c8b457f.html",
+       "seccion": "economía"
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Informa de la primera reunión de los equipos de Feijóo y Sánchez para el traspaso, con la presencia de Vox.",
+     "enfoque": "Presenta el suceso como un hackeo de nombres y apellidos a partir de NIF robados.",
      "noticias": [
       {
-       "titular": "Vox, presente hoy en la primera cita de los equipos de Feijóo y Sánchez para el traspaso",
-       "url": "https://www.lavanguardia.com/politica/20261217/11710473/equipos-feijoo-sanchez-citan-hoy-participacion-vox-traspaso.html",
-       "seccion": "Política"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Refleja la futura coalición PP-Vox a través de la figura de Picardo, que se despide de Gibraltar dirigiéndose al próximo Gobierno.",
-     "noticias": [
-      {
-       "titular": "Picardo, el 'indepe' del Peñón que evitó el Brexit: vivir en la UE sin estar en la UE",
-       "url": "https://www.abc.es/espana/fabian-picardo-indepe-penon-esquivo-brexit-vivir-20261217012900-nt.html",
-       "seccion": ""
+       "titular": "La Agencia Tributaria sufrió un hackeo de nombres y apellidos a partir de NIF robados",
+       "url": "https://www.lavanguardia.com/economia/20261217/11711240/agencia-tributaria-sufrio-hackeo-nombres-apellidos-partir-nif-robados.html",
+       "seccion": "Economía"
       }
      ]
     }
    ]
   },
   {
-   "titulo": "Multa de Bruselas a TikTok",
-   "resumen": "La Comisión Europea ha impuesto a TikTok una multa de 1.910 millones de euros por infringir la Ley de Servicios Digitales, al considerar dañino su diseño adictivo para menores y adultos vulnerables.",
+   "titulo": "Veto de Trump al caso Epstein anulado en el Congreso",
+   "resumen": "El Congreso de EE UU ha anulado el veto del presidente Trump a la publicación de nuevos archivos sobre el caso Epstein, con apoyo de republicanos y demócratas.",
    "medios": [
     {
-     "medio": "elmundo",
-     "enfoque": "Recoge la cita de la Comisión que compara la aplicación con una máquina tragaperras.",
+     "medio": "elpais",
+     "enfoque": "Enfoca el papel de los legisladores que cargan contra el presidente por dificultar la divulgación.",
      "noticias": [
       {
-       "titular": "Bruselas multa con 1.910 millones a TikTok por el daño de su diseño adictivo a menores y adultos vulnerables",
-       "url": "https://www.elmundo.es/economia/2026/12/17/6b23c3dee85ece437a8b457d.html",
-       "seccion": "Tik Tok"
+       "titular": "El Congreso de EE UU anula el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’",
+       "url": "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html",
+       "seccion": "Estados Unidos"
       }
      ]
     },
     {
-     "medio": "abc",
-     "enfoque": "Destaca que es la mayor sanción de la historia del continente en esta materia.",
-     "noticias": [
-      {
-       "titular": "Europa multa a TikTok con 1.910 millones por el impacto de su diseño adictivo",
-       "url": "https://www.abc.es/tecnologia/europa-multa-tiktok-1910-millones-impacto-diseno-20261217120530-nt.html",
-       "seccion": ""
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Accidente ferroviario de Urda y Adamuz",
-   "resumen": "El corredor Madrid-Andalucía reanuda el servicio con el 60% de los trenes previos a la tragedia de Urda. Un primer AVE tras la tragedia sufrió una incidencia técnica en Adamuz.",
-   "medios": [
-    {
      "medio": "elmundo",
-     "enfoque": "Describe la avería técnica y la programación de unas 117 circulaciones semanales por parte de Renfe.",
+     "enfoque": "Subraya la brecha entre los republicanos y el aislamiento del presidente incluso entre sus aliados.",
      "noticias": [
       {
-       "titular": "Una avería técnica detiene el tren en Adamuz en el regreso de la alta velocidad entre Madrid y Andalucía 51 días después de la tragedia de Urda",
-       "url": "https://www.elmundo.es/economia/2026/12/17/6b22b40fe9cf4ab7348b456e.html",
-       "seccion": "Artículos Daniela Saltos"
+       "titular": "El veto de Trump al caso Epstein abre una brecha insoslayable entre los republicanos",
+       "url": "https://www.elmundo.es/internacional/2026/12/17/6b2428b1e85ece18258b45ad.html",
+       "seccion": "Estados Unidos"
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Pone el foco en la detención del tren y la tensión vivida por los pasajeros.",
+     "enfoque": "Destaca la unión de republicanos y demócratas para tumbar el bloqueo.",
      "noticias": [
       {
-       "titular": "El primer AVE Madrid - Sevilla tras Urda sufre una incidencia en Adamuz: “Había tensión”",
-       "url": "https://www.lavanguardia.com/vida/20261217/11710843/primer-ave-madrid-sevilla-accidente-urda-sufre-incidencia-frente-restos-adamuz-habia-tension.html",
-       "seccion": "Sociedad"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Recoge la vuelta a la misma ruta cincuenta días después del choque, con un enfoque narrativo.",
-     "noticias": [
-      {
-       "titular": "La mañana que volvimos a pasar por Urda y Adamuz",
-       "url": "https://www.abc.es/espana/manana-volvimos-pasar-urda-adamuz-20261217110230-nt.html",
-       "seccion": ""
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Custodia compartida y violencia de género",
-   "resumen": "El Tribunal Constitucional establece que la custodia compartida no debe excluirse automáticamente en casos de violencia de género; el juez puede acordarla de forma excepcional y motivada. El fallo resuelve un recurso de Vox.",
-   "medios": [
-    {
-     "medio": "elmundo",
-     "enfoque": "Subraya que el juez puede acordarla de forma excepcional y motivada, y que el recurso partió de Vox.",
-     "noticias": [
-      {
-       "titular": "El Constitucional establece que no es obligatorio excluir la custodia compartida en los casos de violencia de género",
-       "url": "https://www.elmundo.es/espana/2026/12/17/6b23bfe7e85ece6c3d8b4592.html",
-       "seccion": "Custodia compartida"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Enfatiza que el juez puede excluir la guarda compartida con carácter temporal, y que el ponente es Enrique Arnaldo.",
-     "noticias": [
-      {
-       "titular": "El TC rechaza quitar automáticamente la custodia compartida a los padres por maltrato",
-       "url": "https://www.abc.es/sociedad/constitucional-rechaza-quitar-automaticamente-custodia-compartida-padres-20261217120054-nt.html",
-       "seccion": ""
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Lo presenta como un aval a la retirada de la custodia compartida a padres acusados de violencia machista.",
-     "noticias": [
-      {
-       "titular": "El TC avala la retirada de la custodia compartida a los padres acusados de violencia machista",
-       "url": "https://www.lavanguardia.com/vida/20261217/11710882/constitucional-avala-retirada-custodia-compartida-padres-acusados-violencia-machista.html",
-       "seccion": "Sociedad"
+       "titular": "El Congreso de EE.UU. anula el veto de Trump a la ley que obliga a publicar los archivos del caso Epstein",
+       "url": "https://www.lavanguardia.com/internacional/20261217/11710669/trump-veta-sobre-bocina-ley-epstein-obligaba-publicar-archivos-censurados.html",
+       "seccion": "Internacional"
       }
      ]
     }
@@ -300,196 +267,220 @@
   {
    "medio": "elpais",
    "nombre": "El País",
-   "resumen": "Prioriza la investigación a Buxadé y sus implicaciones para el futuro Gobierno, junto con el caso Kitchen y el papel de Rajoy. Incluye también temas sociales como el estudio del INE sobre uso del tiempo y la detención de Óscar Freire.",
+   "resumen": "Prioriza el registro de la UDEF en Vox y la figura de Buxadé, junto con la reacción del partido. También atiende a la política nacional con el traspaso de poderes y al caso Pérez Dolset.",
    "noticias": [
     {
      "titular": "La Fiscalía Europea envía a la Policía a la sede de Vox en busca de documentación sobre el supuesto fraude del Parlamento Europeo",
      "url": "https://elpais.com/espana/2026-12-17/la-fiscalia-europea-envia-a-la-policia-a-la-sede-de-vox-en-busca-de-documentacion-sobre-el-supuesto-fraude-del-parlamento-europeo.html",
      "seccion": "España",
-     "resumen": "La Fiscalía Europea ha pedido a la Policía entrar en la sede de Vox para buscar documentos sobre presuntas irregularidades de Buxadé con fondos comunitarios."
+     "resumen": "La Fiscalía Europea pide a la Policía buscar documentación en la sede de Vox por el supuesto fraude de fondos del Parlamento Europeo en el que investiga a Buxadé."
     },
     {
-     "titular": "La Fiscalía sopesa no pedir prisión para el exministro del Interior hasta que la sentencia de Kitchen sea firme",
-     "url": "https://elpais.com/espana/2026-12-17/la-fiscalia-sopesa-no-pedir-prision-para-el-exministro-del-interior-hasta-que-la-sentencia-de-kitchen-sea-firme.html",
+     "titular": "Vox carga contra “la fiscalía que Sánchez puso en Bruselas” tras la entrada de la UDEF en su sede central",
+     "url": "https://elpais.com/espana/2026-12-17/vox-carga-contra-la-fiscalia-que-sanchez-puso-en-bruselas-tras-la-entrada-de-la-udef-en-su-sede-central.html",
      "seccion": "España",
-     "resumen": "La Fiscalía valora no pedir prisión para Fernández Díaz mientras la sentencia de Kitchen no sea firme, según el criterio habitual de Anticorrupción."
+     "resumen": "Vox critica a la fiscalía europea y dice que colaborará, aunque muestra sorpresa por el despliegue para documentos que, según el partido, podrían obtenerse pidiéndolos."
     },
     {
-     "titular": "De ‘Gürtel’ a Kitchen: Mariano Rajoy declaró tres veces por la corrupción de su Gobierno y de su partido eludiendo la imputación",
-     "url": "https://elpais.com/espana/2026-12-17/de-gurtel-a-kitchen-mariano-rajoy-declaro-tres-veces-por-la-corrupcion-de-su-gobierno-y-de-su-partido-eludiendo-la-imputacion.html",
+     "titular": "La Policía ya requirió a la empresa que tramita los pagos de Vox documentación sobre los asesores del Parlamento Europeo",
+     "url": "https://elpais.com/espana/2026-12-17/la-policia-requirio-a-la-empresa-que-tramita-los-pagos-de-vox-informacion-sobre-los-asesores-del-parlamento-europeo.html",
      "seccion": "España",
-     "resumen": "Rajoy ha declarado tres veces en las causas de corrupción sin ser imputado, y la sentencia de Kitchen sobrevuela su figura sin señalarle directamente."
-    },
-    {
-     "titular": "Feijóo perfila a Marta Varela y a Alma Ezcurra para La Moncloa y busca ministros entre gestores del PP",
-     "url": "https://elpais.com/espana/2026-12-17/feijoo-perfila-a-marta-varela-y-a-alma-ezcurra-para-la-moncloa-y-busca-ministros-entre-gestores-del-pp.html",
-     "seccion": "España",
-     "resumen": "Feijóo busca ministros entre gestores del PP y perfila nombres como Marta Varela y Alma Ezcurra, condicionado a si Vox entra en el Gobierno."
+     "resumen": "La Policía ya había pedido a la empresa que tramita los pagos de Vox documentación sobre los asesores, y la UDEF visitó su sede a principios de verano."
     },
     {
      "titular": "Buxadé, el ‘ministrable’ al que la Fiscalía Europea puede dejar en la cuneta",
      "url": "https://elpais.com/espana/2026-12-17/buxade-el-ministrable-al-que-la-fiscalia-europea-puede-dejar-en-la-cuneta.html",
      "seccion": "España",
-     "resumen": "Perfil de Buxadé, dirigente de Vox con peso intelectual, que podría verse afectado por la investigación europea."
+     "resumen": "Perfil de Buxadé, candidato a ministro al que el caso puede apartar de su posición en Vox."
     },
     {
-     "titular": "Detenido el exciclista Óscar Freire por agredir a su exmujer y a otra persona",
-     "url": "https://elpais.com/sociedad/2026-12-17/detenido-el-exciclista-oscar-freire-por-agredir-a-su-exmujer-y-a-otra-persona.html",
-     "seccion": "Violencia género",
-     "resumen": "Detenido el exciclista Óscar Freire por presuntas agresiones a su exmujer y a otra persona, tras una condena previa por vejaciones."
+     "titular": "Gobierno, PP y Vox se emplazan a nuevas reuniones sobre economía y política exterior para el traspaso de poderes",
+     "url": "https://elpais.com/espana/2026-12-17/gobierno-pp-y-vox-se-emplazan-a-nuevas-reuniones-sobre-economia-y-politica-exterior-para-el-traspaso-de-poderes.html",
+     "seccion": "España",
+     "resumen": "Gobierno, PP y Vox convocan nuevas reuniones sobre economía y política exterior; el PP pide que no se indulte a García Ortiz y Bolaños no lo descarta."
     },
     {
-     "titular": "¿Cómo es nuestro día? El mayor estudio en 15 años revela a qué dedicamos nuestra vida minuto a minuto",
-     "url": "https://elpais.com/sociedad/2026-12-17/el-dia-a-dia-de-espanoles-y-espanolas-minuto-a-minuto-lo-que-revelan-los-datos-del-mayor-estudio-en-15-anos-sobre-nuestra-vida.html",
-     "seccion": "Sociedad",
-     "resumen": "Una encuesta del INE sobre uso del tiempo muestra las diferencias de dedicación diaria por sexo y edad."
+     "titular": "La Agencia Tributaria alerta de consultas masivas no autorizadas de datos de contribuyentes en su web",
+     "url": "https://elpais.com/economia/2026-12-17/la-agencia-tributaria-alerta-de-consultas-masivas-no-autorizadas-de-datos-de-contribuyentes-en-su-web.html",
+     "seccion": "Economía",
+     "resumen": "Hacienda alerta de consultas masivas no autorizadas a datos de contribuyentes, limitadas a la identidad, y del riesgo de estafas."
+    },
+    {
+     "titular": "El empresario Pérez Dolset niega al juez del ‘caso Leire’ que se reuniera con Sánchez como apunta la UCO",
+     "url": "https://elpais.com/espana/2026-12-17/perez-dolset-asegura-al-juez-del-caso-leire-que-fue-inexacto-cuando-afirmo-entrar-en-la-moncloa-para-reunirse-con-sanchez.html",
+     "seccion": "España",
+     "resumen": "Pérez Dolset niega al juez del caso Leire que se reuniera con Sánchez y pide eliminar de la causa sus conversaciones con tres abogados."
+    },
+    {
+     "titular": "El Congreso de EE UU anula el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’",
+     "url": "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html",
+     "seccion": "Estados Unidos",
+     "resumen": "El Congreso de EE UU anula el veto de Trump a la publicación de nuevos archivos del caso Epstein."
     }
    ]
   },
   {
    "medio": "elmundo",
    "nombre": "El Mundo",
-   "resumen": "Pone el foco en la investigación a Buxadé y en la reacción del PP al caso Kitchen, además de la huelga educativa en Madrid. Incluye también el accidente de Urda y la multa a TikTok.",
+   "resumen": "Pone el foco en el caso Buxadé y sus consecuencias para la negociación de gobierno, junto con la economía y la política internacional. Incluye también notas sobre sucesos y sanidad.",
    "noticias": [
     {
-     "titular": "La Udef entra en la sede de Vox en busca de documentación y correos por el supuesto fraude de Buxadé con fondos de la UE que investiga la Fiscalía Europea",
+     "titular": "La Udef se persona en la sede de Vox en busca de documentación y correos por el supuesto fraude de Buxadé con fondos de la UE que investiga la Fiscalía Europea",
      "url": "https://www.elmundo.es/espana/2026/12/17/6b239d0be85ece6c3d8b4585.html",
      "seccion": "UDEF",
-     "resumen": "La UDEF entra en la sede de Vox para buscar documentos y correos sobre el presunto fraude de Buxadé con fondos europeos."
+     "resumen": "La UDEF entra en la sede de Vox buscando documentos y correos sobre el presunto fraude de fondos europeos investigado por la Fiscalía Europea."
     },
     {
      "titular": "Todos los interrogantes que abre la investigación a Buxadé: ¿es otro 'caso Le Pen'? ¿afectará al futuro gobierno?",
      "url": "https://www.elmundo.es/espana/2026/12/17/6b23a15cfdddffb3068b4585.html",
      "seccion": "Vox",
-     "resumen": "Análisis de las consecuencias de la investigación a Buxadé para la negociación del futuro Gobierno."
+     "resumen": "Análisis de las implicaciones del caso Buxadé para Vox y para la futura formación del gobierno."
     },
     {
-     "titular": "El PP cierra filas con Rajoy y no le exigirá que pida perdón por Kitchen",
-     "url": "https://www.elmundo.es/espana/2026/12/16/6b22dcfce85ecef9368b4581.html",
-     "seccion": "PP",
-     "resumen": "El PP no exigirá a Rajoy que pida perdón por el caso Kitchen y sitúa el asunto en el pasado."
+     "titular": "PP y Vox salen de La Moncloa con las manos vacías mientras acuerdan dividir el traspaso de poderes en reuniones técnicas sobre economía y política exterior",
+     "url": "https://www.elmundo.es/espana/2026/12/17/6b24175e21efa0c8088b457d.html",
+     "seccion": "Artículos Juanma Lamet",
+     "resumen": "PP y Vox tratan el traspaso de poderes en reuniones técnicas; el Gobierno en funciones prepara dosieres y un documento con respuesta a 93 peticiones."
     },
     {
-     "titular": "El presidente de la Audiencia Nacional: \"Niego tajantemente que haya habido interés en sacar la sentencia de Kitchen tras las elecciones\"",
-     "url": "https://www.elmundo.es/espana/2026/12/16/6b22dd35e85ece56598b4597.html",
-     "seccion": "Audiencia Nacional",
-     "resumen": "El presidente de la Audiencia Nacional niega que la sentencia de Kitchen se haya retrasado por las elecciones."
+     "titular": "El BCE sube el precio del dinero al 2,75%, el máximo de los últimos dos años, para frenar el avance de la inflación",
+     "url": "https://www.elmundo.es/economia/2026/12/17/6b23ddbf21efa0de548b457d.html",
+     "seccion": "Banco Central Europeo",
+     "resumen": "El BCE sube los tipos al 2,75%, máximo de dos años, por el temor a que la energía encarezca el conjunto de la economía."
     },
     {
-     "titular": "Ayuso y los docentes se enrocan en la huelga más larga: amenazas de no corregir la Selectividad, fugas de alumnos a la concertada y reclamaciones 'imposibles'",
-     "url": "https://www.elmundo.es/madrid/2026/12/16/6b22e6a4fc6c835b348b45c2.html",
-     "seccion": "Artículos Olga R. Sanmartín",
-     "resumen": "La huelga docente en Madrid se prolonga sin acuerdo entre el Gobierno regional y los sindicatos, con amenazas de no corregir la Selectividad."
+     "titular": "La Agencia Tributaria se suma a las víctimas de los ciberataques al identificar un acceso no autorizado a datos de contribuyentes",
+     "url": "https://www.elmundo.es/economia/ahorro-y-consumo/2026/12/17/6b241d1de4d4d8920c8b457f.html",
+     "seccion": "economía",
+     "resumen": "La Agencia Tributaria confirma un acceso no autorizado a identidades de contribuyentes asociadas a NIF, sin datos fiscales ni bancarios."
     },
     {
-     "titular": "Bruselas multa con 1.910 millones a TikTok por el daño de su diseño adictivo a menores y adultos vulnerables",
-     "url": "https://www.elmundo.es/economia/2026/12/17/6b23c3dee85ece437a8b457d.html",
-     "seccion": "Tik Tok",
-     "resumen": "La Comisión Europea multa a TikTok con 1.910 millones por el diseño adictivo de la plataforma."
+     "titular": "El veto de Trump al caso Epstein abre una brecha insoslayable entre los republicanos",
+     "url": "https://www.elmundo.es/internacional/2026/12/17/6b2428b1e85ece18258b45ad.html",
+     "seccion": "Estados Unidos",
+     "resumen": "Las dos cámaras del Congreso de EE UU tumban el veto de Trump al caso Epstein con amplia mayoría y el presidente queda aislado entre sus aliados."
     },
     {
-     "titular": "Una avería técnica detiene el tren en Adamuz en el regreso de la alta velocidad entre Madrid y Andalucía 51 días después de la tragedia de Urda",
-     "url": "https://www.elmundo.es/economia/2026/12/17/6b22b40fe9cf4ab7348b456e.html",
+     "titular": "La Corte Penal Internacional empuja la transición al ordenar la captura de dos militares clave para el chavismo",
+     "url": "https://www.elmundo.es/internacional/2026/12/17/6b242fc0e9cf4a630d8b459b.html",
+     "seccion": "Venezuela",
+     "resumen": "La Corte Penal Internacional ordena la captura de dos militares venezolanos acusados de crímenes de lesa humanidad en un plan para erradicar a la oposición."
+    },
+    {
+     "titular": "En el regreso de la alta velocidad entre Madrid y Andalucía, 51 días después de la tragedia de Urda: \"Sé que no va a pasar nada pero como ya lo dijeron y volvió a pasar... No sé\"",
+     "url": "https://www.elmundo.es/economia/2026/12/17/6b2407a7fdddff26688b459e.html",
      "seccion": "Artículos Daniela Saltos",
-     "resumen": "Una avería técnica detiene un tren de alta velocidad en Adamuz, en la vuelta del servicio tras la tragedia de Urda."
+     "resumen": "Primer AVE Madrid-Sevilla tras la tragedia de Urda, que se detiene en Adamuz por una incidencia técnica durante la reapertura parcial de la línea."
     }
    ]
   },
   {
    "medio": "abc",
    "nombre": "ABC",
-   "resumen": "Combina la información sobre Vox y la Fiscalía Europea con temas de sociedad y servicio, como la natalidad y la custodia compartida. Dedica espacio también a figuras públicas y a la Lotería de Navidad.",
+   "resumen": "Combina la información política sobre Vox y el traspaso de poderes con asuntos de servicio y cultura, como la restauración de Cibeles o consejos de salud. Tiene una presencia notable de deportes y sucesos.",
    "noticias": [
     {
      "titular": "La Fiscalía Europea envía a la UDEF a la sede de Vox tras pedir investigar a Buxadé",
      "url": "https://www.abc.es/espana/fiscalia-europea-entra-sede-vox-tras-pedir-20261217092513-nt.html",
      "seccion": "",
-     "resumen": "La Fiscalía Europea ha pedido levantar la inmunidad de Buxadé y, con la UDEF, realiza diligencias en la sede de Vox en Madrid."
+     "resumen": "La Fiscalía Europea, con apoyo de la UDEF, realiza medidas de investigación en la sede de Vox en Madrid tras pedir levantar la inmunidad de Buxadé."
     },
     {
-     "titular": "Carlos Herrera pone en alerta a las filas del PSOE tras ver su actitud ante la condena del exministro Fernández Díaz",
-     "url": "https://www.abc.es/recreo/carlos-herrera-pone-alerta-filas-psoe-tras-20261217112648-nt.html",
+     "titular": "El PP reprocha que siguen sin recibir la información prometida a pesar de la «reunión cordial»",
+     "url": "https://www.abc.es/espana/pp-reprocha-moncloa-siguen-recibir-informacion-prometida-20261217182355-nt.html",
      "seccion": "",
-     "resumen": "La condena a 12 años y 3 meses a Fernández Díaz y Martínez por el caso Kitchen provoca reacciones políticas y mediáticas."
+     "resumen": "La primera reunión de los equipos de Gobierno en funciones, PP y Vox dura 80 minutos; el PP reclama la información prometida."
     },
     {
-     "titular": "Europa multa a TikTok con 1.910 millones por el impacto de su diseño adictivo",
-     "url": "https://www.abc.es/tecnologia/europa-multa-tiktok-1910-millones-impacto-diseno-20261217120530-nt.html",
+     "titular": "La Corte Penal Internacional ordena detener al 'carnicero de Maduro', el mayor torturador del chavismo",
+     "url": "https://www.abc.es/internacional/cpi-emite-orden-detencion-mayor-torturador-chavismo-20261217194734-nt.html",
      "seccion": "",
-     "resumen": "La Comisión Europea multa a TikTok con 1.910 millones de euros por su diseño adictivo, la mayor sanción de este tipo en Europa."
+     "resumen": "La Corte Penal Internacional ordena detener a Leonardo Chirinos Parra, funcionario de contrainteligencia militar venezolana acusado de torturas."
     },
     {
-     "titular": "Picardo, el 'indepe' del Peñón que evitó el Brexit: vivir en la UE sin estar en la UE",
-     "url": "https://www.abc.es/espana/fabian-picardo-indepe-penon-esquivo-brexit-vivir-20261217012900-nt.html",
+     "titular": "El BCE sube los tipos de interés al 2,75%: cómo afecta a tu hipoteca y tus ahorros",
+     "url": "https://www.abc.es/economia/cuentas-corrientes/bce-sube-tipos-interes-275-afecta-hipoteca-20261217144702-nt.html",
      "seccion": "",
-     "resumen": "Fabian Picardo deja el Gobierno de Gibraltar y lanza una advertencia al futuro Gobierno de coalición PP-Vox."
+     "resumen": "El BCE sube los tipos al 2,75%, tercera subida del año, y se explica cómo afecta a hipotecas y ahorros."
     },
     {
-     "titular": "El Papa León XIV recibirá a Juan Carlos I este sábado en audiencia privada",
-     "url": "https://www.abc.es/espana/papa-leon-xiv-recibira-juan-carlos-sabado-20261217114139-nt.html",
+     "titular": "El AVE Madrid-Sevilla circulará con el sistema de seguridad LZB de 1992 al menos un año más",
+     "url": "https://www.abc.es/espana/andalucia/ave-madridsevilla-circulara-sistema-seguridad-1992-ano-20261217200931-nts.html",
      "seccion": "",
-     "resumen": "El Papa León XIV recibirá en audiencia privada a Juan Carlos I, primer encuentro con un Papa desde su abdicación."
+     "resumen": "El AVE Madrid-Sevilla seguirá usando el sistema LZB de 1992 al menos un año más, en lugar de sustituirlo por el ERTMS."
     },
     {
-     "titular": "Una de cada cinco mujeres alcanza el final de su vida fértil sin haber tenido hijos",
-     "url": "https://www.abc.es/sociedad/cinco-mujeres-alcanza-final-vida-fertil-haber-20261217120618-nt.html",
+     "titular": "Los Reyes visitan un museo y un galeón ballenero vasco en el puerto de Pasajes",
+     "url": "https://www.abc.es/espana/casa-real/reyes-visitan-museo-galeon-ballenero-vasco-puerto-20261217152937-nt.html",
      "seccion": "",
-     "resumen": "Un 21,2% de las mujeres de 45 años o más en 2025 no ha tenido hijos, según datos de natalidad."
+     "resumen": "Los Reyes visitan el puerto de Pasajes y la factoría Albaola, y embarcan en el ballenero San Juan."
     },
     {
-     "titular": "El TC rechaza quitar automáticamente la custodia compartida a los padres por maltrato",
-     "url": "https://www.abc.es/sociedad/constitucional-rechaza-quitar-automaticamente-custodia-compartida-padres-20261217120054-nt.html",
+     "titular": "El primer ministro británico pretende sustituir la Cámara de los Lores por un Senado electo",
+     "url": "https://www.abc.es/internacional/burnham-plan-diez-anos-20261217130947-nt.html",
      "seccion": "",
-     "resumen": "El Tribunal Constitucional rechaza que la custodia compartida se retire automáticamente en casos de maltrato."
+     "resumen": "Andy Burnham anuncia la abolición de la Cámara de los Lores y su sustitución por un Senado electo."
+    },
+    {
+     "titular": "La revolución matemática de la IA encabeza los diez avances científicos del año para la revista 'Science'",
+     "url": "https://www.abc.es/ciencia/revolucion-matematica-ia-encabeza-diez-avances-ano-20261217200001-nt.html",
+     "seccion": "",
+     "resumen": "La revista Science elige como principal avance del año la revolución matemática de la IA, aún sin confirmar."
     }
    ]
   },
   {
    "medio": "lavanguardia",
    "nombre": "La Vanguardia",
-   "resumen": "Destaca la investigación a Vox y el traspaso de poder entre PP y PSOE, junto con el funeral de Pasqual Maragall. Incluye también la cumbre del G-20 y sucesos como el caso Andic.",
+   "resumen": "Dedica gran parte de su portada a la política catalana y nacional, con foco en el caso Vox, el relevo en la Moncloa y el funeral de Pasqual Maragall. Incluye también la subida de tipos y el hackeo fiscal en economía.",
    "noticias": [
     {
-     "titular": "La Fiscalía Europea envía a la UDEF a la sede de Vox por el presunto fraude de varios contratos",
+     "titular": "La Fiscalía Europea envía a la UDEF a la sede de Vox por el presunto fraude de contratos",
      "url": "https://www.lavanguardia.com/politica/20261217/11710737/fiscalia-europea-envia-udef-sede-vox-presunto-fraude-contratos.html",
      "seccion": "Política",
-     "resumen": "La Fiscalía Europea envía a la UDEF a la sede de Vox y pide investigar varios contratos de asistentes por posible malversación."
+     "resumen": "La Fiscalía Europea envía a la UDEF a la sede de Vox por contratos de asistentes que podrían constituir malversación y falsedad documental."
     },
     {
-     "titular": "Vox, presente hoy en la primera cita de los equipos de Feijóo y Sánchez para el traspaso",
-     "url": "https://www.lavanguardia.com/politica/20261217/11710473/equipos-feijoo-sanchez-citan-hoy-participacion-vox-traspaso.html",
+     "titular": "Buxadé, la cabeza jurídica de Vox que puede ser ministro",
+     "url": "https://www.lavanguardia.com/politica/20261217/11710787/buxade-cabeza-juridica-vox-ministro.html",
      "seccion": "Política",
-     "resumen": "Los equipos de Feijóo y Sánchez inician el traspaso de poder con la participación de Vox."
+     "resumen": "Perfil de Buxadé como abogado del Estado, eurodiputado desde 2019 y posible ministro."
     },
     {
-     "titular": "El PSOE resalta que la UDEF entra en Vox el día en que Feijóo le abre las puertas de la Moncloa",
-     "url": "https://www.lavanguardia.com/politica/20261217/11710818/psoe-resalta-udef-entra-vox-dia-feijoo-le-abre-puertas-moncloa.html",
+     "titular": "El Gobierno en funciones evita comprometerse a no indultar al ex fiscal general",
+     "url": "https://www.lavanguardia.com/politica/20261217/11711369/gobierno-funciones-evita-comprometerse-indultar-ex-fiscal-general.html",
      "seccion": "Política",
-     "resumen": "El PSOE critica el silencio de Feijóo tras la sentencia de Kitchen y lo relaciona con la entrada de la UDEF en Vox."
+     "resumen": "El Gobierno en funciones no se compromete a no indultar a García Ortiz pese a la petición de PP y Vox."
     },
     {
-     "titular": "Un acto lleno de simbolismo y emoción pone fin al funeral de Pasqual Maragall",
-     "url": "https://www.lavanguardia.com/politica/20261217/11710748/acto-lleno-simbolismo-emocion-pone-funeral-pasqual-maragall.html",
+     "titular": "Los seis retos en política exterior tras el relevo en la Moncloa, según el último informe de Elcano",
+     "url": "https://www.lavanguardia.com/politica/20261217/11711111/seis-retos-politica-exterior-relevo-moncloa-ultimo-informe-elcano.html",
      "seccion": "Política",
-     "resumen": "Culmina el funeral de Pasqual Maragall, con una ceremonia laica y sobria, y su despedida en Rupià."
+     "resumen": "Informe del Real Instituto Elcano con seis retos de política exterior para el nuevo Gobierno, entre ellos el primer destino internacional de Feijóo."
     },
     {
-     "titular": "Las cinco lecciones que deja la cumbre del G-20",
-     "url": "https://www.lavanguardia.com/internacional/20261216/11709940/cinco-lecciones-deja-cumbre-g-20.html",
+     "titular": "El BCE prevé que la inflación solo se normalizará a partir del 2029",
+     "url": "https://www.lavanguardia.com/economia/20261217/11711066/bce-vuelve-subir-tipos-cuarto-punto-2-75-pese-descenso-inflacion.html",
+     "seccion": "Economía",
+     "resumen": "El BCE sube los tipos al 2,75% y prevé que la inflación no se normalice hasta 2029."
+    },
+    {
+     "titular": "La Agencia Tributaria sufrió un hackeo de nombres y apellidos a partir de NIF robados",
+     "url": "https://www.lavanguardia.com/economia/20261217/11711240/agencia-tributaria-sufrio-hackeo-nombres-apellidos-partir-nif-robados.html",
+     "seccion": "Economía",
+     "resumen": "La Agencia Tributaria sufre un hackeo de nombres y apellidos a partir de NIF robados, sin acceso a declaraciones ni cuentas."
+    },
+    {
+     "titular": "Illa recibe a Puigdemont este viernes en el Palau de la Generalitat",
+     "url": "https://www.lavanguardia.com/politica/20261217/11711165/illa-recibe-viernes-palau-generalitat-president-carles-puigdemont.html",
+     "seccion": "Política",
+     "resumen": "Illa recibe a Puigdemont en el Palau de la Generalitat tras el pleno del Parlament."
+    },
+    {
+     "titular": "El Congreso de EE.UU. anula el veto de Trump a la ley que obliga a publicar los archivos del caso Epstein",
+     "url": "https://www.lavanguardia.com/internacional/20261217/11710669/trump-veta-sobre-bocina-ley-epstein-obligaba-publicar-archivos-censurados.html",
      "seccion": "Internacional",
-     "resumen": "Las cinco lecciones de la cumbre del G-20, con Trump centrado en Putin y Xi."
-    },
-    {
-     "titular": "El TC avala la retirada de la custodia compartida a los padres acusados de violencia machista",
-     "url": "https://www.lavanguardia.com/vida/20261217/11710882/constitucional-avala-retirada-custodia-compartida-padres-acusados-violencia-machista.html",
-     "seccion": "Sociedad",
-     "resumen": "El TC avala que el juez pueda retirar la custodia compartida en casos de violencia machista, de forma excepcional y motivada."
-    },
-    {
-     "titular": "Una maleta sospechosa obliga a cambiar de juzgado las declaraciones del caso Andic",
-     "url": "https://www.lavanguardia.com/sucesos/20261217/11710727/maleta-sospechosa-obliga-suspender-declaraciones-juzgado-caso-andic.html",
-     "seccion": "Sucesos",
-     "resumen": "Una maleta sospechosa obliga a cambiar de juzgado la declaración de José Creuheras en el caso Andic."
+     "resumen": "El Congreso de EE UU anula el veto de Trump a la ley de publicación de archivos del caso Epstein con apoyo de ambos partidos."
     }
    ]
   }
