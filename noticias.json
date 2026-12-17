@@ -1,79 +1,149 @@
 {
  "fecha": "2026-12-17",
  "franja": "mañana",
- "generada": "2026-12-17T00:16+01:00",
+ "generada": "2026-12-17T12:59+01:00",
  "con_ia": true,
- "resumen_dia": "La Fiscalía Europea pide levantar la inmunidad del eurodiputado de Vox Jorge Buxadé para investigarlo por presuntas irregularidades en contratos. La sentencia del caso Kitchen, con condena a la cúpula de Interior de Rajoy, marca la jornada, junto a la reacción del expresidente. La ONU sigue sin relevo para Guterres tras un nuevo fracaso en la votación del Consejo de Seguridad. El Banco de España pide medidas al sector tras el ciberataque a las tarjetas, mientras Aena confirma otro ciberataque con robo de datos.",
+ "resumen_dia": "La Fiscalía Europea investiga a Jorge Buxadé, eurodiputado de Vox, por un presunto fraude con fondos comunitarios, y la UDEF ha entrado en la sede del partido para buscar documentación. En paralelo, la condena a 12 años de cárcel al exministro Jorge Fernández Díaz en el caso Kitchen centra el debate político, mientras el PP perfila su equipo de gobierno. En Europa, Bruselas ha multado a TikTok con 1.910 millones de euros por su diseño adictivo.",
  "temas_comunes": [
   {
-   "titulo": "Sentencia del caso Kitchen",
-   "resumen": "La Audiencia Nacional condena a la cúpula de Interior del Gobierno de Rajoy en el caso Kitchen. Rajoy declara que respeta el fallo y que el proceso penal no ha terminado, pendiente de recursos.",
+   "titulo": "Investigación a Buxadé en la sede de Vox",
+   "resumen": "La Fiscalía Europea pide levantar la inmunidad de Jorge Buxadé y, con apoyo de la UDEF, entra en la sede de Vox en Madrid para buscar documentación sobre un presunto fraude con fondos del Parlamento Europeo. Se investigan también contratos de asistentes por posible malversación y falsedad documental.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Combina la reacción de Rajoy con piezas explicativas sobre los argumentos jurídicos de la sentencia y una columna que la vincula al regreso del PP al Gobierno.",
+     "enfoque": "Destaca el encuadre político de Buxadé como posible ministrable y el peso que tendría en un futuro Gobierno.",
      "noticias": [
       {
-       "titular": "Rajoy, tras la sentencia del ‘caso Kitchen’: “Respeto las decisiones de los tribunales, me parezcan bien o mal”",
-       "url": "https://elpais.com/espana/2026-12-16/rajoy-tras-la-sentencia-del-caso-kitchen-respeto-las-decisiones-de-los-tribunales-me-parezcan-bien-o-mal.html",
+       "titular": "La Fiscalía Europea envía a la Policía a la sede de Vox en busca de documentación sobre el supuesto fraude del Parlamento Europeo",
+       "url": "https://elpais.com/espana/2026-12-17/la-fiscalia-europea-envia-a-la-policia-a-la-sede-de-vox-en-busca-de-documentacion-sobre-el-supuesto-fraude-del-parlamento-europeo.html",
        "seccion": "España"
       },
       {
-       "titular": "Radiografía paso a paso de la sentencia del ‘caso Kitchen’: claves, detalles y argumentos jurídicos",
-       "url": "https://elpais.com/espana/2026-12-16/radiografia-paso-a-paso-de-la-sentencia-del-caso-kitchen-claves-detalles-y-argumentos-juridicos.html",
-       "seccion": "Operación Kitchen"
+       "titular": "Buxadé, el ‘ministrable’ al que la Fiscalía Europea puede dejar en la cuneta",
+       "url": "https://elpais.com/espana/2026-12-17/buxade-el-ministrable-al-que-la-fiscalia-europea-puede-dejar-en-la-cuneta.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Plantea los interrogantes del caso y si puede afectar a la negociación del futuro ejecutivo, con comparación con el caso Le Pen.",
+     "noticias": [
+      {
+       "titular": "La Udef entra en la sede de Vox en busca de documentación y correos por el supuesto fraude de Buxadé con fondos de la UE que investiga la Fiscalía Europea",
+       "url": "https://www.elmundo.es/espana/2026/12/17/6b239d0be85ece6c3d8b4585.html",
+       "seccion": "UDEF"
       },
       {
-       "titular": "Kitchen, perversión de Estado",
-       "url": "https://elpais.com/opinion/2026-12-16/kitchen-perversion-de-estado.html",
+       "titular": "Todos los interrogantes que abre la investigación a Buxadé: ¿es otro 'caso Le Pen'? ¿afectará al futuro gobierno?",
+       "url": "https://www.elmundo.es/espana/2026/12/17/6b23a15cfdddffb3068b4585.html",
+       "seccion": "Vox"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Recoge la petición de la Fiscalía Europea a la Eurocámara y la actuación de la UDEF en la sede de Vox.",
+     "noticias": [
+      {
+       "titular": "La Fiscalía Europea envía a la UDEF a la sede de Vox tras pedir investigar a Buxadé",
+       "url": "https://www.abc.es/espana/fiscalia-europea-entra-sede-vox-tras-pedir-20261217092513-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Subraya la investigación de varios contratos de asistentes y la vinculación con el PSOE en el momento de la negociación.",
+     "noticias": [
+      {
+       "titular": "La Fiscalía Europea envía a la UDEF a la sede de Vox por el presunto fraude de varios contratos",
+       "url": "https://www.lavanguardia.com/politica/20261217/11710737/fiscalia-europea-envia-udef-sede-vox-presunto-fraude-contratos.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "Buxadé, la cabeza jurídica de Vox que puede ser ministro",
+       "url": "https://www.lavanguardia.com/politica/20261217/11710787/buxade-cabeza-juridica-vox-ministro.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "El PSOE resalta que la UDEF entra en Vox el día en que Feijóo le abre las puertas de la Moncloa",
+       "url": "https://www.lavanguardia.com/politica/20261217/11710818/psoe-resalta-udef-entra-vox-dia-feijoo-le-abre-puertas-moncloa.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Condena a Fernández Díaz en el caso Kitchen",
+   "resumen": "La Audiencia Nacional ha condenado al exministro del Interior Jorge Fernández Díaz a 12 años de prisión por el caso Kitchen. Las reacciones se centran en la responsabilidad política y en el papel de Mariano Rajoy, al que el PP no exigirá que pida perdón.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Enfoca la fiscalía sobre la prisión del exministro, las declaraciones de la abogada de Bárcenas y la figura de Rajoy.",
+     "noticias": [
+      {
+       "titular": "La Fiscalía sopesa no pedir prisión para el exministro del Interior hasta que la sentencia de Kitchen sea firme",
+       "url": "https://elpais.com/espana/2026-12-17/la-fiscalia-sopesa-no-pedir-prision-para-el-exministro-del-interior-hasta-que-la-sentencia-de-kitchen-sea-firme.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "De ‘Gürtel’ a Kitchen: Mariano Rajoy declaró tres veces por la corrupción de su Gobierno y de su partido eludiendo la imputación",
+       "url": "https://elpais.com/espana/2026-12-17/de-gurtel-a-kitchen-mariano-rajoy-declaro-tres-veces-por-la-corrupcion-de-su-gobierno-y-de-su-partido-eludiendo-la-imputacion.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "La abogada de Bárcenas: “Me parece injusto que Cospedal no esté en Kitchen. Tenía más implicación que Fernández Díaz”",
+       "url": "https://elpais.com/espana/2026-12-17/la-abogada-de-barcenas-que-no-este-cospedal-me-parece-injusto-tenia-mas-implicacion-que-fernandez-diaz.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "¿Quién va a asumir las responsabilidades políticas del ‘caso Kitchen’?",
+       "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-17/quien-va-a-asumir-las-responsabilidades-politicas-del-caso-kitchen.html",
+       "seccion": "Podcast"
+      },
+      {
+       "titular": "Lecciones sobre la Kitchen",
+       "url": "https://elpais.com/opinion/2026-12-17/lecciones-sobre-la-kitchen.html",
        "seccion": "Opinión"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Sitúa a Rajoy como testigo y como beneficiario de la operación delictiva que describe la sentencia, y recoge sus palabras sobre responsabilidades políticas.",
+     "enfoque": "Recoge la posición del PP de cerrar filas con Rajoy y la defensa del presidente de la Audiencia Nacional sobre los tiempos de la sentencia.",
      "noticias": [
       {
-       "titular": "Rajoy, testigo en el juicio y telón de fondo en la sentencia de 'Kitchen'",
-       "url": "https://www.elmundo.es/espana/2026/12/16/6b22efa2e4d4d8af348b4591.html",
-       "seccion": "Mariano Rajoy"
+       "titular": "El PP cierra filas con Rajoy y no le exigirá que pida perdón por Kitchen",
+       "url": "https://www.elmundo.es/espana/2026/12/16/6b22dcfce85ecef9368b4581.html",
+       "seccion": "PP"
       },
       {
-       "titular": "Rajoy asegura \"respetar\" la sentencia de la 'operación Kitchen': \"Las responsabilidades políticas se sustanciaron hace unos cuantos años\"",
-       "url": "https://www.elmundo.es/espana/2026/12/16/6b227712e9cf4aaf198b45a6.html",
-       "seccion": "Mariano Rajoy"
+       "titular": "El presidente de la Audiencia Nacional: \"Niego tajantemente que haya habido interés en sacar la sentencia de Kitchen tras las elecciones\"",
+       "url": "https://www.elmundo.es/espana/2026/12/16/6b22dd35e85ece56598b4597.html",
+       "seccion": "Audiencia Nacional"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Destaca la declaración de Rajoy respetando las sentencias y su aviso de que el proceso no ha terminado.",
+     "enfoque": "Destaca las reacciones políticas y mediáticas a la sentencia, con foco en el PSOE.",
      "noticias": [
       {
-       "titular": "Rajoy, tras la condena a Fernández Díaz: «Respeto las sentencias, me parezcan bien o mal»",
-       "url": "https://www.abc.es/espana/rajoy-tras-condena-fernandez-diaz-kitchen-respeto-20261216125227-nt.html",
+       "titular": "Carlos Herrera pone en alerta a las filas del PSOE tras ver su actitud ante la condena del exministro Fernández Díaz",
+       "url": "https://www.abc.es/recreo/carlos-herrera-pone-alerta-filas-psoe-tras-20261217112648-nt.html",
        "seccion": ""
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Recoge la defensa del PP sobre la falta de dudas en la instrucción y la petición del PSOE de imputar a Rajoy y Cospedal.",
+     "enfoque": "Pone el foco en la crítica del PSOE al silencio de Feijóo tras la sentencia.",
      "noticias": [
       {
-       "titular": "Rajoy, sobre la sentencia de Kitchen: “Respeto las decisiones de los tribunales, me parezcan bien o mal”",
-       "url": "https://www.lavanguardia.com/politica/20261216/11709873/pp-defiende-sentencia-kitchen-despeja-vinculo-rajoy-trama.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "El PSOE estudia pedir las imputaciones de Rajoy, Cospedal y el PP tras el fallo del caso Kitchen",
-       "url": "https://www.lavanguardia.com/politica/20261216/11710337/psoe-estudia-pedir-imputaciones-rajoy-cospedal-pp-fallo-caso-kitchen.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "¿Acabará Fernández Díaz en la cárcel?",
-       "url": "https://www.lavanguardia.com/politica/20261216/11710109/acabara-fernandez-diaz-carcel.html",
+       "titular": "El PSOE resalta que la UDEF entra en Vox el día en que Feijóo le abre las puertas de la Moncloa",
+       "url": "https://www.lavanguardia.com/politica/20261217/11710818/psoe-resalta-udef-entra-vox-dia-feijoo-le-abre-puertas-moncloa.html",
        "seccion": "Política"
       }
      ]
@@ -81,77 +151,38 @@
    ]
   },
   {
-   "titulo": "Fiscalía Europea pide levantar inmunidad a Buxadé",
-   "resumen": "La Fiscalía Europea solicita al Parlamento Europeo retirar la inmunidad del eurodiputado de Vox Jorge Buxadé para investigarlo por presuntos fraude y malversación en contratos de asistentes.",
+   "titulo": "Traspaso de poder y equipo de Feijóo",
+   "resumen": "Feijóo prepara su futuro Gobierno y busca ministros entre gestores del PP, condicionado a la entrada de Vox. Los equipos de PP y PSOE se reúnen para el traspaso, con Vox presente en la cita.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Pone el foco en la defensa de Vox, que niega irregularidades y atribuye la petición a una persecución del Gobierno.",
+     "enfoque": "Pone el acento en los nombres que suenan para La Moncloa y en la dependencia de la entrada de Vox en el Gobierno.",
      "noticias": [
       {
-       "titular": "La Fiscalía Europea pide a la Eurocámara que levante la inmunidad de Buxadé para investigarlo por fraude y malversación",
-       "url": "https://elpais.com/espana/2026-12-16/la-fiscalia-europea-pide-a-la-eurocamara-que-levante-la-inmunidad-de-buxade.html",
+       "titular": "Feijóo perfila a Marta Varela y a Alma Ezcurra para La Moncloa y busca ministros entre gestores del PP",
+       "url": "https://elpais.com/espana/2026-12-17/feijoo-perfila-a-marta-varela-y-a-alma-ezcurra-para-la-moncloa-y-busca-ministros-entre-gestores-del-pp.html",
        "seccion": "España"
       }
      ]
     },
     {
-     "medio": "elmundo",
-     "enfoque": "Incluye la confirmación de la presidenta del Parlamento Europeo y la postura de Vox de que los contratos fueron legales.",
-     "noticias": [
-      {
-       "titular": "La Fiscalía Europea pide levantar la inmunidad de Buxadé para ser investigado y Vox responde: \"El último coletazo de persecución del Gobierno de Sánchez\"",
-       "url": "https://www.elmundo.es/espana/2026/12/16/6b22517fe85ece38758b459e.html",
-       "seccion": "Vox"
-      }
-     ]
-    },
-    {
      "medio": "lavanguardia",
-     "enfoque": "Se centra en los contratos de asistentes locales de la formación investigados por la Fiscalía.",
+     "enfoque": "Informa de la primera reunión de los equipos de Feijóo y Sánchez para el traspaso, con la presencia de Vox.",
      "noticias": [
       {
-       "titular": "La Fiscalía Europea pide levantar la inmunidad de Jorge Buxadé",
-       "url": "https://www.lavanguardia.com/politica/20261216/11709798/fiscalia-europea-fraude-pide-levantar-inmunidad-jorge-buxade-vox.html",
+       "titular": "Vox, presente hoy en la primera cita de los equipos de Feijóo y Sánchez para el traspaso",
+       "url": "https://www.lavanguardia.com/politica/20261217/11710473/equipos-feijoo-sanchez-citan-hoy-participacion-vox-traspaso.html",
        "seccion": "Política"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "ONU sin secretario general y con liderazgo interino",
-   "resumen": "Una nueva votación del Consejo de Seguridad para sustituir a Guterres fracasa por vetos cruzados. La organización se encamina a un liderazgo interino antes del 31 de diciembre.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Explica el bloqueo por el veto británico a la candidata emiratí y el de EEUU y Rusia a la costarricense.",
-     "noticias": [
-      {
-       "titular": "La ONU se dirige a un liderazgo interino tras fracasar una nueva votación para sustituir a Guterres",
-       "url": "https://elpais.com/internacional/2026-12-16/la-onu-camina-hacia-un-liderazgo-interino-tras-fracasar-la-undecima-votacion-para-sustituir-a-guterres.html",
-       "seccion": "ONU"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Subraya que sería la primera vez que la ONU tiene un líder interino en su historia.",
-     "noticias": [
-      {
-       "titular": "Reino Unido mantiene su veto a la emiratí Lana Nusseibeh y la ONU se encamina a un líder interino por primera vez en su historia",
-       "url": "https://www.elmundo.es/internacional/2026/12/16/6b230d54fc6c83f3518b45a1.html",
-       "seccion": "internacional"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Pone el acento en que la organización podría quedar sin secretario general al comenzar el año.",
+     "enfoque": "Refleja la futura coalición PP-Vox a través de la figura de Picardo, que se despide de Gibraltar dirigiéndose al próximo Gobierno.",
      "noticias": [
       {
-       "titular": "El bloqueo en el Consejo de Seguridad deja a la ONU al borde de iniciar el año sin secretario general",
-       "url": "https://www.abc.es/internacional/consejo-seguridad-onu-vota-desbloquear-nombramiento-nuevo-20261216225450-nt.html",
+       "titular": "Picardo, el 'indepe' del Peñón que evitó el Brexit: vivir en la UE sin estar en la UE",
+       "url": "https://www.abc.es/espana/fabian-picardo-indepe-penon-esquivo-brexit-vivir-20261217012900-nt.html",
        "seccion": ""
       }
      ]
@@ -159,148 +190,106 @@
    ]
   },
   {
-   "titulo": "Ciberataques a instituciones y datos financieros",
-   "resumen": "El Banco de España exige medidas al sector tras el ciberataque a las tarjetas. Aena confirma un acceso no autorizado con filtración de datos de clientes y matrículas.",
+   "titulo": "Multa de Bruselas a TikTok",
+   "resumen": "La Comisión Europea ha impuesto a TikTok una multa de 1.910 millones de euros por infringir la Ley de Servicios Digitales, al considerar dañino su diseño adictivo para menores y adultos vulnerables.",
    "medios": [
     {
-     "medio": "elpais",
-     "enfoque": "Recoge las seis medidas que el supervisor reclama a las entidades y una oleada de ataques con IA contra agencias de EEUU.",
-     "noticias": [
-      {
-       "titular": "El Banco de España exige seis medidas al sector ante el ciberataque a las tarjetas",
-       "url": "https://elpais.com/economia/2026-12-16/el-banco-de-espana-exige-seis-medidas-al-sector-ante-el-ciberataque-a-las-tarjetas.html",
-       "seccion": "Economía"
-      },
-      {
-       "titular": "La NASA y los Departamentos de Justicia y de Energía, víctimas de una oleada de ciberataques impulsados con IA",
-       "url": "https://elpais.com/us/2026-12-16/la-nasa-y-los-departamentos-de-justicia-y-de-energia-victimas-de-una-oleada-de-ciberataques-impulsados-con-ia.html",
-       "seccion": "Estados Unidos"
-      }
-     ]
-    },
-    {
      "medio": "elmundo",
-     "enfoque": "Refiere la orientación del regulador sobre informar a clientes sin alarma y el hackeo a Aena con datos de salas VIP y parkings.",
+     "enfoque": "Recoge la cita de la Comisión que compara la aplicación con una máquina tragaperras.",
      "noticias": [
       {
-       "titular": "El Banco de España pide una respuesta \"rápida y proporcionada\" a las entidades tras el ciberataque a Redsys",
-       "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/16/6b22ebfce85ece3e188b4570.html",
-       "seccion": "economía"
-      },
-      {
-       "titular": "Aena advierte de que un hackeo a sus datos el pasado 14 de diciembre robó información personal de sus clientes",
-       "url": "https://www.elmundo.es/economia/empresas/2026/12/16/6b22dd6621efa0a3208b4596.html",
-       "seccion": "Aena"
+       "titular": "Bruselas multa con 1.910 millones a TikTok por el daño de su diseño adictivo a menores y adultos vulnerables",
+       "url": "https://www.elmundo.es/economia/2026/12/17/6b23c3dee85ece437a8b457d.html",
+       "seccion": "Tik Tok"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Destaca que el ciberataque a Aena no ha afectado a la operativa de los aeropuertos.",
+     "enfoque": "Destaca que es la mayor sanción de la historia del continente en esta materia.",
      "noticias": [
       {
-       "titular": "Aena informa de un ciberataque: sufrió un acceso no autorizado y la filtración de datos",
-       "url": "https://www.abc.es/economia/aena-informa-ciberataque-sufrio-acceso-autorizado-filtracion-20261216200733-nt.html",
+       "titular": "Europa multa a TikTok con 1.910 millones por el impacto de su diseño adictivo",
+       "url": "https://www.abc.es/tecnologia/europa-multa-tiktok-1910-millones-impacto-diseno-20261217120530-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Accidente ferroviario de Urda y Adamuz",
+   "resumen": "El corredor Madrid-Andalucía reanuda el servicio con el 60% de los trenes previos a la tragedia de Urda. Un primer AVE tras la tragedia sufrió una incidencia técnica en Adamuz.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Describe la avería técnica y la programación de unas 117 circulaciones semanales por parte de Renfe.",
+     "noticias": [
+      {
+       "titular": "Una avería técnica detiene el tren en Adamuz en el regreso de la alta velocidad entre Madrid y Andalucía 51 días después de la tragedia de Urda",
+       "url": "https://www.elmundo.es/economia/2026/12/17/6b22b40fe9cf4ab7348b456e.html",
+       "seccion": "Artículos Daniela Saltos"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Pone el foco en la detención del tren y la tensión vivida por los pasajeros.",
+     "noticias": [
+      {
+       "titular": "El primer AVE Madrid - Sevilla tras Urda sufre una incidencia en Adamuz: “Había tensión”",
+       "url": "https://www.lavanguardia.com/vida/20261217/11710843/primer-ave-madrid-sevilla-accidente-urda-sufre-incidencia-frente-restos-adamuz-habia-tension.html",
+       "seccion": "Sociedad"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Recoge la vuelta a la misma ruta cincuenta días después del choque, con un enfoque narrativo.",
+     "noticias": [
+      {
+       "titular": "La mañana que volvimos a pasar por Urda y Adamuz",
+       "url": "https://www.abc.es/espana/manana-volvimos-pasar-urda-adamuz-20261217110230-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Custodia compartida y violencia de género",
+   "resumen": "El Tribunal Constitucional establece que la custodia compartida no debe excluirse automáticamente en casos de violencia de género; el juez puede acordarla de forma excepcional y motivada. El fallo resuelve un recurso de Vox.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Subraya que el juez puede acordarla de forma excepcional y motivada, y que el recurso partió de Vox.",
+     "noticias": [
+      {
+       "titular": "El Constitucional establece que no es obligatorio excluir la custodia compartida en los casos de violencia de género",
+       "url": "https://www.elmundo.es/espana/2026/12/17/6b23bfe7e85ece6c3d8b4592.html",
+       "seccion": "Custodia compartida"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Enfatiza que el juez puede excluir la guarda compartida con carácter temporal, y que el ponente es Enrique Arnaldo.",
+     "noticias": [
+      {
+       "titular": "El TC rechaza quitar automáticamente la custodia compartida a los padres por maltrato",
+       "url": "https://www.abc.es/sociedad/constitucional-rechaza-quitar-automaticamente-custodia-compartida-padres-20261217120054-nt.html",
        "seccion": ""
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Enfoca la petición del regulador de revisar actuaciones y el ataque a Aena que no afecta a los aeropuertos.",
+     "enfoque": "Lo presenta como un aval a la retirada de la custodia compartida a padres acusados de violencia machista.",
      "noticias": [
       {
-       "titular": "El Banco de España pide al sector que “revisen sus actuaciones” tras el ciberataque a las tarjetas",
-       "url": "https://www.lavanguardia.com/economia/20261216/11710369/banco-espana-pide-sector-revisen-actuaciones-ciberataque-tarjetas.html",
-       "seccion": "Economía"
-      },
-      {
-       "titular": "Aena sufre un ciberataque y asegura que no afecta a la operativa de los aeropuertos",
-       "url": "https://www.lavanguardia.com/economia/20261216/11710390/aena-sufre-ciberataque-asegura-afecta-operativa-aeropuertos.html",
-       "seccion": "Economía"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Hernández de Cos, presidente del BCE",
-   "resumen": "La UE ratifica el nombramiento del español Pablo Hernández de Cos como presidente del BCE, en sustitución de Christine Lagarde. Tomará posesión en febrero.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Lo presenta como una decisión formalizada por el Consejo Europeo.",
-     "noticias": [
-      {
-       "titular": "La UE ratifica a Hernández de Cos como próximo presidente del BCE a partir de febrero",
-       "url": "https://elpais.com/economia/2026-12-16/la-ue-ratifica-a-hernandez-de-cos-como-proximo-presidente-del-bce-a-partir-de-febrero.html",
-       "seccion": "Economía"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Recoge la cita del nuevo presidente sobre el euro y la fecha de toma de posesión.",
-     "noticias": [
-      {
-       "titular": "Pablo Hernández de Cos es ya oficialmente el próximo presidente del BCE: \"El euro está en buenas manos\"",
-       "url": "https://www.elmundo.es/economia/2026/12/16/6b230735fc6c8312718b457c.html",
-       "seccion": "Artículos Daniel Viaña"
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Lo enmarca en la cumbre en la que la UE e India cierran un acuerdo comercial.",
-     "noticias": [
-      {
-       "titular": "La UE e India ratifican “la madre de todos los acuerdos” comerciales",
-       "url": "https://www.lavanguardia.com/economia/20261216/11710328/ue-e-india-ratifican-madre-todos-acuerdos-comerciales.html",
-       "seccion": "Economía"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Despedida a Pasqual Maragall en Barcelona",
-   "resumen": "Más de 8.000 personas pasan por la capilla ardiente de Pasqual Maragall en el Palau de la Generalitat, con el horario ampliado. Asisten dirigentes políticos como Sánchez y Armengol.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Destaca las largas colas y la afluencia de ciudadanos, con una cita de un asistente.",
-     "noticias": [
-      {
-       "titular": "Largas colas para despedir a Pasqual Maragall: “Este gentío es el ejemplo de que no todos los políticos son iguales”",
-       "url": "https://elpais.com/espana/catalunya/2026-12-16/largas-colas-para-despedir-a-pasqual-maragall-en-la-capilla-ardiente-instalada-en-el-palau.html",
-       "seccion": "Cataluña"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Incluye la presencia de Pedro Sánchez y de Armengol y la Infanta Cristina entre los asistentes.",
-     "noticias": [
-      {
-       "titular": "Largas colas en Barcelona para despedir a Pasqual Maragall en el Palau de la Generalitat: \"El mejor alcalde y un gigante de la política\"",
-       "url": "https://www.elmundo.es/cataluna/2026/12/16/6b225d73fc6c836c608b459b.html",
-       "seccion": "Artículos Gerard Melgar"
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Recoge la cifra de asistentes y el homenaje institucional del Ayuntamiento de Barcelona.",
-     "noticias": [
-      {
-       "titular": "Catalunya se vuelca en el último adiós a Pasqual Maragall",
-       "url": "https://www.lavanguardia.com/politica/20261216/11710436/catalunya-vuelca-ultimo-adios-pasqual-maragall.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "Barcelona honra a Maragall, “el alcalde que nos enseñó a pensar en grande y a no resignarnos”",
-       "url": "https://www.lavanguardia.com/local/barcelona/20261216/11710059/pleno-extraordinario-barcelona-honra-maragall-alcalde-leccion-pensar-grande.html",
-       "seccion": "Barcelona"
+       "titular": "El TC avala la retirada de la custodia compartida a los padres acusados de violencia machista",
+       "url": "https://www.lavanguardia.com/vida/20261217/11710882/constitucional-avala-retirada-custodia-compartida-padres-acusados-violencia-machista.html",
+       "seccion": "Sociedad"
       }
      ]
     }
@@ -311,220 +300,196 @@
   {
    "medio": "elpais",
    "nombre": "El País",
-   "resumen": "Abre con la sentencia de Kitchen en varias piezas, incluida la reacción de Rajoy y una columna de opinión. Completa la portada con la ONU, el ciberataque a las tarjetas y la designación de Hernández de Cos en el BCE.",
+   "resumen": "Prioriza la investigación a Buxadé y sus implicaciones para el futuro Gobierno, junto con el caso Kitchen y el papel de Rajoy. Incluye también temas sociales como el estudio del INE sobre uso del tiempo y la detención de Óscar Freire.",
    "noticias": [
     {
-     "titular": "Rajoy, tras la sentencia del ‘caso Kitchen’: “Respeto las decisiones de los tribunales, me parezcan bien o mal”",
-     "url": "https://elpais.com/espana/2026-12-16/rajoy-tras-la-sentencia-del-caso-kitchen-respeto-las-decisiones-de-los-tribunales-me-parezcan-bien-o-mal.html",
+     "titular": "La Fiscalía Europea envía a la Policía a la sede de Vox en busca de documentación sobre el supuesto fraude del Parlamento Europeo",
+     "url": "https://elpais.com/espana/2026-12-17/la-fiscalia-europea-envia-a-la-policia-a-la-sede-de-vox-en-busca-de-documentacion-sobre-el-supuesto-fraude-del-parlamento-europeo.html",
      "seccion": "España",
-     "resumen": "Rajoy respalda a la cúpula de Interior y dice respetar las decisiones judiciales, aunque no las comparta."
+     "resumen": "La Fiscalía Europea ha pedido a la Policía entrar en la sede de Vox para buscar documentos sobre presuntas irregularidades de Buxadé con fondos comunitarios."
     },
     {
-     "titular": "La Fiscalía Europea pide a la Eurocámara que levante la inmunidad de Buxadé para investigarlo por fraude y malversación",
-     "url": "https://elpais.com/espana/2026-12-16/la-fiscalia-europea-pide-a-la-eurocamara-que-levante-la-inmunidad-de-buxade.html",
+     "titular": "La Fiscalía sopesa no pedir prisión para el exministro del Interior hasta que la sentencia de Kitchen sea firme",
+     "url": "https://elpais.com/espana/2026-12-17/la-fiscalia-sopesa-no-pedir-prision-para-el-exministro-del-interior-hasta-que-la-sentencia-de-kitchen-sea-firme.html",
      "seccion": "España",
-     "resumen": "La Fiscalía Europea pide quitar la inmunidad a Buxadé por presunto fraude y malversación; Vox lo atribuye a persecución."
+     "resumen": "La Fiscalía valora no pedir prisión para Fernández Díaz mientras la sentencia de Kitchen no sea firme, según el criterio habitual de Anticorrupción."
     },
     {
-     "titular": "Radiografía paso a paso de la sentencia del ‘caso Kitchen’: claves, detalles y argumentos jurídicos",
-     "url": "https://elpais.com/espana/2026-12-16/radiografia-paso-a-paso-de-la-sentencia-del-caso-kitchen-claves-detalles-y-argumentos-juridicos.html",
-     "seccion": "Operación Kitchen",
-     "resumen": "Guía por los pasajes y fundamentos jurídicos de la sentencia de Kitchen de la Audiencia Nacional."
+     "titular": "De ‘Gürtel’ a Kitchen: Mariano Rajoy declaró tres veces por la corrupción de su Gobierno y de su partido eludiendo la imputación",
+     "url": "https://elpais.com/espana/2026-12-17/de-gurtel-a-kitchen-mariano-rajoy-declaro-tres-veces-por-la-corrupcion-de-su-gobierno-y-de-su-partido-eludiendo-la-imputacion.html",
+     "seccion": "España",
+     "resumen": "Rajoy ha declarado tres veces en las causas de corrupción sin ser imputado, y la sentencia de Kitchen sobrevuela su figura sin señalarle directamente."
     },
     {
-     "titular": "La ONU se dirige a un liderazgo interino tras fracasar una nueva votación para sustituir a Guterres",
-     "url": "https://elpais.com/internacional/2026-12-16/la-onu-camina-hacia-un-liderazgo-interino-tras-fracasar-la-undecima-votacion-para-sustituir-a-guterres.html",
-     "seccion": "ONU",
-     "resumen": "La ONU se encamina a un liderazgo interino por el veto de Reino Unido y el bloqueo de EEUU y Rusia."
+     "titular": "Feijóo perfila a Marta Varela y a Alma Ezcurra para La Moncloa y busca ministros entre gestores del PP",
+     "url": "https://elpais.com/espana/2026-12-17/feijoo-perfila-a-marta-varela-y-a-alma-ezcurra-para-la-moncloa-y-busca-ministros-entre-gestores-del-pp.html",
+     "seccion": "España",
+     "resumen": "Feijóo busca ministros entre gestores del PP y perfila nombres como Marta Varela y Alma Ezcurra, condicionado a si Vox entra en el Gobierno."
     },
     {
-     "titular": "El Banco de España exige seis medidas al sector ante el ciberataque a las tarjetas",
-     "url": "https://elpais.com/economia/2026-12-16/el-banco-de-espana-exige-seis-medidas-al-sector-ante-el-ciberataque-a-las-tarjetas.html",
-     "seccion": "Economía",
-     "resumen": "El Banco de España exige seis medidas al sector por el ciberataque a las tarjetas, incluida la información a clientes."
+     "titular": "Buxadé, el ‘ministrable’ al que la Fiscalía Europea puede dejar en la cuneta",
+     "url": "https://elpais.com/espana/2026-12-17/buxade-el-ministrable-al-que-la-fiscalia-europea-puede-dejar-en-la-cuneta.html",
+     "seccion": "España",
+     "resumen": "Perfil de Buxadé, dirigente de Vox con peso intelectual, que podría verse afectado por la investigación europea."
     },
     {
-     "titular": "La NASA y los Departamentos de Justicia y de Energía, víctimas de una oleada de ciberataques impulsados con IA",
-     "url": "https://elpais.com/us/2026-12-16/la-nasa-y-los-departamentos-de-justicia-y-de-energia-victimas-de-una-oleada-de-ciberataques-impulsados-con-ia.html",
-     "seccion": "Estados Unidos",
-     "resumen": "Varias agencias estadounidenses, como la NASA, sufren ciberataques impulsados con IA que exponen datos y credenciales."
+     "titular": "Detenido el exciclista Óscar Freire por agredir a su exmujer y a otra persona",
+     "url": "https://elpais.com/sociedad/2026-12-17/detenido-el-exciclista-oscar-freire-por-agredir-a-su-exmujer-y-a-otra-persona.html",
+     "seccion": "Violencia género",
+     "resumen": "Detenido el exciclista Óscar Freire por presuntas agresiones a su exmujer y a otra persona, tras una condena previa por vejaciones."
     },
     {
-     "titular": "La UE ratifica a Hernández de Cos como próximo presidente del BCE a partir de febrero",
-     "url": "https://elpais.com/economia/2026-12-16/la-ue-ratifica-a-hernandez-de-cos-como-proximo-presidente-del-bce-a-partir-de-febrero.html",
-     "seccion": "Economía",
-     "resumen": "La UE ratifica a Hernández de Cos como próximo presidente del BCE, que sustituirá a Lagarde desde febrero."
-    },
-    {
-     "titular": "Kitchen, perversión de Estado",
-     "url": "https://elpais.com/opinion/2026-12-16/kitchen-perversion-de-estado.html",
-     "seccion": "Opinión",
-     "resumen": "Columna que vincula la condena de Kitchen con la vuelta del PP al Gobierno."
+     "titular": "¿Cómo es nuestro día? El mayor estudio en 15 años revela a qué dedicamos nuestra vida minuto a minuto",
+     "url": "https://elpais.com/sociedad/2026-12-17/el-dia-a-dia-de-espanoles-y-espanolas-minuto-a-minuto-lo-que-revelan-los-datos-del-mayor-estudio-en-15-anos-sobre-nuestra-vida.html",
+     "seccion": "Sociedad",
+     "resumen": "Una encuesta del INE sobre uso del tiempo muestra las diferencias de dedicación diaria por sexo y edad."
     }
    ]
   },
   {
    "medio": "elmundo",
    "nombre": "El Mundo",
-   "resumen": "Pone el foco en el caso Kitchen desde la perspectiva de Rajoy y en la política nacional. Incluye también la crisis internacional en Oriente Medio y la ONU.",
+   "resumen": "Pone el foco en la investigación a Buxadé y en la reacción del PP al caso Kitchen, además de la huelga educativa en Madrid. Incluye también el accidente de Urda y la multa a TikTok.",
    "noticias": [
     {
-     "titular": "Rajoy, testigo en el juicio y telón de fondo en la sentencia de 'Kitchen'",
-     "url": "https://www.elmundo.es/espana/2026/12/16/6b22efa2e4d4d8af348b4591.html",
-     "seccion": "Mariano Rajoy",
-     "resumen": "Rajoy figura en la sentencia de Kitchen como beneficiario de la operación, y declaró como testigo."
+     "titular": "La Udef entra en la sede de Vox en busca de documentación y correos por el supuesto fraude de Buxadé con fondos de la UE que investiga la Fiscalía Europea",
+     "url": "https://www.elmundo.es/espana/2026/12/17/6b239d0be85ece6c3d8b4585.html",
+     "seccion": "UDEF",
+     "resumen": "La UDEF entra en la sede de Vox para buscar documentos y correos sobre el presunto fraude de Buxadé con fondos europeos."
     },
     {
-     "titular": "Rajoy asegura \"respetar\" la sentencia de la 'operación Kitchen': \"Las responsabilidades políticas se sustanciaron hace unos cuantos años\"",
-     "url": "https://www.elmundo.es/espana/2026/12/16/6b227712e9cf4aaf198b45a6.html",
-     "seccion": "Mariano Rajoy",
-     "resumen": "Rajoy afirma respetar el fallo y señala que la Justicia debe resolver todavía los recursos."
-    },
-    {
-     "titular": "La Fiscalía Europea pide levantar la inmunidad de Buxadé para ser investigado y Vox responde: \"El último coletazo de persecución del Gobierno de Sánchez\"",
-     "url": "https://www.elmundo.es/espana/2026/12/16/6b22517fe85ece38758b459e.html",
+     "titular": "Todos los interrogantes que abre la investigación a Buxadé: ¿es otro 'caso Le Pen'? ¿afectará al futuro gobierno?",
+     "url": "https://www.elmundo.es/espana/2026/12/17/6b23a15cfdddffb3068b4585.html",
      "seccion": "Vox",
-     "resumen": "Fiscalía Europea pide levantar la inmunidad de Buxadé; Vox denuncia persecución y defiende la legalidad de los contratos."
+     "resumen": "Análisis de las consecuencias de la investigación a Buxadé para la negociación del futuro Gobierno."
     },
     {
-     "titular": "Las 12 horas de terror a bordo de un buque cisterna atacado dos veces por Irán",
-     "url": "https://www.elmundo.es/internacional/2026/12/15/6b21607ffc6c83083a8b45a9.html",
-     "seccion": "Irán",
-     "resumen": "Relato de los ataques con misiles a un buque cisterna en el Golfo atribuidos a Irán."
+     "titular": "El PP cierra filas con Rajoy y no le exigirá que pida perdón por Kitchen",
+     "url": "https://www.elmundo.es/espana/2026/12/16/6b22dcfce85ecef9368b4581.html",
+     "seccion": "PP",
+     "resumen": "El PP no exigirá a Rajoy que pida perdón por el caso Kitchen y sitúa el asunto en el pasado."
     },
     {
-     "titular": "Reino Unido mantiene su veto a la emiratí Lana Nusseibeh y la ONU se encamina a un líder interino por primera vez en su historia",
-     "url": "https://www.elmundo.es/internacional/2026/12/16/6b230d54fc6c83f3518b45a1.html",
-     "seccion": "internacional",
-     "resumen": "Reino Unido mantiene el veto a la candidata emiratí y la ONU se encamina a un líder interino."
+     "titular": "El presidente de la Audiencia Nacional: \"Niego tajantemente que haya habido interés en sacar la sentencia de Kitchen tras las elecciones\"",
+     "url": "https://www.elmundo.es/espana/2026/12/16/6b22dd35e85ece56598b4597.html",
+     "seccion": "Audiencia Nacional",
+     "resumen": "El presidente de la Audiencia Nacional niega que la sentencia de Kitchen se haya retrasado por las elecciones."
     },
     {
-     "titular": "Un ataque del ejército israelí alcanza una posición de la ONU en Siria y mata a cuatro cascos azules",
-     "url": "https://www.elmundo.es/internacional/2026/12/16/6b22b838e9cf4ad2558b457c.html",
-     "seccion": "ONU",
-     "resumen": "Un proyectil israelí impacta por error en una posición de la ONU en Siria y mata a cuatro cascos azules."
+     "titular": "Ayuso y los docentes se enrocan en la huelga más larga: amenazas de no corregir la Selectividad, fugas de alumnos a la concertada y reclamaciones 'imposibles'",
+     "url": "https://www.elmundo.es/madrid/2026/12/16/6b22e6a4fc6c835b348b45c2.html",
+     "seccion": "Artículos Olga R. Sanmartín",
+     "resumen": "La huelga docente en Madrid se prolonga sin acuerdo entre el Gobierno regional y los sindicatos, con amenazas de no corregir la Selectividad."
     },
     {
-     "titular": "El Banco de España pide una respuesta \"rápida y proporcionada\" a las entidades tras el ciberataque a Redsys",
-     "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/16/6b22ebfce85ece3e188b4570.html",
-     "seccion": "economía",
-     "resumen": "El Banco de España pide respuesta rápida y proporcionada a las entidades tras el ciberataque a Redsys."
+     "titular": "Bruselas multa con 1.910 millones a TikTok por el daño de su diseño adictivo a menores y adultos vulnerables",
+     "url": "https://www.elmundo.es/economia/2026/12/17/6b23c3dee85ece437a8b457d.html",
+     "seccion": "Tik Tok",
+     "resumen": "La Comisión Europea multa a TikTok con 1.910 millones por el diseño adictivo de la plataforma."
     },
     {
-     "titular": "Aena advierte de que un hackeo a sus datos el pasado 14 de diciembre robó información personal de sus clientes",
-     "url": "https://www.elmundo.es/economia/empresas/2026/12/16/6b22dd6621efa0a3208b4596.html",
-     "seccion": "Aena",
-     "resumen": "Aena confirma que un hackeo robó datos identificativos de clientes de salas VIP y parking, incluidas matrículas."
+     "titular": "Una avería técnica detiene el tren en Adamuz en el regreso de la alta velocidad entre Madrid y Andalucía 51 días después de la tragedia de Urda",
+     "url": "https://www.elmundo.es/economia/2026/12/17/6b22b40fe9cf4ab7348b456e.html",
+     "seccion": "Artículos Daniela Saltos",
+     "resumen": "Una avería técnica detiene un tren de alta velocidad en Adamuz, en la vuelta del servicio tras la tragedia de Urda."
     }
    ]
   },
   {
    "medio": "abc",
    "nombre": "ABC",
-   "resumen": "Combina la política y la actualidad judicial con temas de sociedad y deporte. Incluye también varias recetas de Navidad en la portada.",
+   "resumen": "Combina la información sobre Vox y la Fiscalía Europea con temas de sociedad y servicio, como la natalidad y la custodia compartida. Dedica espacio también a figuras públicas y a la Lotería de Navidad.",
    "noticias": [
     {
-     "titular": "El bloqueo en el Consejo de Seguridad deja a la ONU al borde de iniciar el año sin secretario general",
-     "url": "https://www.abc.es/internacional/consejo-seguridad-onu-vota-desbloquear-nombramiento-nuevo-20261216225450-nt.html",
+     "titular": "La Fiscalía Europea envía a la UDEF a la sede de Vox tras pedir investigar a Buxadé",
+     "url": "https://www.abc.es/espana/fiscalia-europea-entra-sede-vox-tras-pedir-20261217092513-nt.html",
      "seccion": "",
-     "resumen": "La votación para elegir sucesor de Guterres vuelve a fracasar y la ONU podría empezar el año sin secretario general."
+     "resumen": "La Fiscalía Europea ha pedido levantar la inmunidad de Buxadé y, con la UDEF, realiza diligencias en la sede de Vox en Madrid."
     },
     {
-     "titular": "Rajoy, tras la condena a Fernández Díaz: «Respeto las sentencias, me parezcan bien o mal»",
-     "url": "https://www.abc.es/espana/rajoy-tras-condena-fernandez-diaz-kitchen-respeto-20261216125227-nt.html",
+     "titular": "Carlos Herrera pone en alerta a las filas del PSOE tras ver su actitud ante la condena del exministro Fernández Díaz",
+     "url": "https://www.abc.es/recreo/carlos-herrera-pone-alerta-filas-psoe-tras-20261217112648-nt.html",
      "seccion": "",
-     "resumen": "Rajoy respeta la condena a Fernández Díaz en el caso Kitchen y dice que el proceso penal no ha terminado."
+     "resumen": "La condena a 12 años y 3 meses a Fernández Díaz y Martínez por el caso Kitchen provoca reacciones políticas y mediáticas."
     },
     {
-     "titular": "Los socios de Colau le exigen «no repetir la experiencia de Sumar» para quedarse en la coalición",
-     "url": "https://www.abc.es/espana/socios-colau-exigen-repetir-experiencia-sumar-quedarse-20261216011714-nt.html",
+     "titular": "Europa multa a TikTok con 1.910 millones por el impacto de su diseño adictivo",
+     "url": "https://www.abc.es/tecnologia/europa-multa-tiktok-1910-millones-impacto-diseno-20261217120530-nt.html",
      "seccion": "",
-     "resumen": "Los socios del Frente Amplio de Ada Colau piden no repetir la experiencia de Sumar para seguir en la coalición."
+     "resumen": "La Comisión Europea multa a TikTok con 1.910 millones de euros por su diseño adictivo, la mayor sanción de este tipo en Europa."
     },
     {
-     "titular": "Aena informa de un ciberataque: sufrió un acceso no autorizado y la filtración de datos",
-     "url": "https://www.abc.es/economia/aena-informa-ciberataque-sufrio-acceso-autorizado-filtracion-20261216200733-nt.html",
+     "titular": "Picardo, el 'indepe' del Peñón que evitó el Brexit: vivir en la UE sin estar en la UE",
+     "url": "https://www.abc.es/espana/fabian-picardo-indepe-penon-esquivo-brexit-vivir-20261217012900-nt.html",
      "seccion": "",
-     "resumen": "Aena sufre un acceso no autorizado con filtración de información de repositorios; no afecta a la operativa aeroportuaria."
+     "resumen": "Fabian Picardo deja el Gobierno de Gibraltar y lanza una advertencia al futuro Gobierno de coalición PP-Vox."
     },
     {
-     "titular": "Repsol y Venezuela alcanzan un nuevo acuerdo petrolero en plena tensión con Delcy Rodríguez por las sanciones",
-     "url": "https://www.abc.es/economia/repsol-recupera-normalidad-negocio-petrolero-venezuela-tras-20261217193435-nt.html",
+     "titular": "El Papa León XIV recibirá a Juan Carlos I este sábado en audiencia privada",
+     "url": "https://www.abc.es/espana/papa-leon-xiv-recibira-juan-carlos-sabado-20261217114139-nt.html",
      "seccion": "",
-     "resumen": "Repsol firma un nuevo acuerdo petrolero en Venezuela en medio de tensiones por las sanciones."
+     "resumen": "El Papa León XIV recibirá en audiencia privada a Juan Carlos I, primer encuentro con un Papa desde su abdicación."
     },
     {
-     "titular": "La revista 'Nature' se retracta y retira la investigación que ocultó la muerte de una niña tras un tratamiento de edición génica",
-     "url": "https://www.abc.es/salud/revista-nature-retracta-retira-investigacion-oculto-muerte-20261216204244-nt.html",
+     "titular": "Una de cada cinco mujeres alcanza el final de su vida fértil sin haber tenido hijos",
+     "url": "https://www.abc.es/sociedad/cinco-mujeres-alcanza-final-vida-fertil-haber-20261217120618-nt.html",
      "seccion": "",
-     "resumen": "Nature se retracta de un estudio de terapia genética que ocultó la muerte de una niña en un ensayo."
+     "resumen": "Un 21,2% de las mujeres de 45 años o más en 2025 no ha tenido hijos, según datos de natalidad."
     },
     {
-     "titular": "Telefónica reorganiza el negocio en España y aparta a Ocaña de una comisión clave",
-     "url": "https://www.abc.es/economia/telefonica-reorganiza-negocio-espana-aparta-ocana-comision-20261216174501-nt.html",
+     "titular": "El TC rechaza quitar automáticamente la custodia compartida a los padres por maltrato",
+     "url": "https://www.abc.es/sociedad/constitucional-rechaza-quitar-automaticamente-custodia-compartida-padres-20261217120054-nt.html",
      "seccion": "",
-     "resumen": "Telefónica aparta al consejero de la SEPI Carlos Ocaña de la comisión de Nombramientos y Retribuciones."
-    },
-    {
-     "titular": "17 meses, 170 operarios y 2.000 pilotes: el túnel de la Castellana abre este jueves para meter bajo tierra 90.000 coches al día",
-     "url": "https://www.abc.es/espana/madrid/tunel-castellana-norte-abre-jueves-tras-meses-20261216182038-nt.html",
-     "seccion": "",
-     "resumen": "El túnel de la Castellana abrirá al tráfico tras 17 meses de obras, con capacidad para 90.000 coches diarios."
+     "resumen": "El Tribunal Constitucional rechaza que la custodia compartida se retire automáticamente en casos de maltrato."
     }
    ]
   },
   {
    "medio": "lavanguardia",
    "nombre": "La Vanguardia",
-   "resumen": "Dedica gran parte de la portada a la despedida de Pasqual Maragall y a sus homenajes en Cataluña. Completa con la política judicial, la UE y la actualidad internacional.",
+   "resumen": "Destaca la investigación a Vox y el traspaso de poder entre PP y PSOE, junto con el funeral de Pasqual Maragall. Incluye también la cumbre del G-20 y sucesos como el caso Andic.",
    "noticias": [
     {
-     "titular": "Catalunya se vuelca en el último adiós a Pasqual Maragall",
-     "url": "https://www.lavanguardia.com/politica/20261216/11710436/catalunya-vuelca-ultimo-adios-pasqual-maragall.html",
+     "titular": "La Fiscalía Europea envía a la UDEF a la sede de Vox por el presunto fraude de varios contratos",
+     "url": "https://www.lavanguardia.com/politica/20261217/11710737/fiscalia-europea-envia-udef-sede-vox-presunto-fraude-contratos.html",
      "seccion": "Política",
-     "resumen": "Más de 8.000 personas despiden a Maragall en la capilla ardiente del Palau de la Generalitat."
+     "resumen": "La Fiscalía Europea envía a la UDEF a la sede de Vox y pide investigar varios contratos de asistentes por posible malversación."
     },
     {
-     "titular": "Rajoy, sobre la sentencia de Kitchen: “Respeto las decisiones de los tribunales, me parezcan bien o mal”",
-     "url": "https://www.lavanguardia.com/politica/20261216/11709873/pp-defiende-sentencia-kitchen-despeja-vinculo-rajoy-trama.html",
+     "titular": "Vox, presente hoy en la primera cita de los equipos de Feijóo y Sánchez para el traspaso",
+     "url": "https://www.lavanguardia.com/politica/20261217/11710473/equipos-feijoo-sanchez-citan-hoy-participacion-vox-traspaso.html",
      "seccion": "Política",
-     "resumen": "El PP sostiene que la instrucción de Kitchen no encontró dudas sobre Rajoy, tras la sentencia."
+     "resumen": "Los equipos de Feijóo y Sánchez inician el traspaso de poder con la participación de Vox."
     },
     {
-     "titular": "El PSOE estudia pedir las imputaciones de Rajoy, Cospedal y el PP tras el fallo del caso Kitchen",
-     "url": "https://www.lavanguardia.com/politica/20261216/11710337/psoe-estudia-pedir-imputaciones-rajoy-cospedal-pp-fallo-caso-kitchen.html",
+     "titular": "El PSOE resalta que la UDEF entra en Vox el día en que Feijóo le abre las puertas de la Moncloa",
+     "url": "https://www.lavanguardia.com/politica/20261217/11710818/psoe-resalta-udef-entra-vox-dia-feijoo-le-abre-puertas-moncloa.html",
      "seccion": "Política",
-     "resumen": "El PSOE estudia pedir la imputación de Rajoy, Cospedal y el PP por la sentencia de Kitchen."
+     "resumen": "El PSOE critica el silencio de Feijóo tras la sentencia de Kitchen y lo relaciona con la entrada de la UDEF en Vox."
     },
     {
-     "titular": "¿Acabará Fernández Díaz en la cárcel?",
-     "url": "https://www.lavanguardia.com/politica/20261216/11710109/acabara-fernandez-diaz-carcel.html",
+     "titular": "Un acto lleno de simbolismo y emoción pone fin al funeral de Pasqual Maragall",
+     "url": "https://www.lavanguardia.com/politica/20261217/11710748/acto-lleno-simbolismo-emocion-pone-funeral-pasqual-maragall.html",
      "seccion": "Política",
-     "resumen": "La Audiencia Nacional debe decidir si envía a prisión preventiva a Fernández Díaz, a petición del PSOE."
+     "resumen": "Culmina el funeral de Pasqual Maragall, con una ceremonia laica y sobria, y su despedida en Rupià."
     },
     {
-     "titular": "La Fiscalía Europea pide levantar la inmunidad de Jorge Buxadé",
-     "url": "https://www.lavanguardia.com/politica/20261216/11709798/fiscalia-europea-fraude-pide-levantar-inmunidad-jorge-buxade-vox.html",
-     "seccion": "Política",
-     "resumen": "La Fiscalía Europea pide quitar la inmunidad a Buxadé para investigar contratos de asistentes de Vox."
-    },
-    {
-     "titular": "Israel mata “por error” a cuatro cascos azules de la ONU durante un operativo en Siria",
-     "url": "https://www.lavanguardia.com/internacional/20261216/11710261/israel-mata-error-dos-cascos-azules-onu-operativo-siria-ocupa.html",
+     "titular": "Las cinco lecciones que deja la cumbre del G-20",
+     "url": "https://www.lavanguardia.com/internacional/20261216/11709940/cinco-lecciones-deja-cumbre-g-20.html",
      "seccion": "Internacional",
-     "resumen": "Israel mata por error a cuatro cascos azules de la ONU en Siria durante una operación militar."
+     "resumen": "Las cinco lecciones de la cumbre del G-20, con Trump centrado en Putin y Xi."
     },
     {
-     "titular": "El Banco de España pide al sector que “revisen sus actuaciones” tras el ciberataque a las tarjetas",
-     "url": "https://www.lavanguardia.com/economia/20261216/11710369/banco-espana-pide-sector-revisen-actuaciones-ciberataque-tarjetas.html",
-     "seccion": "Economía",
-     "resumen": "El Banco de España pide revisar actuaciones y respuesta rápida tras el ciberataque a las tarjetas."
+     "titular": "El TC avala la retirada de la custodia compartida a los padres acusados de violencia machista",
+     "url": "https://www.lavanguardia.com/vida/20261217/11710882/constitucional-avala-retirada-custodia-compartida-padres-acusados-violencia-machista.html",
+     "seccion": "Sociedad",
+     "resumen": "El TC avala que el juez pueda retirar la custodia compartida en casos de violencia machista, de forma excepcional y motivada."
     },
     {
-     "titular": "La UE e India ratifican “la madre de todos los acuerdos” comerciales",
-     "url": "https://www.lavanguardia.com/economia/20261216/11710328/ue-e-india-ratifican-madre-todos-acuerdos-comerciales.html",
-     "seccion": "Economía",
-     "resumen": "La UE ratifica a Hernández de Cos como presidente del BCE, en la misma cumbre que el acuerdo comercial con India."
+     "titular": "Una maleta sospechosa obliga a cambiar de juzgado las declaraciones del caso Andic",
+     "url": "https://www.lavanguardia.com/sucesos/20261217/11710727/maleta-sospechosa-obliga-suspender-declaraciones-juzgado-caso-andic.html",
+     "seccion": "Sucesos",
+     "resumen": "Una maleta sospechosa obliga a cambiar de juzgado la declaración de José Creuheras en el caso Andic."
     }
    ]
   }
