@@ -1,17 +1,195 @@
 {
  "fecha": "2026-12-18",
- "franja": "mañana",
- "generada": "2026-12-18T12:41+01:00",
+ "franja": "tarde",
+ "generada": "2026-12-18T21:52+01:00",
  "con_ia": true,
- "resumen_dia": "Puigdemont renuncia a su acta de diputado en el Parlament, mientras las negociaciones entre PP y Vox y las investigaciones sobre Vox (fondos europeos y contratos de un diputado) centran buena parte de la agenda. En economía, el Banco de España revisa previsiones de inflación, paro y déficit, y Mercadona anuncia una subida salarial de 1.300 millones. En el ámbito internacional destacan el nuevo ataque al puente de Crimea y la regulación de Nueva York sobre el reparto de Amazon.",
+ "resumen_dia": "El Gobierno en funciones entregó a PP y Vox 2.200 páginas de documentación solicitada, mientras la investigación sobre financiación irregular afecta a Vox y al partido de Alvise Pérez. Carles Puigdemont renunció a su acta de diputado en el Parlament y Óscar Freire ingresó en prisión por presunta agresión machista. En el ámbito internacional destacan el ataque ucraniano al puente de Crimea y el rearme de Japón.",
  "temas_comunes": [
   {
-   "titulo": "Puigdemont renuncia a su escaño en el Parlament",
-   "resumen": "El expresidente de la Generalitat deja su acta de diputado en el Parlament y declara que no volverá al puesto. Albert Batet también renuncia a su escaño en el mismo pleno.",
+   "titulo": "Documentación del Gobierno enviada a PP y Vox",
+   "resumen": "El Ejecutivo en funciones remitió al PP y a Vox unas 2.200 páginas con informes y datos que habían solicitado, entre ellos sobre Gibraltar, Ceuta y el marco financiero europeo.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Destaca la frase de Puigdemont sobre necesitar más calle que escaño y el hecho de que retoma el cargo de forma fugaz.",
+     "enfoque": "Destaca el contenido de los textos, citando el marco financiero plurianual europeo, Gibraltar y Ceuta.",
+     "noticias": [
+      {
+       "titular": "El Gobierno envía a PP y Vox documentación con 2.200 páginas de datos e informes que solicitaron",
+       "url": "https://elpais.com/espana/2026-12-18/el-gobierno-envia-a-pp-y-vox-la-documentacion-2200-paginas-de-datos-e-informes-que-solicitaron.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Subraya que el envío no aclara si el Gobierno indultará al exfiscal general García Ortiz.",
+     "noticias": [
+      {
+       "titular": "El Gobierno envía 2.200 páginas de información al PP pero no les desvela si indulta o no este lunes al ex fiscal general",
+       "url": "https://www.elmundo.es/espana/2026/12/18/6b25726fe9cf4a52798b4587.html",
+       "seccion": "Artículos Raúl Piña"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Subraya que el Gobierno respondió a la reclamación de Feijóo tras una reunión fallida de las delegaciones.",
+     "noticias": [
+      {
+       "titular": "El Gobierno envía al PP y Vox 2.200 páginas con información sobre Gibraltar, Ceuta y otros asuntos que reclamó Feijóo",
+       "url": "https://www.abc.es/espana/moncloa-envia-pp-vox-2200-folios-informacion-20261218190620-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Investigaciones que afectan a Vox",
+   "resumen": "La Fiscalía Europea investiga a un diputado y exjefe de la oficina técnica de Vox por contratación con fondos europeos, y otro diputado del partido reconoce cobrar de la Eurocámara por trabajos para su delegación en Bruselas.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Centra el foco en la Fiscalía Europea y en el bloqueo de la UDEF por el aforamiento del asesor.",
+     "noticias": [
+      {
+       "titular": "La Fiscalía Europea investiga a un diputado y exjefe de la Oficina Técnica de Vox",
+       "url": "https://elpais.com/espana/2026-12-18/la-fiscalia-europea-investiga-a-un-diputado-y-exjefe-de-la-oficina-tecnica-de-vox.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Indica que la Fiscalía pedirá al Congreso autorización para investigar a un diputado nacional y que la UDEF conserva copia de sus correos.",
+     "noticias": [
+      {
+       "titular": "La Fiscalía Europea pedirá al Congreso autorización para investigar también a un diputado nacional de Vox por su contratación con fondos de la UE",
+       "url": "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html",
+       "seccion": "Vox"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Recoge la defensa de Vox sobre la legalidad de los pagos de la Eurocámara a un diputado.",
+     "noticias": [
+      {
+       "titular": "Vox reconoce que un diputado suyo también cobra de los fondos de la Eurocámara",
+       "url": "https://www.abc.es/espana/vox-defiende-legalidad-trabajo-jose-maria-sanchez-20261218130126-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Financiación ilegal del partido de Alvise Pérez",
+   "resumen": "La Policía detuvo a tres empresarios por presunta financiación ilegal de la campaña europea con la que SALF logró tres escaños, con 180.713 euros bajo sospecha según un informe enviado al Supremo.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Aporta la cifra de 180.713 euros recogida en el informe policial enviado al Supremo.",
+     "noticias": [
+      {
+       "titular": "Detenidos tres empresarios por la presunta financiación ilegal del partido de Alvise Pérez",
+       "url": "https://elpais.com/espana/2026-12-18/la-policia-detiene-a-tres-personas-en-una-operacion-contra-el-partido-de-alvise-perez-por-financiacion-ilegal.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Presenta la detención como parte de una operación que sigue abierta.",
+     "noticias": [
+      {
+       "titular": "La Policía Nacional detiene a tres personas por financiación ilegal del partido de Alvise Pérez",
+       "url": "https://www.lavanguardia.com/politica/20261218/11711991/policia-nacional-detiene-tres-personas-financiacion-ilegal-partido-alvise-perez.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Hijas de Zapatero y caso Plus Ultra",
+   "resumen": "Las hijas del expresidente entregaron al juez 127 facturas por un millón de euros en ingresos vinculados a empresas del caso Plus Ultra.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Señala que las facturas pretenden justificar ingresos y cita los contratos con dos empresas clave del caso.",
+     "noticias": [
+      {
+       "titular": "Las hijas de Zapatero entregan al juez 127 facturas para justificar ingresos por un millón de euros",
+       "url": "https://elpais.com/espana/2026-12-18/las-hijas-de-zapatero-entregan-al-juez-127-facturas-para-justificar-ingresos-por-un-millon-de-euros.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Indica el importe de un millón en cinco años por diseños para las empresas investigadas.",
+     "noticias": [
+      {
+       "titular": "Las hijas de Zapatero envían al juez facturas por un millón de euros en 5 años por los diseños de las empresas del 'Caso Plus Ultra'",
+       "url": "https://www.elmundo.es/espana/2026/12/18/6b255a94e4d4d8b2118b4579.html",
+       "seccion": "José Luis Rodríguez Zapatero"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Óscar Freire en prisión por agresión machista",
+   "resumen": "El exciclista y triple campeón del mundo fue encarcelado tras ser detenido por agredir a su exmujer y a la actual pareja de ella; la víctima sostiene que intentó estrangularla.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Recoge la versión de la abogada de la víctima, que afirma un intento de estrangulamiento.",
+     "noticias": [
+      {
+       "titular": "Prisión para el exciclista Óscar Freire tras ser detenido por agredir a su exmujer y a la actual pareja de ella",
+       "url": "https://elpais.com/sociedad/2026-12-18/prision-para-el-exciclista-oscar-freire-tras-ser-detenido-por-agredir-a-su-mujer-y-a-otro-hombre.html",
+       "seccion": "Sociedad"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Precisa que la medida se acordó tras declarar los tres implicados en el juzgado.",
+     "noticias": [
+      {
+       "titular": "Prisión para Óscar Freire tras ser detenido por agredir a su ex mujer y a la actual pareja de ésta",
+       "url": "https://www.elmundo.es/deportes/ciclismo/2026/12/18/6b252b37e9cf4a30158b458c.html",
+       "seccion": "Sucesos"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Incluye la versión del acusado, que sostiene que fue él el agredido, y las consecuencias en Cantabria y Torrelavega.",
+     "noticias": [
+      {
+       "titular": "Prisión para Óscar Freire acusado de violencia machista",
+       "url": "https://www.lavanguardia.com/deportes/ciclismo/20261218/11712102/prision-oscar-freire-violencia-machista.html",
+       "seccion": "Ciclismo"
+      },
+      {
+       "titular": "Cantabria y Torrelavega bajan del pedestal a Freire: le retiran la calle y el polideportivo y dejará de ser Hijo Predilecto",
+       "url": "https://www.lavanguardia.com/deportes/ciclismo/20261218/11712184/cantabria-torrelavega-bajan-pedestal-freire-queda-calle-polideportivo-dejara-hijo-predilecto.html",
+       "seccion": "Ciclismo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Puigdemont renuncia a su acta de diputado",
+   "resumen": "El expresidente catalán dejó su escaño en el Parlament, en el mismo pleno en el que Albert Batet también renunció a su acta.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Recoge su frase de que necesita más calle que escaño y que no volverá al Parlament.",
      "noticias": [
       {
        "titular": "Carles Puigdemont renuncia a su acta de diputado: “Necesito más calle que escaño”",
@@ -22,7 +200,7 @@
     },
     {
      "medio": "elmundo",
-     "enfoque": "Subraya el inicio de una etapa de reflexión del líder de Junts para gestar una alternativa nacional.",
+     "enfoque": "Enfatiza su etapa de reflexión para gestar una alternativa nacional.",
      "noticias": [
       {
        "titular": "Puigdemont deja su acta de diputado y abandona el Parlament",
@@ -32,22 +210,11 @@
      ]
     },
     {
-     "medio": "abc",
-     "enfoque": "Enmarca la renuncia como una vía para reconstruir el proyecto independentista tras el proceso de reinmersión.",
-     "noticias": [
-      {
-       "titular": "Puigdemont renuncia a su escaño para centrarse en «reconstruir la alternativa» independentista",
-       "url": "https://www.abc.es/espana/cataluna/puigdemont-renuncia-escano-diputado-parlament-20261218091851-nt.html",
-       "seccion": ""
-      }
-     ]
-    },
-    {
      "medio": "lavanguardia",
-     "enfoque": "Añade la renuncia de Albert Batet y el primer pleno presencial de Puigdemont desde 2017.",
+     "enfoque": "Incluye la renuncia de Albert Batet y la posterior reunión de Illa con Puigdemont.",
      "noticias": [
       {
-       "titular": "Puigdemont renuncia al acta en el Parlament: “En esta etapa me conviene más calle que escaño”",
+       "titular": "Puigdemont renuncia al acta en el Parlament: “Me conviene más calle que escaño”",
        "url": "https://www.lavanguardia.com/politica/20261218/11711696/puigdemont-renuncia-escano-parlament.html",
        "seccion": "Política"
       },
@@ -55,114 +222,10 @@
        "titular": "Albert Batet deja su escaño en el Parlament",
        "url": "https://www.lavanguardia.com/politica/20261218/11711929/albert-batet-deja-escano-parlament.html",
        "seccion": "Política"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Investigación judicial y fiscal sobre Vox",
-   "resumen": "La Fiscalía Europea investiga un presunto desvío de fondos europeos en Vox y la contratación de un diputado con fondos de la UE. Aún no hay ninguna persona imputada formalmente en la causa de la sede del partido.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Pone el foco en los más de diez horas de registro en la sede, en el diputado que oculta cobros del Parlamento Europeo y en posibles ministros de Vox.",
-     "noticias": [
-      {
-       "titular": "Más de 10 horas para buscar correos en la sede de Vox que acrediten el desvío de fondos europeos para gastos del partido",
-       "url": "https://elpais.com/espana/2026-12-18/mas-de-10-horas-para-buscar-correos-en-la-sede-de-vox-que-acrediten-el-desvio-de-fondos-europeos-para-gastos-del-partido.html",
-       "seccion": "España"
       },
       {
-       "titular": "El diputado de Vox José María Sánchez oculta al Congreso que cobra del Parlamento Europeo",
-       "url": "https://elpais.com/espana/2026-12-18/el-diputado-de-vox-jose-maria-sanchez-oculta-al-congreso-que-cobra-del-parlamento-europeo.html",
-       "seccion": "España"
-      },
-      {
-       "titular": "¿Quiénes podrían ser los ministros de Vox en el Gobierno de Alberto Núñez Feijóo?",
-       "url": "https://elpais.com/videos/2026-12-18/quienes-podrian-ser-los-ministros-de-vox-en-el-gobierno-de-alberto-nunez-feijoo.html",
-       "seccion": "Vox"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Recoge que la Fiscalía Europea pedirá autorización al Congreso para investigar al diputado y que la Udef guarda copia de sus correos.",
-     "noticias": [
-      {
-       "titular": "La Fiscalía Europea pedirá al Congreso autorización para investigar también al diputado nacional de Vox José María Sánchez García por su contratación con fondos de la UE",
-       "url": "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html",
-       "seccion": "Vox"
-      },
-      {
-       "titular": "Intocable Buxadé a la espera de Abascal: cierre de filas de Vox y sus socios europeos frente a la investigación judicial",
-       "url": "https://www.elmundo.es/espana/2026/12/17/6b24586bfdddff26688b45b3.html",
-       "seccion": "Jorge Buxadé"
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Lo sitúa en el contexto de la extrema derecha europea y de presuntos fraudes con asesores de Le Pen, Farage y la Liga.",
-     "noticias": [
-      {
-       "titular": "Le Pen, Farage, la Liga y ahora Vox: la extrema derecha y el presunto fraude con sus asesores",
-       "url": "https://www.lavanguardia.com/politica/20261218/11711349/udef-entra-sede-vox-presuntas-irregularidades-europa.html",
-       "seccion": "Política"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Recoge las reacciones políticas al registro, con la respuesta del tertuliano Juan del Val sobre la fiscalía europea.",
-     "noticias": [
-      {
-       "titular": "Juan del Val, sobre el registro a la sede de Vox: «Es una broma decir que Sánchez está manipulando a la fiscalía europea»",
-       "url": "https://www.abc.es/play/television/noticias/juan-val-registro-sede-vox-contundente-opinion-20261218094754-nt.html",
-       "seccion": ""
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Negociación PP y Vox y Gobierno de Feijóo",
-   "resumen": "PP y Vox mantienen reuniones en Moncloa y contactos sobre la futura gobernanza, con la remigración como asunto de tensión. Se especula con los posibles ministros de Vox.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Presenta un perfil de los posibles ministros de Vox en un eventual Gobierno de Feijóo.",
-     "noticias": [
-      {
-       "titular": "¿Quiénes podrían ser los ministros de Vox en el Gobierno de Alberto Núñez Feijóo?",
-       "url": "https://elpais.com/videos/2026-12-18/quienes-podrian-ser-los-ministros-de-vox-en-el-gobierno-de-alberto-nunez-feijoo.html",
-       "seccion": "Vox"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Describe los 80 minutos de la reunión de Vox en Moncloa y el cierre de filas en torno a Buxadé.",
-     "noticias": [
-      {
-       "titular": "Así fueron los 80 minutos de Vox en Moncloa: \"Ni una palabra\" en medio de bromas sobre Martín Lutero",
-       "url": "https://www.elmundo.es/espana/2026/12/17/6b24517ee9cf4ade3b8b458c.html",
-       "seccion": "PP"
-      },
-      {
-       "titular": "Intocable Buxadé a la espera de Abascal: cierre de filas de Vox y sus socios europeos frente a la investigación judicial",
-       "url": "https://www.elmundo.es/espana/2026/12/17/6b24586bfdddff26688b45b3.html",
-       "seccion": "Jorge Buxadé"
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Señala que la remigración concentra el foco en las conversaciones entre PP y Vox, con contactos más duros.",
-     "noticias": [
-      {
-       "titular": "La “remigración” acapara el foco en las conversaciones entre el PP y Vox",
-       "url": "https://www.lavanguardia.com/politica/20261218/11711398/remigracion-acapara-foco-conversaciones-pp-vox.html",
+       "titular": "Illa recibe a Carles Puigdemont en el Palau de la Generalitat",
+       "url": "https://www.lavanguardia.com/politica/20261218/11712060/illa-recibe-carles-puigdemont-palau-generalitat.html",
        "seccion": "Política"
       }
      ]
@@ -170,132 +233,42 @@
    ]
   },
   {
-   "titulo": "Banco de España revisa previsiones económicas",
-   "resumen": "El Banco de España rebaja la previsión de inflación para 2027 y mantiene el crecimiento del PIB en el 2,2%. Eleva el déficit de 2026 al 2,7% del PIB y prevé que el paro no baje del 10% en 2027.",
+   "titulo": "Ciberataque a Renfe",
+   "resumen": "Renfe confirmó un nuevo ciberataque con robo de datos y contraseñas de usuarios, sin afectar, según indica, a tarjetas bancarias ni DNI.",
    "medios": [
     {
-     "medio": "elpais",
-     "enfoque": "Destaca la rebaja de medio punto de la inflación de 2027 hasta el 3,2%.",
-     "noticias": [
-      {
-       "titular": "El Banco de España aligera la previsión de inflación para 2027 hasta el 3,2%",
-       "url": "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
-       "seccion": "Economía"
-      }
-     ]
-    },
-    {
      "medio": "elmundo",
-     "enfoque": "Enfoca el aumento del déficit público de 2026 por las medidas electorales del Gobierno.",
+     "enfoque": "Distingue que, a diferencia de la vez anterior, no se han visto afectados datos de tarjetas ni DNI.",
      "noticias": [
       {
-       "titular": "El Banco de España revisa al alza el déficit público de 2026 por las últimas medidas electorales del Gobierno",
-       "url": "https://www.elmundo.es/economia/2026/12/18/6b242370fc6c83b5578b45ab.html",
-       "seccion": "Artículos Carlos Segovia"
+       "titular": "Renfe reconoce que sufrió un nuevo ciberataque el pasado viernes y confirma el robo de datos y contraseñas de usuarios",
+       "url": "https://www.elmundo.es/economia/empresas/2026/12/18/6b2572bdfc6c83ae6f8b4593.html",
+       "seccion": "Renfe"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Se centra en el cambio de opinión del organismo sobre la tasa de paro en 2027.",
+     "enfoque": "Señala que la compañía detectó el ataque el 14 de diciembre y que se inició el 11.",
      "noticias": [
       {
-       "titular": "El Banco de España cambia su opinión de los últimos dos años y dice ahora que la tasa de paro no bajará del 10% en 2027",
-       "url": "https://www.abc.es/economia/banco-espana-cambia-opinion-ultimos-dos-anos-20261218115906-nt.html",
+       "titular": "Renfe detectó el 14 de diciembre un ciberataque que afectó a datos de clientes registrados en su web",
+       "url": "https://www.abc.es/economia/renfe-detecto-diciembre-ciberataque-afecto-datos-clientes-20261218191101-nt.html",
        "seccion": ""
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Sitúa la inflación de 2027 en el 3,1%, con el crecimiento del PIB del 2,2%.",
+     "enfoque": "Enmarca el caso dentro de una ola de ciberataques que afecta también a Hacienda, Booking o Indra.",
      "noticias": [
       {
-       "titular": "La inflación se moderará al 3,1% en 2027, según el Banco de España",
-       "url": "https://www.lavanguardia.com/economia/20261218/11711761/inflacion-moderara-3-1-2027-banco-espana.html",
+       "titular": "Renfe sufrió un ciberataque el pasado viernes y confirma que se robaron datos de usuarios",
+       "url": "https://www.lavanguardia.com/economia/20261218/11712356/renfe-sufrio-ciberataque-pasado-viernes-confirma-robaron-datos-usuarios.html",
        "seccion": "Economía"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Mercadona sube salarios y reparte primas",
-   "resumen": "Mercadona destina 1.300 millones de euros a subidas salariales equivalentes al IPC más un 6,5% y a primas para sus más de 115.000 empleados en España y Portugal.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Enfoca la garantía del poder adquisitivo de la plantilla en España y Portugal.",
-     "noticias": [
+      },
       {
-       "titular": "Mercadona destina 1.300 millones para subir los sueldos el IPC más otro 6,5% y pagar primas a su plantilla",
-       "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-18/mercadona-destina-1300-millones-para-subir-un-65-el-sueldo-actualizar-el-ipc-y-pagar-primas-por-resultados-a-su-plantilla.html",
-       "seccion": "Comunidad Valenciana"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Destaca el anuncio de Juan Roig y la subida del 6,5% sobre el IPC para 2027.",
-     "noticias": [
-      {
-       "titular": "Juan Roig subirá los sueldos en Mercadona un 6,5% más el IPC",
-       "url": "https://www.abc.es/espana/comunidad-valenciana/juan-roig-subira-sueldos-mercadona-ipc-20261218105810-nt.html",
-       "seccion": ""
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Nuevo ataque al puente de Crimea",
-   "resumen": "Un nuevo bombardeo contra el puente de Crimea interrumpe el tráfico ferroviario hacia la península. Ucrania no ha reivindicado el ataque, que se produce un mes después de otro que dañó parte de la estructura.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Subraya que el ataque se produce un mes después de otra ofensiva que provocó el desplome parcial de la estructura.",
-     "noticias": [
-      {
-       "titular": "Un nuevo bombardeo contra el puente de Crimea, esencial para Rusia, interrumpe el paso de trenes a la península ocupada",
-       "url": "https://elpais.com/internacional/2026-12-18/un-nuevo-bombardeo-contra-el-puente-de-crimea-esencial-para-rusia-interrumpe-el-paso-de-trenes-a-la-peninsula-ocupada.html",
-       "seccion": "Guerra de Rusia en Ucrania"
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Destaca la suspensión temporal del tráfico ferroviario sobre el estrecho de Kerch.",
-     "noticias": [
-      {
-       "titular": "Ucrania vuelve a atacar el puente de Crimea",
-       "url": "https://www.lavanguardia.com/internacional/20261218/11711716/ucrania-vuelve-a-atacar-el-puente-de-crimea.html",
-       "seccion": "Internacional"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Ciberataques a instituciones y empresas",
-   "resumen": "Una oleada de ciberataques afecta a la Administración, incluido el Ministerio del Interior, y a empresas como la Agencia Tributaria, Booking o Aena en diciembre.",
-   "medios": [
-    {
-     "medio": "elmundo",
-     "enfoque": "Señala que una IA maliciosa llegó a correos de altos cargos del Ministerio del Interior.",
-     "noticias": [
-      {
-       "titular": "La oleada de ciberataques alcanza también a Interior y pone en jaque la seguridad de empresas y Administración",
-       "url": "https://www.elmundo.es/economia/2026/12/17/6b242c54fc6c832a218b45d0.html",
-       "seccion": "NLPremium"
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Enumera las entidades afectadas, entre ellas la Agencia Tributaria, Booking, Indra y LaLiga.",
-     "noticias": [
-      {
-       "titular": "La ola de ciberataques golpea a la Agencia Tributaria, Booking y Milanuncios: a quién afecta y qué buscan los hackers",
+       "titular": "La ola de ciberataques golpea a Hacienda y Booking: a quién afecta y qué buscan",
        "url": "https://www.lavanguardia.com/economia/20261218/11711358/ola-cibertaques-golpea-agencia-tributaria-booking-milanuncios-afecta-que-buscan-hackers.html",
        "seccion": "Economía"
       }
@@ -304,38 +277,83 @@
    ]
   },
   {
-   "titulo": "Ley de nietos y nacionalidad",
-   "resumen": "La Audiencia Nacional abre una causa por irregularidades en la concesión de nacionalidad por la ley de nietos en el consulado de México. Los nacionalizados temen la derogación de la norma.",
+   "titulo": "Ataque ucraniano al puente de Crimea",
+   "resumen": "Un nuevo bombardeo contra el puente de Crimea interrumpió durante horas el paso de trenes, un mes después de otro ataque que derribó parte de la estructura.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Se fija en los nacionalizados que temen la derogación y están dispuestos a recurrir a la vía penal.",
+     "enfoque": "Subraya que Ucrania no ha reivindicado aún el ataque y que es el segundo en un mes.",
      "noticias": [
       {
-       "titular": "“Recurriremos a la vía penal”: la determinación de los nacionalizados por la ‘ley de nietos’ ante el temor de la derogación",
-       "url": "https://elpais.com/espana/2026-12-18/recurriremos-a-la-via-penal-la-determinacion-de-los-nacionalizados-por-la-ley-de-nietos-ante-el-temor-de-la-derogacion.html",
-       "seccion": "España"
+       "titular": "Un nuevo bombardeo contra el puente de Crimea, esencial para Rusia, interrumpe durante unas horas el paso de trenes",
+       "url": "https://elpais.com/internacional/2026-12-18/un-nuevo-bombardeo-contra-el-puente-de-crimea-esencial-para-rusia-interrumpe-el-paso-de-trenes-a-la-peninsula-ocupada.html",
+       "seccion": "Guerra de Rusia en Ucrania"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Destaca que la Fiscalía aprecia presuntos delitos de falsedad, prevaricación e infidelidad en la custodia de documentos.",
+     "enfoque": "Destaca que Moscú confirma la operación y anuncia una reparación parcial.",
      "noticias": [
       {
-       "titular": "La Audiencia Nacional abre una causa penal por irregularidades en la aplicación de la 'ley de nietos' en México",
-       "url": "https://www.elmundo.es/espana/2026/12/18/6b24f04621efa0d85e8b459f.html",
-       "seccion": "México"
+       "titular": "Sin coches y ahora sin trenes: un ataque ucraniano corta el tráfico en el puente de Crimea",
+       "url": "https://www.elmundo.es/internacional/2026/12/18/6b252981e4d4d80a0c8b4594.html",
+       "seccion": "Guerra Ucrania Rusia"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Rearme de Japón",
+   "resumen": "El Gobierno japonés aprobó una reforma acelerada de sus tres documentos de defensa ante la presión de China, Rusia y Corea del Norte.",
+   "medios": [
+    {
+     "medio": "abc",
+     "enfoque": "Recoge la justificación de una intensa sensación de crisis ante un entorno regional adverso.",
+     "noticias": [
+      {
+       "titular": "Japón acelera su rearme ante la amenaza de China, Rusia y Corea del Norte",
+       "url": "https://www.abc.es/internacional/japon-prepara-mayor-rearme-fabricas-armas-estatales-20261218094059-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Destaca que se adelanta un año la revisión quinquenal para consagrar el aumento de gasto.",
+     "noticias": [
+      {
+       "titular": "Japón entierra el pacifismo de posguerra con su nueva doctrina de rearme",
+       "url": "https://www.lavanguardia.com/internacional/20261218/11712037/japon-entierra-pacifismo-posguerra-nueva-doctrina-rearme.html",
+       "seccion": "Internacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Caso Ceuta: declaración de Aina Calvo",
+   "resumen": "La secretaria de Estado de Seguridad declaró ante la Audiencia Nacional que intentar frenar la entrada masiva en Ceuta habría causado una masacre y que informó a Marlaska.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Recoge su afirmación de que la situación era gestionable según el equipo que la informaba.",
+     "noticias": [
+      {
+       "titular": "La ‘número dos’ de Interior declara que intentar parar la entrada masiva a Ceuta habría provocado “una masacre”",
+       "url": "https://elpais.com/espana/2026-12-18/la-numero-dos-de-interior-declara-que-la-situacion-de-ceuta-era-gestionable-y-que-informo-en-todo-momento-a-marlaska.html",
+       "seccion": "España"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Recoge que el juez Santiago Pedraz ha confirmado la competencia de los juzgados centrales.",
+     "enfoque": "Destaca que no recibió avisos de la gravedad de la crisis.",
      "noticias": [
       {
-       "titular": "La Audiencia Nacional investiga presuntas irregularidades en México con la 'ley de nietos'",
-       "url": "https://www.abc.es/espana/audiencia-nacional-investiga-presuntas-irregularidades-mexico-ley-20261218101609-nt.html",
+       "titular": "La número dos de Interior revela cómo minusvaloraron la invasión en Ceuta al creerla «gestionable»",
+       "url": "https://www.abc.es/espana/numero-dos-marlaska-dice-informo-sobre-invasion-20261218132857-nt.html",
        "seccion": ""
       }
      ]
@@ -347,220 +365,220 @@
   {
    "medio": "elpais",
    "nombre": "El País",
-   "resumen": "Prioriza la política nacional con la investigación a Vox, la renuncia de Puigdemont y la ley de nietos. Incluye también varios contenidos de cultura, estilo de vida y recetas.",
+   "resumen": "Prioriza la información judicial y política española, con casos que afectan a PSOE, Vox y la familia Zapatero. Incluye también temas de cultura y cocina con mayor peso que otros diarios.",
    "noticias": [
     {
-     "titular": "Carles Puigdemont renuncia a su acta de diputado: “Necesito más calle que escaño”",
-     "url": "https://elpais.com/espana/catalunya/2026-12-18/carles-puigdemont-renuncia-a-su-acta-de-diputado-necesito-mas-calle-que-escano.html",
-     "seccion": "Cataluña",
-     "resumen": "Puigdemont deja su acta de diputado sin intención de volver al Parlament, aunque retoma el cargo de forma fugaz."
-    },
-    {
-     "titular": "Más de 10 horas para buscar correos en la sede de Vox que acrediten el desvío de fondos europeos para gastos del partido",
-     "url": "https://elpais.com/espana/2026-12-18/mas-de-10-horas-para-buscar-correos-en-la-sede-de-vox-que-acrediten-el-desvio-de-fondos-europeos-para-gastos-del-partido.html",
+     "titular": "El Gobierno envía a PP y Vox documentación con 2.200 páginas de datos e informes que solicitaron",
+     "url": "https://elpais.com/espana/2026-12-18/el-gobierno-envia-a-pp-y-vox-la-documentacion-2200-paginas-de-datos-e-informes-que-solicitaron.html",
      "seccion": "España",
-     "resumen": "La Guardia Civil pasó más de diez horas buscando correos en la sede de Vox sobre el presunto desvío de fondos europeos; no hay imputados formales."
+     "resumen": "El Gobierno remite a PP y Vox 2.200 páginas de informes solicitados, entre ellos sobre el marco financiero europeo, Gibraltar y Ceuta."
     },
     {
-     "titular": "El diputado de Vox José María Sánchez oculta al Congreso que cobra del Parlamento Europeo",
-     "url": "https://elpais.com/espana/2026-12-18/el-diputado-de-vox-jose-maria-sanchez-oculta-al-congreso-que-cobra-del-parlamento-europeo.html",
+     "titular": "El PSOE entrega al juez Pedraz un listado de abogados y explica que gastó 3,6 millones en cinco años",
+     "url": "https://elpais.com/espana/2026-12-18/el-psoe-entrega-al-juez-pedraz-un-listado-de-abogados-y-explica-que-gasto-36-millones-en-cinco-anos.html",
      "seccion": "España",
-     "resumen": "El diputado José María Sánchez no declara al Congreso que cobra del Parlamento Europeo, según el registro de la Eurocámara."
+     "resumen": "El PSOE entrega al juez Pedraz un listado de abogados y cifra en 3,6 millones su gasto en cinco años, según dice con trazabilidad."
     },
     {
-     "titular": "La Policía detiene a tres personas en una operación contra el partido de Alvise Pérez por financiación ilegal",
+     "titular": "La Fiscalía Europea investiga a un diputado y exjefe de la Oficina Técnica de Vox",
+     "url": "https://elpais.com/espana/2026-12-18/la-fiscalia-europea-investiga-a-un-diputado-y-exjefe-de-la-oficina-tecnica-de-vox.html",
+     "seccion": "España",
+     "resumen": "La Fiscalía Europea investiga a un diputado y exjefe de la oficina técnica de Vox, y la UDEF no pudo acceder a su correo por estar aforado."
+    },
+    {
+     "titular": "Detenidos tres empresarios por la presunta financiación ilegal del partido de Alvise Pérez",
      "url": "https://elpais.com/espana/2026-12-18/la-policia-detiene-a-tres-personas-en-una-operacion-contra-el-partido-de-alvise-perez-por-financiacion-ilegal.html",
      "seccion": "España",
-     "resumen": "Tres detenidos por financiación ilegal del partido de Alvise Pérez quedan en libertad sin pasar a disposición judicial."
+     "resumen": "Tres empresarios detenidos por presunta financiación ilegal de la campaña de SALF, con 180.713 euros bajo sospecha."
     },
     {
-     "titular": "¿Quiénes podrían ser los ministros de Vox en el Gobierno de Alberto Núñez Feijóo?",
-     "url": "https://elpais.com/videos/2026-12-18/quienes-podrian-ser-los-ministros-de-vox-en-el-gobierno-de-alberto-nunez-feijoo.html",
-     "seccion": "Vox",
-     "resumen": "Repaso a los nombres de Vox que suenan para entrar en un eventual Gobierno de Feijóo."
+     "titular": "Las hijas de Zapatero entregan al juez 127 facturas para justificar ingresos por un millón de euros",
+     "url": "https://elpais.com/espana/2026-12-18/las-hijas-de-zapatero-entregan-al-juez-127-facturas-para-justificar-ingresos-por-un-millon-de-euros.html",
+     "seccion": "España",
+     "resumen": "Las hijas de Zapatero aportan 127 facturas por un millón de euros ligadas a empresas del caso Plus Ultra."
     },
     {
-     "titular": "El Banco de España aligera la previsión de inflación para 2027 hasta el 3,2%",
-     "url": "https://elpais.com/economia/2026-12-18/el-banco-de-espana-aligera-la-prevision-de-inflacion-para-2027-hasta-el-32.html",
-     "seccion": "Economía",
-     "resumen": "El Banco de España rebaja la inflación prevista para 2027 al 3,2% y mantiene el PIB en el 2,2%."
+     "titular": "El PSOE ultima un pacto a su izquierda para blindar cuatro asientos en la Mesa del Congreso",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-18/el-psoe-ultima-un-pacto-a-su-izquierda-para-blindar-cuatro-asientos-en-la-mesa-del-congreso.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "El PSOE negocia con Frente Amplio un acuerdo para cuatro puestos en la Mesa del Congreso."
     },
     {
-     "titular": "Mercadona destina 1.300 millones para subir los sueldos el IPC más otro 6,5% y pagar primas a su plantilla",
-     "url": "https://elpais.com/espana/comunidad-valenciana/2026-12-18/mercadona-destina-1300-millones-para-subir-un-65-el-sueldo-actualizar-el-ipc-y-pagar-primas-por-resultados-a-su-plantilla.html",
-     "seccion": "Comunidad Valenciana",
-     "resumen": "Mercadona destina 1.300 millones a subidas salariales y primas para su plantilla."
+     "titular": "La ‘número dos’ de Interior declara que intentar parar la entrada masiva a Ceuta habría provocado “una masacre”",
+     "url": "https://elpais.com/espana/2026-12-18/la-numero-dos-de-interior-declara-que-la-situacion-de-ceuta-era-gestionable-y-que-informo-en-todo-momento-a-marlaska.html",
+     "seccion": "España",
+     "resumen": "Aina Calvo declara que frenar la entrada en Ceuta habría causado una masacre y que la situación era gestionable."
     },
     {
-     "titular": "Un nuevo bombardeo contra el puente de Crimea, esencial para Rusia, interrumpe el paso de trenes a la península ocupada",
+     "titular": "Un nuevo bombardeo contra el puente de Crimea, esencial para Rusia, interrumpe durante unas horas el paso de trenes",
      "url": "https://elpais.com/internacional/2026-12-18/un-nuevo-bombardeo-contra-el-puente-de-crimea-esencial-para-rusia-interrumpe-el-paso-de-trenes-a-la-peninsula-ocupada.html",
      "seccion": "Guerra de Rusia en Ucrania",
-     "resumen": "Nuevo bombardeo contra el puente de Crimea que interrumpe el paso de trenes; Ucrania no lo ha reivindicado."
+     "resumen": "Nuevo bombardeo sobre el puente de Crimea que interrumpe el tráfico ferroviario durante horas, sin reivindicación de Ucrania."
     }
    ]
   },
   {
    "medio": "elmundo",
    "nombre": "El Mundo",
-   "resumen": "Pone el foco en la investigación a Vox y en el caso de Marlaska en Ceuta, junto con la negociación PP-Vox. Mantiene una sección de opinión y secciones de deportes y sucesos.",
+   "resumen": "Pone en primer plano la política nacional y la actualidad judicial, con el indulto al exfiscal general y las investigaciones a Vox. Incluye también sucesos y temas internacionales como Francia, Alemania o Taiwán.",
    "noticias": [
     {
-     "titular": "La Fiscalía Europea pedirá al Congreso autorización para investigar también al diputado nacional de Vox José María Sánchez García por su contratación con fondos de la UE",
+     "titular": "El Gobierno envía 2.200 páginas de información al PP pero no les desvela si indulta o no este lunes al ex fiscal general",
+     "url": "https://www.elmundo.es/espana/2026/12/18/6b25726fe9cf4a52798b4587.html",
+     "seccion": "Artículos Raúl Piña",
+     "resumen": "El Gobierno envía 2.200 páginas al PP sin aclarar si indultará al exfiscal general García Ortiz."
+    },
+    {
+     "titular": "La Fiscalía Europea pedirá al Congreso autorización para investigar también a un diputado nacional de Vox por su contratación con fondos de la UE",
      "url": "https://www.elmundo.es/espana/2026/12/18/6b24ee01e4d4d8bb058b459a.html",
      "seccion": "Vox",
-     "resumen": "La Fiscalía Europea pedirá al Congreso permiso para investigar al diputado José María Sánchez por contratos con fondos europeos."
+     "resumen": "La Fiscalía Europea pedirá autorización al Congreso para investigar a un diputado de Vox por contratos con fondos europeos."
     },
     {
-     "titular": "Ceuta: La declaración de la mano derecha de Marlaska como imputada pone al ministro en el punto de mira a días de su salida de Interior",
-     "url": "https://www.elmundo.es/espana/2026/12/18/6b15a9a2e4d4d876498b4584.html",
-     "seccion": "Ceuta",
-     "resumen": "La secretaria de Estado de Seguridad, Aina Calvo, comparece ante la juez por el caso Ceuta, lo que sitúa a Marlaska en el foco a días de su salida de Interior."
+     "titular": "Las hijas de Zapatero envían al juez facturas por un millón de euros en 5 años por los diseños de las empresas del 'Caso Plus Ultra'",
+     "url": "https://www.elmundo.es/espana/2026/12/18/6b255a94e4d4d8b2118b4579.html",
+     "seccion": "José Luis Rodríguez Zapatero",
+     "resumen": "Las hijas de Zapatero entregan facturas por un millón de euros en cinco años por diseños para empresas del caso Plus Ultra."
     },
     {
-     "titular": "\"Necesitamos información para el Consejo Europeo, España se juega mucho\": el PP no plantará al Gobierno aunque indulte a García Ortiz",
-     "url": "https://www.elmundo.es/espana/2026/12/17/6b244fbbfdddff314f8b45a7.html",
-     "seccion": "PP",
-     "resumen": "El PP no bloqueará al Gobierno si concede el indulto a García Ortiz, según su posición sobre la defensa de España en el Consejo Europeo."
+     "titular": "Lecornu supera la prueba de fuego del presupuesto tras salir indemne de las últimas mociones de censura",
+     "url": "https://www.elmundo.es/internacional/2026/12/18/6b25972ffdddff30518b459c.html",
+     "seccion": "Artículos Carlos Fresneda",
+     "resumen": "Lecornu supera las mociones de censura en Francia y sale adelante con el presupuesto, con apoyo del partido de Le Pen."
     },
     {
-     "titular": "Así fueron los 80 minutos de Vox en Moncloa: \"Ni una palabra\" en medio de bromas sobre Martín Lutero",
-     "url": "https://www.elmundo.es/espana/2026/12/17/6b24517ee9cf4ade3b8b458c.html",
-     "seccion": "PP",
-     "resumen": "Reunión de 80 minutos entre Gobierno y Vox en Moncloa, que acuerdan reuniones técnicas sobre economía y política exterior."
+     "titular": "Máxima alerta policial en Francia ante el temor a una \"insurrección\" popular el sábado",
+     "url": "https://www.elmundo.es/internacional/2026/12/18/6b2538dffc6c83912b8b4573.html",
+     "seccion": "Francia",
+     "resumen": "Francia activa una alerta policial máxima ante posibles movilizaciones con un despliegue de 70.000 agentes."
     },
     {
-     "titular": "El Banco de España revisa al alza el déficit público de 2026 por las últimas medidas electorales del Gobierno",
-     "url": "https://www.elmundo.es/economia/2026/12/18/6b242370fc6c83b5578b45ab.html",
-     "seccion": "Artículos Carlos Segovia",
-     "resumen": "El Banco de España eleva el déficit público de 2026 al 2,7% del PIB por las últimas medidas del Gobierno."
+     "titular": "El Bundesrat acuerda estudiar la ilegalización de la AfD y abre una brecha en el federalismo alemán",
+     "url": "https://www.elmundo.es/internacional/2026/12/18/6b2524cae9cf4ac5538b4581.html",
+     "seccion": "Alemania",
+     "resumen": "El Bundesrat acuerda estudiar la ilegalización de AfD, lo que abre un debate sobre el federalismo alemán."
     },
     {
-     "titular": "Ayuso impone su mayoría y aprueba los cuartos Presupuestos de la legislatura, que rozan los 33.000 millones",
-     "url": "https://www.elmundo.es/madrid/2026/12/18/6b250eca21efa0422e8b457e.html",
-     "seccion": "Artículos Vicente Coll",
-     "resumen": "La Comunidad de Madrid aprueba presupuestos de casi 33.000 millones con un aumento del 7,3%."
+     "titular": "El choque entre Washington y Pekín por las supuestas palabras de Trump contra el presidente de Taiwán",
+     "url": "https://www.elmundo.es/internacional/2026/12/18/6b24dd63e4d4d82f168b4596.html",
+     "seccion": "Donald Trump",
+     "resumen": "EEUU y China discrepan sobre las palabras de Trump respecto a Taiwán, en un contexto de presión militar china."
     },
     {
-     "titular": "Puigdemont deja su acta de diputado y abandona el Parlament",
-     "url": "https://www.elmundo.es/cataluna/2026/12/18/6b24edcce85ece5e618b4590.html",
-     "seccion": "Artículos Víctor Mondelo",
-     "resumen": "Puigdemont deja el acta y abandona el Parlament para iniciar una etapa de reflexión sobre una alternativa nacional."
-    },
-    {
-     "titular": "La oleada de ciberataques alcanza también a Interior y pone en jaque la seguridad de empresas y Administración",
-     "url": "https://www.elmundo.es/economia/2026/12/17/6b242c54fc6c832a218b45d0.html",
-     "seccion": "NLPremium",
-     "resumen": "Un ciberataque con IA maliciosa llega a correos de altos cargos del Ministerio del Interior."
+     "titular": "Sin coches y ahora sin trenes: un ataque ucraniano corta el tráfico en el puente de Crimea",
+     "url": "https://www.elmundo.es/internacional/2026/12/18/6b252981e4d4d80a0c8b4594.html",
+     "seccion": "Guerra Ucrania Rusia",
+     "resumen": "Un ataque ucraniano corta el tráfico en el puente de Crimea y Moscú anuncia reparaciones parciales."
     }
    ]
   },
   {
    "medio": "abc",
    "nombre": "ABC",
-   "resumen": "Combina política y economía con temas de sociedad, judicial y ocio, como la figura de Óscar Freire o la prensa rosa. Da peso a la investigación en Navarra y a las reacciones al caso Vox.",
+   "resumen": "Da protagonismo a la política nacional y a la comparecencia de Aina Calvo en Ceuta, junto con asuntos internacionales como Japón y Alemania. Mezcla temas institucionales y de sociedad con más peso que otros diarios.",
    "noticias": [
     {
-     "titular": "La jueza del 'caso Sendaviva' ordena investigar las cuentas del nº2 de Chivite en el Partido Socialista de Navarra",
-     "url": "https://www.abc.es/espana/navarra/jueza-sendaviva-ordena-investigar-cuentas-no2-chivite-20261218115258-nt.html",
+     "titular": "La número dos de Interior revela cómo minusvaloraron la invasión en Ceuta al creerla «gestionable»",
+     "url": "https://www.abc.es/espana/numero-dos-marlaska-dice-informo-sobre-invasion-20261218132857-nt.html",
      "seccion": "",
-     "resumen": "Una jueza de Pamplona investiga las cuentas del número dos del PSN por el presunto fraccionamiento de contratos de Sendaviva."
+     "resumen": "Aina Calvo afirma ante la Audiencia Nacional que no recibió avisos de la gravedad de la crisis de Ceuta y que informó a Marlaska."
     },
     {
-     "titular": "El Banco de España cambia su opinión de los últimos dos años y dice ahora que la tasa de paro no bajará del 10% en 2027",
-     "url": "https://www.abc.es/economia/banco-espana-cambia-opinion-ultimos-dos-anos-20261218115906-nt.html",
+     "titular": "El Gobierno envía al PP y Vox 2.200 páginas con información sobre Gibraltar, Ceuta y otros asuntos que reclamó Feijóo",
+     "url": "https://www.abc.es/espana/moncloa-envia-pp-vox-2200-folios-informacion-20261218190620-nt.html",
      "seccion": "",
-     "resumen": "El Banco de España prevé que el paro no baje del 10% en 2027, corrigiendo su previsión anterior."
+     "resumen": "El Gobierno en funciones envía a PP y Vox 28 documentos con información sobre Gibraltar, Ceuta y otros asuntos."
     },
     {
-     "titular": "Juan Roig subirá los sueldos en Mercadona un 6,5% más el IPC",
-     "url": "https://www.abc.es/espana/comunidad-valenciana/juan-roig-subira-sueldos-mercadona-ipc-20261218105810-nt.html",
+     "titular": "Vox reconoce que un diputado suyo también cobra de los fondos de la Eurocámara",
+     "url": "https://www.abc.es/espana/vox-defiende-legalidad-trabajo-jose-maria-sanchez-20261218130126-nt.html",
      "seccion": "",
-     "resumen": "Mercadona sube los sueldos un 6,5% por encima del IPC en 2027 con 1.300 millones."
+     "resumen": "Vox defiende la legalidad de los trabajos de un diputado para su delegación en Bruselas pagados por la Eurocámara."
     },
     {
-     "titular": "Puigdemont renuncia a su escaño para centrarse en «reconstruir la alternativa» independentista",
-     "url": "https://www.abc.es/espana/cataluna/puigdemont-renuncia-escano-diputado-parlament-20261218091851-nt.html",
+     "titular": "De Epstein a Nvidia, Trump empieza a perder el control de los republicanos",
+     "url": "https://www.abc.es/internacional/trump-pierde-control-partido-republicano-opacidad-sobre-20261218205013-nt.html",
      "seccion": "",
-     "resumen": "Puigdemont renuncia al escaño para centrarse en reconstruir el proyecto independentista."
+     "resumen": "Trump pierde apoyo en el Congreso republicano en asuntos populares como la transparencia sobre Epstein."
     },
     {
-     "titular": "Japón prepara su mayor rearme con fábricas de armas estatales y abre la posibilidad a submarinos nucleares",
+     "titular": "Japón acelera su rearme ante la amenaza de China, Rusia y Corea del Norte",
      "url": "https://www.abc.es/internacional/japon-prepara-mayor-rearme-fabricas-armas-estatales-20261218094059-nt.html",
      "seccion": "",
-     "resumen": "Japón prepara un rearme de gran escala con fábricas estatales de armas y abre la puerta a submarinos nucleares."
+     "resumen": "Japón acelera la reforma de sus documentos de defensa ante la amenaza de China, Rusia y Corea del Norte."
     },
     {
-     "titular": "Estados Unidos veta el coche chino y prohíbe su venta hasta 2042",
-     "url": "https://www.abc.es/motor/economia/estados-unidos-veta-coche-chino-prohibe-venta-20261218104537-nt.html",
+     "titular": "El Gobierno en funciones valora aprobar el lunes una norma para salvar a la Agencia EFE",
+     "url": "https://www.abc.es/economia/gobierno-funciones-valora-aprobar-lunes-norma-salvar-20261218194248-nt.html",
      "seccion": "",
-     "resumen": "El Congreso de EE UU aprueba vetar la venta de coches conectados chinos hasta 2042."
+     "resumen": "El Gobierno en funciones valora aprobar una norma para salvar a la Agencia EFE antes de disolverse la Diputación Permanente."
     },
     {
-     "titular": "Malestar en la cúpula policial por el nombramiento forzoso de la escolta de Puente",
-     "url": "https://www.abc.es/espana/policia-frena-uso-indebido-agentes-escoltar-oscar-20261218012043-nt.html",
+     "titular": "El informe que Transportes entregó al Gobierno andaluz admite que faltaban viajes de prueba antes de reabrir la línea",
+     "url": "https://www.abc.es/espana/andalucia/adif-informo-ayer-error-junta-faltaban-viajes-20261219162905-nts.html",
      "seccion": "",
-     "resumen": "Malestar en la cúpula policial por la asignación de agentes de la UPR de Valladolid como escolta de Óscar Puente."
+     "resumen": "Un informe de Adif admite que faltaban viajes de prueba antes de reabrir la línea tras el accidente de Urda."
     },
     {
-     "titular": "Ayuso activará una plataforma como en la pandemia para reforzar a los alumnos de la PAU",
-     "url": "https://www.abc.es/espana/madrid/ayuso-activara-plataforma-pandemia-reforzar-alumnos-pau-20261218102509-nt.html",
+     "titular": "«Ya no podemos excluir a AfD»",
+     "url": "https://www.abc.es/internacional/brindis-navidenos-derecha-radical-afd-20261218192923-nt.html",
      "seccion": "",
-     "resumen": "La huelga indefinida en la educación pública madrileña perjudica a los alumnos de la PAU y la Comunidad prepara una plataforma de refuerzo."
+     "resumen": "Miembros de AfD han asistido a conciertos navideños en distritos de Berlín y tienen asientos en asambleas locales."
     }
    ]
   },
   {
    "medio": "lavanguardia",
    "nombre": "La Vanguardia",
-   "resumen": "Prioriza la política catalana, con Puigdemont y Batet dejando sus escaños y las propuestas del PP al Govern de Illa. Mantiene el foco en la economía y en la extrema derecha europea.",
+   "resumen": "Centra su portada en la política catalana, con la renuncia de Puigdemont y Batet al acta en el Parlament. Dedica también espacio a deportes, especialmente al caso Freire y a la Copa del Rey.",
    "noticias": [
     {
-     "titular": "Puigdemont renuncia al acta en el Parlament: “En esta etapa me conviene más calle que escaño”",
+     "titular": "Puigdemont renuncia al acta en el Parlament: “Me conviene más calle que escaño”",
      "url": "https://www.lavanguardia.com/politica/20261218/11711696/puigdemont-renuncia-escano-parlament.html",
      "seccion": "Política",
-     "resumen": "Puigdemont renuncia al acta en el Parlament porque, según dice, en esta etapa le conviene más la calle que el escaño."
+     "resumen": "Puigdemont renuncia a su acta de diputado en el Parlament porque prefiere, dice, la calle al escaño."
     },
     {
      "titular": "Albert Batet deja su escaño en el Parlament",
      "url": "https://www.lavanguardia.com/politica/20261218/11711929/albert-batet-deja-escano-parlament.html",
      "seccion": "Política",
-     "resumen": "Albert Batet también deja su escaño en el mismo pleno en el que renuncia Puigdemont."
+     "resumen": "Albert Batet también deja su escaño en el Parlament en el mismo pleno."
     },
     {
-     "titular": "Illa recela de la oferta de diálogo ampliada del PP catalán sobre ocupación, educación y vivienda",
-     "url": "https://www.lavanguardia.com/politica/20261218/11711827/illa-recela-oferta-dialogo-ampliada-pp-catalan-sobre-ocupacion-educacion-vivienda.html",
+     "titular": "Illa recibe a Carles Puigdemont en el Palau de la Generalitat",
+     "url": "https://www.lavanguardia.com/politica/20261218/11712060/illa-recibe-carles-puigdemont-palau-generalitat.html",
      "seccion": "Política",
-     "resumen": "Illa recibe con cautela la oferta de diálogo del PP catalán en materias como ocupación, educación y vivienda."
+     "resumen": "Illa recibe a Puigdemont en el Palau de la Generalitat tras su regreso de Bélgica."
     },
     {
-     "titular": "Le Pen, Farage, la Liga y ahora Vox: la extrema derecha y el presunto fraude con sus asesores",
-     "url": "https://www.lavanguardia.com/politica/20261218/11711349/udef-entra-sede-vox-presuntas-irregularidades-europa.html",
+     "titular": "La Policía Nacional detiene a tres personas por financiación ilegal del partido de Alvise Pérez",
+     "url": "https://www.lavanguardia.com/politica/20261218/11711991/policia-nacional-detiene-tres-personas-financiacion-ilegal-partido-alvise-perez.html",
      "seccion": "Política",
-     "resumen": "La Fiscalía Europea investiga al partido de Abascal por un presunto fraude con asesores, en el marco de casos similares de la extrema derecha europea."
+     "resumen": "La Policía detiene a tres empresarios por financiación ilegal del partido de Alvise Pérez, en una operación que sigue abierta."
     },
     {
-     "titular": "La inflación se moderará al 3,1% en 2027, según el Banco de España",
-     "url": "https://www.lavanguardia.com/economia/20261218/11711761/inflacion-moderara-3-1-2027-banco-espana.html",
-     "seccion": "Economía",
-     "resumen": "El Banco de España prevé una inflación del 3,1% en 2027 y mantiene el crecimiento del PIB en el 2,2%."
-    },
-    {
-     "titular": "Trump, tras la anulación del Congreso de su veto a la ley Epstein: “No tengo nada que esconder”",
-     "url": "https://www.lavanguardia.com/internacional/20261218/11711820/trump-anulacion-congreso-veto-ley-epstein-esconder.html",
+     "titular": "Japón entierra el pacifismo de posguerra con su nueva doctrina de rearme",
+     "url": "https://www.lavanguardia.com/internacional/20261218/11712037/japon-entierra-pacifismo-posguerra-nueva-doctrina-rearme.html",
      "seccion": "Internacional",
-     "resumen": "Trump defiende su veto a la ley Epstein tras la anulación por el Congreso y dice que no tiene nada que esconder."
+     "resumen": "Japón adelanta un año la revisión de su estrategia de seguridad para consagrar el aumento del gasto militar."
     },
     {
-     "titular": "Ucrania vuelve a atacar el puente de Crimea",
-     "url": "https://www.lavanguardia.com/internacional/20261218/11711716/ucrania-vuelve-a-atacar-el-puente-de-crimea.html",
+     "titular": "Ucrania da un importante paso en su camino hacia la Unión Europea",
+     "url": "https://www.lavanguardia.com/internacional/20261218/11712088/ucrania-da-importante-paso-camino-ue.html",
      "seccion": "Internacional",
-     "resumen": "Ucrania vuelve a atacar el puente de Crimea y se suspende temporalmente el tráfico ferroviario en el estrecho de Kerch."
+     "resumen": "La UE abre los dos últimos bloques de negociación con Ucrania tras levantar Hungría su veto."
     },
     {
-     "titular": "La ola de ciberataques golpea a la Agencia Tributaria, Booking y Milanuncios: a quién afecta y qué buscan los hackers",
+     "titular": "La ola de ciberataques golpea a Hacienda y Booking: a quién afecta y qué buscan",
      "url": "https://www.lavanguardia.com/economia/20261218/11711358/ola-cibertaques-golpea-agencia-tributaria-booking-milanuncios-afecta-que-buscan-hackers.html",
      "seccion": "Economía",
-     "resumen": "Varias empresas y organismos, entre ellos la Agencia Tributaria, Booking y Aena, sufren ciberataques en diciembre."
+     "resumen": "Una ola de ciberataques afecta a Hacienda, Booking, Indra, Aena y otras entidades durante diciembre."
+    },
+    {
+     "titular": "El origen de semillas venenosas descubiertas en paté y en pollo es una pimienta de Brasil",
+     "url": "https://www.lavanguardia.com/vida/20261218/11712169/origen-semillas-venenosas-descubiertas-pate-pollo-pimienta-brasil.html",
+     "seccion": "Sociedad",
+     "resumen": "Aesan alerta de semillas tóxicas de Abrus precatorius en un plato de pollo precocinado, originarias de una pimienta brasileña."
     }
    ]
   }
