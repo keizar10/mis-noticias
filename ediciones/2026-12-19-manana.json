@@ -1,0 +1,369 @@
+{
+ "fecha": "2026-12-19",
+ "franja": "mañana",
+ "generada": "2026-12-19T12:07+01:00",
+ "con_ia": true,
+ "resumen_dia": "El Gobierno en funciones prepara un decreto ley de medidas urgentes para agrupar prórrogas de blindajes económicos, mientras PP y Vox avanzan en la negociación parlamentaria y en la organización del nuevo Congreso. Las hijas de Zapatero aparecen en la información sobre el caso Plus Ultra, y la Fiscalía Europea investiga a Vox por el uso de fondos comunitarios. En lo internacional, EE.UU. prepara una posible operación militar en Cuba según CNN y Trump anuncia un posible encuentro con el líder norcoreano.",
+ "temas_comunes": [
+  {
+   "titulo": "Decreto de medidas urgentes y blindajes económicos",
+   "resumen": "El Gobierno en funciones agrupará en un decreto ley las prórrogas de los escudos antiquiebra y antiopa, que deberá convalidar el nuevo Congreso. La diputación permanente votará el impuesto a la banca, que el sector rechaza.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Subraya que la convalidación dependerá de la mayoría de PP y Vox en el nuevo Congreso.",
+     "noticias": [
+      {
+       "titular": "El Gobierno agrupará los blindajes económicos pendientes en un decreto ley de “medidas urgentes” el próximo lunes",
+       "url": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html",
+       "seccion": "Economía"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Centra la atención en la presión para aprobar el impuesto a la banca y en la posición de Junts y PNV.",
+     "noticias": [
+      {
+       "titular": "El Gobierno fuerza la aprobación del impuesto a la banca con el sector en contra",
+       "url": "https://www.lavanguardia.com/economia/20261218/11712271/gobierno-fuerza-aprobacion-martes-impuesto-banca-sector.html",
+       "seccion": "Economía"
+      },
+      {
+       "titular": "Un decreto ley muy forzado",
+       "url": "https://www.lavanguardia.com/opinion/20261219/11712454/decreto-ley-forzado.html",
+       "seccion": "Opinión"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "PP y Vox: pactos, Congreso y negociación",
+   "resumen": "PP y Vox negocian el reparto de cargos de la Mesa del Congreso y los acuerdos de gobierno en varias comunidades. Discrepan sobre el alcance de algunas medidas pactadas, como la remigración.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Analiza el método de pacto de ambos partidos y sus discrepancias sobre la 'remigración'.",
+     "noticias": [
+      {
+       "titular": "Firmar lo mismo, contarlo distinto: el método para pactar del PP y Vox desde hace ocho años",
+       "url": "https://elpais.com/espana/2026-12-19/firmar-lo-mismo-contarlo-distinto-el-metodo-para-pactar-del-pp-y-vox-desde-hace-ocho-anos.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "PP y Vox serán más inflexibles en el Congreso con la formación de grupos y el acatamiento de los diputados",
+       "url": "https://elpais.com/espana/2026-12-19/pp-y-vox-seran-mas-inflexibles-en-el-congreso-con-la-formacion-de-grupos-y-el-acatamiento-de-los-diputados.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Presenta las quinielas para la Mesa del Congreso y el reparto de los cinco sillones que controla la derecha.",
+     "noticias": [
+      {
+       "titular": "¿Quiénes protagonizarán el arranque de la legislatura? Gamarra, Montero, Espadas... en las quinielas de las Cortes",
+       "url": "https://www.elmundo.es/espana/2026/12/19/6b258af921efa0e52e8b457a.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Recoge la renuncia de Puigdemont a su escaño en el Parlament y la situación de Junts.",
+     "noticias": [
+      {
+       "titular": "Junts, tras la renuncia de Puigdemont a ser diputado del Parlament: ¿Y ahora qué?",
+       "url": "https://www.lavanguardia.com/politica/20261219/11712457/junts-renuncia-puigdemont-diputado-que.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "Puigdemont da un paso atrás en el Parlament pero abre la puerta a repetir como candidato",
+       "url": "https://www.lavanguardia.com/politica/20261219/11712456/puigdemont-da-paso-parlament-abre-puerta-repetir-candidato.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Vox investigado por la Fiscalía Europea",
+   "resumen": "La Fiscalía Europea investiga si Vox desvió fondos de la UE del grupo en el Parlamento Europeo. Entre las personas cuya contratación se estudia figura un cargo del partido que ha sido elegido diputado.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Señala a un cargo de la Oficina Técnica de Vox, ya elegido diputado, como foco de la investigación.",
+     "noticias": [
+      {
+       "titular": "Un cargo de la Oficina Técnica de Vox, en el foco de la investigación de la Fiscalía Europea por el uso de fondos de la UE",
+       "url": "https://www.elmundo.es/espana/2026/12/18/6b258094e85ece4e2e8b45a4.html",
+       "seccion": "NLPremium"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Destaca que la investigación se prolongará al menos tres meses y los posibles delitos implicados.",
+     "noticias": [
+      {
+       "titular": "Vox estará con el foco de la investigación de la Fiscalía Europea encima al menos tres meses",
+       "url": "https://www.abc.es/espana/partido-abascal-foco-investigacion-fiscalia-europea-encima-20261219012155-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Operación militar de EE.UU. en Cuba",
+   "resumen": "Según la CNN, Estados Unidos prepara una posible operación militar en Cuba, con planificación a alto nivel. La fuente no concreta objetivos ni calendario.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Vincula la posible operación con el desgaste de potencia de fuego tras la operación en Venezuela.",
+     "noticias": [
+      {
+       "titular": "Estados Unidos se prepara para una posible operación militar en Cuba, según CNN",
+       "url": "https://www.elmundo.es/internacional/2026/12/19/6b264102fdddff316f8b45be.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Subraya que el ejército organiza los preparativos al más alto nivel, según tres funcionarios en activo.",
+     "noticias": [
+      {
+       "titular": "EE.UU. prepara una posible operación militar en Cuba, según CNN",
+       "url": "https://www.abc.es/internacional/eeuu-prepara-posible-operacion-militar-cuba-segun-20261219102542-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "medios": [
+  {
+   "medio": "elpais",
+   "nombre": "El País",
+   "resumen": "Prioriza la política nacional con foco en la negociación PP-Vox y el decreto del Gobierno en funciones. Combina esa agenda con temas sociales como la vivienda y la lotería, y con la cobertura internacional de Trump.",
+   "noticias": [
+    {
+     "titular": "Firmar lo mismo, contarlo distinto: el método para pactar del PP y Vox desde hace ocho años",
+     "url": "https://elpais.com/espana/2026-12-19/firmar-lo-mismo-contarlo-distinto-el-metodo-para-pactar-del-pp-y-vox-desde-hace-ocho-anos.html",
+     "seccion": "España",
+     "resumen": "PP y Vox han pactado medidas con alcances distintos según cada partido, y ahora discrepan sobre la 'remigración' que exige Abascal."
+    },
+    {
+     "titular": "El Gobierno agrupará los blindajes económicos pendientes en un decreto ley de “medidas urgentes” el próximo lunes",
+     "url": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html",
+     "seccion": "Economía",
+     "resumen": "El Gobierno en funciones agrupará en un decreto las prórrogas de los escudos económicos, que el nuevo Congreso deberá convalidar."
+    },
+    {
+     "titular": "PP y Vox serán más inflexibles en el Congreso con la formación de grupos y el acatamiento de los diputados",
+     "url": "https://elpais.com/espana/2026-12-19/pp-y-vox-seran-mas-inflexibles-en-el-congreso-con-la-formacion-de-grupos-y-el-acatamiento-de-los-diputados.html",
+     "seccion": "España",
+     "resumen": "PP y Vox endurecerán los requisitos para formar grupos y para que los diputados acaten la Constitución."
+    },
+    {
+     "titular": "Parejas rotas condenadas a vivir bajo el mismo techo por la crisis de la vivienda: “Tienen clarísimo que su relación está terminada, pero hacen números y frenan en seco”",
+     "url": "https://elpais.com/economia/negocios/2026-12-19/parejas-rotas-condenadas-a-vivir-bajo-el-mismo-techo-por-la-crisis-de-la-vivienda-tienen-clarisimo-que-su-relacion-esta-terminada-pero-hacen-numeros-y-frenan-en-seco.html",
+     "seccion": "Vivienda",
+     "resumen": "La subida de precios de la vivienda lleva a parejas separadas a seguir juntas por falta de recursos para vivir por separado."
+    },
+    {
+     "titular": "¿Con quién pasamos nuestra vida? Así cambia la gente que nos rodea según la edad",
+     "url": "https://elpais.com/sociedad/2026-12-19/con-quien-pasamos-nuestra-vida-asi-cambia-la-gente-que-nos-rodea-segun-la-edad.html",
+     "seccion": "Sociedad",
+     "resumen": "Un estudio del INE recoge con quién pasan las personas su tiempo según la edad, el sexo, la renta o tener hijos."
+    },
+    {
+     "titular": "El Supremo condena a Mediaset a pagar 1,8 millones de euros a Cayetano Rivera por lucrarse con su intimidad",
+     "url": "https://elpais.com/espana/2026-12-18/el-supremo-condena-a-mediaset-a-pagar-18-millones-de-euros-a-cayetano-rivera-por-lucrar-con-su-intimidad.html",
+     "seccion": "España",
+     "resumen": "El Supremo condena a Mediaset a pagar 1,8 millones a Cayetano Rivera por difundir fotos de su vida privada."
+    },
+    {
+     "titular": "México, Brasil y Canadá, un nuevo eje progresista frente a Donald Trump",
+     "url": "https://elpais.com/america/2026-12-19/mexico-brasil-y-canada-un-nuevo-eje-progresista-frente-a-donald-trump.html",
+     "seccion": "América",
+     "resumen": "México, Brasil y Canadá buscan coordinar una respuesta progresista frente a la política de Trump en la región."
+    },
+    {
+     "titular": "Trump afirma que prevé reunirse con el líder norcoreano “el año que viene en algún momento”",
+     "url": "https://elpais.com/internacional/2026-12-19/trump-afirma-que-preve-reunirse-con-el-lider-norcoreano-el-ano-que-viene-en-algun-momento.html",
+     "seccion": "Corea del Norte",
+     "resumen": "Trump prevé reunirse con el líder norcoreano el próximo año y presiona a Corea del Sur para que eleve su gasto en defensa."
+    }
+   ]
+  },
+  {
+   "medio": "elmundo",
+   "nombre": "El Mundo",
+   "resumen": "Destaca las investigaciones que afectan a partidos y al entorno del Gobierno, junto con el déficit público y la negociación parlamentaria. Incluye también asuntos internacionales y económicos como Mercadona y la Casa de Campo.",
+   "noticias": [
+    {
+     "titular": "Las hijas de Zapatero cobraron facturas de 15.000 euros mensuales de una empresa fantasma hasta días antes de la imputación del ex presidente",
+     "url": "https://www.elmundo.es/espana/2026/12/18/6b257ee7e85eceaf4d8b45d2.html",
+     "seccion": "España",
+     "resumen": "Las hijas de Zapatero habrían cobrado facturas mensuales de una empresa señalada en el caso Plus Ultra hasta días antes de la imputación del expresidente."
+    },
+    {
+     "titular": "Un cargo de la Oficina Técnica de Vox, en el foco de la investigación de la Fiscalía Europea por el uso de fondos de la UE",
+     "url": "https://www.elmundo.es/espana/2026/12/18/6b258094e85ece4e2e8b45a4.html",
+     "seccion": "NLPremium",
+     "resumen": "La Fiscalía Europea estudia la contratación de un cargo de Vox, ahora elegido diputado, por el uso de fondos de la UE."
+    },
+    {
+     "titular": "El descontrol final del gasto del Gobierno de Sánchez aboca a España a un expediente de Bruselas en 2027",
+     "url": "https://www.elmundo.es/economia/2026/12/18/6b256544e85ece44748b4592.html",
+     "seccion": "NLPremium",
+     "resumen": "El Banco de España eleva su previsión de déficit y la AIReF anticipa un incumplimiento de la regla de gasto que llevaría a Bruselas a abrir expediente en 2027."
+    },
+    {
+     "titular": "El Consejo de Estado invoca la nulidad de pleno derecho para rechazar la solución de Pedro Sánchez al IVA de RTVE",
+     "url": "https://www.elmundo.es/economia/empresas/2026/12/19/6b26379a21efa022398b4580.html",
+     "seccion": "RTVE",
+     "resumen": "El Consejo de Estado considera que el real decreto sobre el IVA de RTVE no debería aprobarse por la forma jurídica elegida."
+    },
+    {
+     "titular": "¿Quiénes protagonizarán el arranque de la legislatura? Gamarra, Montero, Espadas... en las quinielas de las Cortes",
+     "url": "https://www.elmundo.es/espana/2026/12/19/6b258af921efa0e52e8b457a.html",
+     "seccion": "España",
+     "resumen": "PP y Vox negocian el reparto de la Mesa del Congreso, donde la izquierda intenta retener cuatro puestos."
+    },
+    {
+     "titular": "Estados Unidos se prepara para una posible operación militar en Cuba, según CNN",
+     "url": "https://www.elmundo.es/internacional/2026/12/19/6b264102fdddff316f8b45be.html",
+     "seccion": "",
+     "resumen": "EE.UU. podría preparar una operación militar en Cuba, según CNN, aunque la cercanía geográfica no la hace imprescindible."
+    },
+    {
+     "titular": "Mercadona se distancia de sus rivales con una subida salarial mientras las grandes superficies plantean recortes",
+     "url": "https://www.elmundo.es/economia/empresas/2026/12/19/6b257e1ae4d4d85d408b45a7.html",
+     "seccion": "Artículos Gabriela Galarza",
+     "resumen": "Mercadona destinará 1.300 millones a subir salarios, mientras el convenio de grandes superficies sigue bloqueado."
+    },
+    {
+     "titular": "Guerra entre Buckingham y Downing Street por la abolición de la Cámara de los Lores",
+     "url": "https://www.elmundo.es/internacional/2026/12/19/6b257fa521efa0e90c8b45e1.html",
+     "seccion": "Reino Unido",
+     "resumen": "El rey Carlos III pide explicaciones al primer ministro británico sobre la abolición de la Cámara de los Lores."
+    }
+   ]
+  },
+  {
+   "medio": "abc",
+   "nombre": "ABC",
+   "resumen": "Prioriza el seguimiento de la interinidad del PSOE tras la dimisión de Sánchez y los asuntos de Vox, junto con la Lotería de Navidad y contenidos de estilo de vida. Mezcla información política con entrevistas a personalidades.",
+   "noticias": [
+    {
+     "titular": "Albert Rivera, convencido sobre quién debería sustituir a Sánchez: «Me alegraría si escogieran a una persona con valores y límites»",
+     "url": "https://www.abc.es/play/television/noticias/albert-rivera-convencido-sobre-deberia-sustituir-pedro-20261219100000-nt.html",
+     "seccion": "",
+     "resumen": "El PSOE está en interinidad tras la dimisión de Sánchez, y la Comisión Gestora dirige el partido hasta el congreso extraordinario."
+    },
+    {
+     "titular": "Vox estará con el foco de la investigación de la Fiscalía Europea encima al menos tres meses",
+     "url": "https://www.abc.es/espana/partido-abascal-foco-investigacion-fiscalia-europea-encima-20261219012155-nt.html",
+     "seccion": "",
+     "resumen": "La Fiscalía Europea investiga si Vox desvió fondos comunitarios, en una causa que se prolongará al menos tres meses."
+    },
+    {
+     "titular": "EE.UU. prepara una posible operación militar en Cuba, según CNN",
+     "url": "https://www.abc.es/internacional/eeuu-prepara-posible-operacion-militar-cuba-segun-20261219102542-nt.html",
+     "seccion": "",
+     "resumen": "EE.UU. organiza a su ejército para preparar una posible operación en Cuba, según CNN."
+    },
+    {
+     "titular": "Luigi Mangione, sentenciado a 35 años y medio de cárcel por el asesinato del CEO de la mayor aseguradora médica de EE.UU.",
+     "url": "https://www.abc.es/internacional/sentencia-luigi-mangione-asesinato-ceo-aseguradora-sanitaria-20261218222703-nt.html",
+     "seccion": "",
+     "resumen": "Luigi Mangione ha sido condenado a 35 años y cinco meses de prisión por el asesinato del consejero delegado de UnitedHealthcare."
+    },
+    {
+     "titular": "La inmigración que desea la patronal",
+     "url": "https://www.abc.es/opinion/juan-manuel-de-prada-inmigracion-desea-patronal-20261218185454-nt.html",
+     "seccion": "",
+     "resumen": "Un artículo de opinión critica el discurso del presidente de la patronal sobre la inmigración."
+    },
+    {
+     "titular": "Llega el sorteo de la lotería de Navidad: guía básica para no perderse nada",
+     "url": "https://www.abc.es/loteria-de-navidad/hora-empieza-sorteo-gordo-loteria-navidad-donde-ver-gratis-television-online-hoy-20261219050000-nt.html",
+     "seccion": "",
+     "resumen": "El sorteo de Navidad se celebra el 22 de diciembre y esta guía explica cómo funciona."
+    },
+    {
+     "titular": "Mueren dos jóvenes en Mallorca tras empotrar su Porsche contra un árbol",
+     "url": "https://www.abc.es/espana/baleares/mueren-dos-jovenes-mallorca-tras-empotrarse-porsche-20261219093656-nt.html",
+     "seccion": "",
+     "resumen": "Dos jóvenes han muerto y otras tres menores han resultado heridas tras estrellar un Porsche contra un árbol en Mallorca."
+    },
+    {
+     "titular": "Mourinho le deja las cosas claras a Endrick: «Si la puerta estaba cerrada, ahora lo está más»",
+     "url": "https://www.abc.es/deportes/real-madrid/mourinho-deja-claras-endrick-puerta-cerrada-20261219111351-nt.html",
+     "seccion": "",
+     "resumen": "Mourinho deja claro que Endrick no saldrá del Real Madrid, tras pedir públicamente su salida."
+    }
+   ]
+  },
+  {
+   "medio": "lavanguardia",
+   "nombre": "La Vanguardia",
+   "resumen": "Pone el foco en la política catalana, con Puigdemont y Junts, y en el impuesto a la banca que el Gobierno quiere aprobar. Dedica también espacio a ciberseguridad e internacional.",
+   "noticias": [
+    {
+     "titular": "El Gobierno fuerza la aprobación del impuesto a la banca con el sector en contra",
+     "url": "https://www.lavanguardia.com/economia/20261218/11712271/gobierno-fuerza-aprobacion-martes-impuesto-banca-sector.html",
+     "seccion": "Economía",
+     "resumen": "El Gobierno quiere aprobar el impuesto a la banca en la diputación permanente, con la oposición del sector y la duda de Junts y PNV."
+    },
+    {
+     "titular": "Renfe sufrió un ciberataque el pasado viernes y confirma que se robaron datos de usuarios",
+     "url": "https://www.lavanguardia.com/economia/20261218/11712356/renfe-sufrio-ciberataque-pasado-viernes-confirma-robaron-datos-usuarios.html",
+     "seccion": "Economía",
+     "resumen": "Renfe confirma el robo de datos de usuarios en un ciberataque, aunque no hay constancia de afectación a tarjetas bancarias."
+    },
+    {
+     "titular": "Los expertos temen una oleada de ciberestafas tras el robo masivo de datos",
+     "url": "https://www.lavanguardia.com/economia/20261219/11712380/expertos-temen-oleada-ciberestafas-robo-masivo-datos.html",
+     "seccion": "Economía",
+     "resumen": "Las consultoras alertan de una posible oleada de ciberestafas tras el robo masivo de datos."
+    },
+    {
+     "titular": "Puigdemont da un paso atrás en el Parlament pero abre la puerta a repetir como candidato",
+     "url": "https://www.lavanguardia.com/politica/20261219/11712456/puigdemont-da-paso-parlament-abre-puerta-repetir-candidato.html",
+     "seccion": "Política",
+     "resumen": "Puigdemont renuncia a su escaño en el Parlament, pero no descarta volver a ser candidato."
+    },
+    {
+     "titular": "El Gobierno paraliza las obras del megaproyecto eólico de Teruel, que promovió Forestalia",
+     "url": "https://www.lavanguardia.com/natural/20261219/11712681/gobierno-paraliza-obras-megaproyecto-eolico-teruel-promovio-forestalia.html",
+     "seccion": "Natural",
+     "resumen": "El Gobierno suspende la ejecutividad de los proyectos eólicos del Clúster Maestrazgo promovidos por Forestalia en Teruel."
+    },
+    {
+     "titular": "Europa planta cara",
+     "url": "https://www.lavanguardia.com/internacional/20261219/11712358/newsletter-europa-ue-ee-uu-trump-ucrania-rusia-putin-g-20.html",
+     "seccion": "Internacional",
+     "resumen": "La posición firme de Europa frena una maniobra prorrusa de Trump en el G-20."
+    },
+    {
+     "titular": "Luigi Mangione, condenado a 35 años de prisión por el asesinato de un ejecutivo",
+     "url": "https://www.lavanguardia.com/internacional/20261218/11712252/luigi-mangione-condenado-35-anos-prision-asesinato-ejecutivo.html",
+     "seccion": "Internacional",
+     "resumen": "Luigi Mangione ha sido condenado a 35 años de prisión por el asesinato de un ejecutivo de seguros médicos."
+    },
+    {
+     "titular": "Tragedia en Mallorca: mueren dos jóvenes y tres menores resultan heridas en un accidente",
+     "url": "https://www.lavanguardia.com/sucesos/20261219/11712697/mueren-dos-jovenes-tres-menores-resultan-heridas-accidente-trafico-mallorca.html",
+     "seccion": "Sucesos",
+     "resumen": "Dos jóvenes mueren y tres menores resultan heridas en un accidente de tráfico en Mallorca."
+    }
+   ]
+  }
+ ]
+}
