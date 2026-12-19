@@ -1,0 +1,469 @@
+{
+ "fecha": "2026-12-19",
+ "franja": "tarde",
+ "generada": "2026-12-19T20:59+01:00",
+ "con_ia": true,
+ "resumen_dia": "El Gobierno en funciones agrupará en un decreto ley los escudos económicos pendientes, que deberá convalidar el nuevo Congreso con apoyo de PP y Vox. Los pactos del PP con Vox y el debate sobre la \"remigración\" centran la política nacional, mientras Illa condiciona su colaboración con el nuevo Gobierno al respeto a Cataluña. En lo internacional destacan la atribución a Rusia de la explosión mortal en una fábrica de municiones en Serbia y los disturbios en varias ciudades francesas. Un ciberataque a Red.es y a la empresa de paquetería GLS, junto con una incidencia ferroviaria que interrumpió la alta velocidad Madrid-Andalucía, completan la actualidad.",
+ "temas_comunes": [
+  {
+   "titulo": "Ciberataques a Red.es y GLS",
+   "resumen": "Red.es y la empresa de paquetería GLS han sufrido accesos no autorizados que afectan a datos de contacto y envíos. Ambas entidades y los expertos alertan del riesgo de estafas posteriores.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Destaca la comunicación de la brecha a Protección de Datos y la recomendación a los clientes de desconfiar de mensajes que pidan dinero o datos.",
+     "noticias": [
+      {
+       "titular": "GLS sufre un ciberataque que expone datos de destinatarios de paquetes en plena campaña de Navidad",
+       "url": "https://elpais.com/economia/2026-12-19/gls-sufre-un-ciberataque-que-expone-datos-de-destinatarios-de-paquetes-en-plena-campana-de-navidad.html",
+       "seccion": "Economía"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Sitúa el ataque a Red.es dentro de una campaña contra el sector público que pasa por el ministerio de Óscar López.",
+     "noticias": [
+      {
+       "titular": "El ciberataque masivo al sector público español continúa con una intrusión en Red.es",
+       "url": "https://www.elmundo.es/economia/empresas/2026/12/19/6b267a83fdddff30518b45a9.html",
+       "seccion": "Cibervigilancia"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Presenta ambos ataques como parte de una oleada de ciberataques y detalla los datos expuestos en GLS.",
+     "noticias": [
+      {
+       "titular": "Red.es y la empresa de mensajería GLS sufren sendos accesos no autorizados en plena oleada de ciberataques",
+       "url": "https://www.abc.es/economia/empresa-mensajeria-gls-sufre-ciberataque-expone-datos-20261219143043-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Recoge el temor de los expertos a una oleada de ciberestafas y señala que Red.es no detecta filtración de datos personales.",
+     "noticias": [
+      {
+       "titular": "Los expertos temen una oleada de ciberestafas tras el robo masivo de datos",
+       "url": "https://www.lavanguardia.com/economia/20261219/11712380/expertos-temen-oleada-ciberestafas-robo-masivo-datos.html",
+       "seccion": "Economía"
+      },
+      {
+       "titular": "La ola de ciberataques también golpea a la empresa de paquetería GLS",
+       "url": "https://www.lavanguardia.com/economia/20261219/11712806/ola-ciberataques-golpea-empresa-paqueteria-gls.html",
+       "seccion": "Economía"
+      },
+      {
+       "titular": "Red.es sufre un ciberataque aunque asegura que no se ha detectado filtración de datos personales",
+       "url": "https://www.lavanguardia.com/economia/20261219/11712913/red-sufre-ciberataque-asegura-detectado-filtracion-datos-personales.html",
+       "seccion": "Economía"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Interrupción de la alta velocidad Madrid-Andalucía",
+   "resumen": "Un temporal causó la caída de un árbol y una avería eléctrica que cortaron la línea entre Madrid y Andalucía durante varias horas. El servicio se restableció por la tarde.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Subraya que la borrasca Diane provocó la avería y que Adif dio el problema por resuelto hacia las 20.00.",
+     "noticias": [
+      {
+       "titular": "Restablecida la circulación entre Madrid y Andalucía tras más de tres horas cortada por incidencias provocadas por la borrasca ‘Diane’",
+       "url": "https://elpais.com/economia/2026-12-19/la-borrasca-diane-provoca-incidencias-en-renfe-e-interrumpe-la-circulacion-entre-madrid-y-andalucia.html",
+       "seccion": "Economía"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Explica la caída de un árbol sobre la catenaria y los trenes afectados por el corte.",
+     "noticias": [
+      {
+       "titular": "Restablecida la alta velocidad Madrid-Andalucía tras un corte por la caída de un árbol sobre una catenaria debido al temporal Diane",
+       "url": "https://www.elmundo.es/economia/2026/12/19/6b26af43e85ece725b8b45ab.html",
+       "seccion": "Transporte y Turismo"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Destaca una interrupción de casi cuatro horas por un fallo en la electrificación tras el viento.",
+     "noticias": [
+      {
+       "titular": "Interrumpida la circulación ferroviaria entre Madrid y Andalucía casi cuatro horas por una incidencia por el viento",
+       "url": "https://www.abc.es/espana/castilla-la-mancha/interrumpida-circulacion-ferroviaria-madrid-andalucia-incidencia-electrificacion-20261219171011-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Sitúa la incidencia en Toledo y la asocia a los fuertes vientos.",
+     "noticias": [
+      {
+       "titular": "Interrumpida la alta velocidad entre Madrid y Andalucía por una incidencia en Toledo",
+       "url": "https://www.lavanguardia.com/vida/20261219/11712872/interrumpida-alta-velocidad-madrid-andalucia-incidencia-toledo.html",
+       "seccion": "Sociedad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Illa y el nuevo Gobierno de PP y Vox",
+   "resumen": "El president de la Generalitat condiciona su colaboración con el futuro Gobierno al respeto a Cataluña y advierte que defenderá el autogobierno. El debate sobre los pactos entre PP y Vox y la 'remigración' sigue abierto.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Analiza cómo PP y Vox firman acuerdos con interpretaciones distintas, especialmente sobre la 'remigración'.",
+     "noticias": [
+      {
+       "titular": "Firmar lo mismo, contarlo distinto: el método para pactar del PP y Vox desde hace ocho años",
+       "url": "https://elpais.com/espana/2026-12-19/firmar-lo-mismo-contarlo-distinto-el-metodo-para-pactar-del-pp-y-vox-desde-hace-ocho-anos.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "PP y Vox serán más inflexibles en el Congreso con la formación de grupos y el acatamiento de los diputados",
+       "url": "https://elpais.com/espana/2026-12-19/pp-y-vox-seran-mas-inflexibles-en-el-congreso-con-la-formacion-de-grupos-y-el-acatamiento-de-los-diputados.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Recoge la amenaza de Illa de movilizar a la sociedad civil catalana contra un eventual Gobierno de PP y Vox.",
+     "noticias": [
+      {
+       "titular": "Illa ya amenaza a Feijóo: \"Si no respeta a Cataluña, actuaremos con firmeza para defender el autogobierno\"",
+       "url": "https://www.elmundo.es/cataluna/2026/12/19/6b2681f2fc6c8387208b4573.html",
+       "seccion": "Artículos Víctor Mondelo"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Presenta a Illa abierto a colaborar si hay respeto, con la advertencia de actuar con firmeza.",
+     "noticias": [
+      {
+       "titular": "Illa se abre a colaborar con el nuevo Gobierno si “respeta y entiende” a Catalunya",
+       "url": "https://www.lavanguardia.com/politica/20261219/11712812/illa-abre-colaborar-nuevo-gobierno-respeta-entiende-catalunya.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Explosión en fábrica de municiones en Serbia",
+   "resumen": "Estados Unidos atribuye a Rusia la explosión que causó 14 muertos en una fábrica de municiones serbia, según The New York Times. Moscú no figura en las informaciones como respuesta.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Señala que Washington apunta al espionaje militar ruso como autor de la tragedia.",
+     "noticias": [
+      {
+       "titular": "Estados Unidos cree que Rusia está detrás de la explosión mortal en una fábrica de municiones en Serbia",
+       "url": "https://elpais.com/us/2026-12-19/estados-unidos-cree-que-rusia-esta-detras-del-ataque-mortal-en-una-fabrica-de-explosivos-en-serbia.html",
+       "seccion": "Estados Unidos"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Indica que los funcionarios estadounidenses señalan al GRU, la agencia de espionaje militar rusa.",
+     "noticias": [
+      {
+       "titular": "EE.UU. culpa a Rusia de las explosiones en la fábrica de municiones serbia, según el ‘New York Times’",
+       "url": "https://www.lavanguardia.com/internacional/20261219/11712915/ee-uu-culpa-rusia-explosiones-fabrica-municiones-serbia-new-york-times.html",
+       "seccion": "Internacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Disturbios en Francia durante la Navidad",
+   "resumen": "Protestas de grupos radicales en varias ciudades francesas obligaron a desplegar un amplio dispositivo policial. Las manifestaciones fueron dispersas y contenidas.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Recoge más de 500 manifestaciones con 70.000 agentes desplegados y la percepción de que las protestas quedaron dispersas.",
+     "noticias": [
+      {
+       "titular": "La jornada de \"insurrección\" en Francia deriva en manifestaciones dispersas y contenidas por la vigilancia policial: \"La consigna era dividirnos y lo han conseguido\"",
+       "url": "https://www.elmundo.es/internacional/2026/12/19/6b26859621efa01e6d8b456e.html",
+       "seccion": "Artículos Carlos Fresneda"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Señala la represión de antidisturbios en París, Marsella, Toulouse, Lyon y Burdeos.",
+     "noticias": [
+      {
+       "titular": "Nuevos disturbios perturban la magia navideña en las ciudades francesas",
+       "url": "https://www.lavanguardia.com/internacional/20261219/11712851/incidentes-grandes-ciudades-francesas-pese-masivo-despliegue-judicial.html",
+       "seccion": "Internacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Lotería de Navidad y vivienda",
+   "resumen": "El sorteo de Navidad se celebra el 22 de diciembre. Un análisis vincula el premio con la compra de vivienda, cuyo precio ha subido un 80% en la última década.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Relaciona el premio con la compra de vivienda y el encarecimiento del 80% en diez años.",
+     "noticias": [
+      {
+       "titular": "¿Me puedo retirar si me toca el Gordo de la Lotería de Navidad?",
+       "url": "https://elpais.com/loteria-de-navidad/2026-12-19/me-puedo-retirar-si-me-toca-el-gordo-de-la-loteria-de-navidad.html",
+       "seccion": "Lotería Navidad"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Ofrece una guía práctica sobre el sorteo, que se celebrará el martes.",
+     "noticias": [
+      {
+       "titular": "Llega el sorteo de la lotería de Navidad: guía básica para no perderse nada",
+       "url": "https://www.abc.es/loteria-de-navidad/hora-empieza-sorteo-gordo-loteria-navidad-donde-ver-gratis-television-online-hoy-20261219050000-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "medios": [
+  {
+   "medio": "elpais",
+   "nombre": "El País",
+   "resumen": "Prioriza la política nacional, con los pactos del PP y Vox y el decreto de medidas urgentes del Gobierno en funciones. También destaca la entrevista al presidente de los obispos y varios temas de economía y sociedad.",
+   "noticias": [
+    {
+     "titular": "El Gobierno agrupará los blindajes económicos pendientes en un decreto ley de “medidas urgentes” el próximo lunes",
+     "url": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html",
+     "seccion": "Economía",
+     "resumen": "El Ejecutivo en funciones reunirá en un decreto las prórrogas de los escudos antiquiebra y antiopa, que deberá convalidar el nuevo Congreso."
+    },
+    {
+     "titular": "Firmar lo mismo, contarlo distinto: el método para pactar del PP y Vox desde hace ocho años",
+     "url": "https://elpais.com/espana/2026-12-19/firmar-lo-mismo-contarlo-distinto-el-metodo-para-pactar-del-pp-y-vox-desde-hace-ocho-anos.html",
+     "seccion": "España",
+     "resumen": "PP y Vox han incluido medidas similares en sus pactos, pero las interpretan de forma distinta, y ahora discrepan sobre la 'remigración'."
+    },
+    {
+     "titular": "PP y Vox serán más inflexibles en el Congreso con la formación de grupos y el acatamiento de los diputados",
+     "url": "https://elpais.com/espana/2026-12-19/pp-y-vox-seran-mas-inflexibles-en-el-congreso-con-la-formacion-de-grupos-y-el-acatamiento-de-los-diputados.html",
+     "seccion": "España",
+     "resumen": "PP y Vox pretenden endurecer el acatamiento de la Constitución por los diputados y la formación de grupos en el Congreso."
+    },
+    {
+     "titular": "Luis Argüello, presidente de los obispos: “¿Remigración? ¿Cómo se le va a decir a alguien que se vaya? A veces ni siquiera se sabe de dónde han llegado”",
+     "url": "https://elpais.com/sociedad/2026-12-19/luis-arguello-presidente-de-los-obispos-remigracion-como-se-le-va-a-decir-a-alguien-que-se-vaya-a-veces-ni-siquiera-se-sabe-de-donde-han-llegado.html",
+     "seccion": "Sociedad",
+     "resumen": "El presidente de la Conferencia Episcopal rechaza la 'remigración' y pide considerar el aborto un drama insoportable."
+    },
+    {
+     "titular": "Estados Unidos cree que Rusia está detrás de la explosión mortal en una fábrica de municiones en Serbia",
+     "url": "https://elpais.com/us/2026-12-19/estados-unidos-cree-que-rusia-esta-detras-del-ataque-mortal-en-una-fabrica-de-explosivos-en-serbia.html",
+     "seccion": "Estados Unidos",
+     "resumen": "Washington atribuye a Rusia, según The New York Times, la explosión que causó 14 muertos en una fábrica serbia."
+    },
+    {
+     "titular": "GLS sufre un ciberataque que expone datos de destinatarios de paquetes en plena campaña de Navidad",
+     "url": "https://elpais.com/economia/2026-12-19/gls-sufre-un-ciberataque-que-expone-datos-de-destinatarios-de-paquetes-en-plena-campana-de-navidad.html",
+     "seccion": "Economía",
+     "resumen": "GLS notifica a Protección de Datos un ciberataque que expone datos de destinatarios en plena campaña navideña."
+    },
+    {
+     "titular": "Restablecida la circulación entre Madrid y Andalucía tras más de tres horas cortada por incidencias provocadas por la borrasca ‘Diane’",
+     "url": "https://elpais.com/economia/2026-12-19/la-borrasca-diane-provoca-incidencias-en-renfe-e-interrumpe-la-circulacion-entre-madrid-y-andalucia.html",
+     "seccion": "Economía",
+     "resumen": "Tras más de tres horas, se restablece la circulación Madrid-Andalucía afectada por la borrasca Diane y una avería eléctrica."
+    },
+    {
+     "titular": "Un inusual encuentro con Vadim Novinski, el oligarca más buscado por Ucrania",
+     "url": "https://elpais.com/internacional/2026-12-19/un-inusual-encuentro-con-vadim-novinski-el-oligarca-mas-buscado-por-ucrania.html",
+     "seccion": "Guerra de Rusia en Ucrania",
+     "resumen": "Entrevista con el oligarca ruso Vadim Novinski, buscado por Ucrania por traición, que inicia una campaña de comunicación."
+    }
+   ]
+  },
+  {
+   "medio": "elmundo",
+   "nombre": "El Mundo",
+   "resumen": "Destaca la información judicial sobre Zapatero y las tensiones políticas por los pactos y la futura gobernanza. Incluye también la situación internacional y varios asuntos de sociedad y tecnología.",
+   "noticias": [
+    {
+     "titular": "Las hijas de Zapatero cobraron facturas de 15.000 euros mensuales de una empresa fantasma hasta días antes de la imputación del ex presidente",
+     "url": "https://www.elmundo.es/espana/2026/12/18/6b257ee7e85eceaf4d8b45d2.html",
+     "seccion": "España",
+     "resumen": "Las hijas de Zapatero cobraron facturas mensuales de una empresa presuntamente fantasma hasta días antes de la imputación del expresidente."
+    },
+    {
+     "titular": "Illa ya amenaza a Feijóo: \"Si no respeta a Cataluña, actuaremos con firmeza para defender el autogobierno\"",
+     "url": "https://www.elmundo.es/cataluna/2026/12/19/6b2681f2fc6c8387208b4573.html",
+     "seccion": "Artículos Víctor Mondelo",
+     "resumen": "Illa advierte que actuará con firmeza para defender el autogobierno si el futuro Gobierno de PP y Vox no respeta a Cataluña."
+    },
+    {
+     "titular": "Un cargo de la Oficina Técnica de Vox, en el foco de la investigación de la Fiscalía Europea por el uso de fondos de la UE",
+     "url": "https://www.elmundo.es/espana/2026/12/18/6b258094e85ece4e2e8b45a4.html",
+     "seccion": "NLPremium",
+     "resumen": "Un cargo de la oficina técnica de Vox, elegido diputado, está en el foco de una investigación de la Fiscalía Europea por fondos de la UE."
+    },
+    {
+     "titular": "El Consejo de Estado invoca la nulidad de pleno derecho para rechazar la solución de Pedro Sánchez al IVA de RTVE",
+     "url": "https://www.elmundo.es/economia/empresas/2026/12/19/6b26379a21efa022398b4580.html",
+     "seccion": "RTVE",
+     "resumen": "El Consejo de Estado considera que no procede aprobar el real decreto sobre el IVA de RTVE, aunque el Gobierno podría tramitarlo."
+    },
+    {
+     "titular": "El ciberataque masivo al sector público español continúa con una intrusión en Red.es",
+     "url": "https://www.elmundo.es/economia/empresas/2026/12/19/6b267a83fdddff30518b45a9.html",
+     "seccion": "Cibervigilancia",
+     "resumen": "El ciberataque al sector público continúa con una intrusión en Red.es, otro ataque al ministerio de Óscar López."
+    },
+    {
+     "titular": "Delcy Rodríguez excluye a María Corina Machado y a Edmundo González de la lista de mil indultados",
+     "url": "https://www.elmundo.es/internacional/2026/12/19/6b26a00ce85ece334b8b459e.html",
+     "seccion": "Chavismo",
+     "resumen": "La lista de mil indultos publicada en Venezuela excluye a María Corina Machado y Edmundo González, e incluye fallecidos."
+    },
+    {
+     "titular": "La jornada de \"insurrección\" en Francia deriva en manifestaciones dispersas y contenidas por la vigilancia policial: \"La consigna era dividirnos y lo han conseguido\"",
+     "url": "https://www.elmundo.es/internacional/2026/12/19/6b26859621efa01e6d8b456e.html",
+     "seccion": "Artículos Carlos Fresneda",
+     "resumen": "La jornada de protestas en Francia deriva en manifestaciones dispersas bajo un fuerte despliegue policial."
+    },
+    {
+     "titular": "La encrucijada de la democracia alemana: cómo ilegalizar a AfD, el 'primer partido' de Alemania",
+     "url": "https://www.elmundo.es/internacional/2026/12/18/6b256f5ffc6c83d4628b458a.html",
+     "seccion": "Alemania",
+     "resumen": "Los Länder piden estudiar la ilegalización de AfD, que lidera los sondeos en Alemania."
+    }
+   ]
+  },
+  {
+   "medio": "abc",
+   "nombre": "ABC",
+   "resumen": "Pone el foco en sucesos y sociedad, con una amplia cobertura de temas judiciales y de servicios como la lotería y alertas alimentarias. En internacional sigue la tensión en Israel y la posible operación de EE.UU. en Cuba.",
+   "noticias": [
+    {
+     "titular": "Tensión en Israel por las protestas contra el nuevo Gobierno convocadas por Netanyahu",
+     "url": "https://www.abc.es/internacional/israel-cierra-frontera-cisjordania-emprende-operaciones-frustrar-20261219190725-nt.html",
+     "seccion": "",
+     "resumen": "Protestas en Israel contra el nuevo Gobierno de Netanyahu y redadas del Ejército en Cisjordania."
+    },
+    {
+     "titular": "EE.UU. celebra reuniones militares de alto nivel para una operación en Cuba",
+     "url": "https://www.abc.es/internacional/eeuu-prepara-posible-operacion-militar-cuba-segun-20261219102542-nt.html",
+     "seccion": "",
+     "resumen": "Se celebran reuniones militares de alto nivel en EE.UU. para planificar una posible intervención en Cuba, según CNN."
+    },
+    {
+     "titular": "Red.es y la empresa de mensajería GLS sufren sendos accesos no autorizados en plena oleada de ciberataques",
+     "url": "https://www.abc.es/economia/empresa-mensajeria-gls-sufre-ciberataque-expone-datos-20261219143043-nt.html",
+     "seccion": "",
+     "resumen": "GLS y Red.es sufren accesos no autorizados; GLS informa de datos de proveedores y destinatarios expuestos."
+    },
+    {
+     "titular": "Interrumpida la circulación ferroviaria entre Madrid y Andalucía casi cuatro horas por una incidencia por el viento",
+     "url": "https://www.abc.es/espana/castilla-la-mancha/interrumpida-circulacion-ferroviaria-madrid-andalucia-incidencia-electrificacion-20261219171011-nt.html",
+     "seccion": "",
+     "resumen": "Una caída de árbol en la electrificación interrumpe casi cuatro horas la alta velocidad Madrid-Andalucía."
+    },
+    {
+     "titular": "«Autistas fuera»: vuelven a atacar a una familia de Almendralejo y a su hijo de apenas cinco años",
+     "url": "https://www.abc.es/espana/extremadura/autistas-vuelven-atacar-familia-almendralejo-hijo-apenas-20261219174032-nt.html",
+     "seccion": "",
+     "resumen": "Una familia de Almendralejo que denunció amenazas por su hijo autista sufre una nueva agresión con una pintada en su coche."
+    },
+    {
+     "titular": "«Reanudamos nuestra historia»: afectados por el incendio de Campanar regresarán a sus hogares tras la reconstrucción",
+     "url": "https://www.abc.es/espana/comunidad-valenciana/reanudamos-historia-afectados-incendio-campanar-regresaran-hogares-20261219140826-nt.html",
+     "seccion": "",
+     "resumen": "Los afectados por el incendio de Campanar en Valencia recuperan sus viviendas tras la reconstrucción del edificio."
+    },
+    {
+     "titular": "El Vaticano no incluye la visita de Juan Carlos I en la agenda de León XIV",
+     "url": "https://www.abc.es/espana/vaticano-incluye-visita-juan-carlos-agenda-leon-20261219135420-nt.html",
+     "seccion": "",
+     "resumen": "El Vaticano no incluye en su agenda oficial la visita de Juan Carlos I a León XIV."
+    },
+    {
+     "titular": "Nueva alerta por semillas venenosas en otra marca más de pimienta",
+     "url": "https://www.abc.es/sociedad/nueva-alerta-semillas-venenosas-marca-pimienta-20261219143752-nt.html",
+     "seccion": "",
+     "resumen": "Nueva alerta de la AESAN por semillas venenosas de Abrus precatorius en otra marca de pimienta."
+    }
+   ]
+  },
+  {
+   "medio": "lavanguardia",
+   "nombre": "La Vanguardia",
+   "resumen": "Da prioridad a la política catalana y europea, con Illa y la extrema derecha en primer plano. Recoge también la respuesta a los ciberataques y varios sucesos internacionales.",
+   "noticias": [
+    {
+     "titular": "Illa se abre a colaborar con el nuevo Gobierno si “respeta y entiende” a Catalunya",
+     "url": "https://www.lavanguardia.com/politica/20261219/11712812/illa-abre-colaborar-nuevo-gobierno-respeta-entiende-catalunya.html",
+     "seccion": "Política",
+     "resumen": "Illa se muestra dispuesto a colaborar con el nuevo Gobierno si respeta a Cataluña, y advierte de que defenderá el autogobierno."
+    },
+    {
+     "titular": "Rumanía acusa a Rusia de un ataque con drones a tres buques en aguas de un país de la OTAN",
+     "url": "https://www.lavanguardia.com/internacional/20261219/11712865/rumania-senala-rusia-ataque-drones-tres-buques-mar-negro.html",
+     "seccion": "Internacional",
+     "resumen": "Rumanía acusa a Rusia de un ataque con drones contra tres buques en aguas de un país de la OTAN."
+    },
+    {
+     "titular": "EE.UU. culpa a Rusia de las explosiones en la fábrica de municiones serbia, según el ‘New York Times’",
+     "url": "https://www.lavanguardia.com/internacional/20261219/11712915/ee-uu-culpa-rusia-explosiones-fabrica-municiones-serbia-new-york-times.html",
+     "seccion": "Internacional",
+     "resumen": "Funcionarios estadounidenses atribuyen al GRU ruso la explosión en la fábrica de municiones de Serbia."
+    },
+    {
+     "titular": "Un jubilado ruso fue el autor material del atentado contra oficiales ucranianos en Kyiv",
+     "url": "https://www.lavanguardia.com/internacional/20261219/11712902/jubilado-ruso-autor-material-atentado-oficiales-ucranianos-kyiv.html",
+     "seccion": "Internacional",
+     "resumen": "Un jubilado ruso habría sido el autor material del atentado en Kyiv que causó cuatro muertos."
+    },
+    {
+     "titular": "Nuevos disturbios perturban la magia navideña en las ciudades francesas",
+     "url": "https://www.lavanguardia.com/internacional/20261219/11712851/incidentes-grandes-ciudades-francesas-pese-masivo-despliegue-judicial.html",
+     "seccion": "Internacional",
+     "resumen": "Antidisturbios reprimen protestas de grupos radicales en varias ciudades francesas durante la Navidad."
+    },
+    {
+     "titular": "La lupa se fija en la extrema derecha",
+     "url": "https://www.lavanguardia.com/politica/20261219/11712378/lupa-fija-extrema-derecha.html",
+     "seccion": "Política",
+     "resumen": "Ofensiva en distintos planos contra partidos de la derecha radical europea."
+    },
+    {
+     "titular": "Los expertos temen una oleada de ciberestafas tras el robo masivo de datos",
+     "url": "https://www.lavanguardia.com/economia/20261219/11712380/expertos-temen-oleada-ciberestafas-robo-masivo-datos.html",
+     "seccion": "Economía",
+     "resumen": "Las consultoras advierten del riesgo de una oleada de ciberestafas tras el robo masivo de datos."
+    },
+    {
+     "titular": "Interrumpida la alta velocidad entre Madrid y Andalucía por una incidencia en Toledo",
+     "url": "https://www.lavanguardia.com/vida/20261219/11712872/interrumpida-alta-velocidad-madrid-andalucia-incidencia-toledo.html",
+     "seccion": "Sociedad",
+     "resumen": "Una incidencia por vientos en Toledo interrumpe la alta velocidad entre Madrid y Andalucía."
+    }
+   ]
+  }
+ ]
+}
