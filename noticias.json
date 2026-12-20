@@ -1,243 +1,273 @@
 {
- "fecha": "2026-12-19",
- "franja": "tarde",
- "generada": "2026-12-19T20:59+01:00",
+ "fecha": "2026-12-20",
+ "franja": "mañana",
+ "generada": "2026-12-20T12:16+01:00",
  "con_ia": true,
- "resumen_dia": "El Gobierno en funciones agrupará en un decreto ley los escudos económicos pendientes, que deberá convalidar el nuevo Congreso con apoyo de PP y Vox. Los pactos del PP con Vox y el debate sobre la \"remigración\" centran la política nacional, mientras Illa condiciona su colaboración con el nuevo Gobierno al respeto a Cataluña. En lo internacional destacan la atribución a Rusia de la explosión mortal en una fábrica de municiones en Serbia y los disturbios en varias ciudades francesas. Un ciberataque a Red.es y a la empresa de paquetería GLS, junto con una incidencia ferroviaria que interrumpió la alta velocidad Madrid-Andalucía, completan la actualidad.",
+ "resumen_dia": "El PP y Vox negocian el reparto de poder: ultiman el acuerdo para las mesas de Congreso y Senado mientras siguen en secreto las conversaciones sobre programa y Gobierno. En paralelo, el Gobierno prepara el indulto al ex fiscal general García Ortiz y el PSOE discute la fecha del relevo de Sánchez. En lo internacional, Israel vive protestas contra el nuevo Gobierno de Eisenkot y Ucrania vuelve a atacar el puente de Crimea.",
  "temas_comunes": [
   {
-   "titulo": "Ciberataques a Red.es y GLS",
-   "resumen": "Red.es y la empresa de paquetería GLS han sufrido accesos no autorizados que afectan a datos de contacto y envíos. Ambas entidades y los expertos alertan del riesgo de estafas posteriores.",
+   "titulo": "Negociación PP y Vox para formar Gobierno",
+   "resumen": "PP y Vox cierran el reparto de las mesas de las Cortes antes del miércoles, mientras las conversaciones sobre programa y composición del Gobierno continúan en secreto. Se analiza también el perfil de los negociadores y las propuestas de Vox en materia migratoria.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Destaca la comunicación de la brecha a Protección de Datos y la recomendación a los clientes de desconfiar de mensajes que pidan dinero o datos.",
+     "enfoque": "Subraya los perfiles de los negociadores de ambos partidos y las ideas internacionales de Vox, con foco en su relación con la ultraderecha europea y Trump.",
      "noticias": [
       {
-       "titular": "GLS sufre un ciberataque que expone datos de destinatarios de paquetes en plena campaña de Navidad",
-       "url": "https://elpais.com/economia/2026-12-19/gls-sufre-un-ciberataque-que-expone-datos-de-destinatarios-de-paquetes-en-plena-campana-de-navidad.html",
-       "seccion": "Economía"
+       "titular": "Marta Varela, la joven periodista que cubría a Feijóo y que ahora “habla en nombre del presidente”",
+       "url": "https://elpais.com/espana/2026-12-20/marta-varela-la-joven-periodista-que-cubria-a-feijoo-y-que-ahora-habla-en-nombre-del-presidente.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "Montse Lluis, la “monja alférez” que negocia en nombre de Abascal",
+       "url": "https://elpais.com/espana/2026-12-20/montse-lluis-la-monja-alferez-que-negocia-en-nombre-de-abascal.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "Del “Gran Reseteo” a la “Iberosfera”: así son las ideas y los socios internacionales de Vox",
+       "url": "https://elpais.com/espana/2026-12-20/del-gran-reseteo-a-la-iberosfera-asi-son-las-ideas-y-los-socios-internacionales-de-vox.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "El PP y Vox ultiman su primer reparto de poder con el control de las Cortes",
+       "url": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-ultiman-su-primer-reparto-de-poder-con-el-control-de-las-cortes.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "Remigración = deportación = limpieza étnica",
+       "url": "https://elpais.com/ideas/2026-12-20/remigracion-deportacion-limpieza-etnica.html",
+       "seccion": "Inmigración"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Sitúa el ataque a Red.es dentro de una campaña contra el sector público que pasa por el ministerio de Óscar López.",
+     "enfoque": "Examina si la Constitución y el Derecho europeo limitan las propuestas de Vox sobre 'remigración' y 'prioridad nacional'.",
      "noticias": [
       {
-       "titular": "El ciberataque masivo al sector público español continúa con una intrusión en Red.es",
-       "url": "https://www.elmundo.es/economia/empresas/2026/12/19/6b267a83fdddff30518b45a9.html",
-       "seccion": "Cibervigilancia"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Presenta ambos ataques como parte de una oleada de ciberataques y detalla los datos expuestos en GLS.",
-     "noticias": [
-      {
-       "titular": "Red.es y la empresa de mensajería GLS sufren sendos accesos no autorizados en plena oleada de ciberataques",
-       "url": "https://www.abc.es/economia/empresa-mensajeria-gls-sufre-ciberataque-expone-datos-20261219143043-nt.html",
-       "seccion": ""
+       "titular": "La Constitución y las leyes europeas frenan la \"remigración\" y la \"prioridad nacional\" de Vox: \"Discrimina entre españoles y extranjeros, y entre españoles\"",
+       "url": "https://www.elmundo.es/espana/2026/12/20/6b26c33efdddff55528b459c.html",
+       "seccion": "Vox"
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Recoge el temor de los expertos a una oleada de ciberestafas y señala que Red.es no detecta filtración de datos personales.",
+     "enfoque": "Destaca la presión sobre las negociaciones y el desvío presupuestario que heredará el nuevo Gobierno.",
      "noticias": [
       {
-       "titular": "Los expertos temen una oleada de ciberestafas tras el robo masivo de datos",
-       "url": "https://www.lavanguardia.com/economia/20261219/11712380/expertos-temen-oleada-ciberestafas-robo-masivo-datos.html",
+       "titular": "El nuevo gobierno hereda un desvío presupuestario de 20.000 millones",
+       "url": "https://www.lavanguardia.com/economia/20261220/11712884/nuevo-gobierno-hereda-desvio-presupuestario-20-000-millones.html",
        "seccion": "Economía"
       },
       {
-       "titular": "La ola de ciberataques también golpea a la empresa de paquetería GLS",
-       "url": "https://www.lavanguardia.com/economia/20261219/11712806/ola-ciberataques-golpea-empresa-paqueteria-gls.html",
+       "titular": "Presión sobre las negociaciones PP-Vox",
+       "url": "https://www.lavanguardia.com/economia/20261220/11712953/presion-sobre-negociaciones-pp-vox.html",
        "seccion": "Economía"
-      },
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Enmarca el asunto en el traspaso de poderes hacia un Ejecutivo encabezado por Feijóo.",
+     "noticias": [
       {
-       "titular": "Red.es sufre un ciberataque aunque asegura que no se ha detectado filtración de datos personales",
-       "url": "https://www.lavanguardia.com/economia/20261219/11712913/red-sufre-ciberataque-asegura-detectado-filtracion-datos-personales.html",
-       "seccion": "Economía"
+       "titular": "Vicente Vallés, sobre el PSOE tras Sánchez: «Si la militancia es la que elige, seguirá siendo un partido de militantes»",
+       "url": "https://www.abc.es/play/television/noticias/vicente-valles-contundente-sobre-pasar-psoe-tras-20261220093000-nt.html",
+       "seccion": ""
       }
      ]
     }
    ]
   },
   {
-   "titulo": "Interrupción de la alta velocidad Madrid-Andalucía",
-   "resumen": "Un temporal causó la caída de un árbol y una avería eléctrica que cortaron la línea entre Madrid y Andalucía durante varias horas. El servicio se restableció por la tarde.",
+   "titulo": "Relevo y futuro del PSOE tras Sánchez",
+   "resumen": "El PSOE prepara su relevo con Armengol al frente de la gestora, aunque la fecha del cambio genera tensiones entre federaciones. El debate gira en torno a si decide la militancia.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Subraya que la borrasca Diane provocó la avería y que Adif dio el problema por resuelto hacia las 20.00.",
+     "enfoque": "No trata el tema de forma directa; se centra en el indulto a García Ortiz como asunto del Gobierno en funciones.",
      "noticias": [
       {
-       "titular": "Restablecida la circulación entre Madrid y Andalucía tras más de tres horas cortada por incidencias provocadas por la borrasca ‘Diane’",
-       "url": "https://elpais.com/economia/2026-12-19/la-borrasca-diane-provoca-incidencias-en-renfe-e-interrumpe-la-circulacion-entre-madrid-y-andalucia.html",
-       "seccion": "Economía"
+       "titular": "Todo listo para el indulto al ex fiscal general: “No podemos no hacerlo”",
+       "url": "https://elpais.com/espana/2026-12-20/todo-listo-para-el-indulto-al-ex-fiscal-general-no-podemos-no-hacerlo.html",
+       "seccion": "Gobierno de España"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Explica la caída de un árbol sobre la catenaria y los trenes afectados por el corte.",
+     "enfoque": "Recoge la postura de Page, que pide que los barones no intervengan y que la decisión recaiga en los militantes.",
      "noticias": [
       {
-       "titular": "Restablecida la alta velocidad Madrid-Andalucía tras un corte por la caída de un árbol sobre una catenaria debido al temporal Diane",
-       "url": "https://www.elmundo.es/economia/2026/12/19/6b26af43e85ece725b8b45ab.html",
-       "seccion": "Transporte y Turismo"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Destaca una interrupción de casi cuatro horas por un fallo en la electrificación tras el viento.",
-     "noticias": [
-      {
-       "titular": "Interrumpida la circulación ferroviaria entre Madrid y Andalucía casi cuatro horas por una incidencia por el viento",
-       "url": "https://www.abc.es/espana/castilla-la-mancha/interrumpida-circulacion-ferroviaria-madrid-andalucia-incidencia-electrificacion-20261219171011-nt.html",
-       "seccion": ""
+       "titular": "Page: \"Los barones no debemos pintar nada en decidir quién es el nuevo líder\"",
+       "url": "https://www.elmundo.es/espana/2026/12/19/6b2431a921efa09c398b45b3.html",
+       "seccion": "Emiliano García-Page"
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Sitúa la incidencia en Toledo y la asocia a los fuertes vientos.",
+     "enfoque": "Señala la tensión entre federaciones por la fecha del relevo y la demora de la propuesta de Armengol.",
      "noticias": [
       {
-       "titular": "Interrumpida la alta velocidad entre Madrid y Andalucía por una incidencia en Toledo",
-       "url": "https://www.lavanguardia.com/vida/20261219/11712872/interrumpida-alta-velocidad-madrid-andalucia-incidencia-toledo.html",
-       "seccion": "Sociedad"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Illa y el nuevo Gobierno de PP y Vox",
-   "resumen": "El president de la Generalitat condiciona su colaboración con el futuro Gobierno al respeto a Cataluña y advierte que defenderá el autogobierno. El debate sobre los pactos entre PP y Vox y la 'remigración' sigue abierto.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Analiza cómo PP y Vox firman acuerdos con interpretaciones distintas, especialmente sobre la 'remigración'.",
-     "noticias": [
-      {
-       "titular": "Firmar lo mismo, contarlo distinto: el método para pactar del PP y Vox desde hace ocho años",
-       "url": "https://elpais.com/espana/2026-12-19/firmar-lo-mismo-contarlo-distinto-el-metodo-para-pactar-del-pp-y-vox-desde-hace-ocho-anos.html",
-       "seccion": "España"
+       "titular": "La fecha del relevo de Sánchez eleva la tensión en las federaciones del PSOE",
+       "url": "https://www.lavanguardia.com/politica/20261220/11712924/fecha-relevo-sanchez-eleva-tension-territorios-psoe.html",
+       "seccion": "Política"
       },
       {
-       "titular": "PP y Vox serán más inflexibles en el Congreso con la formación de grupos y el acatamiento de los diputados",
-       "url": "https://elpais.com/espana/2026-12-19/pp-y-vox-seran-mas-inflexibles-en-el-congreso-con-la-formacion-de-grupos-y-el-acatamiento-de-los-diputados.html",
-       "seccion": "España"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Recoge la amenaza de Illa de movilizar a la sociedad civil catalana contra un eventual Gobierno de PP y Vox.",
-     "noticias": [
-      {
-       "titular": "Illa ya amenaza a Feijóo: \"Si no respeta a Cataluña, actuaremos con firmeza para defender el autogobierno\"",
-       "url": "https://www.elmundo.es/cataluna/2026/12/19/6b2681f2fc6c8387208b4573.html",
-       "seccion": "Artículos Víctor Mondelo"
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Presenta a Illa abierto a colaborar si hay respeto, con la advertencia de actuar con firmeza.",
-     "noticias": [
-      {
-       "titular": "Illa se abre a colaborar con el nuevo Gobierno si “respeta y entiende” a Catalunya",
-       "url": "https://www.lavanguardia.com/politica/20261219/11712812/illa-abre-colaborar-nuevo-gobierno-respeta-entiende-catalunya.html",
+       "titular": "Kitchen y Leire, dos varas de medir",
+       "url": "https://www.lavanguardia.com/politica/20261220/11712921/kitchen-leire-dos-varas-medir.html",
        "seccion": "Política"
       }
      ]
-    }
-   ]
-  },
-  {
-   "titulo": "Explosión en fábrica de municiones en Serbia",
-   "resumen": "Estados Unidos atribuye a Rusia la explosión que causó 14 muertos en una fábrica de municiones serbia, según The New York Times. Moscú no figura en las informaciones como respuesta.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Señala que Washington apunta al espionaje militar ruso como autor de la tragedia.",
-     "noticias": [
-      {
-       "titular": "Estados Unidos cree que Rusia está detrás de la explosión mortal en una fábrica de municiones en Serbia",
-       "url": "https://elpais.com/us/2026-12-19/estados-unidos-cree-que-rusia-esta-detras-del-ataque-mortal-en-una-fabrica-de-explosivos-en-serbia.html",
-       "seccion": "Estados Unidos"
-      }
-     ]
     },
     {
-     "medio": "lavanguardia",
-     "enfoque": "Indica que los funcionarios estadounidenses señalan al GRU, la agencia de espionaje militar rusa.",
+     "medio": "abc",
+     "enfoque": "Plantea si la militancia elegirá al líder y qué modelo de partido resultará de ello, según la opinión de Vicente Vallés.",
      "noticias": [
       {
-       "titular": "EE.UU. culpa a Rusia de las explosiones en la fábrica de municiones serbia, según el ‘New York Times’",
-       "url": "https://www.lavanguardia.com/internacional/20261219/11712915/ee-uu-culpa-rusia-explosiones-fabrica-municiones-serbia-new-york-times.html",
-       "seccion": "Internacional"
+       "titular": "Vicente Vallés, sobre el PSOE tras Sánchez: «Si la militancia es la que elige, seguirá siendo un partido de militantes»",
+       "url": "https://www.abc.es/play/television/noticias/vicente-valles-contundente-sobre-pasar-psoe-tras-20261220093000-nt.html",
+       "seccion": ""
       }
      ]
     }
    ]
   },
   {
-   "titulo": "Disturbios en Francia durante la Navidad",
-   "resumen": "Protestas de grupos radicales en varias ciudades francesas obligaron a desplegar un amplio dispositivo policial. Las manifestaciones fueron dispersas y contenidas.",
+   "titulo": "Conflicto y protestas en Israel",
+   "resumen": "Las protestas contra el nuevo Gobierno de coalición israelí, encabezado por Eisenkot, derivaron en enfrentamientos y detenciones en Tel Aviv. Netanyahu pidió seguir la movilización.",
    "medios": [
     {
      "medio": "elmundo",
-     "enfoque": "Recoge más de 500 manifestaciones con 70.000 agentes desplegados y la percepción de que las protestas quedaron dispersas.",
+     "enfoque": "Resalta la promesa de Netanyahu de luchar 'en las calles' hasta derribar al nuevo Gobierno, con 29 agentes heridos.",
      "noticias": [
       {
-       "titular": "La jornada de \"insurrección\" en Francia deriva en manifestaciones dispersas y contenidas por la vigilancia policial: \"La consigna era dividirnos y lo han conseguido\"",
-       "url": "https://www.elmundo.es/internacional/2026/12/19/6b26859621efa01e6d8b456e.html",
-       "seccion": "Artículos Carlos Fresneda"
+       "titular": "Netanyahu promete luchar \"en las calles\" hasta derribar a Eisenkot",
+       "url": "https://www.elmundo.es/internacional/2026/12/19/6b270074e85ece64068b458b.html",
+       "seccion": "Israel"
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Señala la represión de antidisturbios en París, Marsella, Toulouse, Lyon y Burdeos.",
+     "enfoque": "Destaca la carga policial contra manifestantes en Tel Aviv y la campaña de Netanyahu en la calle.",
      "noticias": [
       {
-       "titular": "Nuevos disturbios perturban la magia navideña en las ciudades francesas",
-       "url": "https://www.lavanguardia.com/internacional/20261219/11712851/incidentes-grandes-ciudades-francesas-pese-masivo-despliegue-judicial.html",
+       "titular": "Netanyahu lleva a las calles la campaña contra el nuevo gobierno de Eisenkot",
+       "url": "https://www.lavanguardia.com/internacional/20261220/11713119/netanyahu-lleva-calles-campana-nuevo-gobierno-eisenkot.html",
        "seccion": "Internacional"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Lotería de Navidad y vivienda",
-   "resumen": "El sorteo de Navidad se celebra el 22 de diciembre. Un análisis vincula el premio con la compra de vivienda, cuyo precio ha subido un 80% en la última década.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Relaciona el premio con la compra de vivienda y el encarecimiento del 80% en diez años.",
-     "noticias": [
-      {
-       "titular": "¿Me puedo retirar si me toca el Gordo de la Lotería de Navidad?",
-       "url": "https://elpais.com/loteria-de-navidad/2026-12-19/me-puedo-retirar-si-me-toca-el-gordo-de-la-loteria-de-navidad.html",
-       "seccion": "Lotería Navidad"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Ofrece una guía práctica sobre el sorteo, que se celebrará el martes.",
+     "enfoque": "Sitúa los disturbios en el contexto de un sábado tenso con redadas en Cisjordania.",
      "noticias": [
       {
-       "titular": "Llega el sorteo de la lotería de Navidad: guía básica para no perderse nada",
-       "url": "https://www.abc.es/loteria-de-navidad/hora-empieza-sorteo-gordo-loteria-navidad-donde-ver-gratis-television-online-hoy-20261219050000-nt.html",
+       "titular": "Netanyahu llama a «seguir luchando» mientras crece la tensión por las protestas en Israel",
+       "url": "https://www.abc.es/internacional/israel-cierra-frontera-cisjordania-emprende-operaciones-frustrar-20261219190725-nt.html",
        "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Ataque ucraniano al puente de Crimea",
+   "resumen": "Ucrania atacó con más de 200 drones y misiles el puente que une Rusia con Crimea, lo que obligó a suspender el tráfico ferroviario por segunda vez en menos de una semana.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Presenta el ataque como un hecho de la guerra con la suspensión del transporte ferroviario.",
+     "noticias": [
+      {
+       "titular": "Ucrania ataca el puente de Crimea con más de 200 drones y misiles",
+       "url": "https://www.elmundo.es/internacional/2026/12/20/6b277b4be9cf4aa82c8b4571.html",
+       "seccion": "Ucrania"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Atribuye la cifra de drones y misiles a una autoridad rusa y subraya la suspensión del tránsito.",
+     "noticias": [
+      {
+       "titular": "Ucrania vuelve a atacar el puente de Crimea con 200 drones y misiles",
+       "url": "https://www.abc.es/internacional/ucrania-vuelve-atacar-puente-crimea-200-drones-20261220082610-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Déficit público y regla de gasto",
+   "resumen": "El nuevo Gobierno heredará un desvío presupuestario de unos 20.000 millones y Bruselas advierte de un posible expediente por el aumento del gasto. El déficit podría situarse en el 3% por envejecimiento, defensa e intereses.",
+   "medios": [
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Pone el foco en el desvío de 20.000 millones y en el riesgo de que el déficit llegue al 3%.",
+     "noticias": [
+      {
+       "titular": "El nuevo gobierno hereda un desvío presupuestario de 20.000 millones",
+       "url": "https://www.lavanguardia.com/economia/20261220/11712884/nuevo-gobierno-hereda-desvio-presupuestario-20-000-millones.html",
+       "seccion": "Economía"
+      },
+      {
+       "titular": "Envejecimiento, defensa e intereses amenazan con elevar el déficit al 3%",
+       "url": "https://www.lavanguardia.com/economia/20261220/11712890/envejecimiento-defensa-e-intereses-amenazan-elevar-deficit-3.html",
+       "seccion": "Economía"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Recoge que Hacienda reconoce no cumplir la regla de gasto, al igual que comunidades y ayuntamientos.",
+     "noticias": [
+      {
+       "titular": "La burla de la regla de gasto: el Ministerio de Hacienda confirma tras el 29-N que no la cumple ni él",
+       "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/20/6b24204221efa07c518b4598.html",
+       "seccion": "Actualidad Económica Opinión"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Borrasca Diane y temporal",
+   "resumen": "La borrasca Diane deja nevadas, alertas por viento y riesgo de aludes en el Pirineo, y mantiene suspendida la búsqueda de un hombre caído al río Urumea en San Sebastián.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca la búsqueda suspendida del hombre caído al río Urumea en San Sebastián.",
+     "noticias": [
+      {
+       "titular": "La borrasca Diane mantiene suspendida la búsqueda del hombre caído al río Urumea de San Sebastián",
+       "url": "https://www.elmundo.es/pais-vasco/2026/12/20/6b27afadfdddff95678b45a2.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Se centra en las nevadas, la alerta por viento en Catalunya y el peligro de aludes en el Pirineo aragonés.",
+     "noticias": [
+      {
+       "titular": "La borrasca Diane deja hoy nevadas intensas en el Pirineo y activa la alerta por viento en Catalunya",
+       "url": "https://www.lavanguardia.com/local/catalunya/20261219/11712908/borrasca-diane-dejara-domingo-mas-medio-metro-nieve-pirineo-activa-avisos-viento-catalunya.html",
+       "seccion": "Catalunya"
+      },
+      {
+       "titular": "Protección Civil advierte del alto peligro de aludes en el Pirineo aragonés",
+       "url": "https://www.lavanguardia.com/vida/20261220/11713301/proteccion-civil-advierte-alto-peligro-aludes-pirineo-aragones.html",
+       "seccion": "Sociedad"
+      },
+      {
+       "titular": "Arden más de 200 coches eléctricos chinos en un incendio en el puerto de Gijón por el temporal",
+       "url": "https://www.lavanguardia.com/vida/20261220/11713270/temporal-provoca-incendio-puerto-gijon-miles-coches-electricos-chinos.html",
+       "seccion": "Sociedad"
       }
      ]
     }
@@ -248,220 +278,220 @@
   {
    "medio": "elpais",
    "nombre": "El País",
-   "resumen": "Prioriza la política nacional, con los pactos del PP y Vox y el decreto de medidas urgentes del Gobierno en funciones. También destaca la entrevista al presidente de los obispos y varios temas de economía y sociedad.",
+   "resumen": "Prioriza la política de la negociación PP-Vox, con perfiles de los negociadores y las ideas internacionales de Vox. Incluye también el indulto a García Ortiz y temas sociales como la huelga docente en Madrid.",
    "noticias": [
     {
-     "titular": "El Gobierno agrupará los blindajes económicos pendientes en un decreto ley de “medidas urgentes” el próximo lunes",
-     "url": "https://elpais.com/economia/2026-12-19/el-gobierno-agrupara-los-blindajes-economicos-pendientes-en-un-decreto-ley-de-medidas-urgentes-el-proximo-lunes.html",
-     "seccion": "Economía",
-     "resumen": "El Ejecutivo en funciones reunirá en un decreto las prórrogas de los escudos antiquiebra y antiopa, que deberá convalidar el nuevo Congreso."
+     "titular": "Todo listo para el indulto al ex fiscal general: “No podemos no hacerlo”",
+     "url": "https://elpais.com/espana/2026-12-20/todo-listo-para-el-indulto-al-ex-fiscal-general-no-podemos-no-hacerlo.html",
+     "seccion": "Gobierno de España",
+     "resumen": "El Gobierno prepara los argumentos jurídicos para indultar al ex fiscal general García Ortiz, a la espera de la decisión de Sánchez."
     },
     {
-     "titular": "Firmar lo mismo, contarlo distinto: el método para pactar del PP y Vox desde hace ocho años",
-     "url": "https://elpais.com/espana/2026-12-19/firmar-lo-mismo-contarlo-distinto-el-metodo-para-pactar-del-pp-y-vox-desde-hace-ocho-anos.html",
+     "titular": "El PP y Vox ultiman su primer reparto de poder con el control de las Cortes",
+     "url": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-ultiman-su-primer-reparto-de-poder-con-el-control-de-las-cortes.html",
      "seccion": "España",
-     "resumen": "PP y Vox han incluido medidas similares en sus pactos, pero las interpretan de forma distinta, y ahora discrepan sobre la 'remigración'."
+     "resumen": "PP y Vox dan por hecho que cerrarán antes del miércoles el reparto de las mesas del Congreso y el Senado, mientras el programa y el Gobierno siguen en negociación secreta."
     },
     {
-     "titular": "PP y Vox serán más inflexibles en el Congreso con la formación de grupos y el acatamiento de los diputados",
-     "url": "https://elpais.com/espana/2026-12-19/pp-y-vox-seran-mas-inflexibles-en-el-congreso-con-la-formacion-de-grupos-y-el-acatamiento-de-los-diputados.html",
+     "titular": "Del “Gran Reseteo” a la “Iberosfera”: así son las ideas y los socios internacionales de Vox",
+     "url": "https://elpais.com/espana/2026-12-20/del-gran-reseteo-a-la-iberosfera-asi-son-las-ideas-y-los-socios-internacionales-de-vox.html",
      "seccion": "España",
-     "resumen": "PP y Vox pretenden endurecer el acatamiento de la Constitución por los diputados y la formación de grupos en el Congreso."
+     "resumen": "Análisis de las ideas internacionales de Vox, su defensa de una UE limitada y su seguidismo a Trump, en plena negociación con el PP."
     },
     {
-     "titular": "Luis Argüello, presidente de los obispos: “¿Remigración? ¿Cómo se le va a decir a alguien que se vaya? A veces ni siquiera se sabe de dónde han llegado”",
-     "url": "https://elpais.com/sociedad/2026-12-19/luis-arguello-presidente-de-los-obispos-remigracion-como-se-le-va-a-decir-a-alguien-que-se-vaya-a-veces-ni-siquiera-se-sabe-de-donde-han-llegado.html",
-     "seccion": "Sociedad",
-     "resumen": "El presidente de la Conferencia Episcopal rechaza la 'remigración' y pide considerar el aborto un drama insoportable."
+     "titular": "Las investigaciones sobre la financiación de Vox y Alvise Pérez derriban el eje de su discurso populista: salvar al pueblo de las “élites corruptas”",
+     "url": "https://elpais.com/espana/2026-12-20/las-investigaciones-sobre-la-financiacion-de-vox-y-alvise-perez-derriban-el-eje-de-su-discurso-populista-salvar-al-pueblo-de-las-elites-corruptas.html",
+     "seccion": "España",
+     "resumen": "Investigaciones sobre la financiación de Vox y Alvise Pérez, que contradicen su discurso contra las élites corruptas."
     },
     {
-     "titular": "Estados Unidos cree que Rusia está detrás de la explosión mortal en una fábrica de municiones en Serbia",
-     "url": "https://elpais.com/us/2026-12-19/estados-unidos-cree-que-rusia-esta-detras-del-ataque-mortal-en-una-fabrica-de-explosivos-en-serbia.html",
-     "seccion": "Estados Unidos",
-     "resumen": "Washington atribuye a Rusia, según The New York Times, la explosión que causó 14 muertos en una fábrica serbia."
+     "titular": "Marta Varela, la joven periodista que cubría a Feijóo y que ahora “habla en nombre del presidente”",
+     "url": "https://elpais.com/espana/2026-12-20/marta-varela-la-joven-periodista-que-cubria-a-feijoo-y-que-ahora-habla-en-nombre-del-presidente.html",
+     "seccion": "España",
+     "resumen": "Perfil de Marta Varela, jefa de gabinete de Feijóo, que pasa a tener un papel político de primer nivel con el cambio de poderes."
     },
     {
-     "titular": "GLS sufre un ciberataque que expone datos de destinatarios de paquetes en plena campaña de Navidad",
-     "url": "https://elpais.com/economia/2026-12-19/gls-sufre-un-ciberataque-que-expone-datos-de-destinatarios-de-paquetes-en-plena-campana-de-navidad.html",
+     "titular": "Montse Lluis, la “monja alférez” que negocia en nombre de Abascal",
+     "url": "https://elpais.com/espana/2026-12-20/montse-lluis-la-monja-alferez-que-negocia-en-nombre-de-abascal.html",
+     "seccion": "España",
+     "resumen": "Montse Lluis, exdirectiva de la COPE, negocia en nombre de Vox tras ser fichada por Kiko Méndez-Monasterio."
+    },
+    {
+     "titular": "Los 68 días de huelga madrileña, símbolo de una educación pública al límite: “Estoy tirando de ahorros desde hace semanas”",
+     "url": "https://elpais.com/educacion/2026-12-20/los-68-dias-de-huelga-madrilena-simbolo-de-una-educacion-publica-al-limite-estoy-tirando-de-ahorros-desde-hace-semanas.html",
+     "seccion": "Educación",
+     "resumen": "Los 68 días de huelga docente en Madrid, el paro más largo de la historia de la región, con profesores que sostienen la protesta con sus ahorros."
+    },
+    {
+     "titular": "Los robos masivos de datos, la materia prima para una industria de estafas cada vez más grande y sofisticada",
+     "url": "https://elpais.com/economia/2026-12-20/los-robos-masivos-de-datos-la-materia-prima-para-una-industria-de-estafas-cada-vez-mas-grande-y-sofisticada.html",
      "seccion": "Economía",
-     "resumen": "GLS notifica a Protección de Datos un ciberataque que expone datos de destinatarios en plena campaña navideña."
-    },
-    {
-     "titular": "Restablecida la circulación entre Madrid y Andalucía tras más de tres horas cortada por incidencias provocadas por la borrasca ‘Diane’",
-     "url": "https://elpais.com/economia/2026-12-19/la-borrasca-diane-provoca-incidencias-en-renfe-e-interrumpe-la-circulacion-entre-madrid-y-andalucia.html",
-     "seccion": "Economía",
-     "resumen": "Tras más de tres horas, se restablece la circulación Madrid-Andalucía afectada por la borrasca Diane y una avería eléctrica."
-    },
-    {
-     "titular": "Un inusual encuentro con Vadim Novinski, el oligarca más buscado por Ucrania",
-     "url": "https://elpais.com/internacional/2026-12-19/un-inusual-encuentro-con-vadim-novinski-el-oligarca-mas-buscado-por-ucrania.html",
-     "seccion": "Guerra de Rusia en Ucrania",
-     "resumen": "Entrevista con el oligarca ruso Vadim Novinski, buscado por Ucrania por traición, que inicia una campaña de comunicación."
+     "resumen": "Los robos masivos de datos en ciberataques a Redsys, Renfe, Agencia Tributaria o LaLiga alimentan un aumento de estafas y suplantaciones."
     }
    ]
   },
   {
    "medio": "elmundo",
    "nombre": "El Mundo",
-   "resumen": "Destaca la información judicial sobre Zapatero y las tensiones políticas por los pactos y la futura gobernanza. Incluye también la situación internacional y varios asuntos de sociedad y tecnología.",
+   "resumen": "Pone el acento en la política interna del PSOE y Vox, con análisis jurídico de sus propuestas migratorias. Mantiene también una agenda amplia de sucesos y temas de ciencia y guerra.",
    "noticias": [
     {
-     "titular": "Las hijas de Zapatero cobraron facturas de 15.000 euros mensuales de una empresa fantasma hasta días antes de la imputación del ex presidente",
-     "url": "https://www.elmundo.es/espana/2026/12/18/6b257ee7e85eceaf4d8b45d2.html",
-     "seccion": "España",
-     "resumen": "Las hijas de Zapatero cobraron facturas mensuales de una empresa presuntamente fantasma hasta días antes de la imputación del expresidente."
+     "titular": "Page: \"Los barones no debemos pintar nada en decidir quién es el nuevo líder\"",
+     "url": "https://www.elmundo.es/espana/2026/12/19/6b2431a921efa09c398b45b3.html",
+     "seccion": "Emiliano García-Page",
+     "resumen": "Page sostiene que los barones no deben decidir el nuevo líder del PSOE y pide no precipitar el relevo."
     },
     {
-     "titular": "Illa ya amenaza a Feijóo: \"Si no respeta a Cataluña, actuaremos con firmeza para defender el autogobierno\"",
-     "url": "https://www.elmundo.es/cataluna/2026/12/19/6b2681f2fc6c8387208b4573.html",
-     "seccion": "Artículos Víctor Mondelo",
-     "resumen": "Illa advierte que actuará con firmeza para defender el autogobierno si el futuro Gobierno de PP y Vox no respeta a Cataluña."
+     "titular": "La Constitución y las leyes europeas frenan la \"remigración\" y la \"prioridad nacional\" de Vox: \"Discrimina entre españoles y extranjeros, y entre españoles\"",
+     "url": "https://www.elmundo.es/espana/2026/12/20/6b26c33efdddff55528b459c.html",
+     "seccion": "Vox",
+     "resumen": "La Constitución y el Derecho europeo limitan algunas propuestas de Vox sobre remigración y prioridad nacional, según el análisis publicado."
     },
     {
-     "titular": "Un cargo de la Oficina Técnica de Vox, en el foco de la investigación de la Fiscalía Europea por el uso de fondos de la UE",
-     "url": "https://www.elmundo.es/espana/2026/12/18/6b258094e85ece4e2e8b45a4.html",
-     "seccion": "NLPremium",
-     "resumen": "Un cargo de la oficina técnica de Vox, elegido diputado, está en el foco de una investigación de la Fiscalía Europea por fondos de la UE."
+     "titular": "Netanyahu promete luchar \"en las calles\" hasta derribar a Eisenkot",
+     "url": "https://www.elmundo.es/internacional/2026/12/19/6b270074e85ece64068b458b.html",
+     "seccion": "Israel",
+     "resumen": "Netanyahu promete luchar en las calles contra el nuevo Gobierno de Eisenkot tras una manifestación que acabó con 29 agentes heridos y más de 20 detenidos."
     },
     {
-     "titular": "El Consejo de Estado invoca la nulidad de pleno derecho para rechazar la solución de Pedro Sánchez al IVA de RTVE",
-     "url": "https://www.elmundo.es/economia/empresas/2026/12/19/6b26379a21efa022398b4580.html",
-     "seccion": "RTVE",
-     "resumen": "El Consejo de Estado considera que no procede aprobar el real decreto sobre el IVA de RTVE, aunque el Gobierno podría tramitarlo."
+     "titular": "Ucrania ataca el puente de Crimea con más de 200 drones y misiles",
+     "url": "https://www.elmundo.es/internacional/2026/12/20/6b277b4be9cf4aa82c8b4571.html",
+     "seccion": "Ucrania",
+     "resumen": "Ucrania ataca el puente de Crimea con más de 200 drones y misiles, lo que obliga a suspender de nuevo el tránsito ferroviario."
     },
     {
-     "titular": "El ciberataque masivo al sector público español continúa con una intrusión en Red.es",
-     "url": "https://www.elmundo.es/economia/empresas/2026/12/19/6b267a83fdddff30518b45a9.html",
-     "seccion": "Cibervigilancia",
-     "resumen": "El ciberataque al sector público continúa con una intrusión en Red.es, otro ataque al ministerio de Óscar López."
+     "titular": "La burla de la regla de gasto: el Ministerio de Hacienda confirma tras el 29-N que no la cumple ni él",
+     "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/20/6b24204221efa07c518b4598.html",
+     "seccion": "Actualidad Económica Opinión",
+     "resumen": "Hacienda reconoce que no cumple la regla de gasto, igual que las comunidades autónomas y las corporaciones locales."
     },
     {
-     "titular": "Delcy Rodríguez excluye a María Corina Machado y a Edmundo González de la lista de mil indultados",
-     "url": "https://www.elmundo.es/internacional/2026/12/19/6b26a00ce85ece334b8b459e.html",
-     "seccion": "Chavismo",
-     "resumen": "La lista de mil indultos publicada en Venezuela excluye a María Corina Machado y Edmundo González, e incluye fallecidos."
+     "titular": "El general Zaluzhny, rival de Zelenski, lanza un órdago al dimitir sin permiso como embajador",
+     "url": "https://www.elmundo.es/internacional/2026/12/20/6b26b12ce4d4d8ee688b4578.html",
+     "seccion": "Ucrania",
+     "resumen": "El general Zaluzhny dimite sin permiso como embajador y se perfila como gran rival de Zelenski según los sondeos."
     },
     {
-     "titular": "La jornada de \"insurrección\" en Francia deriva en manifestaciones dispersas y contenidas por la vigilancia policial: \"La consigna era dividirnos y lo han conseguido\"",
-     "url": "https://www.elmundo.es/internacional/2026/12/19/6b26859621efa01e6d8b456e.html",
-     "seccion": "Artículos Carlos Fresneda",
-     "resumen": "La jornada de protestas en Francia deriva en manifestaciones dispersas bajo un fuerte despliegue policial."
+     "titular": "El 'monstruo' de Liverpool que se escondió en Torrevieja abusó de sus dos hijastras y una amiga durante 10 años",
+     "url": "https://www.elmundo.es/espana/2026/12/19/6b26caaee9cf4a43548b459d.html",
+     "seccion": "Sucesos",
+     "resumen": "Un hombre refugiado en Torrevieja habría abusado de sus hijastras y de una amiga entre 1981 y 1991."
     },
     {
-     "titular": "La encrucijada de la democracia alemana: cómo ilegalizar a AfD, el 'primer partido' de Alemania",
-     "url": "https://www.elmundo.es/internacional/2026/12/18/6b256f5ffc6c83d4628b458a.html",
-     "seccion": "Alemania",
-     "resumen": "Los Länder piden estudiar la ilegalización de AfD, que lidera los sondeos en Alemania."
+     "titular": "Orriols dará prioridad para acceder a un piso público en Barcelona a quien acredite el nivel de catalán de los funcionarios",
+     "url": "https://www.elmundo.es/cataluna/2026/12/20/6b26ba50fdddff30518b45b2.html",
+     "seccion": "Aliança Catalana",
+     "resumen": "Aliança Catalana propone priorizar en el acceso a vivienda pública a quien acredite el nivel de catalán y retirar nombres anticatalanes del callejero de Barcelona."
     }
    ]
   },
   {
    "medio": "abc",
    "nombre": "ABC",
-   "resumen": "Pone el foco en sucesos y sociedad, con una amplia cobertura de temas judiciales y de servicios como la lotería y alertas alimentarias. En internacional sigue la tensión en Israel y la posible operación de EE.UU. en Cuba.",
+   "resumen": "Combina noticias de seguridad y de la Lotería de Navidad con temas de salud y estilo de vida. En política, atiende al traspaso de poderes y a la situación en Israel y Ucrania.",
    "noticias": [
     {
-     "titular": "Tensión en Israel por las protestas contra el nuevo Gobierno convocadas por Netanyahu",
+     "titular": "Vicente Vallés, sobre el PSOE tras Sánchez: «Si la militancia es la que elige, seguirá siendo un partido de militantes»",
+     "url": "https://www.abc.es/play/television/noticias/vicente-valles-contundente-sobre-pasar-psoe-tras-20261220093000-nt.html",
+     "seccion": "",
+     "resumen": "Vicente Vallés analiza el futuro del PSOE con Armengol al frente de la gestora y el traspaso de poderes a un Ejecutivo de Feijóo."
+    },
+    {
+     "titular": "Netanyahu llama a «seguir luchando» mientras crece la tensión por las protestas en Israel",
      "url": "https://www.abc.es/internacional/israel-cierra-frontera-cisjordania-emprende-operaciones-frustrar-20261219190725-nt.html",
      "seccion": "",
-     "resumen": "Protestas en Israel contra el nuevo Gobierno de Netanyahu y redadas del Ejército en Cisjordania."
+     "resumen": "Protestas contra el nuevo Gobierno israelí con graves enfrentamientos y disturbios en Tel Aviv tras un día de redadas en Cisjordania."
     },
     {
-     "titular": "EE.UU. celebra reuniones militares de alto nivel para una operación en Cuba",
-     "url": "https://www.abc.es/internacional/eeuu-prepara-posible-operacion-militar-cuba-segun-20261219102542-nt.html",
+     "titular": "Ucrania vuelve a atacar el puente de Crimea con 200 drones y misiles",
+     "url": "https://www.abc.es/internacional/ucrania-vuelve-atacar-puente-crimea-200-drones-20261220082610-nt.html",
      "seccion": "",
-     "resumen": "Se celebran reuniones militares de alto nivel en EE.UU. para planificar una posible intervención en Cuba, según CNN."
+     "resumen": "Ucrania vuelve a atacar el puente de Crimea con drones y misiles y se suspende el tránsito ferroviario, según una autoridad rusa."
     },
     {
-     "titular": "Red.es y la empresa de mensajería GLS sufren sendos accesos no autorizados en plena oleada de ciberataques",
-     "url": "https://www.abc.es/economia/empresa-mensajeria-gls-sufre-ciberataque-expone-datos-20261219143043-nt.html",
+     "titular": "Al menos un herido y siete detenidos, seis de ellos menores, en una pelea multitudinaria en el metro de Barcelona",
+     "url": "https://www.abc.es/espana/cataluna/herido-siete-detenidos-seis-menores-pelea-multitudinaria-20261220114412-nt.html",
      "seccion": "",
-     "resumen": "GLS y Red.es sufren accesos no autorizados; GLS informa de datos de proveedores y destinatarios expuestos."
+     "resumen": "Pelea multitudinaria en el metro de Barcelona (Sagrera) con un herido por arma blanca y siete detenidos, seis de ellos menores."
     },
     {
-     "titular": "Interrumpida la circulación ferroviaria entre Madrid y Andalucía casi cuatro horas por una incidencia por el viento",
-     "url": "https://www.abc.es/espana/castilla-la-mancha/interrumpida-circulacion-ferroviaria-madrid-andalucia-incidencia-electrificacion-20261219171011-nt.html",
+     "titular": "De liderar la reacción de la OTAN a exhibir poderío naval en el Indo-Pacífico",
+     "url": "https://www.abc.es/espana/eurofighter-poder-naval-indopacifico-salto-estrategico-fuerzas-20261220025643-nt.html",
      "seccion": "",
-     "resumen": "Una caída de árbol en la electrificación interrumpe casi cuatro horas la alta velocidad Madrid-Andalucía."
+     "resumen": "Los militares españoles superan el examen de la OTAN para dirigir la punta de lanza terrestre de la Alianza, una fuerza de respuesta en diez días."
     },
     {
-     "titular": "«Autistas fuera»: vuelven a atacar a una familia de Almendralejo y a su hijo de apenas cinco años",
-     "url": "https://www.abc.es/espana/extremadura/autistas-vuelven-atacar-familia-almendralejo-hijo-apenas-20261219174032-nt.html",
+     "titular": "Fiebre lotera en Villamanín tras el «bendito error» de la pasada Navidad",
+     "url": "https://www.abc.es/espana/castilla-leon/fiebre-lotera-villamanin-tras-bendito-error-pasada-20261220023942-nt.html",
      "seccion": "",
-     "resumen": "Una familia de Almendralejo que denunció amenazas por su hijo autista sufre una nueva agresión con una pintada en su coche."
+     "resumen": "Villamanín vive una fiebre lotera tras el error que dejó el Gordo de Navidad de 2025 con el nombre de la localidad leonesa."
     },
     {
-     "titular": "«Reanudamos nuestra historia»: afectados por el incendio de Campanar regresarán a sus hogares tras la reconstrucción",
-     "url": "https://www.abc.es/espana/comunidad-valenciana/reanudamos-historia-afectados-incendio-campanar-regresaran-hogares-20261219140826-nt.html",
+     "titular": "Guía para la Lotería: todo lo que tienes que saber para uno de los momentos del año",
+     "url": "https://www.abc.es/loteria-de-navidad/guia-loteria-navidad-2026-horario-premios-pueden-20261220053000-nt.html",
      "seccion": "",
-     "resumen": "Los afectados por el incendio de Campanar en Valencia recuperan sus viviendas tras la reconstrucción del edificio."
+     "resumen": "Guía del Sorteo Extraordinario de Lotería de Navidad 2026, que se celebra el 22 de diciembre en el Teatro Real."
     },
     {
-     "titular": "El Vaticano no incluye la visita de Juan Carlos I en la agenda de León XIV",
-     "url": "https://www.abc.es/espana/vaticano-incluye-visita-juan-carlos-agenda-leon-20261219135420-nt.html",
+     "titular": "Iñaki Gabilondo, 84 años: «Hacerse viejo tiene buena fama»",
+     "url": "https://www.abc.es/gente/inaki-gabilondo-hacerse-viejo-buena-fama-personas-mayores-sabiduria-20261220083000-nt.html",
      "seccion": "",
-     "resumen": "El Vaticano no incluye en su agenda oficial la visita de Juan Carlos I a León XIV."
-    },
-    {
-     "titular": "Nueva alerta por semillas venenosas en otra marca más de pimienta",
-     "url": "https://www.abc.es/sociedad/nueva-alerta-semillas-venenosas-marca-pimienta-20261219143752-nt.html",
-     "seccion": "",
-     "resumen": "Nueva alerta de la AESAN por semillas venenosas de Abrus precatorius en otra marca de pimienta."
+     "resumen": "RTVE anuncia un programa de divulgación sobre la lengua española presentado por Iñaki Gabilondo en La 2."
     }
    ]
   },
   {
    "medio": "lavanguardia",
    "nombre": "La Vanguardia",
-   "resumen": "Da prioridad a la política catalana y europea, con Illa y la extrema derecha en primer plano. Recoge también la respuesta a los ciberataques y varios sucesos internacionales.",
+   "resumen": "Centra la portada en la economía, con el desvío presupuestario heredado por el nuevo Gobierno y el riesgo de déficit. Dedica también espacio a Internacional y al temporal en Catalunya y el Pirineo.",
    "noticias": [
     {
-     "titular": "Illa se abre a colaborar con el nuevo Gobierno si “respeta y entiende” a Catalunya",
-     "url": "https://www.lavanguardia.com/politica/20261219/11712812/illa-abre-colaborar-nuevo-gobierno-respeta-entiende-catalunya.html",
-     "seccion": "Política",
-     "resumen": "Illa se muestra dispuesto a colaborar con el nuevo Gobierno si respeta a Cataluña, y advierte de que defenderá el autogobierno."
-    },
-    {
-     "titular": "Rumanía acusa a Rusia de un ataque con drones a tres buques en aguas de un país de la OTAN",
-     "url": "https://www.lavanguardia.com/internacional/20261219/11712865/rumania-senala-rusia-ataque-drones-tres-buques-mar-negro.html",
-     "seccion": "Internacional",
-     "resumen": "Rumanía acusa a Rusia de un ataque con drones contra tres buques en aguas de un país de la OTAN."
-    },
-    {
-     "titular": "EE.UU. culpa a Rusia de las explosiones en la fábrica de municiones serbia, según el ‘New York Times’",
-     "url": "https://www.lavanguardia.com/internacional/20261219/11712915/ee-uu-culpa-rusia-explosiones-fabrica-municiones-serbia-new-york-times.html",
-     "seccion": "Internacional",
-     "resumen": "Funcionarios estadounidenses atribuyen al GRU ruso la explosión en la fábrica de municiones de Serbia."
-    },
-    {
-     "titular": "Un jubilado ruso fue el autor material del atentado contra oficiales ucranianos en Kyiv",
-     "url": "https://www.lavanguardia.com/internacional/20261219/11712902/jubilado-ruso-autor-material-atentado-oficiales-ucranianos-kyiv.html",
-     "seccion": "Internacional",
-     "resumen": "Un jubilado ruso habría sido el autor material del atentado en Kyiv que causó cuatro muertos."
-    },
-    {
-     "titular": "Nuevos disturbios perturban la magia navideña en las ciudades francesas",
-     "url": "https://www.lavanguardia.com/internacional/20261219/11712851/incidentes-grandes-ciudades-francesas-pese-masivo-despliegue-judicial.html",
-     "seccion": "Internacional",
-     "resumen": "Antidisturbios reprimen protestas de grupos radicales en varias ciudades francesas durante la Navidad."
-    },
-    {
-     "titular": "La lupa se fija en la extrema derecha",
-     "url": "https://www.lavanguardia.com/politica/20261219/11712378/lupa-fija-extrema-derecha.html",
-     "seccion": "Política",
-     "resumen": "Ofensiva en distintos planos contra partidos de la derecha radical europea."
-    },
-    {
-     "titular": "Los expertos temen una oleada de ciberestafas tras el robo masivo de datos",
-     "url": "https://www.lavanguardia.com/economia/20261219/11712380/expertos-temen-oleada-ciberestafas-robo-masivo-datos.html",
+     "titular": "El nuevo gobierno hereda un desvío presupuestario de 20.000 millones",
+     "url": "https://www.lavanguardia.com/economia/20261220/11712884/nuevo-gobierno-hereda-desvio-presupuestario-20-000-millones.html",
      "seccion": "Economía",
-     "resumen": "Las consultoras advierten del riesgo de una oleada de ciberestafas tras el robo masivo de datos."
+     "resumen": "El nuevo Gobierno hereda un desvío presupuestario de 20.000 millones y Bruselas avisa de un posible expediente a España por el aumento del gasto."
     },
     {
-     "titular": "Interrumpida la alta velocidad entre Madrid y Andalucía por una incidencia en Toledo",
-     "url": "https://www.lavanguardia.com/vida/20261219/11712872/interrumpida-alta-velocidad-madrid-andalucia-incidencia-toledo.html",
+     "titular": "Envejecimiento, defensa e intereses amenazan con elevar el déficit al 3%",
+     "url": "https://www.lavanguardia.com/economia/20261220/11712890/envejecimiento-defensa-e-intereses-amenazan-elevar-deficit-3.html",
+     "seccion": "Economía",
+     "resumen": "Envejecimiento, defensa e intereses podrían elevar el déficit público al 3% del PIB."
+    },
+    {
+     "titular": "La fecha del relevo de Sánchez eleva la tensión en las federaciones del PSOE",
+     "url": "https://www.lavanguardia.com/politica/20261220/11712924/fecha-relevo-sanchez-eleva-tension-territorios-psoe.html",
+     "seccion": "Política",
+     "resumen": "La fecha del relevo de Sánchez eleva la tensión en las federaciones del PSOE y demora la propuesta de Armengol."
+    },
+    {
+     "titular": "La guerra castiga la vida en Ormuz: debacle económica en la zona rica de Irán",
+     "url": "https://www.lavanguardia.com/internacional/20261220/11712894/costa-irani-estrecho-ormuz-teme-mas-dano-economico-misiles.html",
+     "seccion": "Internacional",
+     "resumen": "En Irán, el bloqueo estadounidense deja parado el puerto de Bandar Abbas y los alimentos se encarecen un 148% en un año."
+    },
+    {
+     "titular": "Netanyahu lleva a las calles la campaña contra el nuevo gobierno de Eisenkot",
+     "url": "https://www.lavanguardia.com/internacional/20261220/11713119/netanyahu-lleva-calles-campana-nuevo-gobierno-eisenkot.html",
+     "seccion": "Internacional",
+     "resumen": "Netanyahu lleva a las calles la campaña contra el nuevo Gobierno de Eisenkot, con cargas policiales en Tel Aviv."
+    },
+    {
+     "titular": "La borrasca Diane deja hoy nevadas intensas en el Pirineo y activa la alerta por viento en Catalunya",
+     "url": "https://www.lavanguardia.com/local/catalunya/20261219/11712908/borrasca-diane-dejara-domingo-mas-medio-metro-nieve-pirineo-activa-avisos-viento-catalunya.html",
+     "seccion": "Catalunya",
+     "resumen": "La borrasca Diane deja nevadas intensas en el Pirineo y alerta por viento en Catalunya, con entrada de aire polar en el resto de la península."
+    },
+    {
+     "titular": "Arden más de 200 coches eléctricos chinos en un incendio en el puerto de Gijón por el temporal",
+     "url": "https://www.lavanguardia.com/vida/20261220/11713270/temporal-provoca-incendio-puerto-gijon-miles-coches-electricos-chinos.html",
      "seccion": "Sociedad",
-     "resumen": "Una incidencia por vientos en Toledo interrumpe la alta velocidad entre Madrid y Andalucía."
+     "resumen": "Un incendio en el puerto de Gijón por el temporal quema más de 200 coches eléctricos chinos, ya controlado."
+    },
+    {
+     "titular": "La Iglesia, voz alternativa",
+     "url": "https://www.lavanguardia.com/opinion/20261220/11712955/iglesia-voz-alternativa.html",
+     "seccion": "Opinión",
+     "resumen": "El nuevo arzobispo de Barcelona, Octavi Vilà, reclama compromiso con pobres y migrantes."
     }
    ]
   }

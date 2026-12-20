@@ -1,0 +1,499 @@
+{
+ "fecha": "2026-12-20",
+ "franja": "mañana",
+ "generada": "2026-12-20T12:16+01:00",
+ "con_ia": true,
+ "resumen_dia": "El PP y Vox negocian el reparto de poder: ultiman el acuerdo para las mesas de Congreso y Senado mientras siguen en secreto las conversaciones sobre programa y Gobierno. En paralelo, el Gobierno prepara el indulto al ex fiscal general García Ortiz y el PSOE discute la fecha del relevo de Sánchez. En lo internacional, Israel vive protestas contra el nuevo Gobierno de Eisenkot y Ucrania vuelve a atacar el puente de Crimea.",
+ "temas_comunes": [
+  {
+   "titulo": "Negociación PP y Vox para formar Gobierno",
+   "resumen": "PP y Vox cierran el reparto de las mesas de las Cortes antes del miércoles, mientras las conversaciones sobre programa y composición del Gobierno continúan en secreto. Se analiza también el perfil de los negociadores y las propuestas de Vox en materia migratoria.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Subraya los perfiles de los negociadores de ambos partidos y las ideas internacionales de Vox, con foco en su relación con la ultraderecha europea y Trump.",
+     "noticias": [
+      {
+       "titular": "Marta Varela, la joven periodista que cubría a Feijóo y que ahora “habla en nombre del presidente”",
+       "url": "https://elpais.com/espana/2026-12-20/marta-varela-la-joven-periodista-que-cubria-a-feijoo-y-que-ahora-habla-en-nombre-del-presidente.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "Montse Lluis, la “monja alférez” que negocia en nombre de Abascal",
+       "url": "https://elpais.com/espana/2026-12-20/montse-lluis-la-monja-alferez-que-negocia-en-nombre-de-abascal.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "Del “Gran Reseteo” a la “Iberosfera”: así son las ideas y los socios internacionales de Vox",
+       "url": "https://elpais.com/espana/2026-12-20/del-gran-reseteo-a-la-iberosfera-asi-son-las-ideas-y-los-socios-internacionales-de-vox.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "El PP y Vox ultiman su primer reparto de poder con el control de las Cortes",
+       "url": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-ultiman-su-primer-reparto-de-poder-con-el-control-de-las-cortes.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "Remigración = deportación = limpieza étnica",
+       "url": "https://elpais.com/ideas/2026-12-20/remigracion-deportacion-limpieza-etnica.html",
+       "seccion": "Inmigración"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Examina si la Constitución y el Derecho europeo limitan las propuestas de Vox sobre 'remigración' y 'prioridad nacional'.",
+     "noticias": [
+      {
+       "titular": "La Constitución y las leyes europeas frenan la \"remigración\" y la \"prioridad nacional\" de Vox: \"Discrimina entre españoles y extranjeros, y entre españoles\"",
+       "url": "https://www.elmundo.es/espana/2026/12/20/6b26c33efdddff55528b459c.html",
+       "seccion": "Vox"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Destaca la presión sobre las negociaciones y el desvío presupuestario que heredará el nuevo Gobierno.",
+     "noticias": [
+      {
+       "titular": "El nuevo gobierno hereda un desvío presupuestario de 20.000 millones",
+       "url": "https://www.lavanguardia.com/economia/20261220/11712884/nuevo-gobierno-hereda-desvio-presupuestario-20-000-millones.html",
+       "seccion": "Economía"
+      },
+      {
+       "titular": "Presión sobre las negociaciones PP-Vox",
+       "url": "https://www.lavanguardia.com/economia/20261220/11712953/presion-sobre-negociaciones-pp-vox.html",
+       "seccion": "Economía"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Enmarca el asunto en el traspaso de poderes hacia un Ejecutivo encabezado por Feijóo.",
+     "noticias": [
+      {
+       "titular": "Vicente Vallés, sobre el PSOE tras Sánchez: «Si la militancia es la que elige, seguirá siendo un partido de militantes»",
+       "url": "https://www.abc.es/play/television/noticias/vicente-valles-contundente-sobre-pasar-psoe-tras-20261220093000-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Relevo y futuro del PSOE tras Sánchez",
+   "resumen": "El PSOE prepara su relevo con Armengol al frente de la gestora, aunque la fecha del cambio genera tensiones entre federaciones. El debate gira en torno a si decide la militancia.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "No trata el tema de forma directa; se centra en el indulto a García Ortiz como asunto del Gobierno en funciones.",
+     "noticias": [
+      {
+       "titular": "Todo listo para el indulto al ex fiscal general: “No podemos no hacerlo”",
+       "url": "https://elpais.com/espana/2026-12-20/todo-listo-para-el-indulto-al-ex-fiscal-general-no-podemos-no-hacerlo.html",
+       "seccion": "Gobierno de España"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Recoge la postura de Page, que pide que los barones no intervengan y que la decisión recaiga en los militantes.",
+     "noticias": [
+      {
+       "titular": "Page: \"Los barones no debemos pintar nada en decidir quién es el nuevo líder\"",
+       "url": "https://www.elmundo.es/espana/2026/12/19/6b2431a921efa09c398b45b3.html",
+       "seccion": "Emiliano García-Page"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Señala la tensión entre federaciones por la fecha del relevo y la demora de la propuesta de Armengol.",
+     "noticias": [
+      {
+       "titular": "La fecha del relevo de Sánchez eleva la tensión en las federaciones del PSOE",
+       "url": "https://www.lavanguardia.com/politica/20261220/11712924/fecha-relevo-sanchez-eleva-tension-territorios-psoe.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "Kitchen y Leire, dos varas de medir",
+       "url": "https://www.lavanguardia.com/politica/20261220/11712921/kitchen-leire-dos-varas-medir.html",
+       "seccion": "Política"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Plantea si la militancia elegirá al líder y qué modelo de partido resultará de ello, según la opinión de Vicente Vallés.",
+     "noticias": [
+      {
+       "titular": "Vicente Vallés, sobre el PSOE tras Sánchez: «Si la militancia es la que elige, seguirá siendo un partido de militantes»",
+       "url": "https://www.abc.es/play/television/noticias/vicente-valles-contundente-sobre-pasar-psoe-tras-20261220093000-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Conflicto y protestas en Israel",
+   "resumen": "Las protestas contra el nuevo Gobierno de coalición israelí, encabezado por Eisenkot, derivaron en enfrentamientos y detenciones en Tel Aviv. Netanyahu pidió seguir la movilización.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Resalta la promesa de Netanyahu de luchar 'en las calles' hasta derribar al nuevo Gobierno, con 29 agentes heridos.",
+     "noticias": [
+      {
+       "titular": "Netanyahu promete luchar \"en las calles\" hasta derribar a Eisenkot",
+       "url": "https://www.elmundo.es/internacional/2026/12/19/6b270074e85ece64068b458b.html",
+       "seccion": "Israel"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Destaca la carga policial contra manifestantes en Tel Aviv y la campaña de Netanyahu en la calle.",
+     "noticias": [
+      {
+       "titular": "Netanyahu lleva a las calles la campaña contra el nuevo gobierno de Eisenkot",
+       "url": "https://www.lavanguardia.com/internacional/20261220/11713119/netanyahu-lleva-calles-campana-nuevo-gobierno-eisenkot.html",
+       "seccion": "Internacional"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Sitúa los disturbios en el contexto de un sábado tenso con redadas en Cisjordania.",
+     "noticias": [
+      {
+       "titular": "Netanyahu llama a «seguir luchando» mientras crece la tensión por las protestas en Israel",
+       "url": "https://www.abc.es/internacional/israel-cierra-frontera-cisjordania-emprende-operaciones-frustrar-20261219190725-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Ataque ucraniano al puente de Crimea",
+   "resumen": "Ucrania atacó con más de 200 drones y misiles el puente que une Rusia con Crimea, lo que obligó a suspender el tráfico ferroviario por segunda vez en menos de una semana.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Presenta el ataque como un hecho de la guerra con la suspensión del transporte ferroviario.",
+     "noticias": [
+      {
+       "titular": "Ucrania ataca el puente de Crimea con más de 200 drones y misiles",
+       "url": "https://www.elmundo.es/internacional/2026/12/20/6b277b4be9cf4aa82c8b4571.html",
+       "seccion": "Ucrania"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Atribuye la cifra de drones y misiles a una autoridad rusa y subraya la suspensión del tránsito.",
+     "noticias": [
+      {
+       "titular": "Ucrania vuelve a atacar el puente de Crimea con 200 drones y misiles",
+       "url": "https://www.abc.es/internacional/ucrania-vuelve-atacar-puente-crimea-200-drones-20261220082610-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Déficit público y regla de gasto",
+   "resumen": "El nuevo Gobierno heredará un desvío presupuestario de unos 20.000 millones y Bruselas advierte de un posible expediente por el aumento del gasto. El déficit podría situarse en el 3% por envejecimiento, defensa e intereses.",
+   "medios": [
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Pone el foco en el desvío de 20.000 millones y en el riesgo de que el déficit llegue al 3%.",
+     "noticias": [
+      {
+       "titular": "El nuevo gobierno hereda un desvío presupuestario de 20.000 millones",
+       "url": "https://www.lavanguardia.com/economia/20261220/11712884/nuevo-gobierno-hereda-desvio-presupuestario-20-000-millones.html",
+       "seccion": "Economía"
+      },
+      {
+       "titular": "Envejecimiento, defensa e intereses amenazan con elevar el déficit al 3%",
+       "url": "https://www.lavanguardia.com/economia/20261220/11712890/envejecimiento-defensa-e-intereses-amenazan-elevar-deficit-3.html",
+       "seccion": "Economía"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Recoge que Hacienda reconoce no cumplir la regla de gasto, al igual que comunidades y ayuntamientos.",
+     "noticias": [
+      {
+       "titular": "La burla de la regla de gasto: el Ministerio de Hacienda confirma tras el 29-N que no la cumple ni él",
+       "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/20/6b24204221efa07c518b4598.html",
+       "seccion": "Actualidad Económica Opinión"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Borrasca Diane y temporal",
+   "resumen": "La borrasca Diane deja nevadas, alertas por viento y riesgo de aludes en el Pirineo, y mantiene suspendida la búsqueda de un hombre caído al río Urumea en San Sebastián.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca la búsqueda suspendida del hombre caído al río Urumea en San Sebastián.",
+     "noticias": [
+      {
+       "titular": "La borrasca Diane mantiene suspendida la búsqueda del hombre caído al río Urumea de San Sebastián",
+       "url": "https://www.elmundo.es/pais-vasco/2026/12/20/6b27afadfdddff95678b45a2.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Se centra en las nevadas, la alerta por viento en Catalunya y el peligro de aludes en el Pirineo aragonés.",
+     "noticias": [
+      {
+       "titular": "La borrasca Diane deja hoy nevadas intensas en el Pirineo y activa la alerta por viento en Catalunya",
+       "url": "https://www.lavanguardia.com/local/catalunya/20261219/11712908/borrasca-diane-dejara-domingo-mas-medio-metro-nieve-pirineo-activa-avisos-viento-catalunya.html",
+       "seccion": "Catalunya"
+      },
+      {
+       "titular": "Protección Civil advierte del alto peligro de aludes en el Pirineo aragonés",
+       "url": "https://www.lavanguardia.com/vida/20261220/11713301/proteccion-civil-advierte-alto-peligro-aludes-pirineo-aragones.html",
+       "seccion": "Sociedad"
+      },
+      {
+       "titular": "Arden más de 200 coches eléctricos chinos en un incendio en el puerto de Gijón por el temporal",
+       "url": "https://www.lavanguardia.com/vida/20261220/11713270/temporal-provoca-incendio-puerto-gijon-miles-coches-electricos-chinos.html",
+       "seccion": "Sociedad"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "medios": [
+  {
+   "medio": "elpais",
+   "nombre": "El País",
+   "resumen": "Prioriza la política de la negociación PP-Vox, con perfiles de los negociadores y las ideas internacionales de Vox. Incluye también el indulto a García Ortiz y temas sociales como la huelga docente en Madrid.",
+   "noticias": [
+    {
+     "titular": "Todo listo para el indulto al ex fiscal general: “No podemos no hacerlo”",
+     "url": "https://elpais.com/espana/2026-12-20/todo-listo-para-el-indulto-al-ex-fiscal-general-no-podemos-no-hacerlo.html",
+     "seccion": "Gobierno de España",
+     "resumen": "El Gobierno prepara los argumentos jurídicos para indultar al ex fiscal general García Ortiz, a la espera de la decisión de Sánchez."
+    },
+    {
+     "titular": "El PP y Vox ultiman su primer reparto de poder con el control de las Cortes",
+     "url": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-ultiman-su-primer-reparto-de-poder-con-el-control-de-las-cortes.html",
+     "seccion": "España",
+     "resumen": "PP y Vox dan por hecho que cerrarán antes del miércoles el reparto de las mesas del Congreso y el Senado, mientras el programa y el Gobierno siguen en negociación secreta."
+    },
+    {
+     "titular": "Del “Gran Reseteo” a la “Iberosfera”: así son las ideas y los socios internacionales de Vox",
+     "url": "https://elpais.com/espana/2026-12-20/del-gran-reseteo-a-la-iberosfera-asi-son-las-ideas-y-los-socios-internacionales-de-vox.html",
+     "seccion": "España",
+     "resumen": "Análisis de las ideas internacionales de Vox, su defensa de una UE limitada y su seguidismo a Trump, en plena negociación con el PP."
+    },
+    {
+     "titular": "Las investigaciones sobre la financiación de Vox y Alvise Pérez derriban el eje de su discurso populista: salvar al pueblo de las “élites corruptas”",
+     "url": "https://elpais.com/espana/2026-12-20/las-investigaciones-sobre-la-financiacion-de-vox-y-alvise-perez-derriban-el-eje-de-su-discurso-populista-salvar-al-pueblo-de-las-elites-corruptas.html",
+     "seccion": "España",
+     "resumen": "Investigaciones sobre la financiación de Vox y Alvise Pérez, que contradicen su discurso contra las élites corruptas."
+    },
+    {
+     "titular": "Marta Varela, la joven periodista que cubría a Feijóo y que ahora “habla en nombre del presidente”",
+     "url": "https://elpais.com/espana/2026-12-20/marta-varela-la-joven-periodista-que-cubria-a-feijoo-y-que-ahora-habla-en-nombre-del-presidente.html",
+     "seccion": "España",
+     "resumen": "Perfil de Marta Varela, jefa de gabinete de Feijóo, que pasa a tener un papel político de primer nivel con el cambio de poderes."
+    },
+    {
+     "titular": "Montse Lluis, la “monja alférez” que negocia en nombre de Abascal",
+     "url": "https://elpais.com/espana/2026-12-20/montse-lluis-la-monja-alferez-que-negocia-en-nombre-de-abascal.html",
+     "seccion": "España",
+     "resumen": "Montse Lluis, exdirectiva de la COPE, negocia en nombre de Vox tras ser fichada por Kiko Méndez-Monasterio."
+    },
+    {
+     "titular": "Los 68 días de huelga madrileña, símbolo de una educación pública al límite: “Estoy tirando de ahorros desde hace semanas”",
+     "url": "https://elpais.com/educacion/2026-12-20/los-68-dias-de-huelga-madrilena-simbolo-de-una-educacion-publica-al-limite-estoy-tirando-de-ahorros-desde-hace-semanas.html",
+     "seccion": "Educación",
+     "resumen": "Los 68 días de huelga docente en Madrid, el paro más largo de la historia de la región, con profesores que sostienen la protesta con sus ahorros."
+    },
+    {
+     "titular": "Los robos masivos de datos, la materia prima para una industria de estafas cada vez más grande y sofisticada",
+     "url": "https://elpais.com/economia/2026-12-20/los-robos-masivos-de-datos-la-materia-prima-para-una-industria-de-estafas-cada-vez-mas-grande-y-sofisticada.html",
+     "seccion": "Economía",
+     "resumen": "Los robos masivos de datos en ciberataques a Redsys, Renfe, Agencia Tributaria o LaLiga alimentan un aumento de estafas y suplantaciones."
+    }
+   ]
+  },
+  {
+   "medio": "elmundo",
+   "nombre": "El Mundo",
+   "resumen": "Pone el acento en la política interna del PSOE y Vox, con análisis jurídico de sus propuestas migratorias. Mantiene también una agenda amplia de sucesos y temas de ciencia y guerra.",
+   "noticias": [
+    {
+     "titular": "Page: \"Los barones no debemos pintar nada en decidir quién es el nuevo líder\"",
+     "url": "https://www.elmundo.es/espana/2026/12/19/6b2431a921efa09c398b45b3.html",
+     "seccion": "Emiliano García-Page",
+     "resumen": "Page sostiene que los barones no deben decidir el nuevo líder del PSOE y pide no precipitar el relevo."
+    },
+    {
+     "titular": "La Constitución y las leyes europeas frenan la \"remigración\" y la \"prioridad nacional\" de Vox: \"Discrimina entre españoles y extranjeros, y entre españoles\"",
+     "url": "https://www.elmundo.es/espana/2026/12/20/6b26c33efdddff55528b459c.html",
+     "seccion": "Vox",
+     "resumen": "La Constitución y el Derecho europeo limitan algunas propuestas de Vox sobre remigración y prioridad nacional, según el análisis publicado."
+    },
+    {
+     "titular": "Netanyahu promete luchar \"en las calles\" hasta derribar a Eisenkot",
+     "url": "https://www.elmundo.es/internacional/2026/12/19/6b270074e85ece64068b458b.html",
+     "seccion": "Israel",
+     "resumen": "Netanyahu promete luchar en las calles contra el nuevo Gobierno de Eisenkot tras una manifestación que acabó con 29 agentes heridos y más de 20 detenidos."
+    },
+    {
+     "titular": "Ucrania ataca el puente de Crimea con más de 200 drones y misiles",
+     "url": "https://www.elmundo.es/internacional/2026/12/20/6b277b4be9cf4aa82c8b4571.html",
+     "seccion": "Ucrania",
+     "resumen": "Ucrania ataca el puente de Crimea con más de 200 drones y misiles, lo que obliga a suspender de nuevo el tránsito ferroviario."
+    },
+    {
+     "titular": "La burla de la regla de gasto: el Ministerio de Hacienda confirma tras el 29-N que no la cumple ni él",
+     "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/20/6b24204221efa07c518b4598.html",
+     "seccion": "Actualidad Económica Opinión",
+     "resumen": "Hacienda reconoce que no cumple la regla de gasto, igual que las comunidades autónomas y las corporaciones locales."
+    },
+    {
+     "titular": "El general Zaluzhny, rival de Zelenski, lanza un órdago al dimitir sin permiso como embajador",
+     "url": "https://www.elmundo.es/internacional/2026/12/20/6b26b12ce4d4d8ee688b4578.html",
+     "seccion": "Ucrania",
+     "resumen": "El general Zaluzhny dimite sin permiso como embajador y se perfila como gran rival de Zelenski según los sondeos."
+    },
+    {
+     "titular": "El 'monstruo' de Liverpool que se escondió en Torrevieja abusó de sus dos hijastras y una amiga durante 10 años",
+     "url": "https://www.elmundo.es/espana/2026/12/19/6b26caaee9cf4a43548b459d.html",
+     "seccion": "Sucesos",
+     "resumen": "Un hombre refugiado en Torrevieja habría abusado de sus hijastras y de una amiga entre 1981 y 1991."
+    },
+    {
+     "titular": "Orriols dará prioridad para acceder a un piso público en Barcelona a quien acredite el nivel de catalán de los funcionarios",
+     "url": "https://www.elmundo.es/cataluna/2026/12/20/6b26ba50fdddff30518b45b2.html",
+     "seccion": "Aliança Catalana",
+     "resumen": "Aliança Catalana propone priorizar en el acceso a vivienda pública a quien acredite el nivel de catalán y retirar nombres anticatalanes del callejero de Barcelona."
+    }
+   ]
+  },
+  {
+   "medio": "abc",
+   "nombre": "ABC",
+   "resumen": "Combina noticias de seguridad y de la Lotería de Navidad con temas de salud y estilo de vida. En política, atiende al traspaso de poderes y a la situación en Israel y Ucrania.",
+   "noticias": [
+    {
+     "titular": "Vicente Vallés, sobre el PSOE tras Sánchez: «Si la militancia es la que elige, seguirá siendo un partido de militantes»",
+     "url": "https://www.abc.es/play/television/noticias/vicente-valles-contundente-sobre-pasar-psoe-tras-20261220093000-nt.html",
+     "seccion": "",
+     "resumen": "Vicente Vallés analiza el futuro del PSOE con Armengol al frente de la gestora y el traspaso de poderes a un Ejecutivo de Feijóo."
+    },
+    {
+     "titular": "Netanyahu llama a «seguir luchando» mientras crece la tensión por las protestas en Israel",
+     "url": "https://www.abc.es/internacional/israel-cierra-frontera-cisjordania-emprende-operaciones-frustrar-20261219190725-nt.html",
+     "seccion": "",
+     "resumen": "Protestas contra el nuevo Gobierno israelí con graves enfrentamientos y disturbios en Tel Aviv tras un día de redadas en Cisjordania."
+    },
+    {
+     "titular": "Ucrania vuelve a atacar el puente de Crimea con 200 drones y misiles",
+     "url": "https://www.abc.es/internacional/ucrania-vuelve-atacar-puente-crimea-200-drones-20261220082610-nt.html",
+     "seccion": "",
+     "resumen": "Ucrania vuelve a atacar el puente de Crimea con drones y misiles y se suspende el tránsito ferroviario, según una autoridad rusa."
+    },
+    {
+     "titular": "Al menos un herido y siete detenidos, seis de ellos menores, en una pelea multitudinaria en el metro de Barcelona",
+     "url": "https://www.abc.es/espana/cataluna/herido-siete-detenidos-seis-menores-pelea-multitudinaria-20261220114412-nt.html",
+     "seccion": "",
+     "resumen": "Pelea multitudinaria en el metro de Barcelona (Sagrera) con un herido por arma blanca y siete detenidos, seis de ellos menores."
+    },
+    {
+     "titular": "De liderar la reacción de la OTAN a exhibir poderío naval en el Indo-Pacífico",
+     "url": "https://www.abc.es/espana/eurofighter-poder-naval-indopacifico-salto-estrategico-fuerzas-20261220025643-nt.html",
+     "seccion": "",
+     "resumen": "Los militares españoles superan el examen de la OTAN para dirigir la punta de lanza terrestre de la Alianza, una fuerza de respuesta en diez días."
+    },
+    {
+     "titular": "Fiebre lotera en Villamanín tras el «bendito error» de la pasada Navidad",
+     "url": "https://www.abc.es/espana/castilla-leon/fiebre-lotera-villamanin-tras-bendito-error-pasada-20261220023942-nt.html",
+     "seccion": "",
+     "resumen": "Villamanín vive una fiebre lotera tras el error que dejó el Gordo de Navidad de 2025 con el nombre de la localidad leonesa."
+    },
+    {
+     "titular": "Guía para la Lotería: todo lo que tienes que saber para uno de los momentos del año",
+     "url": "https://www.abc.es/loteria-de-navidad/guia-loteria-navidad-2026-horario-premios-pueden-20261220053000-nt.html",
+     "seccion": "",
+     "resumen": "Guía del Sorteo Extraordinario de Lotería de Navidad 2026, que se celebra el 22 de diciembre en el Teatro Real."
+    },
+    {
+     "titular": "Iñaki Gabilondo, 84 años: «Hacerse viejo tiene buena fama»",
+     "url": "https://www.abc.es/gente/inaki-gabilondo-hacerse-viejo-buena-fama-personas-mayores-sabiduria-20261220083000-nt.html",
+     "seccion": "",
+     "resumen": "RTVE anuncia un programa de divulgación sobre la lengua española presentado por Iñaki Gabilondo en La 2."
+    }
+   ]
+  },
+  {
+   "medio": "lavanguardia",
+   "nombre": "La Vanguardia",
+   "resumen": "Centra la portada en la economía, con el desvío presupuestario heredado por el nuevo Gobierno y el riesgo de déficit. Dedica también espacio a Internacional y al temporal en Catalunya y el Pirineo.",
+   "noticias": [
+    {
+     "titular": "El nuevo gobierno hereda un desvío presupuestario de 20.000 millones",
+     "url": "https://www.lavanguardia.com/economia/20261220/11712884/nuevo-gobierno-hereda-desvio-presupuestario-20-000-millones.html",
+     "seccion": "Economía",
+     "resumen": "El nuevo Gobierno hereda un desvío presupuestario de 20.000 millones y Bruselas avisa de un posible expediente a España por el aumento del gasto."
+    },
+    {
+     "titular": "Envejecimiento, defensa e intereses amenazan con elevar el déficit al 3%",
+     "url": "https://www.lavanguardia.com/economia/20261220/11712890/envejecimiento-defensa-e-intereses-amenazan-elevar-deficit-3.html",
+     "seccion": "Economía",
+     "resumen": "Envejecimiento, defensa e intereses podrían elevar el déficit público al 3% del PIB."
+    },
+    {
+     "titular": "La fecha del relevo de Sánchez eleva la tensión en las federaciones del PSOE",
+     "url": "https://www.lavanguardia.com/politica/20261220/11712924/fecha-relevo-sanchez-eleva-tension-territorios-psoe.html",
+     "seccion": "Política",
+     "resumen": "La fecha del relevo de Sánchez eleva la tensión en las federaciones del PSOE y demora la propuesta de Armengol."
+    },
+    {
+     "titular": "La guerra castiga la vida en Ormuz: debacle económica en la zona rica de Irán",
+     "url": "https://www.lavanguardia.com/internacional/20261220/11712894/costa-irani-estrecho-ormuz-teme-mas-dano-economico-misiles.html",
+     "seccion": "Internacional",
+     "resumen": "En Irán, el bloqueo estadounidense deja parado el puerto de Bandar Abbas y los alimentos se encarecen un 148% en un año."
+    },
+    {
+     "titular": "Netanyahu lleva a las calles la campaña contra el nuevo gobierno de Eisenkot",
+     "url": "https://www.lavanguardia.com/internacional/20261220/11713119/netanyahu-lleva-calles-campana-nuevo-gobierno-eisenkot.html",
+     "seccion": "Internacional",
+     "resumen": "Netanyahu lleva a las calles la campaña contra el nuevo Gobierno de Eisenkot, con cargas policiales en Tel Aviv."
+    },
+    {
+     "titular": "La borrasca Diane deja hoy nevadas intensas en el Pirineo y activa la alerta por viento en Catalunya",
+     "url": "https://www.lavanguardia.com/local/catalunya/20261219/11712908/borrasca-diane-dejara-domingo-mas-medio-metro-nieve-pirineo-activa-avisos-viento-catalunya.html",
+     "seccion": "Catalunya",
+     "resumen": "La borrasca Diane deja nevadas intensas en el Pirineo y alerta por viento en Catalunya, con entrada de aire polar en el resto de la península."
+    },
+    {
+     "titular": "Arden más de 200 coches eléctricos chinos en un incendio en el puerto de Gijón por el temporal",
+     "url": "https://www.lavanguardia.com/vida/20261220/11713270/temporal-provoca-incendio-puerto-gijon-miles-coches-electricos-chinos.html",
+     "seccion": "Sociedad",
+     "resumen": "Un incendio en el puerto de Gijón por el temporal quema más de 200 coches eléctricos chinos, ya controlado."
+    },
+    {
+     "titular": "La Iglesia, voz alternativa",
+     "url": "https://www.lavanguardia.com/opinion/20261220/11712955/iglesia-voz-alternativa.html",
+     "seccion": "Opinión",
+     "resumen": "El nuevo arzobispo de Barcelona, Octavi Vilà, reclama compromiso con pobres y migrantes."
+    }
+   ]
+  }
+ ]
+}
