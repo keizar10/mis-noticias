@@ -1,0 +1,278 @@
+{
+ "fecha": "2026-12-20",
+ "franja": "tarde",
+ "generada": "2026-12-20T21:21+01:00",
+ "con_ia": true,
+ "resumen_dia": "El Gobierno en funciones y la oposición del PP y Vox se enfrentan por la información entregada para el traspaso de poderes, mientras se prepara un posible indulto al ex fiscal general García Ortiz. En lo internacional, Ucrania afirma haber dañado el puente de Crimea y Trump anuncia un informe sobre injerencia extranjera en las elecciones tras la derrota republicana. Un temporal en el norte deja un incendio de vehículos eléctricos en Gijón y el naufragio de una planeadora en Lugo con un muerto y un desaparecido.</resumen_dia>\n<parameter name=\"temas_comunes\">[{\"titulo\": \"Polémica por el traspaso de poderes al Gobierno\", \"resumen\": \"PP y Vox critican la documentación recibida del Gobierno en funciones, que responde que ha entregado lo solicitado. Los partidos sospechan además que se prepara un indulto al ex fiscal general.\", \"medios\": [{\"medio\": \"elpais\", \"enfoque\": \"Destaca la reacción de PP y Vox y la respuesta del Gobierno, que alega que la información reclamada es de dominio público.\", \"ids\": [\"elpais-0\", \"elpais-1\"]}, {\"medio\": \"elmundo\", \"enfoque\": \"Cifra en '24 páginas y un Excel' el material entregado y recoge la cita de Vox sobre una 'tomadura de pelo'.\", \"ids\": [\"elmundo-0\"]}, {\"medio\": \"abc\", \"enfoque\": \"Subraya la cifra de 'el 99% de los documentos' que, según el PP, ya están en internet, frente a los '2.200 folios' del Gobierno.\", \"ids\": [\"abc-4\"]}, {\"medio\": \"lavanguardia\", \"enfoque\": \"Recoge la negativa del Gobierno a la falta de transparencia y la sospecha del PP sobre un indulto.\", \"ids\": [\"lavanguardia-0\"]}]}, {\"titulo\": \"Naufragio de planeadora en Lugo\", \"resumen\": \"Una planeadora volcó en la costa lucense tras huir de la Guardia Civil, con un muerto y un desaparecido. Había alerta roja por temporal en el litoral.\", \"medios\": [{\"medio\": \"elmundo\", \"enfoque\": \"Sitúa el suceso en Burela y señala que la embarcación salió del muelle de Alcoa.\", \"ids\": [\"elmundo-7\"]}, {\"medio\": \"abc\", \"enfoque\": \"Presenta el balance provisional y sitúa el hecho frente a la costa de Burela, en el puerto de San Cibrao.\", \"ids\": [\"abc-3\"]}, {\"medio\": \"lavanguardia\", \"enfoque\": \"Destaca que había alerta roja por temporal en todo el litoral lucense en el momento del siniestro.\", \"ids\": [\"lavanguardia-16\"]}, {\"medio\": \"elpais\", \"enfoque\": \"Recoge que la lancha estaba parada frente al muelle de Alcoa y huyó al acercarse Salvamento Marítimo.\", \"ids\": [\"elpais-15\"]}]}, {\"titulo\": \"Anuncio de OpenAI sobre conjetura matemática\", \"resumen\": \"OpenAI anuncia avances en la conjetura de Birch y Swinnerton-Dyer, uno de los problemas del milenio, con posibles implicaciones en ciberseguridad. La verificación del resultado está pendiente.\", \"medios\": [{\"medio\": \"elpais\", \"enfoque\": \"Presenta el anuncio como resolución del problema y menciona posibles efectos en la seguridad de las comunicaciones.\", \"ids\": [\"elpais-9\"]}, {\"medio\": \"elmundo\", \"enfoque\": \"Habla de una prueba anunciada que, si se verifica, tendría impacto en teoría de números y ciberseguridad.\", \"ids\": [\"elmundo-14\"]}]}, {\"titulo\": \"Incendio de vehículos eléctricos en Gijón por temporal\", \"resumen\": \"Un incendio en el puerto de El Musel, causado por la borrasca Diane, dañó cientos de vehículos eléctricos recién llegados para su distribución.\", \"medios\": [{\"medio\": \"elmundo\", \"enfoque\": \"Cuantifica en 320 los vehículos dañados sobre un total de 4.400 presentes en la zona.\", \"ids\": [\"elmundo-6\"]}, {\"medio\": \"abc\", \"enfoque\": \"Señala el temporal y el oleaje como origen y menciona que los coches llegaron esa semana para su distribución.\", \"ids\": [\"abc-14\"]}]}, {\"titulo\": \"Ataques y tensiones en la política de EE UU\", \"resumen\": \"Trump anuncia un informe sobre injerencia extranjera en las elecciones tras la derrota republicana en las legislativas de medio mandato. El vicepresidente Vance fue abucheado en una conferencia conservadora.\", \"medios\": [{\"medio\": \"elpais\", \"enfoque\": \"Subraya el anuncio de Trump sobre fraude y el abucheo a Vance tras la debacle republicana.\", \"ids\": [\"elpais-16\", \"elpais-17\"]}, {\"medio\": \"abc\", \"enfoque\": \"Enmarca el abucheo a Vance como señal de divisiones en el partido de cara a 2028.\", \"ids\": [\"abc-1\"]}]}]</parameter>\n<parameter name=\"medios\">[{\"medio\": \"elpais\", \"resumen\": \"Prioriza la pugna política por el traspaso de poderes y el posible indulto, junto con la actualidad internacional de EE UU. Incluye también temas de sociedad, cultura y deportes.\", \"noticias\": [{\"id\": \"elpais-0\", \"resumen\": \"PP y Vox reclaman más información sobre el traspaso y el Gobierno en funciones dice haber enviado lo pedido.\"}, {\"id\": \"elpais-1\", \"resumen\": \"El Gobierno prepara los argumentos jurídicos para un posible indulto a García Ortiz, a la espera de la decisión de Sánchez.\"}, {\"id\": \"elpais-16\", \"resumen\": \"Trump anuncia un informe sobre injerencia extranjera en las elecciones, aún sin fecha de publicación, tras la derrota republicana.\"}, {\"id\": \"elpais-17\", \"resumen\": \"El vicepresidente Vance es abucheado por jóvenes conservadores y resta importancia a las críticas.\"}, {\"id\": \"elpais-15\", \"resumen\": \"Un muerto y un desaparecido al volcar una planeadora en Lugo mientras huía de la Guardia Civil.\"}, {\"id\": \"elpais-13\", \"resumen\": \"Un ciberataque al banco francés Crédit Mutuel Arkéa provoca pérdidas de 220 millones y deja nueve imputados.\"}, {\"id\": \"elpais-5\", \"resumen\": \"Crónica sobre el empeoramiento de la vida cotidiana en Cuba, con encarecimiento de alimentos y dependencia de la diáspora.\"}, {\"id\": \"elpais-4\", \"resumen\": \"Una encuesta del INE indica que una cuarta parte de las mujeres se declara estresada, según datos de uso del tiempo.\"}]}, {\"medio\": \"elmundo\", \"resumen\": \"Destaca la disputa sobre el traspaso de poderes y la política interna del PP y Vox, con énfasis en propuestas de Vox. Añade sucesos y noticias de salud y ciencia.\", \"noticias\": [{\"id\": \"elmundo-0\", \"resumen\": \"El PP cifra en 24 páginas y un Excel la información del traspaso; el Gobierno dice que es lo solicitado.\"}, {\"id\": \"elmundo-1\", \"resumen\": \"Análisis de los límites constitucionales y europeos a las propuestas de Vox de remigración y prioridad nacional.\"}, {\"id\": \"elmundo-3\", \"resumen\": \"Page pide que las decisiones sobre el nuevo liderazgo del PSOE recaigan en los militantes y no en los barones.\"}, {\"id\": \"elmundo-4\", \"resumen\": \"Orriols propone priorizar el acceso a vivienda pública según el nivel de catalán y retirar nombres anticatalanes del callejero.\"}, {\"id\": \"elmundo-6\", \"resumen\": \"Un incendio en El Musel, provocado por la borrasca Diane, daña 320 vehículos eléctricos.\"}, {\"id\": \"elmundo-7\", \"resumen\": \"Un muerto y un desaparecido en Burela tras volcar una planeadora que huía de la Guardia Civil.\"}, {\"id\": \"elmundo-9\", \"resumen\": \"Algunos pacientes con alzhéimer logran ralentizar la enfermedad con fármacos no financiados por el Gobierno.\"}, {\"id\": \"elmundo-14\", \"resumen\": \"OpenAI anuncia una prueba sobre la conjetura de Birch y Swinnerton-Dyer, pendiente de verificación.\"}]}, {\"medio\": \"abc\", \"resumen\": \"Combina la política de traspaso de poderes con temas de Estados Unidos y sucesos, y dedica espacio a ocio y Navidad. Pone el foco en las reacciones de PP y Vox.\", \"noticias\": [{\"id\": \"abc-4\", \"resumen\": \"El PP afirma que casi todos los documentos recibidos ya están en internet, mientras el Gobierno habla de 2.200 folios.\"}, {\"id\": \"abc-16\", \"resumen\": \"Perfil de Montse Lluis, figura clave en la negociación de Vox para el traspaso de poderes.\"}, {\"id\": \"abc-1\", \"resumen\": \"Vance es abucheado por jóvenes republicanos en Phoenix, lo que muestra divisiones en el partido ante una posible candidatura en 2028.\"}, {\"id\": \"abc-3\", \"resumen\": \"Un muerto y un desaparecido al volcar una lancha frente a Burela tras huir de la Guardia Civil y Salvamento Marítimo.\"}, {\"id\": \"abc-14\", \"resumen\": \"El temporal provoca un incendio en El Musel que daña numerosos coches eléctricos llegados esa semana.\"}, {\"id\": \"abc-8\", \"resumen\": \"Más de 350 detenidos en protestas poco numerosas en Francia durante la Navidad.\"}, {\"id\": \"abc-15\", \"resumen\": \"Melania Trump niega las insinuaciones sobre Epstein y exige disculpas públicas.\"}, {\"id\": \"abc-7\", \"resumen\": \"Corte de la línea 9 del Metro de Madrid durante más de cuatro horas por causas técnicas.\"}]}, {\"medio\": \"lavanguardia\", \"resumen\": \"Prioriza la política nacional con foco en las cuentas públicas y la UE, y dedica gran parte de su portada a la guerra de Ucrania e Irán. Incluye temas de sociedad y cultura.\", \"noticias\": [{\"id\": \"lavanguardia-0\", \"resumen\": \"El Gobierno rechaza falta de transparencia tras las críticas del PP y Vox, que sospechan un indulto al exfiscal general.\"}, {\"id\": \"lavanguardia-1\", \"resumen\": \"El nuevo Gobierno hereda un desvío presupuestario de 20.000 millones y Bruselas advierte de un posible expediente por gasto.\"}, {\"id\": \"lavanguardia-6\", \"resumen\": \"Ucrania afirma haber cortado el puente de Crimea tras un ataque; Rusia habla de más de 200 drones y misiles.\"}, {\"id\": \"lavanguardia-9\", \"resumen\": \"En Bandar Abbas, el bloqueo estadounidense ha paralizado el puerto y encarecido los alimentos un 148%.\"}, {\"id\": \"lavanguardia-10\", \"resumen\": \"Hizbulah reúne a una multitud en Beirut y tensiona su pulso con el Gobierno libanés tras semanas de protestas.\"}, {\"id\": \"lavanguardia-16\", \"resumen\": \"Un muerto y un desaparecido al volcar una planeadora que huía de la Guardia Civil, con alerta roja por temporal en Lugo.\"}, {\"id\": \"lavanguardia-7\", \"resumen\": \"El ejército ucraniano desarrolla drones terrestres para combate, evacuación y logística.\"}, {\"id\": \"lavanguardia-17\", \"resumen\": \"Un montañero de 27 años muere al despeñarse en La Pedriza por el viento fuerte.\"}]}]</parameter>\n</invoke>\n",
+ "temas_comunes": [],
+ "medios": [
+  {
+   "medio": "elpais",
+   "nombre": "El País",
+   "resumen": "",
+   "noticias": [
+    {
+     "titular": "El PP y Vox se revuelven contra el Gobierno tras recibir los documentos del traspaso de poderes y cargan contra un indulto al ex fiscal general",
+     "url": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-se-revuelven-contra-el-gobierno-tras-recibir-los-documentos-del-traspaso-de-poderes-y-cargan-contra-el-indulto-al-ex-fiscal-general.html",
+     "seccion": "España",
+     "resumen": ""
+    },
+    {
+     "titular": "Todo listo para el indulto al ex fiscal general: “No podemos no hacerlo”",
+     "url": "https://elpais.com/espana/2026-12-20/todo-listo-para-el-indulto-al-ex-fiscal-general-no-podemos-no-hacerlo.html",
+     "seccion": "Gobierno de España",
+     "resumen": ""
+    },
+    {
+     "titular": "Marta Varela, la joven periodista que cubría a Feijóo y que ahora “habla en nombre del presidente”",
+     "url": "https://elpais.com/espana/2026-12-20/marta-varela-la-joven-periodista-que-cubria-a-feijoo-y-que-ahora-habla-en-nombre-del-presidente.html",
+     "seccion": "España",
+     "resumen": ""
+    },
+    {
+     "titular": "Montse Lluis, la “monja alférez” que negocia en nombre de Abascal",
+     "url": "https://elpais.com/espana/2026-12-20/montse-lluis-la-monja-alferez-que-negocia-en-nombre-de-abascal.html",
+     "seccion": "España",
+     "resumen": ""
+    },
+    {
+     "titular": "Anatomía del gran agobio: el ‘no me da la vida’ que nos consume día a día",
+     "url": "https://elpais.com/salud-y-bienestar/2026-12-20/anatomia-del-gran-agobio-el-no-me-da-la-vida-que-nos-consume-dia-a-dia.html",
+     "seccion": "Sociedad",
+     "resumen": ""
+    },
+    {
+     "titular": "El año terrible de los cubanos: “Tengo 80 años y nunca vi nada parecido”",
+     "url": "https://elpais.com/america/2026-12-20/el-ano-terrible-de-los-cubanos-entre-el-cerco-de-trump-y-la-incertidumbre-tengo-80-anos-y-nunca-vi-nada-parecido.html",
+     "seccion": "América",
+     "resumen": ""
+    },
+    {
+     "titular": "Deportivo - Real Madrid en directo, el partido de LaLiga en vivo",
+     "url": "https://elpais.com/deportes/futbol/2026-12-20/deportivo-real-madrid-en-directo-el-partido-de-laliga-en-vivo.html",
+     "seccion": "LaLiga EA Sports",
+     "resumen": ""
+    },
+    {
+     "titular": "La defensa y sus defensas, Llorente y Hancko, marcan la diferencia en la victoria del Atlético en Balaídos",
+     "url": "https://elpais.com/deportes/futbol/2026-12-20/la-defensa-y-sus-defensas-llorente-y-hancko-marcan-la-diferencia-en-la-victoria-del-atletico-en-balaidos.html",
+     "seccion": "LaLiga EA Sports",
+     "resumen": ""
+    },
+    {
+     "titular": "Judíos jasídicos en la diáspora: entre el sionismo y el rechazo a la existencia del Estado de Israel",
+     "url": "https://elpais.com/eps/2026-12-20/judios-jasidicos-en-la-diaspora-entre-el-sionismo-y-el-rechazo-a-la-existencia-del-estado-de-israel.html",
+     "seccion": "Judaísmo",
+     "resumen": ""
+    },
+    {
+     "titular": "OpenAI anuncia la resolución del tercer problema matemático del milenio en apenas tres meses",
+     "url": "https://elpais.com/ciencia/2026-12-20/openai-anuncia-la-tercera-resolucion-de-uno-de-los-problemas-matematicos-del-milenio-en-apenas-tres-meses.html",
+     "seccion": "Ciencia",
+     "resumen": ""
+    }
+   ]
+  },
+  {
+   "medio": "elmundo",
+   "nombre": "El Mundo",
+   "resumen": "",
+   "noticias": [
+    {
+     "titular": "El PP reduce a \"24 páginas y un Excel\" el \"conocimiento\" aportado en el traspaso de poderes y el Gobierno responde: \"Es exactamente lo que solicitaron\"",
+     "url": "https://www.elmundo.es/espana/2026/12/20/6b27ff38e85ece6a588b4595.html",
+     "seccion": "PP",
+     "resumen": ""
+    },
+    {
+     "titular": "La Constitución y las leyes europeas frenan la \"remigración\" y la \"prioridad nacional\" de Vox: \"Discrimina entre españoles y extranjeros, y entre españoles\"",
+     "url": "https://www.elmundo.es/espana/2026/12/20/6b26c33efdddff55528b459c.html",
+     "seccion": "Vox",
+     "resumen": ""
+    },
+    {
+     "titular": "La nueva vida del 'rey del mar' fuera del Atlántico",
+     "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/20/6b26ca81e4d4d8c2208b4575.html",
+     "seccion": "Pescanova",
+     "resumen": ""
+    },
+    {
+     "titular": "Page: \"Los barones no debemos pintar nada en decidir quién es el nuevo líder\"",
+     "url": "https://www.elmundo.es/espana/2026/12/19/6b2431a921efa09c398b45b3.html",
+     "seccion": "Emiliano García-Page",
+     "resumen": ""
+    },
+    {
+     "titular": "Orriols dará prioridad para acceder a un piso público en Barcelona a quien acredite el nivel de catalán de los funcionarios",
+     "url": "https://www.elmundo.es/cataluna/2026/12/20/6b26ba50fdddff30518b45b2.html",
+     "seccion": "Aliança Catalana",
+     "resumen": ""
+    },
+    {
+     "titular": "El Atlético se va con una sonrisa al parón a costa de un Celta que ya mira al descenso",
+     "url": "https://www.elmundo.es/deportes/futbol/primera-division/2026/12/20/6b27ed85fdddffd8368b456f.html",
+     "seccion": "deportes",
+     "resumen": ""
+    },
+    {
+     "titular": "320 vehículos eléctricos listos para su comercialización han sido dañados en un incendio en el Puerto de El Musel (Gijón) causado por la borrasca Diane",
+     "url": "https://www.elmundo.es/espana/2026/12/20/6b27934ffc6c83ae6f8b45b2.html",
+     "seccion": "",
+     "resumen": ""
+    },
+    {
+     "titular": "Un muerto y un desaparecido tras volcar una planeadora en Burela (Lugo) que huía de la Guardia Civil",
+     "url": "https://www.elmundo.es/galicia/2026/12/20/6b27df33e4d4d813368b458b.html",
+     "seccion": "Galicia",
+     "resumen": ""
+    },
+    {
+     "titular": "Un montañero de 27 años, periodista en prácticas, muere en La Pedriza al caer varios metros por el fuerte viento",
+     "url": "https://www.elmundo.es/madrid/2026/12/20/6b282804fc6c83be538b4570.html",
+     "seccion": "",
+     "resumen": ""
+    },
+    {
+     "titular": "Viaje al cerebro de los primeros españoles que consiguen ralentizar el alzhéimer con tratamientos que no financia el Gobierno",
+     "url": "https://www.elmundo.es/cronica/2026/12/19/6b25435621efa07a528b45ba.html",
+     "seccion": "A fondo",
+     "resumen": ""
+    }
+   ]
+  },
+  {
+   "medio": "abc",
+   "nombre": "ABC",
+   "resumen": "",
+   "noticias": [
+    {
+     "titular": "Intercambio de golpes",
+     "url": "https://www.abc.es/deportes/real-madrid/deportivo-real-madrid-directo-resultado-ganador-goles-20261220094241-di.html",
+     "seccion": "",
+     "resumen": ""
+    },
+    {
+     "titular": "Vance, posible sucesor de Trump en 2028, abucheado en un festival de seguidores de Charlie Kirk",
+     "url": "https://www.abc.es/internacional/vance-posible-sucesor-trump-2028-abucheado-festival-20261220195843-nt.html",
+     "seccion": "",
+     "resumen": ""
+    },
+    {
+     "titular": "Todas las novedades del Sorteo: cuánto dinero se reparte y cuáles son los premios",
+     "url": "https://www.abc.es/loteria-de-navidad/loteria-navidad-2026-sorteo-horario-premios-dia-20261220085500-di.html",
+     "seccion": "",
+     "resumen": ""
+    },
+    {
+     "titular": "Un muerto y un desaparecido al volcar una planeadora en la costa de Lugo",
+     "url": "https://www.abc.es/espana/galicia/buscan-dos-desaparecidos-tras-volcar-planeadora-huyo-20261220141820-nt.html",
+     "seccion": "",
+     "resumen": ""
+    },
+    {
+     "titular": "El PP reafirma su desconfianza en Sánchez: «El 99% de los documentos que nos han dado está en Internet»",
+     "url": "https://www.abc.es/espana/pp-reafirma-desconfianza-sanchez-documentacion-dado-internet-20261220182408-nt.html",
+     "seccion": "",
+     "resumen": ""
+    },
+    {
+     "titular": "El Casademont Zaragoza recibe al Real Madrid en la jornada 13 de la Liga Endesa",
+     "url": "https://www.abc.es/deportes/baloncesto/casademont-zaragoza-real-madrid-directo-jornada-liga-20261220124624-di.html",
+     "seccion": "",
+     "resumen": ""
+    },
+    {
+     "titular": "El Atlético recupera el pulso",
+     "url": "https://www.abc.es/deportes/atletico-madrid/atletico-recupera-pulso-20261220180908-nt.html",
+     "seccion": "",
+     "resumen": ""
+    },
+    {
+     "titular": "Cortada la línea 9 entre Pavones y Príncipe de Vergara durante más de cuatro horas por «causas técnicas»",
+     "url": "https://www.abc.es/espana/madrid/cortada-linea-pavones-principe-vergara-dos-horas-20261220162611-nt.html",
+     "seccion": "",
+     "resumen": ""
+    },
+    {
+     "titular": "Más de 350 detenidos en unas protestas poco multitudinarias en Francia",
+     "url": "https://www.abc.es/internacional/350-detenidos-protestas-poco-multitudinarias-francia-20261219203231-nt.html",
+     "seccion": "",
+     "resumen": ""
+    },
+    {
+     "titular": "Rosana bate el record mundial de cantidad de gente cantando un villancico a la vez",
+     "url": "https://www.abc.es/cultura/musica/rosana-bate-record-mundial-cantidad-gente-cantando-20261220165142-nt.html",
+     "seccion": "",
+     "resumen": ""
+    }
+   ]
+  },
+  {
+   "medio": "lavanguardia",
+   "nombre": "La Vanguardia",
+   "resumen": "",
+   "noticias": [
+    {
+     "titular": "El Gobierno niega falta de transparencia tras las críticas de PP y Vox",
+     "url": "https://www.lavanguardia.com/politica/20261220/11713420/pp-vox-denuncian-falta-transparencia-gobierno-98-9-paginas-entregado-esta-internet.html",
+     "seccion": "Política",
+     "resumen": ""
+    },
+    {
+     "titular": "El nuevo gobierno hereda un desvío presupuestario de 20.000 millones",
+     "url": "https://www.lavanguardia.com/economia/20261220/11712884/nuevo-gobierno-hereda-desvio-presupuestario-20-000-millones.html",
+     "seccion": "Economía",
+     "resumen": ""
+    },
+    {
+     "titular": "Kitchen y Leire, dos varas de medir",
+     "url": "https://www.lavanguardia.com/politica/20261220/11712921/kitchen-leire-dos-varas-medir.html",
+     "seccion": "Política",
+     "resumen": ""
+    },
+    {
+     "titular": "Hay un plan para cargarse la UE",
+     "url": "https://www.lavanguardia.com/politica/20261220/11712959/hay-plan-cargarse-ue.html",
+     "seccion": "Política",
+     "resumen": ""
+    },
+    {
+     "titular": "Presión sobre las negociaciones PP-Vox",
+     "url": "https://www.lavanguardia.com/economia/20261220/11712953/presion-sobre-negociaciones-pp-vox.html",
+     "seccion": "Economía",
+     "resumen": ""
+    },
+    {
+     "titular": "Illa tiende la mano a Feijóo",
+     "url": "https://www.lavanguardia.com/politica/20261220/11712874/illa-tiende-mano-feijoo.html",
+     "seccion": "Política",
+     "resumen": ""
+    },
+    {
+     "titular": "Ucrania dice que ha cortado “por completo” el puente de Crimea con su último ataque",
+     "url": "https://www.lavanguardia.com/internacional/20261220/11713267/ucrania-vuelve-atacar-puente-crimea-mas-200-drones-misiles.html",
+     "seccion": "Internacional",
+     "resumen": ""
+    },
+    {
+     "titular": "“Si el enemigo no se rinde, lo destruimos”: cómo los drones terrestres ganan peso en Ucrania",
+     "url": "https://www.lavanguardia.com/internacional/20261220/11712886/enemigo-rinde-destruimos-como-drones-terrestres-ganan-peso-guerra-ucrania.html",
+     "seccion": "Internacional",
+     "resumen": ""
+    },
+    {
+     "titular": "Cómo China amenaza la democracia en Europa",
+     "url": "https://www.lavanguardia.com/internacional/20261220/11712302/china-extrema-derecha-europa.html",
+     "seccion": "Internacional",
+     "resumen": ""
+    },
+    {
+     "titular": "La costa iraní del estrecho de Ormuz teme más al daño económico que a los misiles",
+     "url": "https://www.lavanguardia.com/internacional/20261220/11712894/costa-irani-estrecho-ormuz-teme-mas-dano-economico-misiles.html",
+     "seccion": "Internacional",
+     "resumen": ""
+    }
+   ]
+  }
+ ]
+}
