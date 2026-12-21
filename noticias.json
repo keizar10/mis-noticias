@@ -1,23 +1,18 @@
 {
- "fecha": "2026-12-21",
- "franja": "tarde",
- "generada": "2026-12-21T14:40+01:00",
+ "fecha": "2026-12-22",
+ "franja": "mañana",
+ "generada": "2026-12-22T00:19+01:00",
  "con_ia": true,
- "resumen_dia": "El Gobierno en funciones aprobó en su último Consejo de Ministros el indulto parcial al exfiscal general Álvaro García Ortiz, que deja sin efecto su inhabilitación en un mes, y un indulto parcial al maquinista del Alvia de Angrois. La decisión provocó críticas de PP y Vox y la anuncia de recurso por parte de González Amador. El PP y Vox alcanzaron un primer acuerdo para presidir el Congreso y el Senado, y el Ejecutivo prorrogó las rebajas fiscales a carburantes y el escudo económico.",
+ "resumen_dia": "El Gobierno en funciones concede un indulto parcial al exfiscal general Álvaro García Ortiz, que deja sin efecto su inhabilitación en un mes, y la medida genera reacciones en el Supremo, el PP y Page. El PP y Vox acuerdan presidir Congreso y Senado con presencia de Vox en las mesas, aunque sin pacto programático. La ONU designa a la guyanesa Catherine Pollard como líder interina tras el bloqueo para elegir sucesor de Guterres. Además, el PSOE fija a sus portavoces en las Cortes y aplaza el debate sobre su liderazgo, y el exmandatario valenciano Carlos Mazón sufre una agresión en Alicante.",
  "temas_comunes": [
   {
    "titulo": "Indulto parcial al exfiscal general García Ortiz",
-   "resumen": "El Consejo de Ministros en funciones concedió un indulto parcial a García Ortiz, que reduce su inhabilitación. El Gobierno lo justifica por equidad y por la desproporción del daño reputacional. González Amador anunció que lo recurrirá.",
+   "resumen": "El Consejo de Ministros en funciones concede un indulto parcial al exfiscal general, que deja su inhabilitación en un mes. González Amador anuncia que recurrirá la medida, y el Supremo la analizará.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Destaca la justificación oficial del Gobierno, la reacción de Feijóo y Vox y la posibilidad de que el Supremo lo anule.",
+     "enfoque": "Subraya la justificación del Gobierno (justicia y equidad, prestigio de la Fiscalía) y las reacciones del propio García Ortiz, además de un editorial que limita el alcance práctico del perdón.",
      "noticias": [
-      {
-       "titular": "Última hora de la actualidad política, en directo | El PP se queda con las presidencias del Congreso y el Senado, tras llegar a un acuerdo con Vox",
-       "url": "https://elpais.com/espana/2026-12-21/ultima-hora-de-la-actualidad-politica-en-directo.html",
-       "seccion": "España"
-      },
       {
        "titular": "El ex fiscal general: “Entiendo el indulto aprobado hoy por el Gobierno como una reparación simbólica a un fallo profundamente injusto”",
        "url": "https://elpais.com/espana/2026-12-21/el-ex-fiscal-general-entiendo-el-indulto-aprobado-hoy-por-el-gobierno-como-una-reparacion-simbolica-a-un-fallo-profundamente-injusto.html",
@@ -29,148 +24,53 @@
        "seccion": "España"
       },
       {
-       "titular": "Las claves del indulto a García Ortiz: ¿Cómo lo argumenta el Gobierno? ¿Lo puede anular el Supremo?",
-       "url": "https://elpais.com/espana/2026-12-21/las-claves-del-indulto-a-garcia-ortiz-como-lo-argumenta-el-gobierno-lo-puede-anular-el-supremo.html",
-       "seccion": "España"
-      },
-      {
-       "titular": "Feijóo considera que el indulto al ex fiscal general “abunda en el desprecio profundo del Gobierno a la justicia”",
-       "url": "https://elpais.com/espana/2026-12-21/feijoo-considera-que-el-indulto-al-ex-fiscal-general-abunda-en-el-desprecio-profundo-del-gobierno-a-la-justicia.html",
-       "seccion": "España"
+       "titular": "Indulto en el tiempo de descuento",
+       "url": "https://elpais.com/opinion/2026-12-21/indulto-en-el-tiempo-de-descuento.html",
+       "seccion": "Opinión"
       },
       {
        "titular": "Alberto González Amador recurrirá el indulto al ex fiscal general del Estado",
        "url": "https://elpais.com/espana/2026-12-21/alberto-gonzalez-amador-recurrira-el-indulto-al-ex-fiscal-general-del-estado.html",
        "seccion": "Fiscalía General Estado"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Subraya que el indulto no tiene consecuencias prácticas porque García Ortiz ya había dejado el cargo, y recoge el expediente de la decisión.",
-     "noticias": [
-      {
-       "titular": "Los argumentos del indulto: \"García Ortiz tuvo como finalidad preservar el buen nombre de la Fiscalía\"",
-       "url": "https://www.elmundo.es/espana/2026/12/21/6b2816a2fc6c830b138b457e.html",
-       "seccion": "Álvaro García Ortiz"
       },
       {
-       "titular": "El Gobierno indulta a su fiscal general del Estado como último acto de la 'era Sánchez'",
-       "url": "https://www.elmundo.es/espana/2026/12/20/6b27c266e4d4d810708b456f.html",
-       "seccion": "Álvaro García Ortiz"
-      },
-      {
-       "titular": "García Ortiz, tras ser indultado: \"Quiero expresar mi sincero agradecimiento de manera especial al presidente Pedro Sánchez\"",
-       "url": "https://www.elmundo.es/espana/2026/12/21/6b291308fdddffb5208b4591.html",
-       "seccion": "Artículos Ángela Martialay"
-      },
-      {
-       "titular": "Una decisión sin apenas consecuencias prácticas para el ex fiscal general y que aún no es definitiva: va a ser recurrida por la víctima, González Amador",
-       "url": "https://www.elmundo.es/espana/2026/12/21/6b28f362fc6c83be538b458a.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "El portazo final del presidente que acabó indultándose a sí mismo",
-       "url": "https://www.elmundo.es/espana/2026/12/21/6b283947e9cf4aa82c8b4585.html",
-       "seccion": "Álvaro García Ortiz"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Incluye la respuesta de la Asociación de Fiscales, que acusa al Gobierno de sembrar dudas sobre la Justicia, y la cita de Feijóo sobre la corrupción.",
-     "noticias": [
-      {
-       "titular": "La Asociación de Fiscales acusa al Gobierno de sembrar dudas sobre la Justicia tras el indulto",
-       "url": "https://www.abc.es/espana/asociacion-fiscales-acusa-gobierno-sembrar-dudas-sobre-20261221140141-nt.html",
-       "seccion": ""
-      },
-      {
-       "titular": "Feijóo carga contra Sánchez: «Indultar la corrupción es una de las peores formas de ejercerla»",
-       "url": "https://www.abc.es/espana/feijoo-carga-sanchez-perdon-garcia-ortiz-indultar-20261221112037-nt.html",
-       "seccion": ""
-      },
-      {
-       "titular": "García Ortiz, tras su indulto: «Mi más sincero agradecimiento al Gobierno y, en especial, a Pedro Sánchez»",
-       "url": "https://www.abc.es/espana/garcia-ortiz-tras-indulto-sincero-agradecimiento-gobierno-20261221131707-nt.html",
-       "seccion": ""
-      },
-      {
-       "titular": "El Gobierno justifica el indulto a García Ortiz por motivos de «equidad» y «desproporción» de la condena",
-       "url": "https://www.abc.es/espana/gobierno-justifica-indulto-garcia-ortiz-motivos-equidad-20261221102301-nt.html",
-       "seccion": ""
-      },
-      {
-       "titular": "González Amador recurrirá al indulto del ex fiscal general del Estado",
-       "url": "https://www.abc.es/espana/gonzalez-amador-recurrira-indulto-fiscal-general-estado-20261221094212-nt.html",
-       "seccion": ""
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Centra el encuadre en la desproporción del daño reputacional y en la respuesta penal del Supremo, con la reacción de Feijóo.",
-     "noticias": [
-      {
-       "titular": "El Gobierno indulta a García Ortiz por la “desproporción del daño reputacional”",
-       "url": "https://www.lavanguardia.com/politica/20261221/11713652/bolanos-propone-indulto-garcia-ortiz-desproporcionado-dano-reputacional-sufrido.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "González Amador recurrirá el indulto al ex fiscal general ante el Supremo",
-       "url": "https://www.lavanguardia.com/politica/20261221/11713782/gonzalez-amador-recurrira-indulto-gobierno-ex-fiscal-general-supremo.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "Feijóo, sobre el indulto al exfiscal general: “Abunda en el desprecio profundo del Gobierno a la Justicia”",
-       "url": "https://www.lavanguardia.com/politica/20261221/11713873/feijoo-sobre-indulto-exfiscal-general-abunda-desprecio-profundo-gobierno-justicia.html",
-       "seccion": "Política"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Indulto al maquinista del Alvia de Angrois",
-   "resumen": "El Gobierno concedió un indulto parcial a Francisco Garzón, condenado por el accidente de Angrois, que evita su entrada en prisión. La medida se apoya en informes favorables del juzgado y la fiscalía.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Recoge que el indulto se aprueba antes del traspaso de poderes y que se basa en los informes del juzgado y la fiscalía.",
-     "noticias": [
-      {
-       "titular": "El Consejo de Ministros concede el indulto parcial al maquinista del tren de Santiago en el que murieron 79 personas",
-       "url": "https://elpais.com/espana/2026-12-21/el-consejo-de-ministros-concede-el-indulto-parcial-al-maquinista-del-tren-de-santiago-en-el-que-murieron-79-personas.html",
+       "titular": "Los cuatro indultados por el Gobierno: de García Ortiz a un exalcalde condenado por adjudicar a dedo la compra de sidra en las fiestas locales",
+       "url": "https://elpais.com/espana/2026-12-21/los-cuatro-indultados-por-el-gobierno-de-garcia-ortiz-a-un-exalcalde-condenado-por-adjudicar-a-dedo-la-compra-de-sidra-en-las-fiestas-locales.html",
        "seccion": "España"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Lo incluye en un repaso de los indultos concedidos en la última etapa del Gobierno.",
+     "enfoque": "Recoge la indignación en el Supremo, que lo interpreta como decisión política para enmendar una sentencia firme.",
      "noticias": [
       {
-       "titular": "Los otros indultos con Sánchez en retirada: Álvaro García Ortiz, el maquinista del Alvia, un ex alcalde socialista y un ciudadano particular",
-       "url": "https://www.elmundo.es/espana/2026/12/21/6b290364fdddff13378b457c.html",
-       "seccion": "Galicia"
+       "titular": "Indignación en el Supremo por el indulto a García Ortiz: \"Es una aberración\"",
+       "url": "https://www.elmundo.es/espana/2026/12/21/6b297b8fe9cf4a27238b459d.html",
+       "seccion": "Álvaro García Ortiz"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Detalla la condena de dos años y medio de prisión y el número de fallecidos.",
+     "enfoque": "Destaca la posición del presidente castellanomanchego Emiliano García-Page, que rechaza el indulto y pide acotar por ley la amnistía y los indultos.",
      "noticias": [
       {
-       "titular": "El Gobierno indulta parcialmente al maquinista del Alvia del accidente de Angrois",
-       "url": "https://www.abc.es/espana/gobierno-indulta-parcialmente-maquinista-alvia-accidente-ferroviario-20261221102136-nt.html",
+       "titular": "Page rechaza el indulto a García Ortiz y reclama acotar por ley la amnistía",
+       "url": "https://www.abc.es/espana/castilla-la-mancha/page-rechaza-indulto-garcia-ortiz-reclama-acotar-20261221230204-nt.html",
        "seccion": ""
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Destaca la motivación de razones de justicia y equidad y que evita la prisión.",
+     "enfoque": "Informa de que González Amador recurrirá y que el Supremo estudiará el real decreto, y de la concesión del indulto parcial al maquinista del Alvia.",
      "noticias": [
+      {
+       "titular": "González Amador recurrirá el indulto del exfiscal general y el Supremo lo analizará",
+       "url": "https://www.lavanguardia.com/politica/20261221/11713782/gonzalez-amador-recurrira-indulto-gobierno-ex-fiscal-general-supremo.html",
+       "seccion": "Política"
+      },
       {
        "titular": "El Gobierno concede el indulto parcial al maquinista del Alvia de Angrois",
        "url": "https://www.lavanguardia.com/vida/20261221/11713766/gobierno-concede-indulto-parcial-maquinista-alvia-angrois.html",
@@ -181,78 +81,148 @@
    ]
   },
   {
-   "titulo": "PP y Vox pactan presidencias de Congreso y Senado",
-   "resumen": "El PP presidirá el Congreso y el Senado tras un primer acuerdo con Vox, que tendrá representación en las mesas de ambas cámaras. Las mesas se constituirán el miércoles y aún no hay nombres.",
+   "titulo": "PP y Vox reparten las mesas de las Cortes",
+   "resumen": "El PP presidirá el Congreso y el Senado con apoyo de Vox, que tendrá puestos en las mesas. El PSOE confirma a sus portavoces y cede puestos en las mesas a otras fuerzas.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Lo presenta como un acuerdo que da al PP ambas presidencias, junto a la crítica de Sémper al indulto.",
+     "enfoque": "Señala que PP y Vox no logran cerrar un acuerdo programático antes de la constitución de las Cortes el día 23, y recoge los portavoces socialistas.",
      "noticias": [
       {
-       "titular": "Última hora de la actualidad política, en directo | El PP se queda con las presidencias del Congreso y el Senado, tras llegar a un acuerdo con Vox",
-       "url": "https://elpais.com/espana/2026-12-21/ultima-hora-de-la-actualidad-politica-en-directo.html",
-       "seccion": "España"
+       "titular": "El PP asumirá las presidencias del Congreso y el Senado y Vox tendrá puestos en las Mesas",
+       "url": "https://elpais.com/espana/2026-12-21/el-pp-asumira-las-presidencias-del-congreso-y-el-senado-y-vox-tendra-puestos-en-las-mesas.html",
+       "seccion": "PP"
+      },
+      {
+       "titular": "El PSOE confirma a Patxi López y Juan Espadas como portavoces en el Congreso y el Senado",
+       "url": "https://elpais.com/espana/elecciones-generales/2026-12-21/el-psoe-confirma-a-patxi-lopez-y-juan-espadas-como-portavoces-en-el-congreso-y-el-senado.html",
+       "seccion": "Elecciones Generales"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Subraya que el acuerdo es el primero y que las negociaciones sobre el Ejecutivo siguen abiertas.",
+     "enfoque": "Pone el foco en las dudas sobre si Vox entrará en el Gobierno y en el reparto territorial de la cuota socialista en las Cortes.",
      "noticias": [
       {
-       "titular": "El PP presidirá el Congreso y el Senado tras cerrar su primer acuerdo con Vox, mientras siguen buscando \"puntos de encuentro en lo referido al Ejecutivo\"",
-       "url": "https://www.elmundo.es/espana/2026/12/21/6b2929d1fdddffd9628b45a5.html",
-       "seccion": "Gobierno de España"
+       "titular": "Primer acuerdo nacional PP-Vox sin disipar las dudas: \"No sabemos aún si quieren entrar al Gobierno o no\"",
+       "url": "https://www.elmundo.es/espana/2026/12/21/6b29858421efa0ec208b459c.html",
+       "seccion": "PP"
+      },
+      {
+       "titular": "El 'sanchismo' controla las Cortes post Sánchez con cuota territorial para contentar a los barones",
+       "url": "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html",
+       "seccion": "PSOE"
       }
      ]
     },
     {
-     "medio": "abc",
-     "enfoque": "Señala que el acuerdo es provisional y que no han trascendido los nombres de los candidatos.",
+     "medio": "lavanguardia",
+     "enfoque": "Destaca el acuerdo PP-Vox para presidir ambas cámaras y el pacto del PSOE con ERC y Frente Amplio para mesas plurales.",
      "noticias": [
       {
-       "titular": "El PP presidirá el Congreso y el Senado tras llegar a un acuerdo con Vox",
-       "url": "https://www.abc.es/espana/pp-presidira-congreso-senado-tras-llegar-acuerdo-20261221140642-nt.html",
-       "seccion": ""
+       "titular": "El PP presidirá el Congreso y el Senado tras un acuerdo con Vox",
+       "url": "https://www.lavanguardia.com/politica/20261221/11714031/pp-vox-alcanzan-acuerdo-mesa-congreso-senado.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "El PSOE cederá un puesto en la Mesa del Congreso a ERC y otro al Frente Amplio en el Senado",
+       "url": "https://www.lavanguardia.com/politica/20261221/11714357/psoe-cedera-puesto-mesa-congreso-erc-frente-amplio-senado.html",
+       "seccion": "Política"
       }
      ]
     }
    ]
   },
   {
-   "titulo": "Prórroga de rebajas fiscales a carburantes y escudos económicos",
-   "resumen": "El Gobierno en funciones amplió un mes la rebaja fiscal a carburantes y prorrogó el escudo a familias y empresas, que deberá convalidar el Congreso. El escudo antiopas de inversiones extranjeras se prorroga un año.",
+   "titulo": "ONU elige a Catherine Pollard como interina",
+   "resumen": "Tras varias votaciones fallidas, el Consejo de Seguridad propone a la funcionaria guyanesa como líder interina durante dos meses, mientras Guterres cierra su mandato el 31 de diciembre.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Detalla la rebaja de 20 céntimos en el gasóleo y 15 en la gasolina y la necesidad de convalidación.",
+     "enfoque": "Subraya que la Asamblea General debe votar la propuesta y que Pollard cuenta con el visto bueno de Trump.",
      "noticias": [
       {
-       "titular": "El Gobierno prorroga el triple escudo a familias y empresas que PP y Vox deberán convalidar",
-       "url": "https://elpais.com/economia/2026-12-21/el-gobierno-prorroga-el-triple-escudo-a-familias-y-empresas-que-pp-y-vox-deberan-convalidar.html",
-       "seccion": "Economía"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Destaca la prórroga de un año del escudo frente a inversiones extranjeras en sectores estratégicos.",
-     "noticias": [
+       "titular": "La ONU elige a la guyanesa Catherine Pollard como líder interina durante dos meses ante el bloqueo de las potencias",
+       "url": "https://elpais.com/internacional/2026-12-21/la-onu-busca-una-salida-a-su-crisis-con-la-guyanesa-catherine-pollard-como-lider-interina-durante-dos-meses.html",
+       "seccion": "ONU"
+      },
       {
-       "titular": "El Gobierno prorroga un año más el 'escudo antiopas' ante el actual contexto internacional",
-       "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/21/6b2916a2e9cf4a07208b4583.html",
-       "seccion": "Gobierno de España"
+       "titular": "Catherine Pollard, una funcionaria con pedigrí para superar la crisis de la ONU",
+       "url": "https://elpais.com/internacional/2026-12-21/catherine-pollard-una-funcionaria-con-pedigri-para-superar-la-crisis-de-la-onu.html",
+       "seccion": "ONU"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Relaciona las ayudas con el repunte de la inflación por la crisis energética vinculada a Irán y Ormuz.",
+     "enfoque": "Presenta la resolución del Consejo de Seguridad como designación tras no lograr elegir un titular permanente.",
      "noticias": [
       {
-       "titular": "Así quedan los descuentos del diésel y la gasolina tras prorrogar el Gobierno las ayudas: cuánto cuesta repostar hoy en España",
-       "url": "https://www.abc.es/economia/cuentas-corrientes/gobierno-prorroga-ayudas-diesel-gasolina-quedan-descuentos-20261221125119-nt.html",
+       "titular": "La ONU designa a Catherine Pollard como jefa interina tras no lograr elegir a un nuevo titular",
+       "url": "https://www.abc.es/internacional/onu-designa-catherine-pollard-jefa-interina-tras-20261221221542-nt.html",
        "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Presenta la solución como respuesta al vacío de poder tras el cierre del ciclo de Guterres.",
+     "noticias": [
+      {
+       "titular": "La ONU confía en la secretaria general interina Catherine Pollard para evitar el vacío de poder",
+       "url": "https://www.lavanguardia.com/internacional/20261221/11714201/onu-confia-secretario-general-interino-evitar-vacio.html",
+       "seccion": "Internacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Agresión al expresidente Carlos Mazón en Alicante",
+   "resumen": "Un joven agrede al expresidente valenciano por la calle en Alicante y se entrega a la Policía poco después. Mazón sufre lesiones leves.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Detalla los golpes y la caída al suelo, y que el agresor se entregó a la Policía Nacional.",
+     "noticias": [
+      {
+       "titular": "Una persona agrede a Carlos Mazón mientras caminaba por una calle de Alicante",
+       "url": "https://elpais.com/espana/2026-12-21/una-persona-agrede-a-carlos-mazon-mientras-caminaba-por-una-calle-de-alicante.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca las imágenes de testigos y la búsqueda policial del autor.",
+     "noticias": [
+      {
+       "titular": "Se entrega el joven al que buscaba la Policía por agredir a Mazón: un veinteañero que le atacó por sorpresa y salió huyendo",
+       "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/21/6b29612021efa06b248b4576.html",
+       "seccion": "Carlos Mazón"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Recoge el entrega en comisaría y las expresiones proferidas durante la agresión.",
+     "noticias": [
+      {
+       "titular": "El agresor de Carlos Mazón se entrega en una comisaría de Alicante",
+       "url": "https://www.abc.es/espana/comunidad-valenciana/agresor-carlos-mazon-entrega-comisaria-alicante-20261221213721-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Informa de la agresión y de la entrega del presunto agresor a las pocas horas.",
+     "noticias": [
+      {
+       "titular": "Agreden al expresidente valenciano Carlos Mazón en el centro de Alicante",
+       "url": "https://www.lavanguardia.com/local/valencia/20261221/11714093/agreden-expresidente-valenciano-carlos-mazon-centro-alicante.html",
+       "seccion": "Comunidad Valenciana"
       }
      ]
     }
@@ -263,220 +233,220 @@
   {
    "medio": "elpais",
    "nombre": "El País",
-   "resumen": "Prioriza el indulto a García Ortiz, con la justificación del Gobierno y las reacciones políticas, seguido de la actualidad parlamentaria y económica. Incluye además varios temas culturales y de sociedad.",
+   "resumen": "Prioriza la política nacional, con el indulto a García Ortiz y sus implicaciones, y las negociaciones para constituir las Cortes. Incluye también la crisis de la ONU y varias informaciones de investigación judicial.",
    "noticias": [
-    {
-     "titular": "Última hora de la actualidad política, en directo | El PP se queda con las presidencias del Congreso y el Senado, tras llegar a un acuerdo con Vox",
-     "url": "https://elpais.com/espana/2026-12-21/ultima-hora-de-la-actualidad-politica-en-directo.html",
-     "seccion": "España",
-     "resumen": "Resumen político del día: el PP obtiene las presidencias de Congreso y Senado tras pactar con Vox, y la crítica de Sémper al indulto."
-    },
     {
      "titular": "El Gobierno concede por “justicia y equidad” un indulto parcial al ex fiscal general que deja su inhabilitación en un mes",
      "url": "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html",
      "seccion": "España",
-     "resumen": "El Gobierno concede un indulto parcial que deja la inhabilitación en un mes, por considerar que la pena podría ser desproporcionada."
+     "resumen": "El Gobierno concede un indulto parcial al exfiscal general por justicia y equidad, que deja sin efecto su inhabilitación en un mes; el Ejecutivo sostiene que la pena habría sido desproporcionada."
     },
     {
-     "titular": "El ex fiscal general: “Entiendo el indulto aprobado hoy por el Gobierno como una reparación simbólica a un fallo profundamente injusto”",
-     "url": "https://elpais.com/espana/2026-12-21/el-ex-fiscal-general-entiendo-el-indulto-aprobado-hoy-por-el-gobierno-como-una-reparacion-simbolica-a-un-fallo-profundamente-injusto.html",
+     "titular": "El PP asumirá las presidencias del Congreso y el Senado y Vox tendrá puestos en las Mesas",
+     "url": "https://elpais.com/espana/2026-12-21/el-pp-asumira-las-presidencias-del-congreso-y-el-senado-y-vox-tendra-puestos-en-las-mesas.html",
+     "seccion": "PP",
+     "resumen": "PP y Vox se reparten las presidencias de Congreso y Senado y puestos en las Mesas, pero no logran un acuerdo programático de cara a la constitución de las Cortes el día 23."
+    },
+    {
+     "titular": "La ONU elige a la guyanesa Catherine Pollard como líder interina durante dos meses ante el bloqueo de las potencias",
+     "url": "https://elpais.com/internacional/2026-12-21/la-onu-busca-una-salida-a-su-crisis-con-la-guyanesa-catherine-pollard-como-lider-interina-durante-dos-meses.html",
+     "seccion": "ONU",
+     "resumen": "El Consejo de Seguridad propone a Catherine Pollard como líder interina de la ONU durante dos meses; la Asamblea General debe ratificar la propuesta."
+    },
+    {
+     "titular": "La UCO informa al juez del ‘caso Leire’ del hallazgo de notas de la trama sobre jueces del Constitucional y el Supremo",
+     "url": "https://elpais.com/espana/2026-12-21/la-uco-informa-al-juez-del-caso-leire-del-hallazgo-de-notas-de-la-trama-sobre-jueces-del-constitucional-y-el-supremo.html",
      "seccion": "España",
-     "resumen": "García Ortiz agradece al Gobierno la decisión y la interpreta como una reparación simbólica."
+     "resumen": "La UCO halla en el móvil de Pérez Dolset notas sobre supuestas investigaciones de la red a magistrados del Constitucional y el Supremo, en el caso Leire."
     },
     {
-     "titular": "Feijóo considera que el indulto al ex fiscal general “abunda en el desprecio profundo del Gobierno a la justicia”",
-     "url": "https://elpais.com/espana/2026-12-21/feijoo-considera-que-el-indulto-al-ex-fiscal-general-abunda-en-el-desprecio-profundo-del-gobierno-a-la-justicia.html",
-     "seccion": "España",
-     "resumen": "Feijóo y Vox critican el indulto, mientras Frente Amplio lo respalda."
+     "titular": "Alberto González Amador recurrirá el indulto al ex fiscal general del Estado",
+     "url": "https://elpais.com/espana/2026-12-21/alberto-gonzalez-amador-recurrira-el-indulto-al-ex-fiscal-general-del-estado.html",
+     "seccion": "Fiscalía General Estado",
+     "resumen": "Alberto González Amador recurrirá el indulto al exfiscal, aunque no agotará el plazo de dos meses, y sostiene que no hay razones de justicia ni equidad."
     },
     {
-     "titular": "El Consejo de Ministros concede el indulto parcial al maquinista del tren de Santiago en el que murieron 79 personas",
-     "url": "https://elpais.com/espana/2026-12-21/el-consejo-de-ministros-concede-el-indulto-parcial-al-maquinista-del-tren-de-santiago-en-el-que-murieron-79-personas.html",
-     "seccion": "España",
-     "resumen": "Indulto parcial al maquinista del tren de Santiago, que evita la prisión."
-    },
-    {
-     "titular": "El Gobierno prorroga el triple escudo a familias y empresas que PP y Vox deberán convalidar",
-     "url": "https://elpais.com/economia/2026-12-21/el-gobierno-prorroga-el-triple-escudo-a-familias-y-empresas-que-pp-y-vox-deberan-convalidar.html",
-     "seccion": "Economía",
-     "resumen": "Prórroga de un mes de la rebaja fiscal a carburantes y del triple escudo, que el Congreso deberá convalidar."
-    },
-    {
-     "titular": "El Constitucional descarta una resolución rápida del recurso de amparo del ex fiscal general del Estado",
-     "url": "https://elpais.com/espana/2026-12-21/el-constitucional-descarta-una-resolucion-rapida-del-recurso-de-amparo-del-ex-fiscal-general-del-estado.html",
-     "seccion": "España",
-     "resumen": "El Constitucional no resolverá con rapidez el recurso de amparo del exfiscal, que se demorará meses."
+     "titular": "El PSOE confirma a Patxi López y Juan Espadas como portavoces en el Congreso y el Senado",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-21/el-psoe-confirma-a-patxi-lopez-y-juan-espadas-como-portavoces-en-el-congreso-y-el-senado.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "El PSOE confirma a Patxi López y Juan Espadas como portavoces en Congreso y Senado, y a Armengol como réplica a Feijóo en la investidura."
     },
     {
      "titular": "Un juez, un banquero, un cantaor: medio millar de indultos concedidos en tiempo de descuento",
      "url": "https://elpais.com/espana/2026-12-21/un-juez-un-banquero-un-cantaor-medio-millar-de-indultos-concedidos-en-tiempo-de-descuento.html",
      "seccion": "España",
-     "resumen": "Recuento de indultos en gobiernos en funciones, con los de Sánchez en el contexto del final de legislatura."
+     "resumen": "Medio millar de indultos se han concedido en gobiernos en funciones; el Ejecutivo actual ha firmado varios de ellos."
+    },
+    {
+     "titular": "Una persona agrede a Carlos Mazón mientras caminaba por una calle de Alicante",
+     "url": "https://elpais.com/espana/2026-12-21/una-persona-agrede-a-carlos-mazon-mientras-caminaba-por-una-calle-de-alicante.html",
+     "seccion": "España",
+     "resumen": "Carlos Mazón sufre lesiones leves tras ser golpeado y derribado en una calle de Alicante; el agresor se entregó a la Policía Nacional."
     }
    ]
   },
   {
    "medio": "elmundo",
    "nombre": "El Mundo",
-   "resumen": "Pone el foco en el indulto a García Ortiz y en su falta de efectos prácticos, junto a temas de Interior, inmigración y justicia. Incluye también sucesos y deporte.",
+   "resumen": "Destaca la reacción en el Supremo al indulto, la negociación presupuestaria con el PP y la deuda récord prevista para 2027. Mezcla temas de sociedad y servicios como el caos en un AVE o la Lotería.",
    "noticias": [
     {
-     "titular": "El Gobierno indulta a su fiscal general del Estado como último acto de la 'era Sánchez'",
-     "url": "https://www.elmundo.es/espana/2026/12/20/6b27c266e4d4d810708b456f.html",
+     "titular": "Indignación en el Supremo por el indulto a García Ortiz: \"Es una aberración\"",
+     "url": "https://www.elmundo.es/espana/2026/12/21/6b297b8fe9cf4a27238b459d.html",
      "seccion": "Álvaro García Ortiz",
-     "resumen": "El indulto se presenta como una decisión política sin consecuencias prácticas, que busca restaurar su honorabilidad."
+     "resumen": "Miembros del Supremo consideran el indulto a García Ortiz una decisión política que corrige una sentencia firme."
     },
     {
-     "titular": "Los argumentos del indulto: \"García Ortiz tuvo como finalidad preservar el buen nombre de la Fiscalía\"",
-     "url": "https://www.elmundo.es/espana/2026/12/21/6b2816a2fc6c830b138b457e.html",
-     "seccion": "Álvaro García Ortiz",
-     "resumen": "EL MUNDO recoge el expediente del indulto y los argumentos del Gobierno sobre la finalidad de la conducta."
+     "titular": "El Gobierno de Sánchez deja a Feijóo la necesidad de colocar una deuda total récord por valor de 307.000 millones en 2027",
+     "url": "https://www.elmundo.es/economia/2026/12/21/6b2955c2e85ece007a8b4593.html",
+     "seccion": "Artículos Carlos Segovia",
+     "resumen": "El Ministerio de Economía prevé una emisión de deuda récord de 307.000 millones en 2027 y no ha informado al PP de la estrategia del Tesoro."
     },
     {
-     "titular": "Los otros indultos con Sánchez en retirada: Álvaro García Ortiz, el maquinista del Alvia, un ex alcalde socialista y un ciudadano particular",
-     "url": "https://www.elmundo.es/espana/2026/12/21/6b290364fdddff13378b457c.html",
-     "seccion": "Galicia",
-     "resumen": "Repaso de los cuatro indultos concedidos por el Gobierno en funciones en la misma jornada."
+     "titular": "Primer acuerdo nacional PP-Vox sin disipar las dudas: \"No sabemos aún si quieren entrar al Gobierno o no\"",
+     "url": "https://www.elmundo.es/espana/2026/12/21/6b29858421efa0ec208b459c.html",
+     "seccion": "PP",
+     "resumen": "El PP presidirá Congreso y Senado con apoyo de Vox, aunque no está claro si Vox quiere entrar en el Gobierno."
     },
     {
-     "titular": "La Justicia falla contra el Ministerio de Interior y le obliga a pagar 24 millones en atrasos de sueldo a 30.000 guardias civiles",
-     "url": "https://www.elmundo.es/espana/2026/12/21/6b291f2ffc6c83967d8b458e.html",
-     "seccion": "",
-     "resumen": "Una sentencia obliga al Ministerio del Interior a pagar 24 millones en atrasos a unos 30.000 guardias civiles."
+     "titular": "El 'sanchismo' controla las Cortes post Sánchez con cuota territorial para contentar a los barones",
+     "url": "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html",
+     "seccion": "PSOE",
+     "resumen": "El PSOE reparte cuotas territoriales en las Cortes y aplaza el debate sobre la fecha para elegir nuevo líder."
+    },
+    {
+     "titular": "El PP denuncia que el Gobierno deja \"vendido\" a Feijóo en la negociación de los Presupuestos europeos",
+     "url": "https://www.elmundo.es/espana/2026/12/21/6b29910a21efa0371b8b4576.html",
+     "seccion": "PP",
+     "resumen": "El PP se queja de falta de información por parte de Moncloa en la negociación de los Presupuestos europeos."
+    },
+    {
+     "titular": "El chavismo da el primer paso para la derogación de la represiva Ley Simón Bolívar, con la que pretendió condenar por traición a María Corina",
+     "url": "https://www.elmundo.es/internacional/2026/12/21/6b29abd721efa0f8328b45a3.html",
+     "seccion": "Venezuela",
+     "resumen": "El chavismo da el primer paso para derogar la Ley Simón Bolívar, que se usó para perseguir a opositores; falta una segunda votación."
     },
     {
      "titular": "El Gobierno comienza a trasladar a la Península a los primeros inmigrantes adultos llegados a Ceuta hace cinco meses",
      "url": "https://www.elmundo.es/espana/2026/12/21/6b290b9de4d4d828608b4588.html",
      "seccion": "Artículos Olga R. Sanmartín",
-     "resumen": "Comienza el traslado a la Península de inmigrantes adultos llegados a Ceuta, con perfiles vulnerables y estatuto de refugiado reconocido."
+     "resumen": "El Gobierno empieza a trasladar a la Península a inmigrantes adultos llegados a Ceuta hace cinco meses, con estatuto de refugiado reconocido."
     },
     {
-     "titular": "De McDonald's a El Corte Inglés: la patronal lleva la batalla contra el absentismo a los convenios y condiciona las subidas salariales a recortar el pago de las bajas",
-     "url": "https://www.elmundo.es/economia/2026/12/20/6b1c2530e85ecee0288b457a.html",
-     "seccion": "Empleo",
-     "resumen": "La patronal vincula las subidas salariales a recortes del pago de bajas por incapacidad temporal, dividiendo a los sindicatos."
-    },
-    {
-     "titular": "El juez condena a penas de hasta 14 años de cárcel a los acusados del bulo del 'Bar España' que vinculó a políticos con abusos a menores",
-     "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/21/6b290de4e9cf4afd4d8b4595.html",
-     "seccion": "Castellón",
-     "resumen": "Condenas de hasta 14 años por el bulo del Bar España, con indemnizaciones de más de medio millón de euros."
-    },
-    {
-     "titular": "El Gobierno prorroga un año más el 'escudo antiopas' ante el actual contexto internacional",
-     "url": "https://www.elmundo.es/economia/dinero-inversion/2026/12/21/6b2916a2e9cf4a07208b4583.html",
-     "seccion": "Gobierno de España",
-     "resumen": "Prórroga de un año del escudo que controla compras de inversores extranjeros en sectores estratégicos."
+     "titular": "Caos en un AVE Madrid-Málaga durante el primer fin de semana operativo: \"Nos bajaron del tren de madrugada y sin explicaciones\"",
+     "url": "https://www.elmundo.es/economia/empresas/2026/12/21/6b290f31e4d4d8194f8b457e.html",
+     "seccion": "Málaga",
+     "resumen": "Un AVE Madrid-Málaga termina su recorrido en Antequera por el límite de horas del maquinista y deja a viajeros sin explicaciones."
     }
    ]
   },
   {
    "medio": "abc",
    "nombre": "ABC",
-   "resumen": "Combina la información política sobre el indulto y el traspaso de poderes con asuntos judiciales que afectan a la esposa del presidente y a Zapatero. Dedica espacio también a la RTVE y a la cobertura de la Lotería.",
+   "resumen": "Combina política nacional (indulto, Page, PSOE) con sucesos y economía, y dedica espacio a información de servicio navideña y a Lotería. Incluye varias recetas que no son de actualidad.",
    "noticias": [
     {
-     "titular": "La Asociación de Fiscales acusa al Gobierno de sembrar dudas sobre la Justicia tras el indulto",
-     "url": "https://www.abc.es/espana/asociacion-fiscales-acusa-gobierno-sembrar-dudas-sobre-20261221140141-nt.html",
+     "titular": "Page rechaza el indulto a García Ortiz y reclama acotar por ley la amnistía",
+     "url": "https://www.abc.es/espana/castilla-la-mancha/page-rechaza-indulto-garcia-ortiz-reclama-acotar-20261221230204-nt.html",
      "seccion": "",
-     "resumen": "La Asociación de Fiscales denuncia que el indulto genera dudas sobre la independencia de la Justicia."
+     "resumen": "Emiliano García-Page rechaza el indulto a García Ortiz y pide regular por ley la amnistía y los indultos con mayorías reforzadas."
     },
     {
-     "titular": "Feijóo carga contra Sánchez: «Indultar la corrupción es una de las peores formas de ejercerla»",
-     "url": "https://www.abc.es/espana/feijoo-carga-sanchez-perdon-garcia-ortiz-indultar-20261221112037-nt.html",
+     "titular": "La ONU designa a Catherine Pollard como jefa interina tras no lograr elegir a un nuevo titular",
+     "url": "https://www.abc.es/internacional/onu-designa-catherine-pollard-jefa-interina-tras-20261221221542-nt.html",
      "seccion": "",
-     "resumen": "Feijóo considera que indultar la corrupción es una de las peores formas de ejercer el poder, en referencia al último Consejo de Ministros."
+     "resumen": "El Consejo de Seguridad designa a Catherine Pollard jefa interina de la ONU tras no lograr elegir un titular permanente."
     },
     {
-     "titular": "El Gobierno aprueba un real decreto ley para salvar la deuda de RTVE, aunque la deja en manos del próximo Congreso",
-     "url": "https://www.abc.es/economia/gobierno-aprueba-real-decreto-ley-garantizar-prestacion-20261221130400-nt.html",
+     "titular": "El PSOE posterga el debate sobre el liderazgo del partido hasta después de la investidura de Feijóo",
+     "url": "https://www.abc.es/espana/psoe-continuidad-portavoces-parlamentarios-encalla-fecha-congreso-20261221200724-nt.html",
      "seccion": "",
-     "resumen": "Real decreto-ley para atender la deuda de RTVE y el litigio sobre el IVA, cuya solución queda para el próximo Congreso."
+     "resumen": "El PSOE posterga el debate sobre el liderazgo del partido hasta después de la investidura de Feijóo."
     },
     {
-     "titular": "La Audiencia Provincial ve «deficiencias» en los datos que el juez Peinado envió al Tribunal que juzgará a Begoña Gómez",
-     "url": "https://www.abc.es/espana/audiencia-provincial-deficiencias-datos-juez-peinado-envio-20261221123948-nt.html",
+     "titular": "Delcy Rodríguez excluye a María Corina Machado y Edmundo González de los indultos",
+     "url": "https://www.abc.es/internacional/delcy-rodriguez-excluye-maria-corina-machado-edmundo-20261221210900-nt.html",
      "seccion": "",
-     "resumen": "La Audiencia Provincial aprecia deficiencias en la instrucción del juez Peinado sobre Begoña Gómez antes de su envío al tribunal del jurado."
+     "resumen": "Delcy Rodríguez excluye a María Corina Machado y Edmundo González de la lista de 1.007 opositores indultados en Venezuela."
     },
     {
      "titular": "El amigo de Zapatero, Javier de Paz, figura como «consejero» de la constructora que pagó a su presunto testaferro",
      "url": "https://www.abc.es/espana/amigo-zapatero-javier-paz-consejero-constructora-aldesa-20261221022634-nt.html",
      "seccion": "",
-     "resumen": "Javier de Paz aparece como consejero de la constructora que pagó a un presunto testaferro de Zapatero, según el auto judicial."
+     "resumen": "Javier de Paz, amigo de Zapatero, aparece como consejero de la constructora Aldesa, que pagó 127.000 euros a una empresa del presunto testaferro del expresidente."
     },
     {
-     "titular": "OpenAI anuncia una solución a la conjetura de Birch, tercer enigma matemático de un millón de dólares en tres meses",
-     "url": "https://www.abc.es/ciencia/openai-anuncia-solucion-conjetura-birch-tercer-enigma-20261221123127-nt.html",
+     "titular": "Un juzgado imputa al Barça, Bartomeu y al hermano de Messi por delito fiscal tras la querella de la Fiscalía",
+     "url": "https://www.abc.es/deportes/juzgado-imputa-barca-bartomeu-delito-fiscal-tras-20261221165048-nt.html",
      "seccion": "",
-     "resumen": "OpenAI anuncia una demostración sobre la conjetura de Birch, un problema matemático del milenio."
+     "resumen": "Un juzgado de Barcelona cita como investigados al Barça, a Bartomeu y a Rodrigo Messi por presunto delito fiscal."
     },
     {
-     "titular": "La Guardia Civil detiene a la viuda y la cuñada del ganadero asesinado en Asturias en 2025",
-     "url": "https://www.abc.es/espana/asturias/guardia-civil-detiene-viuda-cunada-ganadero-asesinado-20261221120856-nt.html",
+     "titular": "El agresor de Carlos Mazón se entrega en una comisaría de Alicante",
+     "url": "https://www.abc.es/espana/comunidad-valenciana/agresor-carlos-mazon-entrega-comisaria-alicante-20261221213721-nt.html",
      "seccion": "",
-     "resumen": "La Guardia Civil detiene a la viuda y a la cuñada del ganadero asesinado en Asturias en 2025."
+     "resumen": "El agresor de Carlos Mazón, de 22 años, se entrega en una comisaría de Alicante tras golpearle por la espalda."
     },
     {
-     "titular": "Así quedan los descuentos del diésel y la gasolina tras prorrogar el Gobierno las ayudas: cuánto cuesta repostar hoy en España",
-     "url": "https://www.abc.es/economia/cuentas-corrientes/gobierno-prorroga-ayudas-diesel-gasolina-quedan-descuentos-20261221125119-nt.html",
+     "titular": "El BCE da la voz de alarma sobre los ciberataques e insta a guardar dinero en casa para emergencias",
+     "url": "https://www.abc.es/economia/bce-voz-alarma-sobre-ciberataques-insta-guardar-20261221181703-nt.html",
      "seccion": "",
-     "resumen": "Prórroga de las ayudas al diésel y la gasolina en el último Consejo de Ministros del año."
+     "resumen": "El BCE alerta de ciberataques y de la IA como herramienta de fraude, y pide a los bancos reforzar sus defensas."
     }
    ]
   },
   {
    "medio": "lavanguardia",
    "nombre": "La Vanguardia",
-   "resumen": "Abre con el indulto a García Ortiz, centrado en la desproporción del daño reputacional, y da espacio a la política catalana y a la economía. Incluye también sucesos y la Lotería.",
+   "resumen": "Prioriza la política nacional con el acuerdo PP-Vox en las mesas y el indulto, junto a la cobertura de la Lotería de Navidad. Incluye también la ciberseguridad institucional y la ONU.",
    "noticias": [
     {
-     "titular": "El Gobierno indulta a García Ortiz por la “desproporción del daño reputacional”",
-     "url": "https://www.lavanguardia.com/politica/20261221/11713652/bolanos-propone-indulto-garcia-ortiz-desproporcionado-dano-reputacional-sufrido.html",
+     "titular": "El PP presidirá el Congreso y el Senado tras un acuerdo con Vox",
+     "url": "https://www.lavanguardia.com/politica/20261221/11714031/pp-vox-alcanzan-acuerdo-mesa-congreso-senado.html",
      "seccion": "Política",
-     "resumen": "El Gobierno indulta parcialmente a García Ortiz por considerar desproporcionado el daño reputacional de la condena."
+     "resumen": "El PP presidirá Congreso y Senado tras un acuerdo con Vox, que tendrá presencia en las mesas de ambas cámaras."
     },
     {
-     "titular": "Feijóo, sobre el indulto al exfiscal general: “Abunda en el desprecio profundo del Gobierno a la Justicia”",
-     "url": "https://www.lavanguardia.com/politica/20261221/11713873/feijoo-sobre-indulto-exfiscal-general-abunda-desprecio-profundo-gobierno-justicia.html",
+     "titular": "El Gobierno asume que el PP “genera ruido” con el traspaso para tapar sus negociaciones con Vox",
+     "url": "https://www.lavanguardia.com/politica/20261221/11714072/gobierno-asume-pp-genera-ruido-traspaso-tapar-negociaciones-vox.html",
      "seccion": "Política",
-     "resumen": "Feijóo critica el indulto y denuncia ocho años de impunidad y corrupción en la etapa de Sánchez."
+     "resumen": "El Gobierno admite que el PP genera ruido con el traspaso de información y prevé un último Consejo de Ministros en enero."
     },
     {
-     "titular": "González Amador recurrirá el indulto al ex fiscal general ante el Supremo",
+     "titular": "El PSOE cederá un puesto en la Mesa del Congreso a ERC y otro al Frente Amplio en el Senado",
+     "url": "https://www.lavanguardia.com/politica/20261221/11714357/psoe-cedera-puesto-mesa-congreso-erc-frente-amplio-senado.html",
+     "seccion": "Política",
+     "resumen": "El PSOE cede un puesto en la Mesa del Congreso a ERC y otro en el Senado al Frente Amplio para garantizar mesas plurales."
+    },
+    {
+     "titular": "González Amador recurrirá el indulto del exfiscal general y el Supremo lo analizará",
      "url": "https://www.lavanguardia.com/politica/20261221/11713782/gonzalez-amador-recurrira-indulto-gobierno-ex-fiscal-general-supremo.html",
      "seccion": "Política",
-     "resumen": "González Amador recurrirá el indulto ante la Sala Contencioso-Administrativa del Supremo."
+     "resumen": "González Amador recurrirá el indulto al exfiscal general y el Supremo analizará el real decreto aprobado por el Consejo de Ministros."
     },
     {
      "titular": "El Gobierno concede el indulto parcial al maquinista del Alvia de Angrois",
      "url": "https://www.lavanguardia.com/vida/20261221/11713766/gobierno-concede-indulto-parcial-maquinista-alvia-angrois.html",
      "seccion": "Sociedad",
-     "resumen": "Indulto parcial al maquinista del Alvia de Angrois por razones de justicia y equidad."
+     "resumen": "El Gobierno concede un indulto parcial al maquinista del Alvia de Angrois por razones de justicia y equidad, que evita su entrada en prisión."
     },
     {
-     "titular": "Nuevos audios de Correa con Villarejo salpican a Rajoy y Aznar: “Todos los meses, un sobrecito”",
-     "url": "https://www.lavanguardia.com/politica/20261221/11713736/nuevos-audios-correa-villarejo-salpican-rajoy-aznar-sobres-pp.html",
-     "seccion": "Política",
-     "resumen": "Nuevos audios de Correa con Villarejo sitúan a Rajoy y Aznar en la supuesta entrega de sobres."
+     "titular": "La ONU confía en la secretaria general interina Catherine Pollard para evitar el vacío de poder",
+     "url": "https://www.lavanguardia.com/internacional/20261221/11714201/onu-confia-secretario-general-interino-evitar-vacio.html",
+     "seccion": "Internacional",
+     "resumen": "La ONU nombra a Catherine Pollard secretaria general interina tras varias votaciones fallidas, cuando Guterres deja el cargo el 31 de diciembre."
     },
     {
-     "titular": "CaixaBank crece en Portugal con la compra de Cetelem por 620 millones",
-     "url": "https://www.lavanguardia.com/economia/20261221/11713685/caixabank-crece-compra-cetelem-portugal-620-millones.html",
-     "seccion": "Economía",
-     "resumen": "CaixaBank compra el negocio de Cetelem en Portugal por 620 millones de euros."
+     "titular": "La DGT sufre un ciberataque e interrumpe temporalmente sus servicios",
+     "url": "https://www.lavanguardia.com/vida/20261221/11714208/dgt-sufre-ciberataque-e-interrumpe-temporalmente-servicios.html",
+     "seccion": "Sociedad",
+     "resumen": "La DGT interrumpe temporalmente sus servicios por un ciberataque, que se suma a los sufridos por Renfe y Redsys."
     },
     {
-     "titular": "Junts y PNV: dudas hasta última hora por el impuesto a la banca // Líos empresariales del Govern: Comforsa, Openchip y Leitat",
-     "url": "https://www.lavanguardia.com/economia/20261221/11713503/junts-pnv-dudas-ultima-hora-impuesto-banca-lios-empresariales-govern-comforsa-openchip-leitat.html",
-     "seccion": "Economía",
-     "resumen": "Junts y PNV mantienen dudas hasta el último momento sobre el impuesto a la banca."
-    },
-    {
-     "titular": "Las largas colas regresan al aeropuerto de El Prat en plena campaña de Navidad",
-     "url": "https://www.lavanguardia.com/local/baix-llobregat/20261221/11713730/largas-colas-regresan-aeropuerto-prat-plena-campana-navidad.html",
-     "seccion": "L'H y Baix Llobregat",
-     "resumen": "Nueva huelga de los trabajadores de los filtros de seguridad en El Prat, con colas en plena campaña navideña."
+     "titular": "Agreden al expresidente valenciano Carlos Mazón en el centro de Alicante",
+     "url": "https://www.lavanguardia.com/local/valencia/20261221/11714093/agreden-expresidente-valenciano-carlos-mazon-centro-alicante.html",
+     "seccion": "Comunidad Valenciana",
+     "resumen": "El expresidente valenciano Carlos Mazón es agredido en Alicante y el presunto autor se entrega a las pocas horas."
     }
    ]
   }
