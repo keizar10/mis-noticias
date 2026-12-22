@@ -1,48 +1,198 @@
 {
  "fecha": "2026-12-22",
- "franja": "mañana",
- "generada": "2026-12-22T00:19+01:00",
+ "franja": "tarde",
+ "generada": "2026-12-22T14:03+01:00",
  "con_ia": true,
- "resumen_dia": "El Gobierno en funciones concede un indulto parcial al exfiscal general Álvaro García Ortiz, que deja sin efecto su inhabilitación en un mes, y la medida genera reacciones en el Supremo, el PP y Page. El PP y Vox acuerdan presidir Congreso y Senado con presencia de Vox en las mesas, aunque sin pacto programático. La ONU designa a la guyanesa Catherine Pollard como líder interina tras el bloqueo para elegir sucesor de Guterres. Además, el PSOE fija a sus portavoces en las Cortes y aplaza el debate sobre su liderazgo, y el exmandatario valenciano Carlos Mazón sufre una agresión en Alicante.",
+ "resumen_dia": "El Gordo de la Lotería de Navidad 2026, el 11076, ha caído casi íntegro en Aranda de Duero (Burgos), y el reparto del sorteo llega a unos 2.870 millones. En política, el PP y Vox avanzan hacia la investidura de Feijóo mientras Vox advierte de que podría llegar sin acuerdo programático. El indulto del Gobierno en funciones a García Ortiz genera malestar en el Supremo, que ratifica la condena a Rubiales por el beso a Jenni Hermoso. El Constitucional suspende la \"prioridad nacional\" de la ley valenciana.",
  "temas_comunes": [
   {
-   "titulo": "Indulto parcial al exfiscal general García Ortiz",
-   "resumen": "El Consejo de Ministros en funciones concede un indulto parcial al exfiscal general, que deja su inhabilitación en un mes. González Amador anuncia que recurrirá la medida, y el Supremo la analizará.",
+   "titulo": "Gordo de Navidad 11076 en Aranda de Duero",
+   "resumen": "El primer premio, 11076, reparte 400.000 euros por décimo y se concentra en Aranda de Duero (Burgos), con series también en Cádiz, Málaga y Plasencia. El sorteo reparte en total unos 2.870 millones de euros.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Subraya la justificación del Gobierno (justicia y equidad, prestigio de la Fiscalía) y las reacciones del propio García Ortiz, además de un editorial que limita el alcance práctico del perdón.",
+     "enfoque": "Destaca el reparto del primer premio por provincias y el dato total del sorteo en su directo y en imágenes.",
      "noticias": [
       {
-       "titular": "El ex fiscal general: “Entiendo el indulto aprobado hoy por el Gobierno como una reparación simbólica a un fallo profundamente injusto”",
-       "url": "https://elpais.com/espana/2026-12-21/el-ex-fiscal-general-entiendo-el-indulto-aprobado-hoy-por-el-gobierno-como-una-reparacion-simbolica-a-un-fallo-profundamente-injusto.html",
+       "titular": "Sorteo de Lotería de Navidad 2026, en directo | 11076, el Gordo de la Lotería de Navidad",
+       "url": "https://elpais.com/loteria-de-navidad/2026-12-22/sorteo-del-gordo-de-la-loteria-de-navidad-en-directo-decimos-premios-y-pedreas-en-la-lista-oficial.html",
+       "seccion": "Lotería Navidad"
+      },
+      {
+       "titular": "11076: El Gordo de la Lotería de Navidad 2026",
+       "url": "https://elpais.com/loteria-de-navidad/2026-12-22/el-gordo-de-la-loteria-de-navidad.html",
+       "seccion": "Lotería Navidad"
+      },
+      {
+       "titular": "El sorteo de la Lotería de Navidad 2026, en imágenes",
+       "url": "https://elpais.com/loteria-de-navidad/2026-12-22/el-sorteo-de-la-loteria-de-navidad-en-imagenes.html",
+       "seccion": "Lotería Navidad"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Pone el foco en la explosión de la celebración en Aranda y en la historia de la familia Sañaba, con los niños de San Ildefonso.",
+     "noticias": [
+      {
+       "titular": "El Gordo de Navidad, el 11.076, desata la locura en Aranda de Duero: 808 millones de euros",
+       "url": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b227c6b21efa0c6388b45a2.html",
+       "seccion": "Lotería de Navidad"
+      },
+      {
+       "titular": "Cuatro hermanos, una misma familia y el Gordo de Navidad: la historia de Abigail Sañaba Mangue",
+       "url": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a449afc6c83a8078b4595.html",
+       "seccion": "Lotería de Navidad"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Subraya el mapa de localidades premiadas, con Aranda como municipio con más series, y el protagonismo de los niños de San Ildefonso.",
+     "noticias": [
+      {
+       "titular": "El 11076 sonríe a Aranda del Duero y el Gordo deja más de 800 millones",
+       "url": "https://www.abc.es/loteria-de-navidad/gordo-primer-premio-loteria-navidad-2026-20261222154046-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "El mapa de los premios: ¿dónde ha tocado?",
+       "url": "https://www.abc.es/loteria-de-navidad/mapa-premios-loteria-navidad-2026-tocado-grandes-20261222093758-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Un Gordo vendido entre vecinos y la fábrica de Michelín: «¡Llamad a Paulino! ¡Lo lleva jugando toda la vida!»",
+       "url": "https://www.abc.es/espana/castilla-leon/gordo-navidad-deja-historico-premio-808-millones-20261222115133-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Los cuatro hermanos de la suerte: una da el Gordo, y los otros más de 800 millones",
+       "url": "https://www.abc.es/loteria-de-navidad/hermanos-suerte-tres-quintos-premios-cantados-familia-20261222100933-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Presenta el Gordo como premio que se queda en Burgos y destaca la historia de un trabajador de Michelin que jugó el número por su cumpleaños.",
+     "noticias": [
+      {
+       "titular": "El Gordo de la Lotería de Navidad, el 11076, se queda en Burgos",
+       "url": "https://www.lavanguardia.com/loterias/20261222/11710865/xxxxx-gordo-loteria-navidad-2026.html",
+       "seccion": "Loterías"
+      },
+      {
+       "titular": "Doble premio en Aranda de Duero por el Gordo: “Coged el 11076, que es mi cumpleaños”",
+       "url": "https://www.lavanguardia.com/loterias/20261222/11714880/doble-premio-aranda-duero-gordo-coged-11076-mi-cumpleanos.html",
+       "seccion": "Loterías"
+      },
+      {
+       "titular": "Mapa en tiempo real de dónde están cayendo los premios",
+       "url": "https://www.lavanguardia.com/loterias/20261222/11714670/loteria-navidad-2026-mapa-donde-ha-tocado-premios.html",
+       "seccion": "Loterías"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Investidura de Feijóo y presidencias de las Cámaras",
+   "resumen": "Vox garantiza el apoyo a la investidura de Feijóo, aunque no descarta que la ronda con el Rey llegue sin acuerdo programático. Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán repetirá en el Senado.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Lo presenta en su directo político, con la advertencia de Vox sobre la ronda de consultas y los permisos aprobados con votos de PNV y Junts.",
+     "noticias": [
+      {
+       "titular": "Última hora de la actualidad política, en directo | Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán repetirá en el Senado",
+       "url": "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
        "seccion": "España"
       },
       {
-       "titular": "El Gobierno concede por “justicia y equidad” un indulto parcial al ex fiscal general que deja su inhabilitación en un mes",
-       "url": "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html",
-       "seccion": "España"
-      },
-      {
-       "titular": "Indulto en el tiempo de descuento",
-       "url": "https://elpais.com/opinion/2026-12-21/indulto-en-el-tiempo-de-descuento.html",
-       "seccion": "Opinión"
-      },
-      {
-       "titular": "Alberto González Amador recurrirá el indulto al ex fiscal general del Estado",
-       "url": "https://elpais.com/espana/2026-12-21/alberto-gonzalez-amador-recurrira-el-indulto-al-ex-fiscal-general-del-estado.html",
-       "seccion": "Fiscalía General Estado"
-      },
-      {
-       "titular": "Los cuatro indultados por el Gobierno: de García Ortiz a un exalcalde condenado por adjudicar a dedo la compra de sidra en las fiestas locales",
-       "url": "https://elpais.com/espana/2026-12-21/los-cuatro-indultados-por-el-gobierno-de-garcia-ortiz-a-un-exalcalde-condenado-por-adjudicar-a-dedo-la-compra-de-sidra-en-las-fiestas-locales.html",
+       "titular": "El PP rompe el cordón sanitario a Vox en Ceuta y allana el camino al pacto de Gobierno en España",
+       "url": "https://elpais.com/espana/2026-12-22/el-pp-rompe-el-cordon-sanitario-a-vox-en-ceuta-y-allana-el-camino-al-pacto-de-gobierno-en-espana.html",
        "seccion": "España"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Recoge la indignación en el Supremo, que lo interpreta como decisión política para enmendar una sentencia firme.",
+     "enfoque": "Recoge la frase de Abascal sobre la investidura y centra el nombramiento de Álvarez de Toledo en el fin de los pinganillos.",
+     "noticias": [
+      {
+       "titular": "Cayetana Álvarez de Toledo será la nueva presidenta del Congreso y Pedro Rollán repetirá en el Senado",
+       "url": "https://www.elmundo.es/espana/2026/12/22/6b2a64b021efa0b8098b4573.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "\"La investidura está hecha\": Abascal garantiza su apoyo a Feijóo pero mantiene en el aire la \"posición de Vox después\"",
+       "url": "https://www.elmundo.es/espana/2026/12/22/6b2a6903fc6c83bb198b45c6.html",
+       "seccion": "Vox"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Destaca la sorpresa de la elección de Álvarez de Toledo frente a Cuca Gamarra y el anuncio de Abascal de apoyar la investidura.",
+     "noticias": [
+      {
+       "titular": "Vox asegura la investidura de Feijóo, pero avisa que podría llegar sin pacto para el Gobierno",
+       "url": "https://www.abc.es/espana/vox-asegura-investidura-feijoo-20261222125723-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Cayetana Álvarez de Toledo presidirá el Congreso de los Diputados",
+       "url": "https://www.abc.es/espana/cayetana-alvarez-toledo-presidira-congreso-diputados-20261222130208-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Subraya que PP y Vox suman mayoría en ambas cámaras y controlarán las mesas, y que ERC tendrá representante en la Mesa del Congreso.",
+     "noticias": [
+      {
+       "titular": "Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán estará al frente del Senado",
+       "url": "https://www.lavanguardia.com/politica/20261222/11714868/alvarez-toledo-presidira-congreso-rollan-senado.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "Inés Granollers será la representante de ERC en la Mesa del Congreso",
+       "url": "https://www.lavanguardia.com/politica/20261222/11714801/ines-granollers-sera-representante-erc-mesa-congreso.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Indulto a García Ortiz y reacción del Supremo",
+   "resumen": "El Gobierno en funciones ha indultado al exfiscal general Álvaro García Ortiz, condenado por el Supremo. El Alto Tribunal ha reaccionado con malestar y el PP y el PSOE mantienen el cruce de acusaciones.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Recoge la tensión entre PP y PSOE y publica un editorial que cuestiona la concesión del indulto.",
+     "noticias": [
+      {
+       "titular": "El indulto a García Ortiz dispara la tensión en pleno traspaso de poderes",
+       "url": "https://elpais.com/espana/2026-12-22/el-indulto-a-garcia-ortiz-dispara-la-tension-en-pleno-traspaso-de-poderes.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "Un indulto que no debería firmarse",
+       "url": "https://elpais.com/espana/2026-12-22/un-indulto-que-no-deberia-firmarse.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "Un indulto con causa",
+       "url": "https://elpais.com/opinion/2026-12-22/un-indulto-con-causa.html",
+       "seccion": "Opinión"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca la indignación en el Supremo, que lo interpreta como una decisión política para corregir una sentencia firme.",
      "noticias": [
       {
        "titular": "Indignación en el Supremo por el indulto a García Ortiz: \"Es una aberración\"",
@@ -53,176 +203,128 @@
     },
     {
      "medio": "abc",
-     "enfoque": "Destaca la posición del presidente castellanomanchego Emiliano García-Page, que rechaza el indulto y pide acotar por ley la amnistía y los indultos.",
+     "enfoque": "Advierte de que el indulto podría abrir la puerta a perdonar el caso Kitchen o a Ábalos, y recoge la valoración de Pedro Ruiz.",
      "noticias": [
       {
-       "titular": "Page rechaza el indulto a García Ortiz y reclama acotar por ley la amnistía",
-       "url": "https://www.abc.es/espana/castilla-la-mancha/page-rechaza-indulto-garcia-ortiz-reclama-acotar-20261221230204-nt.html",
+       "titular": "El Supremo avisa de que indultar a García Ortiz abre la puerta a perdonar la 'Kitchen' o a Ábalos",
+       "url": "https://www.abc.es/espana/supremo-avisa-indulto-garcia-ortiz-abre-puerta-20261222012445-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Pedro Ruiz ve el indulto de Pedro Sánchez a García Ortiz y es contundente: «Aún dará que hablar»",
+       "url": "https://www.abc.es/recreo/pedro-ruiz-contundente-indulto-pedro-sanchez-garcia-20261222130806-nt.html",
        "seccion": ""
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Informa de que González Amador recurrirá y que el Supremo estudiará el real decreto, y de la concesión del indulto parcial al maquinista del Alvia.",
+     "enfoque": "Lo enmarca como un último mensaje de Sánchez al Supremo con un indulto de carácter simbólico.",
      "noticias": [
       {
-       "titular": "González Amador recurrirá el indulto del exfiscal general y el Supremo lo analizará",
-       "url": "https://www.lavanguardia.com/politica/20261221/11713782/gonzalez-amador-recurrira-indulto-gobierno-ex-fiscal-general-supremo.html",
+       "titular": "Sánchez lanza un último mensaje al Supremo con un indulto simbólico al exfiscal general",
+       "url": "https://www.lavanguardia.com/politica/20261222/11714337/sanchez-lanza-ultimo-mensaje-supremo-indulto-simbolico-exfiscal-general.html",
        "seccion": "Política"
-      },
-      {
-       "titular": "El Gobierno concede el indulto parcial al maquinista del Alvia de Angrois",
-       "url": "https://www.lavanguardia.com/vida/20261221/11713766/gobierno-concede-indulto-parcial-maquinista-alvia-angrois.html",
-       "seccion": "Sociedad"
       }
      ]
     }
    ]
   },
   {
-   "titulo": "PP y Vox reparten las mesas de las Cortes",
-   "resumen": "El PP presidirá el Congreso y el Senado con apoyo de Vox, que tendrá puestos en las mesas. El PSOE confirma a sus portavoces y cede puestos en las mesas a otras fuerzas.",
+   "titulo": "Supremo confirma condena a Rubiales",
+   "resumen": "El Tribunal Supremo ratifica la condena a Luis Rubiales por agresión sexual a Jenni Hermoso por el beso tras la final del Mundial de 2023.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Señala que PP y Vox no logran cerrar un acuerdo programático antes de la constitución de las Cortes el día 23, y recoge los portavoces socialistas.",
+     "enfoque": "Incluye la confirmación en la sección de deportes y cita el razonamiento del tribunal.",
      "noticias": [
       {
-       "titular": "El PP asumirá las presidencias del Congreso y el Senado y Vox tendrá puestos en las Mesas",
-       "url": "https://elpais.com/espana/2026-12-21/el-pp-asumira-las-presidencias-del-congreso-y-el-senado-y-vox-tendra-puestos-en-las-mesas.html",
-       "seccion": "PP"
-      },
-      {
-       "titular": "El PSOE confirma a Patxi López y Juan Espadas como portavoces en el Congreso y el Senado",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-12-21/el-psoe-confirma-a-patxi-lopez-y-juan-espadas-como-portavoces-en-el-congreso-y-el-senado.html",
-       "seccion": "Elecciones Generales"
+       "titular": "El Supremo confirma la condena a Luis Rubiales por el beso no consentido a Jenni Hermoso",
+       "url": "https://elpais.com/deportes/2026-12-22/el-supremo-confirma-la-condena-a-luis-rubiales-por-el-beso-no-consentido-a-jenni-hermoso.html",
+       "seccion": "Deportes"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Pone el foco en las dudas sobre si Vox entrará en el Gobierno y en el reparto territorial de la cuota socialista en las Cortes.",
+     "enfoque": "Recoge la cita del Alto Tribunal sobre el consentimiento en un artículo de opinión.",
      "noticias": [
       {
-       "titular": "Primer acuerdo nacional PP-Vox sin disipar las dudas: \"No sabemos aún si quieren entrar al Gobierno o no\"",
-       "url": "https://www.elmundo.es/espana/2026/12/21/6b29858421efa0ec208b459c.html",
-       "seccion": "PP"
-      },
-      {
-       "titular": "El 'sanchismo' controla las Cortes post Sánchez con cuota territorial para contentar a los barones",
-       "url": "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html",
-       "seccion": "PSOE"
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Destaca el acuerdo PP-Vox para presidir ambas cámaras y el pacto del PSOE con ERC y Frente Amplio para mesas plurales.",
-     "noticias": [
-      {
-       "titular": "El PP presidirá el Congreso y el Senado tras un acuerdo con Vox",
-       "url": "https://www.lavanguardia.com/politica/20261221/11714031/pp-vox-alcanzan-acuerdo-mesa-congreso-senado.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "El PSOE cederá un puesto en la Mesa del Congreso a ERC y otro al Frente Amplio en el Senado",
-       "url": "https://www.lavanguardia.com/politica/20261221/11714357/psoe-cedera-puesto-mesa-congreso-erc-frente-amplio-senado.html",
-       "seccion": "Política"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "ONU elige a Catherine Pollard como interina",
-   "resumen": "Tras varias votaciones fallidas, el Consejo de Seguridad propone a la funcionaria guyanesa como líder interina durante dos meses, mientras Guterres cierra su mandato el 31 de diciembre.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Subraya que la Asamblea General debe votar la propuesta y que Pollard cuenta con el visto bueno de Trump.",
-     "noticias": [
-      {
-       "titular": "La ONU elige a la guyanesa Catherine Pollard como líder interina durante dos meses ante el bloqueo de las potencias",
-       "url": "https://elpais.com/internacional/2026-12-21/la-onu-busca-una-salida-a-su-crisis-con-la-guyanesa-catherine-pollard-como-lider-interina-durante-dos-meses.html",
-       "seccion": "ONU"
-      },
-      {
-       "titular": "Catherine Pollard, una funcionaria con pedigrí para superar la crisis de la ONU",
-       "url": "https://elpais.com/internacional/2026-12-21/catherine-pollard-una-funcionaria-con-pedigri-para-superar-la-crisis-de-la-onu.html",
-       "seccion": "ONU"
+       "titular": "El Supremo ratifica la condena a Luis Rubiales por agresión sexual a Jenni Hermoso por el beso en la final del Mundial",
+       "url": "https://www.elmundo.es/deportes/2026/12/22/6b2a62b921efa0da5d8b45b3.html",
+       "seccion": "Artículos Manuel Marraco"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Presenta la resolución del Consejo de Seguridad como designación tras no lograr elegir un titular permanente.",
+     "enfoque": "Describe la sentencia como delito de agresión sexual y menciona el rechazo del recurso de Rubiales.",
      "noticias": [
       {
-       "titular": "La ONU designa a Catherine Pollard como jefa interina tras no lograr elegir a un nuevo titular",
-       "url": "https://www.abc.es/internacional/onu-designa-catherine-pollard-jefa-interina-tras-20261221221542-nt.html",
+       "titular": "El Supremo ratifica la condena por agresión sexual a Luis Rubiales por el beso a Jenni Hermoso",
+       "url": "https://www.abc.es/deportes/supremo-ratifica-condena-luis-rubiales-beso-jenni-20261222123430-nt.html",
        "seccion": ""
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Presenta la solución como respuesta al vacío de poder tras el cierre del ciclo de Guterres.",
-     "noticias": [
-      {
-       "titular": "La ONU confía en la secretaria general interina Catherine Pollard para evitar el vacío de poder",
-       "url": "https://www.lavanguardia.com/internacional/20261221/11714201/onu-confia-secretario-general-interino-evitar-vacio.html",
-       "seccion": "Internacional"
       }
      ]
     }
    ]
   },
   {
-   "titulo": "Agresión al expresidente Carlos Mazón en Alicante",
-   "resumen": "Un joven agrede al expresidente valenciano por la calle en Alicante y se entrega a la Policía poco después. Mazón sufre lesiones leves.",
+   "titulo": "Ley valenciana de prioridad nacional suspendida",
+   "resumen": "El Tribunal Constitucional admite el recurso del Gobierno contra la ley valenciana y suspende los artículos sobre vivienda, prestaciones sociales e igualdad que recogían la prioridad nacional.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Detalla los golpes y la caída al suelo, y que el agresor se entregó a la Policía Nacional.",
+     "enfoque": "Señala que el Constitucional paraliza la vigencia de los artículos y detalla los ámbitos afectados.",
      "noticias": [
       {
-       "titular": "Una persona agrede a Carlos Mazón mientras caminaba por una calle de Alicante",
-       "url": "https://elpais.com/espana/2026-12-21/una-persona-agrede-a-carlos-mazon-mientras-caminaba-por-una-calle-de-alicante.html",
+       "titular": "El PP rompe el cordón sanitario a Vox en Ceuta y allana el camino al pacto de Gobierno en España",
+       "url": "https://elpais.com/espana/2026-12-22/el-pp-rompe-el-cordon-sanitario-a-vox-en-ceuta-y-allana-el-camino-al-pacto-de-gobierno-en-espana.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "El Constitucional admite el recurso a la ley valenciana que recoge la “prioridad nacional” y suspende su aplicación",
+       "url": "https://elpais.com/espana/2026-12-22/el-constitucional-admite-el-recurso-a-la-ley-valenciana-que-recoge-la-prioridad-nacional.html",
        "seccion": "España"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Destaca las imágenes de testigos y la búsqueda policial del autor.",
+     "enfoque": "Vincula la medida con el pacto del PP valenciano con Vox y con el recurso del Gobierno central.",
      "noticias": [
       {
-       "titular": "Se entrega el joven al que buscaba la Policía por agredir a Mazón: un veinteañero que le atacó por sorpresa y salió huyendo",
-       "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/21/6b29612021efa06b248b4576.html",
-       "seccion": "Carlos Mazón"
+       "titular": "El Constitucional suspende la \"prioridad nacional\" en vivienda y ayudas públicas que pactó el PP valenciano con Vox",
+       "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/22/6b2a6af1fdddff1f278b457c.html",
+       "seccion": "Comunidad Valenciana"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Juzgado de Ceuta y entrada masiva",
+   "resumen": "La jueza que investiga la entrada masiva en Ceuta cita como testigos a la directora de la Guardia Civil y al jefe de gabinete de Sánchez, y acuerda otras cinco testificales para enero.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Destaca la citación de la directora de la Guardia Civil y del jefe de gabinete de Sánchez.",
+     "noticias": [
+      {
+       "titular": "La jueza que investiga la entrada masiva en Ceuta cita como testigos a la directora de la Guardia Civil y al jefe de gabinete de Sánchez",
+       "url": "https://elpais.com/espana/2026-12-22/la-juez-que-investiga-la-entrada-masiva-en-ceuta-cita-como-testigos-a-la-directora-de-la-guardia-civil-y-al-jefe-de-gabinete-de-sanchez.html",
+       "seccion": "España"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Recoge el entrega en comisaría y las expresiones proferidas durante la agresión.",
+     "enfoque": "Enmarca la citación dentro de la última hora política y de las negociaciones PP-Vox.",
      "noticias": [
       {
-       "titular": "El agresor de Carlos Mazón se entrega en una comisaría de Alicante",
-       "url": "https://www.abc.es/espana/comunidad-valenciana/agresor-carlos-mazon-entrega-comisaria-alicante-20261221213721-nt.html",
+       "titular": "La jueza que investiga la invasión en Ceuta cita al jefe de Gabinete de Sánchez y a la directora de la Guardia Civil como testigos",
+       "url": "https://www.abc.es/espana/ultima-hora-sobre-actualidad-politica-directo-negociaciones-pp-vox-20261221112606-di.html",
        "seccion": ""
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Informa de la agresión y de la entrega del presunto agresor a las pocas horas.",
-     "noticias": [
-      {
-       "titular": "Agreden al expresidente valenciano Carlos Mazón en el centro de Alicante",
-       "url": "https://www.lavanguardia.com/local/valencia/20261221/11714093/agreden-expresidente-valenciano-carlos-mazon-centro-alicante.html",
-       "seccion": "Comunidad Valenciana"
       }
      ]
     }
@@ -233,220 +335,214 @@
   {
    "medio": "elpais",
    "nombre": "El País",
-   "resumen": "Prioriza la política nacional, con el indulto a García Ortiz y sus implicaciones, y las negociaciones para constituir las Cortes. Incluye también la crisis de la ONU y varias informaciones de investigación judicial.",
+   "resumen": "Prioriza el seguimiento en directo del sorteo de Navidad y de la actualidad política, con atención a la investidura y al indulto. Incluye también un editorial crítico con el indulto y piezas de servicio y ocio.",
    "noticias": [
     {
-     "titular": "El Gobierno concede por “justicia y equidad” un indulto parcial al ex fiscal general que deja su inhabilitación en un mes",
-     "url": "https://elpais.com/espana/2026-12-21/el-gobierno-concedera-por-justicia-y-equidad-un-indulto-parcial-al-ex-fiscal-general-que-deja-su-inhabilitacion-en-un-mes.html",
+     "titular": "Última hora de la actualidad política, en directo | Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán repetirá en el Senado",
+     "url": "https://elpais.com/espana/2026-12-22/ultima-hora-de-la-actualidad-politica-en-directo.html",
      "seccion": "España",
-     "resumen": "El Gobierno concede un indulto parcial al exfiscal general por justicia y equidad, que deja sin efecto su inhabilitación en un mes; el Ejecutivo sostiene que la pena habría sido desproporcionada."
+     "resumen": "Cayetana Álvarez de Toledo presidirá el Congreso y Vox garantiza la investidura de Feijóo, aunque advierte de una posible ronda con el Rey sin acuerdo programático."
     },
     {
-     "titular": "El PP asumirá las presidencias del Congreso y el Senado y Vox tendrá puestos en las Mesas",
-     "url": "https://elpais.com/espana/2026-12-21/el-pp-asumira-las-presidencias-del-congreso-y-el-senado-y-vox-tendra-puestos-en-las-mesas.html",
-     "seccion": "PP",
-     "resumen": "PP y Vox se reparten las presidencias de Congreso y Senado y puestos en las Mesas, pero no logran un acuerdo programático de cara a la constitución de las Cortes el día 23."
-    },
-    {
-     "titular": "La ONU elige a la guyanesa Catherine Pollard como líder interina durante dos meses ante el bloqueo de las potencias",
-     "url": "https://elpais.com/internacional/2026-12-21/la-onu-busca-una-salida-a-su-crisis-con-la-guyanesa-catherine-pollard-como-lider-interina-durante-dos-meses.html",
-     "seccion": "ONU",
-     "resumen": "El Consejo de Seguridad propone a Catherine Pollard como líder interina de la ONU durante dos meses; la Asamblea General debe ratificar la propuesta."
-    },
-    {
-     "titular": "La UCO informa al juez del ‘caso Leire’ del hallazgo de notas de la trama sobre jueces del Constitucional y el Supremo",
-     "url": "https://elpais.com/espana/2026-12-21/la-uco-informa-al-juez-del-caso-leire-del-hallazgo-de-notas-de-la-trama-sobre-jueces-del-constitucional-y-el-supremo.html",
+     "titular": "El indulto a García Ortiz dispara la tensión en pleno traspaso de poderes",
+     "url": "https://elpais.com/espana/2026-12-22/el-indulto-a-garcia-ortiz-dispara-la-tension-en-pleno-traspaso-de-poderes.html",
      "seccion": "España",
-     "resumen": "La UCO halla en el móvil de Pérez Dolset notas sobre supuestas investigaciones de la red a magistrados del Constitucional y el Supremo, en el caso Leire."
+     "resumen": "El indulto a García Ortiz tensiona la transición de poderes y enfrenta al PP y al PSOE en plena negociación PP-Vox."
     },
     {
-     "titular": "Alberto González Amador recurrirá el indulto al ex fiscal general del Estado",
-     "url": "https://elpais.com/espana/2026-12-21/alberto-gonzalez-amador-recurrira-el-indulto-al-ex-fiscal-general-del-estado.html",
-     "seccion": "Fiscalía General Estado",
-     "resumen": "Alberto González Amador recurrirá el indulto al exfiscal, aunque no agotará el plazo de dos meses, y sostiene que no hay razones de justicia ni equidad."
-    },
-    {
-     "titular": "El PSOE confirma a Patxi López y Juan Espadas como portavoces en el Congreso y el Senado",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-21/el-psoe-confirma-a-patxi-lopez-y-juan-espadas-como-portavoces-en-el-congreso-y-el-senado.html",
-     "seccion": "Elecciones Generales",
-     "resumen": "El PSOE confirma a Patxi López y Juan Espadas como portavoces en Congreso y Senado, y a Armengol como réplica a Feijóo en la investidura."
-    },
-    {
-     "titular": "Un juez, un banquero, un cantaor: medio millar de indultos concedidos en tiempo de descuento",
-     "url": "https://elpais.com/espana/2026-12-21/un-juez-un-banquero-un-cantaor-medio-millar-de-indultos-concedidos-en-tiempo-de-descuento.html",
+     "titular": "El Constitucional admite el recurso a la ley valenciana que recoge la “prioridad nacional” y suspende su aplicación",
+     "url": "https://elpais.com/espana/2026-12-22/el-constitucional-admite-el-recurso-a-la-ley-valenciana-que-recoge-la-prioridad-nacional.html",
      "seccion": "España",
-     "resumen": "Medio millar de indultos se han concedido en gobiernos en funciones; el Ejecutivo actual ha firmado varios de ellos."
+     "resumen": "El Constitucional admite el recurso contra la ley valenciana y suspende los artículos sobre vivienda, prestaciones y igualdad."
     },
     {
-     "titular": "Una persona agrede a Carlos Mazón mientras caminaba por una calle de Alicante",
-     "url": "https://elpais.com/espana/2026-12-21/una-persona-agrede-a-carlos-mazon-mientras-caminaba-por-una-calle-de-alicante.html",
+     "titular": "La jueza que investiga la entrada masiva en Ceuta cita como testigos a la directora de la Guardia Civil y al jefe de gabinete de Sánchez",
+     "url": "https://elpais.com/espana/2026-12-22/la-juez-que-investiga-la-entrada-masiva-en-ceuta-cita-como-testigos-a-la-directora-de-la-guardia-civil-y-al-jefe-de-gabinete-de-sanchez.html",
      "seccion": "España",
-     "resumen": "Carlos Mazón sufre lesiones leves tras ser golpeado y derribado en una calle de Alicante; el agresor se entregó a la Policía Nacional."
+     "resumen": "La jueza del caso Ceuta cita como testigos a la directora de la Guardia Civil y al jefe de gabinete de Sánchez."
+    },
+    {
+     "titular": "Sorteo de Lotería de Navidad 2026, en directo | 11076, el Gordo de la Lotería de Navidad",
+     "url": "https://elpais.com/loteria-de-navidad/2026-12-22/sorteo-del-gordo-de-la-loteria-de-navidad-en-directo-decimos-premios-y-pedreas-en-la-lista-oficial.html",
+     "seccion": "Lotería Navidad",
+     "resumen": "El Gordo, 11076, con el resto de premios principales del sorteo de Navidad 2026 en directo."
+    },
+    {
+     "titular": "El PP rompe el cordón sanitario a Vox en Ceuta y allana el camino al pacto de Gobierno en España",
+     "url": "https://elpais.com/espana/2026-12-22/el-pp-rompe-el-cordon-sanitario-a-vox-en-ceuta-y-allana-el-camino-al-pacto-de-gobierno-en-espana.html",
+     "seccion": "España",
+     "resumen": "El PP de Ceuta rompe el cordón sanitario a Vox y allana el pacto de Gobierno, con el rechazo previo a Abascal como persona non grata."
+    },
+    {
+     "titular": "El primer ministro británico reclama a Feijóo “respetar” el acuerdo sobre Gibraltar",
+     "url": "https://elpais.com/espana/2026-12-22/el-primer-ministro-britanico-reclama-a-feijoo-respetar-el-acuerdo-sobre-gibraltar.html",
+     "seccion": "España",
+     "resumen": "Burnham pide a Feijóo respetar el acuerdo sobre Gibraltar en una llamada telefónica."
     }
    ]
   },
   {
    "medio": "elmundo",
    "nombre": "El Mundo",
-   "resumen": "Destaca la reacción en el Supremo al indulto, la negociación presupuestaria con el PP y la deuda récord prevista para 2027. Mezcla temas de sociedad y servicios como el caos en un AVE o la Lotería.",
+   "resumen": "Pone el foco en la historia humana de la Lotería y en la crónica de Aranda de Duero. En política destaca la reacción del Supremo al indulto y el apoyo de Vox a Feijóo.",
    "noticias": [
+    {
+     "titular": "El Gordo de Navidad, el 11.076, desata la locura en Aranda de Duero: 808 millones de euros",
+     "url": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b227c6b21efa0c6388b45a2.html",
+     "seccion": "Lotería de Navidad",
+     "resumen": "El 11076 cae en Aranda de Duero y reparte 808 millones; la familia de la ganadora lo lleva a Cádiz."
+    },
+    {
+     "titular": "\"La investidura está hecha\": Abascal garantiza su apoyo a Feijóo pero mantiene en el aire la \"posición de Vox después\"",
+     "url": "https://www.elmundo.es/espana/2026/12/22/6b2a6903fc6c83bb198b45c6.html",
+     "seccion": "Vox",
+     "resumen": "Abascal garantiza el apoyo a Feijóo, pero no descarta llegar a la ronda con el Rey sin acuerdo programático cerrado."
+    },
     {
      "titular": "Indignación en el Supremo por el indulto a García Ortiz: \"Es una aberración\"",
      "url": "https://www.elmundo.es/espana/2026/12/21/6b297b8fe9cf4a27238b459d.html",
      "seccion": "Álvaro García Ortiz",
-     "resumen": "Miembros del Supremo consideran el indulto a García Ortiz una decisión política que corrige una sentencia firme."
+     "resumen": "El Supremo considera el indulto a García Ortiz una decisión política que corrige una sentencia firme."
     },
     {
-     "titular": "El Gobierno de Sánchez deja a Feijóo la necesidad de colocar una deuda total récord por valor de 307.000 millones en 2027",
-     "url": "https://www.elmundo.es/economia/2026/12/21/6b2955c2e85ece007a8b4593.html",
+     "titular": "El Constitucional suspende la \"prioridad nacional\" en vivienda y ayudas públicas que pactó el PP valenciano con Vox",
+     "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/22/6b2a6af1fdddff1f278b457c.html",
+     "seccion": "Comunidad Valenciana",
+     "resumen": "El Constitucional suspende la prioridad nacional de la ley valenciana, recurrida por el Gobierno."
+    },
+    {
+     "titular": "PNV y Junts salvan la prórroga del impuesto a la banca y el alivio a los autónomos aprobado por el Gobierno antes del 29-N",
+     "url": "https://www.elmundo.es/economia/2026/12/22/6b2a3091fc6c83756f8b45a5.html",
      "seccion": "Artículos Carlos Segovia",
-     "resumen": "El Ministerio de Economía prevé una emisión de deuda récord de 307.000 millones en 2027 y no ha informado al PP de la estrategia del Tesoro."
+     "resumen": "PNV y Junts apoyan la prórroga del impuesto a la banca y el alivio para autónomos."
     },
     {
-     "titular": "Primer acuerdo nacional PP-Vox sin disipar las dudas: \"No sabemos aún si quieren entrar al Gobierno o no\"",
-     "url": "https://www.elmundo.es/espana/2026/12/21/6b29858421efa0ec208b459c.html",
-     "seccion": "PP",
-     "resumen": "El PP presidirá Congreso y Senado con apoyo de Vox, aunque no está claro si Vox quiere entrar en el Gobierno."
+     "titular": "El Supremo ratifica la condena a Luis Rubiales por agresión sexual a Jenni Hermoso por el beso en la final del Mundial",
+     "url": "https://www.elmundo.es/deportes/2026/12/22/6b2a62b921efa0da5d8b45b3.html",
+     "seccion": "Artículos Manuel Marraco",
+     "resumen": "El Supremo ratifica la condena a Rubiales por el beso a Jenni Hermoso."
     },
     {
-     "titular": "El 'sanchismo' controla las Cortes post Sánchez con cuota territorial para contentar a los barones",
-     "url": "https://www.elmundo.es/espana/2026/12/21/6b296100e4d4d8fa0a8b45a1.html",
-     "seccion": "PSOE",
-     "resumen": "El PSOE reparte cuotas territoriales en las Cortes y aplaza el debate sobre la fecha para elegir nuevo líder."
+     "titular": "Cayetana Álvarez de Toledo será la nueva presidenta del Congreso y Pedro Rollán repetirá en el Senado",
+     "url": "https://www.elmundo.es/espana/2026/12/22/6b2a64b021efa0b8098b4573.html",
+     "seccion": "España",
+     "resumen": "Álvarez de Toledo presidirá el Congreso con la misión de eliminar los pinganillos, y Rollán repetirá en el Senado."
     },
     {
-     "titular": "El PP denuncia que el Gobierno deja \"vendido\" a Feijóo en la negociación de los Presupuestos europeos",
-     "url": "https://www.elmundo.es/espana/2026/12/21/6b29910a21efa0371b8b4576.html",
-     "seccion": "PP",
-     "resumen": "El PP se queja de falta de información por parte de Moncloa en la negociación de los Presupuestos europeos."
-    },
-    {
-     "titular": "El chavismo da el primer paso para la derogación de la represiva Ley Simón Bolívar, con la que pretendió condenar por traición a María Corina",
-     "url": "https://www.elmundo.es/internacional/2026/12/21/6b29abd721efa0f8328b45a3.html",
-     "seccion": "Venezuela",
-     "resumen": "El chavismo da el primer paso para derogar la Ley Simón Bolívar, que se usó para perseguir a opositores; falta una segunda votación."
-    },
-    {
-     "titular": "El Gobierno comienza a trasladar a la Península a los primeros inmigrantes adultos llegados a Ceuta hace cinco meses",
-     "url": "https://www.elmundo.es/espana/2026/12/21/6b290b9de4d4d828608b4588.html",
-     "seccion": "Artículos Olga R. Sanmartín",
-     "resumen": "El Gobierno empieza a trasladar a la Península a inmigrantes adultos llegados a Ceuta hace cinco meses, con estatuto de refugiado reconocido."
-    },
-    {
-     "titular": "Caos en un AVE Madrid-Málaga durante el primer fin de semana operativo: \"Nos bajaron del tren de madrugada y sin explicaciones\"",
-     "url": "https://www.elmundo.es/economia/empresas/2026/12/21/6b290f31e4d4d8194f8b457e.html",
-     "seccion": "Málaga",
-     "resumen": "Un AVE Madrid-Málaga termina su recorrido en Antequera por el límite de horas del maquinista y deja a viajeros sin explicaciones."
+     "titular": "Sito Miñanco introducía la cocaína y el hijastro de Laureano Oubiña la distribuía: las dos redes desarticuladas en la Operación Nemiña",
+     "url": "https://www.elmundo.es/galicia/2026/12/22/6b2a5d89e9cf4ae2028b4592.html",
+     "seccion": "Sucesos",
+     "resumen": "La segunda fase de la Operación Nemiña eleva a 30 los detenidos por tráfico de cocaína en Galicia."
     }
    ]
   },
   {
    "medio": "abc",
    "nombre": "ABC",
-   "resumen": "Combina política nacional (indulto, Page, PSOE) con sucesos y economía, y dedica espacio a información de servicio navideña y a Lotería. Incluye varias recetas que no son de actualidad.",
+   "resumen": "Combina la cobertura del sorteo con un seguimiento político centrado en el indulto y en la investidura. Incluye además servicio sobre el comprobador de décimos y la Lotería del Niño.",
    "noticias": [
     {
-     "titular": "Page rechaza el indulto a García Ortiz y reclama acotar por ley la amnistía",
-     "url": "https://www.abc.es/espana/castilla-la-mancha/page-rechaza-indulto-garcia-ortiz-reclama-acotar-20261221230204-nt.html",
+     "titular": "El Supremo avisa de que indultar a García Ortiz abre la puerta a perdonar la 'Kitchen' o a Ábalos",
+     "url": "https://www.abc.es/espana/supremo-avisa-indulto-garcia-ortiz-abre-puerta-20261222012445-nt.html",
      "seccion": "",
-     "resumen": "Emiliano García-Page rechaza el indulto a García Ortiz y pide regular por ley la amnistía y los indultos con mayorías reforzadas."
+     "resumen": "El indulto a García Ortiz molesta al Supremo, que advierte de que podría abrir la puerta a otros indultos como los del caso Kitchen o Ábalos."
     },
     {
-     "titular": "La ONU designa a Catherine Pollard como jefa interina tras no lograr elegir a un nuevo titular",
-     "url": "https://www.abc.es/internacional/onu-designa-catherine-pollard-jefa-interina-tras-20261221221542-nt.html",
+     "titular": "Vox asegura la investidura de Feijóo, pero avisa que podría llegar sin pacto para el Gobierno",
+     "url": "https://www.abc.es/espana/vox-asegura-investidura-feijoo-20261222125723-nt.html",
      "seccion": "",
-     "resumen": "El Consejo de Seguridad designa a Catherine Pollard jefa interina de la ONU tras no lograr elegir un titular permanente."
+     "resumen": "Abascal confirma que Vox apoyará la investidura de Feijóo, aunque podría producirse sin acuerdo de Gobierno."
     },
     {
-     "titular": "El PSOE posterga el debate sobre el liderazgo del partido hasta después de la investidura de Feijóo",
-     "url": "https://www.abc.es/espana/psoe-continuidad-portavoces-parlamentarios-encalla-fecha-congreso-20261221200724-nt.html",
+     "titular": "Cayetana Álvarez de Toledo presidirá el Congreso de los Diputados",
+     "url": "https://www.abc.es/espana/cayetana-alvarez-toledo-presidira-congreso-diputados-20261222130208-nt.html",
      "seccion": "",
-     "resumen": "El PSOE posterga el debate sobre el liderazgo del partido hasta después de la investidura de Feijóo."
+     "resumen": "Feijóo elige a Álvarez de Toledo para presidir el Congreso, en lugar de Cuca Gamarra."
     },
     {
-     "titular": "Delcy Rodríguez excluye a María Corina Machado y Edmundo González de los indultos",
-     "url": "https://www.abc.es/internacional/delcy-rodriguez-excluye-maria-corina-machado-edmundo-20261221210900-nt.html",
+     "titular": "El Gobierno otorga la máxima distinción jurídica a Marlaska, pese a ser el ministro más reprobado de la democracia",
+     "url": "https://www.abc.es/espana/gobierno-premia-grandemarlaska-maxima-distincion-juridica-20261222094958-nt.html",
      "seccion": "",
-     "resumen": "Delcy Rodríguez excluye a María Corina Machado y Edmundo González de la lista de 1.007 opositores indultados en Venezuela."
+     "resumen": "El Gobierno concede a Marlaska la Gran Cruz de San Raimundo de Peñafort, pese a su condición de ministro más reprobado."
     },
     {
-     "titular": "El amigo de Zapatero, Javier de Paz, figura como «consejero» de la constructora que pagó a su presunto testaferro",
-     "url": "https://www.abc.es/espana/amigo-zapatero-javier-paz-consejero-constructora-aldesa-20261221022634-nt.html",
+     "titular": "La jueza que investiga la invasión en Ceuta cita al jefe de Gabinete de Sánchez y a la directora de la Guardia Civil como testigos",
+     "url": "https://www.abc.es/espana/ultima-hora-sobre-actualidad-politica-directo-negociaciones-pp-vox-20261221112606-di.html",
      "seccion": "",
-     "resumen": "Javier de Paz, amigo de Zapatero, aparece como consejero de la constructora Aldesa, que pagó 127.000 euros a una empresa del presunto testaferro del expresidente."
+     "resumen": "La jueza del caso Ceuta cita a la directora de la Guardia Civil y al jefe de gabinete de Sánchez como testigos."
     },
     {
-     "titular": "Un juzgado imputa al Barça, Bartomeu y al hermano de Messi por delito fiscal tras la querella de la Fiscalía",
-     "url": "https://www.abc.es/deportes/juzgado-imputa-barca-bartomeu-delito-fiscal-tras-20261221165048-nt.html",
+     "titular": "El Supremo ratifica la condena por agresión sexual a Luis Rubiales por el beso a Jenni Hermoso",
+     "url": "https://www.abc.es/deportes/supremo-ratifica-condena-luis-rubiales-beso-jenni-20261222123430-nt.html",
      "seccion": "",
-     "resumen": "Un juzgado de Barcelona cita como investigados al Barça, a Bartomeu y a Rodrigo Messi por presunto delito fiscal."
+     "resumen": "El Supremo rechaza el recurso de Rubiales y mantiene la condena por agresión sexual al beso a Jenni Hermoso."
     },
     {
-     "titular": "El agresor de Carlos Mazón se entrega en una comisaría de Alicante",
-     "url": "https://www.abc.es/espana/comunidad-valenciana/agresor-carlos-mazon-entrega-comisaria-alicante-20261221213721-nt.html",
+     "titular": "Libertad y orden de alejamiento de 100 metros para el joven que agredió a Mazón",
+     "url": "https://www.abc.es/espana/comunidad-valenciana/juez-joven-agredio-carlos-mazon-20261222123759-nt.html",
      "seccion": "",
-     "resumen": "El agresor de Carlos Mazón, de 22 años, se entrega en una comisaría de Alicante tras golpearle por la espalda."
+     "resumen": "Libertad con medidas cautelares y orden de alejamiento de 100 metros para el joven que agredió a Carlos Mazón."
     },
     {
-     "titular": "El BCE da la voz de alarma sobre los ciberataques e insta a guardar dinero en casa para emergencias",
-     "url": "https://www.abc.es/economia/bce-voz-alarma-sobre-ciberataques-insta-guardar-20261221181703-nt.html",
+     "titular": "El mapa de los premios: ¿dónde ha tocado?",
+     "url": "https://www.abc.es/loteria-de-navidad/mapa-premios-loteria-navidad-2026-tocado-grandes-20261222093758-nt.html",
      "seccion": "",
-     "resumen": "El BCE alerta de ciberataques y de la IA como herramienta de fraude, y pide a los bancos reforzar sus defensas."
+     "resumen": "Mapa de los premios del sorteo: Aranda de Duero acumula 202 series del Gordo, y también caen premios en Cádiz, Málaga y Plasencia."
     }
    ]
   },
   {
    "medio": "lavanguardia",
    "nombre": "La Vanguardia",
-   "resumen": "Prioriza la política nacional con el acuerdo PP-Vox en las mesas y el indulto, junto a la cobertura de la Lotería de Navidad. Incluye también la ciberseguridad institucional y la ONU.",
+   "resumen": "Dedica gran parte de su portada a la Lotería, con foco en las localidades premiadas de Cataluña y del resto de España. En política subraya la mayoría de PP y Vox en las Cámaras y la prórroga del impuesto a la banca.",
    "noticias": [
     {
-     "titular": "El PP presidirá el Congreso y el Senado tras un acuerdo con Vox",
-     "url": "https://www.lavanguardia.com/politica/20261221/11714031/pp-vox-alcanzan-acuerdo-mesa-congreso-senado.html",
+     "titular": "El Gordo de la Lotería de Navidad, el 11076, se queda en Burgos",
+     "url": "https://www.lavanguardia.com/loterias/20261222/11710865/xxxxx-gordo-loteria-navidad-2026.html",
+     "seccion": "Loterías",
+     "resumen": "El Gordo, 11076, cae en Burgos y reparte 400.000 euros por décimo, con 820 millones en premios en total."
+    },
+    {
+     "titular": "Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán estará al frente del Senado",
+     "url": "https://www.lavanguardia.com/politica/20261222/11714868/alvarez-toledo-presidira-congreso-rollan-senado.html",
      "seccion": "Política",
-     "resumen": "El PP presidirá Congreso y Senado tras un acuerdo con Vox, que tendrá presencia en las mesas de ambas cámaras."
+     "resumen": "PP y Vox suman mayoría en Congreso y Senado y controlarán las mesas, con Álvarez de Toledo y Rollán al frente."
     },
     {
-     "titular": "El Gobierno asume que el PP “genera ruido” con el traspaso para tapar sus negociaciones con Vox",
-     "url": "https://www.lavanguardia.com/politica/20261221/11714072/gobierno-asume-pp-genera-ruido-traspaso-tapar-negociaciones-vox.html",
+     "titular": "Junts y PNV votarán a favor de prorrogar el impuesto a la banca",
+     "url": "https://www.lavanguardia.com/economia/20261222/11714349/junts-pnv-votaran-favor-prorrogar-impuesto-banca.html",
+     "seccion": "Economía",
+     "resumen": "Junts y PNV votarán a favor de prorrogar el impuesto a la banca pese a los avisos del sector sobre su legalidad."
+    },
+    {
+     "titular": "Sánchez lanza un último mensaje al Supremo con un indulto simbólico al exfiscal general",
+     "url": "https://www.lavanguardia.com/politica/20261222/11714337/sanchez-lanza-ultimo-mensaje-supremo-indulto-simbolico-exfiscal-general.html",
      "seccion": "Política",
-     "resumen": "El Gobierno admite que el PP genera ruido con el traspaso de información y prevé un último Consejo de Ministros en enero."
+     "resumen": "Sánchez concede un indulto simbólico a García Ortiz en un gesto frente al Supremo."
     },
     {
-     "titular": "El PSOE cederá un puesto en la Mesa del Congreso a ERC y otro al Frente Amplio en el Senado",
-     "url": "https://www.lavanguardia.com/politica/20261221/11714357/psoe-cedera-puesto-mesa-congreso-erc-frente-amplio-senado.html",
+     "titular": "Inés Granollers será la representante de ERC en la Mesa del Congreso",
+     "url": "https://www.lavanguardia.com/politica/20261222/11714801/ines-granollers-sera-representante-erc-mesa-congreso.html",
      "seccion": "Política",
-     "resumen": "El PSOE cede un puesto en la Mesa del Congreso a ERC y otro en el Senado al Frente Amplio para garantizar mesas plurales."
-    },
-    {
-     "titular": "González Amador recurrirá el indulto del exfiscal general y el Supremo lo analizará",
-     "url": "https://www.lavanguardia.com/politica/20261221/11713782/gonzalez-amador-recurrira-indulto-gobierno-ex-fiscal-general-supremo.html",
-     "seccion": "Política",
-     "resumen": "González Amador recurrirá el indulto al exfiscal general y el Supremo analizará el real decreto aprobado por el Consejo de Ministros."
-    },
-    {
-     "titular": "El Gobierno concede el indulto parcial al maquinista del Alvia de Angrois",
-     "url": "https://www.lavanguardia.com/vida/20261221/11713766/gobierno-concede-indulto-parcial-maquinista-alvia-angrois.html",
-     "seccion": "Sociedad",
-     "resumen": "El Gobierno concede un indulto parcial al maquinista del Alvia de Angrois por razones de justicia y equidad, que evita su entrada en prisión."
-    },
-    {
-     "titular": "La ONU confía en la secretaria general interina Catherine Pollard para evitar el vacío de poder",
-     "url": "https://www.lavanguardia.com/internacional/20261221/11714201/onu-confia-secretario-general-interino-evitar-vacio.html",
-     "seccion": "Internacional",
-     "resumen": "La ONU nombra a Catherine Pollard secretaria general interina tras varias votaciones fallidas, cuando Guterres deja el cargo el 31 de diciembre."
+     "resumen": "Inés Granollers será la representante de ERC en la Mesa del Congreso tras un acuerdo con el PSOE y otras izquierdas."
     },
     {
      "titular": "La DGT sufre un ciberataque e interrumpe temporalmente sus servicios",
      "url": "https://www.lavanguardia.com/vida/20261221/11714208/dgt-sufre-ciberataque-e-interrumpe-temporalmente-servicios.html",
      "seccion": "Sociedad",
-     "resumen": "La DGT interrumpe temporalmente sus servicios por un ciberataque, que se suma a los sufridos por Renfe y Redsys."
+     "resumen": "La DGT sufre un ciberataque que interrumpe temporalmente sus servicios, tras otros casos como Renfe y Redsys."
     },
     {
-     "titular": "Agreden al expresidente valenciano Carlos Mazón en el centro de Alicante",
-     "url": "https://www.lavanguardia.com/local/valencia/20261221/11714093/agreden-expresidente-valenciano-carlos-mazon-centro-alicante.html",
-     "seccion": "Comunidad Valenciana",
-     "resumen": "El expresidente valenciano Carlos Mazón es agredido en Alicante y el presunto autor se entrega a las pocas horas."
+     "titular": "83256 y 63042, los cuartos premios muy repartidos de la Lotería de Navidad 2026",
+     "url": "https://www.lavanguardia.com/loterias/20261222/11710916/83256-primer-cuarto-premio-loteria-navidad-2026.html",
+     "seccion": "Loterías",
+     "resumen": "Los cuartos premios, 83256 y 63042, se reparten por Madrid, Murcia y la Comunidad Valenciana."
+    },
+    {
+     "titular": "¿Por qué hay tantos ciberataques? Artex se convierte en un arma poderosa para los delincuentes",
+     "url": "https://www.lavanguardia.com/vida/20261222/11714298/artex-arma-ia-utilizar-ciberataques.html",
+     "seccion": "Sociedad",
+     "resumen": "La herramienta Artex, publicada como código abierto, es aprovechada por ciberdelincuentes."
     }
    ]
   }
