@@ -1,258 +1,309 @@
 {
- "fecha": "2026-12-22",
+ "fecha": "2026-12-23",
  "franja": "tarde",
- "generada": "2026-12-22T22:43+01:00",
+ "generada": "2026-12-23T13:47+01:00",
  "con_ia": true,
- "resumen_dia": "Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán seguirá al frente del Senado, con PP y Vox sumando mayoría en ambas cámaras. Abascal garantiza el apoyo a la investidura de Feijóo, aunque no descarta llegar sin acuerdo programático. La Lotería de Navidad domina las portadas, con El Gordo (11076) en Aranda de Duero. El Supremo confirma la condena a Rubiales por el beso a Jenni Hermoso.",
+ "resumen_dia": "La sesión constitutiva de las Cortes ha elevado a Cayetana Álvarez de Toledo a la presidencia del Congreso con el apoyo de PP y Vox, mientras Vox confirma su apoyo a la investidura de Feijóo sin cerrar su papel en el Gobierno. La muerte de Clint Eastwood, a los 96 años, copa la atención cultural de los cuatro diarios. Otros asuntos destacados son la Audiencia Nacional absolviendo a Ignacio González, la guerra entre la Fiscalía Anticorrupción y el juez Calama y el accidente de un helicóptero de control de aludes en Lleida que deja tres muertos.",
  "temas_comunes": [
   {
-   "titulo": "Presidencias del Congreso y el Senado",
-   "resumen": "Feijóo ha elegido a Cayetana Álvarez de Toledo para presidir el Congreso y Pedro Rollán repite en el Senado. PP y Vox suman mayoría en ambas cámaras y controlarán las mesas.",
+   "titulo": "Cayetana Álvarez de Toledo presidenta del Congreso",
+   "resumen": "La Mesa del Congreso queda constituida con Álvarez de Toledo como presidenta, con apoyo de PP y Vox, y con Pepa Millán (Vox) como vicepresidenta primera. Los socialistas ocupan dos vicepresidencias y el PP una cuarta.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Recoge el nombramiento en un breve y sin valoraciones adicionales, junto con la reacción de Abascal sobre la investidura.",
+     "enfoque": "Subraya la figura de Álvarez de Toledo como tercera autoridad del Estado y sus primeras declaraciones sobre la legislatura de la regeneración.",
      "noticias": [
       {
-       "titular": "Cayetana Álvarez de Toledo presidirá el Congreso de los Diputados",
-       "url": "https://elpais.com/espana/2026-12-22/cayetana-alvarez-de-toledo-presidira-el-congreso-de-los-diputados.html",
+       "titular": "Última hora de la actualidad política, en directo | Cayetana Álvarez de Toledo, presidenta del Congreso con el apoyo del PP y Vox: “Esta tiene que ser la legislatura de la regeneración”",
+       "url": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
        "seccion": "España"
       },
       {
-       "titular": "Abascal asegura que “la investidura está hecha”, pero advierte de que puede llegar a la ronda con el Rey sin acuerdo programático",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
-       "seccion": "Elecciones Generales"
+       "titular": "Cayetana Álvarez de Toledo, “la portavoz de ella misma” que se erige en tercera autoridad del Estado",
+       "url": "https://elpais.com/espana/2026-12-23/cayetana-alvarez-de-toledo-la-portavoz-de-ella-misma-que-sera-tercera-autoridad-del-estado.html",
+       "seccion": "España"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Destaca el anuncio de Feijóo sobre el fin de los pinganillos y incluye una columna sobre el perfil de la nueva presidenta.",
+     "enfoque": "Destaca el reparto de la Mesa como señal de entendimiento entre Feijóo y Abascal y la sorpresa del ascenso de Pepa Millán.",
      "noticias": [
       {
-       "titular": "Cayetana Álvarez de Toledo será la nueva presidenta del Congreso y Pedro Rollán repetirá en el Senado",
-       "url": "https://www.elmundo.es/espana/2026/12/22/6b2a64b021efa0b8098b4573.html",
+       "titular": "Feijóo y Abascal sellan su hermandad en la Mesa del Congreso con Álvarez de Toledo presidenta y Pepa Millán de número dos",
+       "url": "https://www.elmundo.es/espana/2026/12/23/6b2b8e5de4d4d8376b8b45ae.html",
+       "seccion": "Artículos Marisa Cruz"
+      },
+      {
+       "titular": "Vox sorprende con la vicepresidencia del Congreso para Pepa Millán: abre un hueco en la portavocía y cae de las quinielas para ministerios",
+       "url": "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html",
+       "seccion": "Artículos Paloma H. Matellano"
+      },
+      {
+       "titular": "La mano dura, con acento de seda, que llega con Cayetana: adiós a los pinganillos y límites a los 'juramentos imaginativos'",
+       "url": "https://www.elmundo.es/espana/2026/12/22/6b2ac936e85ececc678b458f.html",
+       "seccion": "Congreso de los Diputados"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Recoge la valoración de un dirigente socialista sobre la jugada y el papel de la nueva presidenta en la legislatura.",
+     "noticias": [
+      {
+       "titular": "Tomás Gómez, sobre Cayetana Álvarez de Toledo: «Es una jugada maestra, tiene pensamiento crítico»",
+       "url": "https://www.abc.es/play/television/noticias/tomas-gomez-exsecretario-general-psoe-madrid-sobre-20261223130353-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Los looks de los políticos en la constitución de las Cortes: trajes sastre, un chándal y una original corbata",
+       "url": "https://www.abc.es/estilo/moda/looks-politicos-constitucion-cortes-trajes-sastre-chandal-20261223131515-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Presenta la elección como el fin de ocho años y medio de gobiernos progresistas y el inicio de una nueva etapa.",
+     "noticias": [
+      {
+       "titular": "Cayetana Álvarez de Toledo, elegida nueva presidenta del Congreso",
+       "url": "https://www.lavanguardia.com/politica/20261223/11715518/cayetana-alvarez-toledo-elegida-nueva-presidenta-congreso.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "Sesión constitutiva de las Cortes: los diputados juran o prometen su cargo",
+       "url": "https://www.lavanguardia.com/politica/20261223/11715406/constitucion-cortes-generales-presidencia-congreso-ultima-hora-hoy-en-directo.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Investidura de Feijóo y papel de Vox en el Gobierno",
+   "resumen": "El PP pide que la investidura de Feijóo se celebre los días 11 y 12 de enero. Vox confirma que votará a favor, pero no ha aclarado si entrará en el Gobierno.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Sitúa las fechas propuestas por el PP y la expectativa de Feijóo de acudir a la cumbre europea como presidente el día 21.",
+     "noticias": [
+      {
+       "titular": "El PP quiere que la investidura de Feijóo se celebre el 11 y el 12 de enero",
+       "url": "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html",
        "seccion": "España"
       },
       {
-       "titular": "Voluntad en guante de terciopelo",
-       "url": "https://www.elmundo.es/espana/2026/12/22/6b2abde2e4d4d8ab0d8b4589.html",
-       "seccion": "PP"
+       "titular": "Santiago Abascal descarta quedarse fuera del Gobierno si entra su partido",
+       "url": "https://elpais.com/espana/2026-12-23/santiago-abascal-descarta-quedarse-fuera-del-gobierno-si-entra-su-partido.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Señala que ambos partidos llegan a la primera fecha clave sin pacto cerrado y con la incógnita de la entrada de Vox en el Gobierno.",
+     "noticias": [
+      {
+       "titular": "Abascal aleja la idea de que su partido entre en el Gobierno sin él si hay coalición: \"Donde esté Vox, estaré yo\"",
+       "url": "https://www.elmundo.es/espana/2026/12/23/6b2b9c0be85ece8b1a8b456e.html",
+       "seccion": "Vox"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Subraya la sorpresa de la designación, al no ser Cuca Gamarra la elegida, como se esperaba.",
+     "enfoque": "Enfatiza que Abascal garantiza el voto a Feijóo pero mantiene en el aire su presencia en el Gobierno.",
      "noticias": [
       {
-       "titular": "Cayetana Álvarez de Toledo presidirá el Congreso y Rollán, el Senado",
-       "url": "https://www.abc.es/espana/cayetana-alvarez-toledo-presidira-congreso-diputados-20261222130208-nt.html",
+       "titular": "Abascal mantiene la incógnita del Gobierno a pesar de garantizar la investidura de Feijóo",
+       "url": "https://www.abc.es/espana/abascal-dilata-tiempos-acuerdo-llama-calma-feijoo-20261223013218-nt.html",
        "seccion": ""
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Pone el foco en la mayoría parlamentaria de PP y Vox y en la reacción crítica del PSOE y Frente Amplio.",
+     "enfoque": "Recoge en opinión que PP y Vox confirman un acuerdo y cuestiona qué proyecto de país comparten.",
      "noticias": [
       {
-       "titular": "Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán estará al frente del Senado",
-       "url": "https://www.lavanguardia.com/politica/20261222/11714868/alvarez-toledo-presidira-congreso-rollan-senado.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "Cayetana Álvarez de Toledo, una intelectual de combate para presidir el Congreso",
-       "url": "https://www.lavanguardia.com/politica/20261222/11714978/perfil-cayetana-alvarez-toledo-intelectual-combate-presidir-congreso.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "El PSOE recibe de uñas a Álvarez de Toledo como presidenta del Congreso: “Ni moderación, ni concordia”",
-       "url": "https://www.lavanguardia.com/politica/20261222/11714981/psoe-recibe-unas-alvarez-toledo-presidenta-congreso-moderacion-concordia.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "Armengol inyecta ánimo al PSOE para la travesía del desierto: “Ante la adversidad, tendremos más garra”",
-       "url": "https://www.lavanguardia.com/politica/20261222/11715231/armengol-inyecta-animo-psoe-travesia-desierto-adversidad-tendremos-mas-garra.html",
-       "seccion": "Política"
+       "titular": "Abascal confirma a Feijóo",
+       "url": "https://www.lavanguardia.com/opinion/20261222/11715303/abascal-confirma-feijoo.html",
+       "seccion": "Opinión"
       }
      ]
     }
    ]
   },
   {
-   "titulo": "Investidura de Feijóo y papel de Vox",
-   "resumen": "Vox confirma que apoyará la investidura de Feijóo, pero no descarta que se produzca sin un acuerdo de gobierno cerrado. La entrada de Vox en el Ejecutivo sigue sin definirse.",
+   "titulo": "Muerte de Clint Eastwood",
+   "resumen": "El actor y director murió a los 96 años en su casa de California por causas naturales. Los diarios repasan su filmografía y su figura.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Recoge la frase de Abascal de que la investidura está hecha, con la incógnita sobre la entrada de Vox en el Gobierno.",
+     "enfoque": "Combina la noticia con guías de películas, su faceta de pianista y su vínculo con el jazz.",
      "noticias": [
       {
-       "titular": "Abascal asegura que “la investidura está hecha”, pero advierte de que puede llegar a la ronda con el Rey sin acuerdo programático",
-       "url": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
-       "seccion": "Elecciones Generales"
+       "titular": "Muere Clint Eastwood, tipo duro y héroe del cine de Hollywood, a los 96 años",
+       "url": "https://elpais.com/us/entretenimiento/2026-12-23/muere-clint-eastwood-el-heroe-de-hollywood-a-los-96-anos.html",
+       "seccion": "Clint Eastwood"
+      },
+      {
+       "titular": "Quince grandes películas de Clint Eastwood y dónde verlas",
+       "url": "https://elpais.com/cultura/cine/2026-12-23/quince-grandes-peliculas-de-clint-eastwood-y-donde-verlas.html",
+       "seccion": "Cultura"
+      },
+      {
+       "titular": "Clint Eastwood, también un titán en poner en valor el jazz en la cultura estadounidense",
+       "url": "https://elpais.com/cultura/cine/2026-12-23/clint-eastwood-tambien-un-titan-en-poner-en-valor-el-jazz-en-la-cultura-estadounidense.html",
+       "seccion": "Cultura"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Subraya su peso en el cine y en la evolución cultural y política de Estados Unidos, y el testimonio del sector.",
+     "noticias": [
+      {
+       "titular": "Muere a los 96 años Clint Eastwood, el último gran clásico del cine americano",
+       "url": "https://www.elmundo.es/cultura/cine/2026/12/23/6b2b2b4ffc6c83125a8b4582.html",
+       "seccion": "cine"
+      },
+      {
+       "titular": "El mundo del cine rinde tributo a la leyenda Clint Eastwood: \"No era solo una estrella, era Hollywood\"",
+       "url": "https://www.elmundo.es/cultura/cine/2026/12/23/6b2b66c7fc6c83a11b8b45ab.html",
+       "seccion": "cine"
+      },
+      {
+       "titular": "De Por un puñado de dólares a Gran Torino: las doce películas imprescindibles para recordar a Clint Eastwood",
+       "url": "https://www.elmundo.es/cultura/cine/2026/12/23/6b2b759ce4d4d8994c8b457e.html",
+       "seccion": "cultura"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Destaca que Vox asegura la investidura pero advierte de que podría llegar sin pacto de gobierno.",
+     "enfoque": "Se centra en las reacciones de Hollywood y en el reparto de su patrimonio entre sus hijos.",
      "noticias": [
       {
-       "titular": "Vox asegura la investidura de Feijóo, pero avisa que podría llegar sin pacto para el Gobierno",
-       "url": "https://www.abc.es/espana/vox-asegura-investidura-feijoo-20261222125723-nt.html",
+       "titular": "Hollywood le despide: «Era pura magia en todos los sentidos»",
+       "url": "https://www.abc.es/play/cine/hollywood-despide-clint-eastwood-era-pura-magia-20261223093651-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Los ocho hijos de seis mujeres distintas que podrían heredar los 400 millones de dólares de Clint Eastwood",
+       "url": "https://www.abc.es/gente/ocho-hijos-seis-mujeres-distintas-heredar-400-20261223120822-nt.html",
        "seccion": ""
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Insiste en el acuerdo programático y en que no habrá decisión inmediata sobre entrar en el Gobierno.",
+     "enfoque": "Aborda su vida sentimental, su perfil político conservador y distanciado de Trump, y su legado como director.",
      "noticias": [
       {
-       "titular": "Abascal garantiza la investidura de Feijóo e insiste en el acuerdo programático",
-       "url": "https://www.lavanguardia.com/politica/20261222/11714995/abascal-garantiza-investidura-feijoo-e-insiste-acuerdo-programatico.html",
-       "seccion": "Política"
+       "titular": "Muere Clint Eastwood, leyenda del cine, a los 96 años",
+       "url": "https://www.lavanguardia.com/cultura/20261223/11715390/muere-clint-eastwood-leyenda-cine-96-anos.html",
+       "seccion": "Cultura"
+      },
+      {
+       "titular": "Dos matrimonios, seis mujeres y ocho hijos: la tumultuosa vida sentimental de Clint Eastwood",
+       "url": "https://www.lavanguardia.com/gente/20261223/11715440/dos-matrimonios-seis-mujeres-ocho-hijos-tumultuosa-vida-sentimental-clint-eastwood.html",
+       "seccion": "Gente"
+      },
+      {
+       "titular": "Clint Eastwood, un humanista de derechas que se distanció de Trump",
+       "url": "https://www.lavanguardia.com/cultura/20261223/11715476/clint-eastwood-humanista-derechas-distancio-trump.html",
+       "seccion": "Cultura"
+      },
+      {
+       "titular": "Las diez mejores películas de Clint Eastwood como director y dónde verlas",
+       "url": "https://www.lavanguardia.com/cultura/20261223/11715399/mejores-peliculas-clint-eastwood.html",
+       "seccion": "Cultura"
       }
      ]
     }
    ]
   },
   {
-   "titulo": "Condena a Rubiales por el beso a Jenni Hermoso",
-   "resumen": "El Tribunal Supremo confirma la condena a Luis Rubiales por el beso no consentido a Jenni Hermoso durante la final del Mundial.",
+   "titulo": "Accidente de helicóptero en Lleida",
+   "resumen": "Tres ocupantes de un helicóptero de control de aludes murieron al estrellarse en el Port de la Bonaigua, en la provincia de Lleida. Las causas se investigan.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Lo clasifica en Deportes y cita textualmente la argumentación del tribunal sobre el consentimiento.",
-     "noticias": [
-      {
-       "titular": "El Supremo confirma la condena a Luis Rubiales por el beso no consentido a Jenni Hermoso",
-       "url": "https://elpais.com/deportes/2026-12-22/el-supremo-confirma-la-condena-a-luis-rubiales-por-el-beso-no-consentido-a-jenni-hermoso.html",
-       "seccion": "Deportes"
-      }
-     ]
+     "enfoque": "No recoge la noticia entre sus titulares principales de la portada.",
+     "noticias": []
     },
     {
      "medio": "elmundo",
-     "enfoque": "Lo presenta como agresión sexual y reproduce el razonamiento del alto tribunal.",
+     "enfoque": "Informa del suceso con el dato de las causas en investigación.",
      "noticias": [
       {
-       "titular": "El Supremo ratifica la condena a Luis Rubiales por agresión sexual a Jenni Hermoso por el beso en la final del Mundial",
-       "url": "https://www.elmundo.es/deportes/2026/12/22/6b2a62b921efa0da5d8b45b3.html",
-       "seccion": "Artículos Manuel Marraco"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "El Gordo de Navidad en Aranda de Duero",
-   "resumen": "El primer premio, con el número 11076, ha caído en Aranda de Duero (Burgos), con un reparto de unos 800 millones de euros en la localidad.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Centra la información en el pueblo y en el reparto del premio, con testimonios de vecinos y del sindicato en la fábrica Michelin.",
-     "noticias": [
-      {
-       "titular": "Aranda de Duero y Benavente, los pueblos agraciados por la suerte de la Navidad con 900 millones de euros: “Objetivo cumplido”",
-       "url": "https://elpais.com/loteria-de-navidad/2026-12-22/aranda-de-duero-y-benavente-los-pueblos-agraciados-por-la-suerte-de-la-navidad-con-casi-900-millones-de-euros-objetivo-cumplido.html",
-       "seccion": "Lotería Navidad"
-      },
-      {
-       "titular": "El festival de millones de El Gordo más obrero desborda Aranda de Duero: “¡No me sé ni mi edad!”",
-       "url": "https://elpais.com/loteria-de-navidad/2026-12-22/el-festival-de-millones-de-el-gordo-mas-obrero-desborda-aranda-de-duero-no-me-se-ni-mi-edad.html",
-       "seccion": "Comunidad de Madrid"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Destaca al trabajador de Michelin que vendió el décimo y la cifra de 808 millones.",
-     "noticias": [
-      {
-       "titular": "El Gordo de Navidad, el 11.076, desata la locura en Aranda de Duero: 808 millones de euros",
-       "url": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b227c6b21efa0c6388b45a2.html",
-       "seccion": "Lotería de Navidad"
-      },
-      {
-       "titular": "El calvo de la suerte de Michelin que llevó el Gordo a Aranda de Duero: \"Yo no he hecho nada, el destino ha querido que tocara aquí\"",
-       "url": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2a9f46fc6c83a11b8b458a.html",
-       "seccion": "Lotería de Navidad"
+       "titular": "Mueren los tres tripulantes de un helicóptero de control de aludes estrellado en el Port de la Bonaigua (Lleida)",
+       "url": "https://www.elmundo.es/cataluna/2026/12/23/6b2b9853e9cf4a4a038b45ac.html",
+       "seccion": "Cataluña"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Ofrece un comprobador para consultar si el décimo tiene premio.",
+     "enfoque": "Apunta que la aeronave estaba contratada por un consejo comarcal o institución pública y que los fallecidos serían piloto y dos técnicas.",
      "noticias": [
       {
-       "titular": "Comprueba aquí si tu número tiene premio",
-       "url": "https://www.abc.es/loteria-de-navidad/comprobar-loteria-navidad-2026-numeros-premiados-20261222114432-di.html",
+       "titular": "Mueren los tres ocupantes del helicóptero que se ha estrellado en el Port de la Bonaigua (Lérida)",
+       "url": "https://www.abc.es/espana/cataluna/estrella-helicoptero-control-aludes-port-bonaigua-lerida-20261223104459-nt.html",
        "seccion": ""
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Enfoca el premio desde Aranda y el reparto en Catalunya y otros puntos, con cifras de 802 y 820 millones.",
+     "enfoque": "Sitúa el accidente en la Val d'Aran y da la cifra de un piloto y dos técnicos.",
      "noticias": [
       {
-       "titular": "Aranda del Duero reparte 802 millones del Gordo de Navidad",
-       "url": "https://www.lavanguardia.com/local/castilla-leon/20261222/11715254/aranda-duero-reparte-802-millones-gordo-navidad.html",
-       "seccion": "Castilla y León"
-      },
-      {
-       "titular": "El Gordo de la Lotería de Navidad, el 11076, se queda en Aranda de Duero",
-       "url": "https://www.lavanguardia.com/loterias/20261222/11710865/11076-gordo-loteria-navidad-2026.html",
-       "seccion": "Loterías"
-      },
-      {
-       "titular": "Doble premio en Aranda de Duero por el Gordo: “Coged el 11076, que es mi cumpleaños”",
-       "url": "https://www.lavanguardia.com/loterias/20261222/11714880/doble-premio-aranda-duero-gordo-coged-11076-mi-cumpleanos.html",
-       "seccion": "Loterías"
+       "titular": "Mueren tres personas tras estrellarse un helicóptero de control de aludes en la Val d'Aran",
+       "url": "https://www.lavanguardia.com/local/lleida/20261223/11715501/estrella-helicoptero-control-aludes-val-d-aran.html",
+       "seccion": "Lleida"
       }
      ]
     }
    ]
   },
   {
-   "titulo": "Tercer premio en San Pedro de Latarce y Benavente",
-   "resumen": "El tercer premio, con el número 65539, se ha repartido en la localidad vallisoletana de San Pedro de Latarce a partir de décimos vendidos en Benavente (Zamora).",
+   "titulo": "Absolución de Ignacio González en el caso del golf",
+   "resumen": "La Audiencia Nacional absuelve al expresidente madrileño Ignacio González y a otros cuatro acusados por las adjudicaciones relacionadas con un campo de golf del Canal de Isabel II.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Destaca que dos pueblos de Valladolid y León venden más décimos que habitantes censados.",
-     "noticias": [
-      {
-       "titular": "Dos pueblitos, en Valladolid y en León, venden más décimos del tercer premio que habitantes tienen censados",
-       "url": "https://elpais.com/loteria-de-navidad/2026-12-22/dos-pueblitos-en-valladolid-y-en-leon-venden-mas-decimos-del-tercer-premio-que-habitantes-tienen-censados.html",
-       "seccion": "Lotería Navidad"
-      }
-     ]
+     "enfoque": "No recoge la noticia en su portada.",
+     "noticias": []
     },
     {
      "medio": "elmundo",
-     "enfoque": "Pone el foco en el supermercado de Benavente y el reparto de 22,5 millones en San Pedro de Latarce.",
+     "enfoque": "Detalla los otros absueltos, entre ellos el exdirector gerente de la empresa pública.",
      "noticias": [
       {
-       "titular": "Un supermercado con suerte y mucho tute, el milagro de San Pedro de Latarce con el Tercer premio de la Lotería de Navidad: \"Aquí le ha tocado a todo el mundo\"",
-       "url": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b2ab59b21efa0da568b457c.html",
-       "seccion": "Lotería de Navidad"
+       "titular": "La Audiencia Nacional absuelve a Ignacio González por la adjudicación del campo de golf del Canal de Isabel II",
+       "url": "https://www.elmundo.es/espana/2026/12/23/6b2ba155e4d4d80d288b4590.html",
+       "seccion": "Artículos Silvia Lorenzo"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Cuenta la historia de una vecina y el décimo del tercer premio.",
+     "enfoque": "Precisa que se trata de la primera sentencia y que incluye la gestión de las instalaciones deportivas de 2006.",
      "noticias": [
       {
-       "titular": "Un tercer premio viajero que «llega con un pan debajo del brazo»",
-       "url": "https://www.abc.es/espana/castilla-leon/tercer-premio-viajero-llega-pan-debajo-brazo-20261222174858-nt.html",
+       "titular": "La Audiencia Nacional absuelve a Ignacio González por el campo de golf del Canal de Isabel II",
+       "url": "https://www.abc.es/espana/audiencia-nacional-absuelve-ignacio-gonzalez-campo-golf-20261223113321-nt.html",
        "seccion": ""
       }
      ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "No recoge la noticia en su portada.",
+     "noticias": []
     }
    ]
   }
@@ -261,220 +312,220 @@
   {
    "medio": "elpais",
    "nombre": "El País",
-   "resumen": "Prioriza el nombramiento de la presidencia del Congreso y la investidura, junto con un amplio seguimiento de la Lotería de Navidad y de los premios repartidos por municipios. Incluye también sucesos y noticias internacionales como el cohete Starship o la compra de la sede de la Cruz Roja por Trump.",
+   "resumen": "Prioriza la investidura de Feijóo y el perfil de la nueva Mesa del Congreso, con piezas de análisis sobre la composición de la Cámara. Dedica además varios textos a la figura de Clint Eastwood y a la retirada de RTVE de Eurovisión.",
    "noticias": [
     {
-     "titular": "Cayetana Álvarez de Toledo presidirá el Congreso de los Diputados",
-     "url": "https://elpais.com/espana/2026-12-22/cayetana-alvarez-de-toledo-presidira-el-congreso-de-los-diputados.html",
+     "titular": "Última hora de la actualidad política, en directo | Cayetana Álvarez de Toledo, presidenta del Congreso con el apoyo del PP y Vox: “Esta tiene que ser la legislatura de la regeneración”",
+     "url": "https://elpais.com/espana/2026-12-23/ultima-hora-de-la-actualidad-politica-en-directo.html",
      "seccion": "España",
-     "resumen": "Feijóo ha designado a Cayetana Álvarez de Toledo para presidir el Congreso, y Pedro Rollán continuará en el Senado."
+     "resumen": "Álvarez de Toledo asume la presidencia del Congreso con el apoyo de PP y Vox, y Pepa Millán (Vox) queda como vicepresidenta primera."
     },
     {
-     "titular": "Abascal asegura que “la investidura está hecha”, pero advierte de que puede llegar a la ronda con el Rey sin acuerdo programático",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-22/vox-despeja-la-investidura-de-feijoo-pero-mantiene-la-incognita-sobre-su-entrada-en-el-gobierno.html",
+     "titular": "El PP quiere que la investidura de Feijóo se celebre el 11 y el 12 de enero",
+     "url": "https://elpais.com/espana/2026-12-23/feijoo-da-por-hecho-que-ira-a-la-cumbre-europea-como-presidente-el-21-de-enero.html",
+     "seccion": "España",
+     "resumen": "El PP propone la investidura de Feijóo para el 11 y 12 de enero, y el líder popular prevé acudir como presidente a la cumbre europea el día 21."
+    },
+    {
+     "titular": "Santiago Abascal descarta quedarse fuera del Gobierno si entra su partido",
+     "url": "https://elpais.com/espana/2026-12-23/santiago-abascal-descarta-quedarse-fuera-del-gobierno-si-entra-su-partido.html",
+     "seccion": "España",
+     "resumen": "Abascal asegura que Vox estará en cualquier Gobierno en el que participe el partido, sin precisar si él mismo formará parte."
+    },
+    {
+     "titular": "España en 350 escaños: ¿cuánto se parece el nuevo Congreso al país que representa?",
+     "url": "https://elpais.com/espana/2026-12-23/espana-en-350-escanos-cuanto-se-parece-el-nuevo-congreso-al-pais-que-representa.html",
+     "seccion": "Congreso Diputados",
+     "resumen": "Análisis comparativo del nuevo Congreso con la población española en edad, origen, estudios y vivienda de los diputados."
+    },
+    {
+     "titular": "Asarta, el general en cuya España no caben los independentistas",
+     "url": "https://elpais.com/espana/2026-12-23/asarta-el-general-en-cuya-espana-no-caben-los-independentistas.html",
+     "seccion": "España",
+     "resumen": "El diputado de Vox que presidió la Mesa de edad sitúa la unidad nacional como límite a la pluralidad política."
+    },
+    {
+     "titular": "Muere Clint Eastwood, tipo duro y héroe del cine de Hollywood, a los 96 años",
+     "url": "https://elpais.com/us/entretenimiento/2026-12-23/muere-clint-eastwood-el-heroe-de-hollywood-a-los-96-anos.html",
+     "seccion": "Clint Eastwood",
+     "resumen": "Muere Clint Eastwood a los 96 años en su casa de California por causas naturales."
+    },
+    {
+     "titular": "RTVE ratifica su retirada de Eurovisión 2027",
+     "url": "https://elpais.com/television/2026-12-23/rtve-confirma-de-forma-oficial-su-retirada-de-eurovision-2027.html",
+     "seccion": "Televisión",
+     "resumen": "RTVE confirma que no participará en Eurovisión 2027 por la presencia de Israel, con 10 votos a favor de no acudir y 5 en contra."
+    },
+    {
+     "titular": "21 años, un escaño de Vox por Granada y estudiante de doble grado: así es la diputada más joven de la democracia",
+     "url": "https://elpais.com/espana/2026-12-23/21-anos-un-escano-de-vox-por-granada-y-estudiante-de-doble-grado-asi-es-la-diputada-mas-joven-de-la-democracia.html",
      "seccion": "Elecciones Generales",
-     "resumen": "Abascal confirma el apoyo a la investidura de Feijóo, pero no descarta llegar a la ronda con el Rey sin acuerdo programático, y mantiene la duda sobre la entrada de Vox en el Gobierno."
-    },
-    {
-     "titular": "El Supremo confirma la condena a Luis Rubiales por el beso no consentido a Jenni Hermoso",
-     "url": "https://elpais.com/deportes/2026-12-22/el-supremo-confirma-la-condena-a-luis-rubiales-por-el-beso-no-consentido-a-jenni-hermoso.html",
-     "seccion": "Deportes",
-     "resumen": "El Supremo confirma la condena a Rubiales por el beso no consentido a Jenni Hermoso, al considerar que la mujer no tiene obligación de soportarlo."
-    },
-    {
-     "titular": "El último pelotazo de Donald Trump: compra la sede de la Cruz Roja al Gobierno que preside para su fundación personal",
-     "url": "https://elpais.com/us/2026-12-22/el-ultimo-pelotazo-de-donald-trump-compra-la-sede-de-la-cruz-roja-al-gobierno-que-preside-para-su-fundacion-personal.html",
-     "seccion": "Estados Unidos",
-     "resumen": "Trump compra la sede de la Cruz Roja en Washington para su fundación personal, y la organización pide una reunión tras conocer la operación por los medios."
-    },
-    {
-     "titular": "Starship hace historia: es el primer cohete orbital que regresa entero a la Tierra",
-     "url": "https://elpais.com/ciencia/2026-12-22/regreso-de-la-nave-starship-de-spacex-decimosexto-vuelo-de-prueba-de-elon-musk.html",
-     "seccion": "Starship",
-     "resumen": "SpaceX recupera por primera vez entera la nave Starship tras su vuelo orbital, un hito técnico con su megacohete."
-    },
-    {
-     "titular": "Aranda de Duero y Benavente, los pueblos agraciados por la suerte de la Navidad con 900 millones de euros: “Objetivo cumplido”",
-     "url": "https://elpais.com/loteria-de-navidad/2026-12-22/aranda-de-duero-y-benavente-los-pueblos-agraciados-por-la-suerte-de-la-navidad-con-casi-900-millones-de-euros-objetivo-cumplido.html",
-     "seccion": "Lotería Navidad",
-     "resumen": "El Gordo de Navidad reparte 900 millones de euros y ha caído en Aranda de Duero y Benavente, donde se vendieron casi todas las series del primer y tercer premio."
-    },
-    {
-     "titular": "Un terremoto de 4,7 con epicentro en el oeste granadino se deja sentir en buena parte de Andalucía oriental",
-     "url": "https://elpais.com/sociedad/2026-12-22/un-terremoto-de-45-sacude-gran-parte-de-la-provincia-de-granada.html",
-     "seccion": "Sociedad",
-     "resumen": "Un terremoto de magnitud 4,7 en el oeste de Granada se deja sentir en Andalucía oriental sin daños reportados, y la Junta activa el plan de preemergencia."
-    },
-    {
-     "titular": "Los que nos dejaron este año: iconos de la música y el cine, artistas, periodistas, políticos y la inolvidable Maricarmen",
-     "url": "https://elpais.com/gente/2026-12-22/los-que-nos-dejaron-este-ano-iconos-de-la-musica-y-el-cine-artistas-periodistas-politicos-y-la-inolvidable-maricarmen.html",
-     "seccion": "Gente",
-     "resumen": "Repaso de personalidades fallecidas en 2026, entre ellas Pasqual Maragall y Michael Caine."
+     "resumen": "La diputada más joven de la democracia, de 21 años, ocupa un escaño de Vox por Granada."
     }
    ]
   },
   {
    "medio": "elmundo",
    "nombre": "El Mundo",
-   "resumen": "Abre con la Lotería de Navidad y el reparto de El Gordo en Aranda de Duero, a la vez que da peso a la política nacional con el nombramiento de Cayetana Álvarez de Toledo. Mantiene la atención en la política exterior hacia Israel y Marruecos y en los tribunales.",
+   "resumen": "Pone el foco en la Mesa del Congreso y en el acuerdo entre PP y Vox, con una lectura política de la nueva etapa. Incluye también asuntos judiciales como el choque entre la Fiscalía Anticorrupción y el juez del caso Zapatero.",
    "noticias": [
     {
-     "titular": "El Gordo de Navidad, el 11.076, desata la locura en Aranda de Duero: 808 millones de euros",
-     "url": "https://www.elmundo.es/loterias/loteria-de-navidad/2026/12/22/6b227c6b21efa0c6388b45a2.html",
-     "seccion": "Lotería de Navidad",
-     "resumen": "El 11.076 reparte 808 millones de euros, con el primer premio en Aranda de Duero y un ganador de Cádiz entre los beneficiarios."
+     "titular": "Feijóo y Abascal sellan su hermandad en la Mesa del Congreso con Álvarez de Toledo presidenta y Pepa Millán de número dos",
+     "url": "https://www.elmundo.es/espana/2026/12/23/6b2b8e5de4d4d8376b8b45ae.html",
+     "seccion": "Artículos Marisa Cruz",
+     "resumen": "Feijóo y Abascal pactan la Mesa del Congreso, con Álvarez de Toledo como presidenta y Pepa Millán como vicepresidenta segunda o número dos."
     },
     {
-     "titular": "Cayetana Álvarez de Toledo será la nueva presidenta del Congreso y Pedro Rollán repetirá en el Senado",
-     "url": "https://www.elmundo.es/espana/2026/12/22/6b2a64b021efa0b8098b4573.html",
-     "seccion": "España",
-     "resumen": "Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán repetirá en el Senado, según la portada, con Feijóo buscando eliminar los pinganillos."
+     "titular": "Abascal aleja la idea de que su partido entre en el Gobierno sin él si hay coalición: \"Donde esté Vox, estaré yo\"",
+     "url": "https://www.elmundo.es/espana/2026/12/23/6b2b9c0be85ece8b1a8b456e.html",
+     "seccion": "Vox",
+     "resumen": "Los dos partidos de la derecha llegan a la primera fecha clave sin pacto cerrado y sin aclarar si Vox entrará en el Gobierno."
     },
     {
-     "titular": "El Supremo ratifica la condena a Luis Rubiales por agresión sexual a Jenni Hermoso por el beso en la final del Mundial",
-     "url": "https://www.elmundo.es/deportes/2026/12/22/6b2a62b921efa0da5d8b45b3.html",
-     "seccion": "Artículos Manuel Marraco",
-     "resumen": "El Supremo ratifica la condena a Rubiales por agresión sexual a Jenni Hermoso en el beso de la final del Mundial."
+     "titular": "Guerra abierta entre la Fiscalía Anticorrupción y el juez Calama: el Ministerio Público solicita que éste deje de instruir el 'caso Zapatero'",
+     "url": "https://www.elmundo.es/espana/2026/12/23/6b2bb4f8e9cf4a507c8b4575.html",
+     "seccion": "Artículos Ángela Martialay",
+     "resumen": "La Fiscalía Anticorrupción pide al juez Calama que deje de instruir el caso Zapatero, tras choques continuos entre ambos."
     },
     {
-     "titular": "El Constitucional suspende la \"prioridad nacional\" en vivienda y ayudas públicas que pactó el PP valenciano con Vox",
-     "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/22/6b2a6af1fdddff1f278b457c.html",
-     "seccion": "Comunidad Valenciana",
-     "resumen": "El Constitucional suspende la prioridad nacional en vivienda y ayudas que el PP valenciano pactó con Vox, tras admitir el recurso del Gobierno."
+     "titular": "Un vocal del CGPJ denuncia injerencias políticas en el sector progresista para bloquear los nombramientos del Supremo: \"Ningún ministro puede dirigir la actuación de los vocales\"",
+     "url": "https://www.elmundo.es/espana/2026/12/23/6b2ba5cee4d4d8403b8b456d.html",
+     "seccion": "Consejo General del Poder Judicial",
+     "resumen": "Un vocal conservador del CGPJ denuncia injerencias políticas para bloquear los nombramientos del Supremo."
     },
     {
-     "titular": "\"España no puede mantener una confrontación permanente con Marruecos\": por qué el próximo Gobierno tendrá poco margen para romper con Rabat",
-     "url": "https://www.elmundo.es/internacional/2026/12/22/6b295ad6e4d4d88e108b459c.html",
-     "seccion": "Marruecos",
-     "resumen": "Análisis sobre el margen limitado del próximo Gobierno para endurecer su relación con Marruecos pese a la campaña y las presiones de Vox."
+     "titular": "La mano dura, con acento de seda, que llega con Cayetana: adiós a los pinganillos y límites a los 'juramentos imaginativos'",
+     "url": "https://www.elmundo.es/espana/2026/12/22/6b2ac936e85ececc678b458f.html",
+     "seccion": "Congreso de los Diputados",
+     "resumen": "Álvarez de Toledo plantea eliminar los pinganillos y limitar los juramentos en el Congreso."
     },
     {
-     "titular": "Guerra de versiones en Israel sobre un ataque contra Irán que finalmente no sucedió",
-     "url": "https://www.elmundo.es/internacional/2026/12/22/6b2ab616e85ece55538b458d.html",
-     "seccion": "Israel",
-     "resumen": "Netanyahu y Eisenkot se acusan mutuamente sobre un ataque a Irán que finalmente no se produjo."
+     "titular": "Las coartadas de Mar se desvanecen 15 meses después de la muerte a golpes de su marido ganadero: la Guardia Civil sospecha que quería cobrar la herencia",
+     "url": "https://www.elmundo.es/espana/2026/12/22/6b2ac9b8e85eceb27f8b45aa.html",
+     "seccion": "NLPremium",
+     "resumen": "La Guardia Civil investiga la muerte de un ganadero a golpes y la magistrada encarcela a su mujer y a la hermana de ella."
     },
     {
-     "titular": "Duras condenas a los médicos que cuidaron de forma deficiente a Maradona en las semanas previas a su muerte",
-     "url": "https://www.elmundo.es/deportes/2026/12/22/6b2a9bb9e85eced07a8b4581.html",
-     "seccion": "Diego Maradona",
-     "resumen": "Seis médicos condenados a penas de cárcel por la atención deficiente a Maradona antes de su muerte, aunque no entrarán en prisión de inmediato."
+     "titular": "La Audiencia Nacional absuelve a Ignacio González por la adjudicación del campo de golf del Canal de Isabel II",
+     "url": "https://www.elmundo.es/espana/2026/12/23/6b2ba155e4d4d80d288b4590.html",
+     "seccion": "Artículos Silvia Lorenzo",
+     "resumen": "La Audiencia Nacional absuelve a Ignacio González y a otros cuatro acusados por el campo de golf del Canal de Isabel II."
     },
     {
-     "titular": "El 'caso Pelicot' británico expone la proliferación de los abusos sexuales con \"sumisión química\"",
-     "url": "https://www.elmundo.es/internacional/2026/12/21/6b2982d3e9cf4ac7418b4599.html",
-     "seccion": "Reino Unido",
-     "resumen": "Un caso en Reino Unido de sumisión química y abusos cometidos por el marido de la víctima, que captó a otros hombres por internet."
+     "titular": "Mueren los tres tripulantes de un helicóptero de control de aludes estrellado en el Port de la Bonaigua (Lleida)",
+     "url": "https://www.elmundo.es/cataluna/2026/12/23/6b2b9853e9cf4a4a038b45ac.html",
+     "seccion": "Cataluña",
+     "resumen": "Mueren los tres tripulantes de un helicóptero de control de aludes estrellado en el Port de la Bonaigua."
     }
    ]
   },
   {
    "medio": "abc",
    "nombre": "ABC",
-   "resumen": "Combina la política nacional, con la presidencia del Congreso y la investidura, con noticias internacionales sobre Israel y Trump y con un fuerte peso de la Lotería. Añade asuntos judiciales y de corrupción en Aragón, además de contenidos de recetas navideñas.",
+   "resumen": "Combina la política nacional con asuntos económicos y judiciales, como la Airef sobre la deuda y el caso Forestalia en Aragón. Dedica espacio a la muerte de Clint Eastwood y a contenidos de servicio y finanzas personales.",
    "noticias": [
     {
-     "titular": "Eisenkot visita por primera vez a Trump para mantener la alianza entre EE.UU. e Israel",
-     "url": "https://www.abc.es/internacional/eisenkot-reune-trump-20261222205650-nt.html",
+     "titular": "Abascal mantiene la incógnita del Gobierno a pesar de garantizar la investidura de Feijóo",
+     "url": "https://www.abc.es/espana/abascal-dilata-tiempos-acuerdo-llama-calma-feijoo-20261223013218-nt.html",
      "seccion": "",
-     "resumen": "Eisenkot viaja a Florida para reunirse con Trump en Mar-a-Lago, en su primera visita como primer ministro israelí."
+     "resumen": "Abascal confirma que Vox votará la investidura de Feijóo, pero no aclara si su partido entrará en el Gobierno."
     },
     {
-     "titular": "SpaceX hace historia y recupera entero su cohete orbital Starship por primera vez",
-     "url": "https://www.abc.es/ciencia/spacex-intenta-atrapar-vuelo-nave-starship-doblete-20261222163238-nt.html",
+     "titular": "Tomás Gómez, sobre Cayetana Álvarez de Toledo: «Es una jugada maestra, tiene pensamiento crítico»",
+     "url": "https://www.abc.es/play/television/noticias/tomas-gomez-exsecretario-general-psoe-madrid-sobre-20261223130353-nt.html",
      "seccion": "",
-     "resumen": "SpaceX logra recuperar el propulsor y la nave Starship con los brazos de la torre de lanzamiento en Texas."
+     "resumen": "Un dirigente socialista valora la jugada de Álvarez de Toledo y la presidencia del Congreso como un movimiento de peso político."
     },
     {
-     "titular": "Comprueba aquí si tu número tiene premio",
-     "url": "https://www.abc.es/loteria-de-navidad/comprobar-loteria-navidad-2026-numeros-premiados-20261222114432-di.html",
+     "titular": "La Airef avisa: la rebaja de la deuda perderá fuelle por la moderación del crecimiento y los interés más caros",
+     "url": "https://www.abc.es/economia/airef-avisa-rebaja-deuda-perdera-fuelle-moderacion-20261223124711-nt.html",
      "seccion": "",
-     "resumen": "Comprobador de la Lotería de Navidad con los premios principales, entre ellos el Gordo 11076."
+     "resumen": "La Airef prevé que la reducción de la deuda pública pierda ritmo por el menor crecimiento nominal y el encarecimiento de la financiación."
     },
     {
-     "titular": "Libertad y orden de alejamiento de 100 metros para el joven que agredió a Mazón",
-     "url": "https://www.abc.es/espana/comunidad-valenciana/juez-joven-agredio-carlos-mazon-20261222123759-nt.html",
+     "titular": "El Gobierno de Aragón destituye al director del Inaga, salpicado por el caso Forestalia",
+     "url": "https://www.abc.es/espana/aragon/medio-ambiente-vox-estudia-tomar-medidas-director-20261223111237-nt.html",
      "seccion": "",
-     "resumen": "Un joven de 22 años que agredió a Mazón queda en libertad con orden de alejamiento de 100 metros."
+     "resumen": "El Gobierno de Aragón destituye al director del Inaga, salpicado por el caso Forestalia sobre renovables."
     },
     {
-     "titular": "Cayetana Álvarez de Toledo presidirá el Congreso y Rollán, el Senado",
-     "url": "https://www.abc.es/espana/cayetana-alvarez-toledo-presidira-congreso-diputados-20261222130208-nt.html",
+     "titular": "Un vocal del CGPJ urge al nuevo Congreso a que cambie la ley para evitar el bloqueo en los nombramientos",
+     "url": "https://www.abc.es/espana/vocal-cgpj-urge-nuevo-congreso-cambie-ley-20261223122154-nt.html",
      "seccion": "",
-     "resumen": "Cayetana Álvarez de Toledo será presidenta del Congreso, en lugar de Cuca Gamarra, y Rollán seguirá en el Senado."
+     "resumen": "El vocal conservador del CGPJ José Antonio Montero pide al nuevo Congreso reformar la ley para evitar bloqueos en los nombramientos."
     },
     {
-     "titular": "Vox asegura la investidura de Feijóo, pero avisa que podría llegar sin pacto para el Gobierno",
-     "url": "https://www.abc.es/espana/vox-asegura-investidura-feijoo-20261222125723-nt.html",
+     "titular": "La Audiencia Nacional absuelve a Ignacio González por el campo de golf del Canal de Isabel II",
+     "url": "https://www.abc.es/espana/audiencia-nacional-absuelve-ignacio-gonzalez-campo-golf-20261223113321-nt.html",
      "seccion": "",
-     "resumen": "Vox apoyará la investidura de Feijóo, aunque podría producirse sin un acuerdo de gobierno cerrado."
+     "resumen": "La Audiencia Nacional absuelve al expresidente madrileño Ignacio González por las adjudicaciones del campo de golf y la gestión de instalaciones deportivas del Canal."
     },
     {
-     "titular": "La Guardia Civil revela mensajes del dueño de Forestalia con el actual director del Inaga: «Contigo al fin del mundo»",
-     "url": "https://www.abc.es/espana/aragon/volcado-whatsapp-samper-revela-fluida-relacion-dga-20261222190807-nt.html",
+     "titular": "El etarra que se declaró en huelga de hambre para que la Audiencia Nacional liquide su condena pone fin al ayuno",
+     "url": "https://www.abc.es/espana/pais-vasco/etarra-declaro-huelga-hambre-audiencia-nacional-liquide-20261223114609-nt.html",
      "seccion": "",
-     "resumen": "Mensajes atribuidos al dueño de Forestalia con el director del Inaga, en el marco de la investigación sobre renovables en Aragón."
+     "resumen": "Un preso de ETA pone fin a su huelga de hambre tras 11 días de protesta para que se liquide su condena."
     },
     {
-     "titular": "La Abogacía del Estado rechaza la elección de la rectora de la UIMP y queda en manos del próximo Gobierno",
-     "url": "https://www.abc.es/sociedad/abogacia-estado-rechaza-eleccion-rectora-uimp-mariola-20261222111408-nt.html",
+     "titular": "RTVE vuelve a plantar a Eurovisión por la participación de Israel y no irá al festival",
+     "url": "https://www.abc.es/play/television/eurovision/rtve-vuelve-plantar-eurovision-participacion-israel-ira-20261223111806-nt.html",
      "seccion": "",
-     "resumen": "La Abogacía del Estado considera que un Gobierno en funciones no puede aprobar el nombramiento de la rectora de la UIMP, que queda sin efecto."
+     "resumen": "RTVE vuelve a no acudir a Eurovisión por la participación de Israel, según ha decidido su consejo de administración."
     }
    ]
   },
   {
    "medio": "lavanguardia",
    "nombre": "La Vanguardia",
-   "resumen": "Prioriza la Lotería de Navidad con un enfoque en Catalunya y en los premios repartidos fuera de Castilla y León, además de la presidencia del Congreso y la reacción de la oposición. Incluye la investidura de Feijóo y el papel de Vox.",
+   "resumen": "Abre con la sesión constitutiva de las Cortes y la elección de Álvarez de Toledo, y destaca el fin de los gobiernos progresistas. Reserva un bloque amplio a la figura de Clint Eastwood y a la política internacional, con la guerra de Ucrania y el conflicto en Líbano.",
    "noticias": [
     {
-     "titular": "Aranda del Duero reparte 802 millones del Gordo de Navidad",
-     "url": "https://www.lavanguardia.com/local/castilla-leon/20261222/11715254/aranda-duero-reparte-802-millones-gordo-navidad.html",
-     "seccion": "Castilla y León",
-     "resumen": "Aranda del Duero reparte 802 millones del Gordo, y el segundo premio deja 15 millones en Catalunya."
-    },
-    {
-     "titular": "Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán estará al frente del Senado",
-     "url": "https://www.lavanguardia.com/politica/20261222/11714868/alvarez-toledo-presidira-congreso-rollan-senado.html",
+     "titular": "Sesión constitutiva de las Cortes: los diputados juran o prometen su cargo",
+     "url": "https://www.lavanguardia.com/politica/20261223/11715406/constitucion-cortes-generales-presidencia-congreso-ultima-hora-hoy-en-directo.html",
      "seccion": "Política",
-     "resumen": "Cayetana Álvarez de Toledo presidirá el Congreso y Pedro Rollán el Senado, con PP y Vox con mayoría en las dos cámaras y control de las mesas."
+     "resumen": "Sigue la sesión constitutiva de las Cortes, con el juramento o promesa de los diputados y la formación de la Mesa del Congreso."
     },
     {
-     "titular": "El PSOE recibe de uñas a Álvarez de Toledo como presidenta del Congreso: “Ni moderación, ni concordia”",
-     "url": "https://www.lavanguardia.com/politica/20261222/11714981/psoe-recibe-unas-alvarez-toledo-presidenta-congreso-moderacion-concordia.html",
+     "titular": "Cayetana Álvarez de Toledo, elegida nueva presidenta del Congreso",
+     "url": "https://www.lavanguardia.com/politica/20261223/11715518/cayetana-alvarez-toledo-elegida-nueva-presidenta-congreso.html",
      "seccion": "Política",
-     "resumen": "El PSOE critica el nombramiento de Álvarez de Toledo y el Frente Amplio alerta sobre la pluralidad lingüística."
+     "resumen": "Álvarez de Toledo es elegida presidenta del Congreso por el acuerdo entre PP y Vox, que cierra ocho años y medio de gobiernos progresistas."
     },
     {
-     "titular": "Armengol inyecta ánimo al PSOE para la travesía del desierto: “Ante la adversidad, tendremos más garra”",
-     "url": "https://www.lavanguardia.com/politica/20261222/11715231/armengol-inyecta-animo-psoe-travesia-desierto-adversidad-tendremos-mas-garra.html",
+     "titular": "¿Se pueden eliminar los “pinganillos” del Congreso?",
+     "url": "https://www.lavanguardia.com/politica/20261223/11715442/eliminar-pinganillos-congreso.html",
      "seccion": "Política",
-     "resumen": "Armengol, presidenta saliente del Congreso, critica a su sucesora por representar al sector más radical del PP."
+     "resumen": "PP y Vox se comprometen a reformar el reglamento para revertir la norma que permitió el uso de lenguas cooficiales en el Congreso."
     },
     {
-     "titular": "Abascal garantiza la investidura de Feijóo e insiste en el acuerdo programático",
-     "url": "https://www.lavanguardia.com/politica/20261222/11714995/abascal-garantiza-investidura-feijoo-e-insiste-acuerdo-programatico.html",
+     "titular": "Del “bajo la mirada de Isabel y Fernando” a una camiseta independentista en la sesión constitutiva",
+     "url": "https://www.lavanguardia.com/politica/20261223/11715543/mirada-isabel-fernando-presidente-mesa-edad-camiseta-indepe-secretario-segundo.html",
      "seccion": "Política",
-     "resumen": "Abascal garantiza la investidura de Feijóo, insiste en el acuerdo programático y aplaza la decisión sobre entrar en el Gobierno."
+     "resumen": "En la sesión constitutiva, el diputado de Vox Asarta subraya la unidad de España y un diputado de ERC acude con una camiseta independentista."
     },
     {
-     "titular": "El Gordo de la Lotería de Navidad, el 11076, se queda en Aranda de Duero",
-     "url": "https://www.lavanguardia.com/loterias/20261222/11710865/11076-gordo-loteria-navidad-2026.html",
-     "seccion": "Loterías",
-     "resumen": "El Gordo 11076 se queda en Aranda de Duero, con 400.000 euros por décimo y hasta 820 millones de reparto."
+     "titular": "Muere Clint Eastwood, leyenda del cine, a los 96 años",
+     "url": "https://www.lavanguardia.com/cultura/20261223/11715390/muere-clint-eastwood-leyenda-cine-96-anos.html",
+     "seccion": "Cultura",
+     "resumen": "Muere Clint Eastwood a los 96 años en su rancho de Carmel, California."
     },
     {
-     "titular": "83256 y 63042, los cuartos premios muy repartidos de la Lotería de Navidad 2026",
-     "url": "https://www.lavanguardia.com/loterias/20261222/11710916/83256-primer-cuarto-premio-loteria-navidad-2026.html",
-     "seccion": "Loterías",
-     "resumen": "Los cuartos premios 83256 y 63042 tocan en Madrid, Murcia, Comunidad Valenciana y Cantabria."
+     "titular": "FP-7, el misil balístico fabricado por Ucrania que puede alterar el equilibrio de la guerra",
+     "url": "https://www.lavanguardia.com/internacional/20261223/11715085/fp-7-misil-balistico-fabricado-ucrania-alterar-equilibrio-guerra.html",
+     "seccion": "Internacional",
+     "resumen": "Zelenski anuncia el primer ataque exitoso con el misil balístico FP-7 de fabricación ucraniana contra un objetivo ruso."
     },
     {
-     "titular": "Ripollet, Granollers, Montcada, Baza y Cuenca copan los quintos premios de la Lotería de Navidad 2026",
-     "url": "https://www.lavanguardia.com/loterias/20261222/11710181/46081-primero-quintos-premios-loteria-navidad-2026.html",
-     "seccion": "Loterías",
-     "resumen": "Los quintos premios se reparten entre Ripollet, Granollers, Montcada, Baza y Cuenca."
+     "titular": "El pulso entre Hizbulah y el gobierno libanés incendia Beirut a dos días de la Navidad",
+     "url": "https://www.lavanguardia.com/internacional/20261223/11715623/pulso-hizbulah-gobierno-libanes-incendia-beirut-dos-dias-navidad.html",
+     "seccion": "Internacional",
+     "resumen": "Hizbulah mantiene la presión sobre el Gobierno libanés por la requisa de un cargamento de armas, con enfrentamientos en Beirut."
+    },
+    {
+     "titular": "Mueren tres personas tras estrellarse un helicóptero de control de aludes en la Val d'Aran",
+     "url": "https://www.lavanguardia.com/local/lleida/20261223/11715501/estrella-helicoptero-control-aludes-val-d-aran.html",
+     "seccion": "Lleida",
+     "resumen": "Mueren un piloto y dos técnicos tras estrellarse un helicóptero de control de aludes en la Val d'Aran."
     }
    ]
   }
