@@ -1,74 +1,64 @@
 {
- "fecha": "2026-12-23",
+ "fecha": "2026-12-24",
  "franja": "tarde",
- "generada": "2026-12-23T22:40+01:00",
+ "generada": "2026-12-24T13:52+01:00",
  "con_ia": true,
- "resumen_dia": "La legislatura arranca con la constitución de las Cortes, donde Cayetana Álvarez de Toledo (PP) es elegida presidenta del Congreso con apoyo de PP y Vox. Su primera decisión fue cesar al letrado mayor, y la Mesa propone recortar a la mitad la asignación de los grupos, lo que la oposición critica. Las lenguas cooficiales en el Congreso generan el principal choque político del día. Además, el Rey convoca la ronda de consultas para el 28 y 29 de diciembre, y se conoce la muerte de Clint Eastwood a los 96 años.",
+ "resumen_dia": "El debate sobre el uso de las lenguas cooficiales en el Congreso domina la jornada tras la sesión constitutiva de las Cortes, con el PSOE estudiando recurrir al Tribunal Constitucional. Cayetana Álvarez de Toledo, nueva presidenta del Congreso, anuncia una reforma del reglamento y la reducción de asignaciones a los grupos, mientras PP y Vox negocian una posible investidura hacia el 11 de enero. El Rey iniciará las consultas los días 28 y 29 de diciembre. En el ámbito internacional, Rusia y Ucrania discrepan sobre el cumplimiento de la tregua navideña y la UE pide extenderla.",
  "temas_comunes": [
   {
-   "titulo": "Álvarez de Toledo, presidenta del Congreso",
-   "resumen": "Cayetana Álvarez de Toledo es elegida presidenta del Congreso por mayoría absoluta y anuncia una reforma del reglamento bajo el lema de la regeneración.",
+   "titulo": "Lenguas cooficiales y reglamento del Congreso",
+   "resumen": "PP y Vox impulsan limitar el uso de las lenguas cooficiales en el Congreso, lo que lleva al PSOE a estudiar acudir al Constitucional. La presidenta del Congreso anuncia además una reforma del reglamento.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Subraya el anuncio de reforma para 'regenerar' la Cámara y que Feijóo no lo habló con sus diputados.",
+     "enfoque": "Subraya la sintonía PP-Vox y el cambio de postura de Feijóo respecto al 'bilingüismo cordial' de 2022.",
      "noticias": [
       {
-       "titular": "Álvarez de Toledo se estrena como presidenta del Congreso anunciando una reforma para “regenerar” la Cámara baja",
-       "url": "https://elpais.com/espana/2026-12-23/alvarez-de-toledo-se-estrena-como-presidenta-del-congreso-anunciando-una-reforma-para-regenerar-la-camara-baja.html",
-       "seccion": "Cayetana Álvarez de Toledo"
+       "titular": "PP y Vox abren su primer frente en el Congreso: el uso de las lenguas cooficiales",
+       "url": "https://elpais.com/espana/2026-12-24/pp-y-vox-abren-su-primer-frente-en-el-congreso-el-uso-de-las-lenguas-cooficiales.html",
+       "seccion": "España"
       },
       {
-       "titular": "¡Viva España, viva la belleza y viva el amor!",
-       "url": "https://elpais.com/espana/2026-12-23/viva-espana-viva-la-belleza-y-viva-el-amor.html",
+       "titular": "El PSOE estudiará acudir al Tribunal Constitucional si el Congreso prohíbe el uso de las lenguas cooficiales",
+       "url": "https://elpais.com/espana/2026-12-24/el-psoe-estudiara-acudir-al-tribunal-constitucional-si-el-congreso-prohibe-el-uso-de-las-lenguas-cooficiales.html",
        "seccion": "España"
+      },
+      {
+       "titular": "Defender el plurilingüismo, defender España",
+       "url": "https://elpais.com/opinion/2026-12-23/defender-el-plurilinguismo-defender-espana.html",
+       "seccion": "Opinión"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Destaca la promesa de una presidencia 'de todos' y el papel de la Cámara como contrapeso.",
+     "enfoque": "Recoge la posible vía del PSOE ante el Constitucional y la crítica a Álvarez de Toledo por reducir asignaciones.",
      "noticias": [
       {
-       "titular": "Álvarez de Toledo anuncia una ambiciosa reforma del Reglamento en su estreno como presidenta y marca ya el cambio: \"Este Congreso tiene que ser contrapeso\"",
-       "url": "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html",
+       "titular": "El PSOE estudiará acudir al Tribunal Constitucional si se prohíben las lenguas cooficiales en el Congreso",
+       "url": "https://www.elmundo.es/espana/2026/12/24/6b2cee01fdddff941d8b457f.html",
        "seccion": "España"
-      },
-      {
-       "titular": "Congreso, día uno",
-       "url": "https://www.elmundo.es/espana/2026/12/23/6b2bba9cfc6c83126d8b45cd.html",
-       "seccion": "Artículos David Mejía"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Pone el foco en su discurso tras el acatamiento y en su emoción al llegar a Zarzuela.",
+     "enfoque": "Refleja la reacción del PSOE al plan de eliminar los pinganillos y reducir la asignación de los grupos.",
      "noticias": [
       {
-       "titular": "Álvarez de Toledo enmienda a Armengol, promete derribar muros y un Congreso independiente",
-       "url": "https://www.abc.es/espana/alvarez-toledo-enmienda-armengol-promete-derribar-muros-20261223135859-nt.html",
-       "seccion": ""
-      },
-      {
-       "titular": "La nueva presidenta del Congreso, «muy emocionada» a su llegada a Zarzuela",
-       "url": "https://www.abc.es/espana/alvarez-toledo-emocionada-llegada-zarzuela-20261223173133-nt.html",
+       "titular": "El PSOE ya estudia recurrir al Constitucional si Álvarez de Toledo elimina los 'pinganillos' del Congreso",
+       "url": "https://www.abc.es/espana/psoe-estudia-recurrir-constitucional-alvarez-toledo-elimina-20261224104347-nt.html",
        "seccion": ""
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Enfatiza la reivindicación del español y la necesidad de neutralidad institucional de su nuevo cargo.",
+     "enfoque": "Enmarca el asunto en la reforma del reglamento anunciada por la presidenta del Congreso.",
      "noticias": [
       {
-       "titular": "Álvarez de Toledo reivindica el uso del español y promete reformar el reglamento del Congreso",
-       "url": "https://www.lavanguardia.com/politica/20261223/11715763/cayetana-alvarez-toledo-promete-regeneracion-reforma-reglamento-congreso.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "Cayetana Álvarez de Toledo no necesita pinganillo",
-       "url": "https://www.lavanguardia.com/politica/20261223/11715708/cayetana-alvarez-toledo-necesita-pinganillo.html",
+       "titular": "El PSOE estudiará recurrir al TC si se eliminan las lenguas cooficiales del Congreso",
+       "url": "https://www.lavanguardia.com/politica/20261224/11716317/psoe-estudia-recurrir-tc-eliminan-lenguas-cooficiales-congreso.html",
        "seccion": "Política"
       },
       {
@@ -81,244 +71,136 @@
    ]
   },
   {
-   "titulo": "Lenguas cooficiales en el Congreso",
-   "resumen": "La presidenta anuncia cambios sobre el uso de las lenguas cooficiales, lo que provoca críticas de PSOE y las izquierdas, que hablan de retroceso de derechos.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Recoge la reacción del PSOE y las izquierdas, que hablan de 'mal vamos' y muestran unidad.",
-     "noticias": [
-      {
-       "titular": "El PSOE y las izquierdas cargan contra la prohibición de las lenguas cooficiales en el Congreso: “Mal vamos”",
-       "url": "https://elpais.com/espana/2026-12-23/el-psoe-y-las-izquierdas-cargan-contra-la-prohibicion-de-las-lenguas-cooficiales-en-el-congreso-mal-vamos.html",
-       "seccion": "Elecciones Generales"
-      },
-      {
-       "titular": "Defender el plurilingüismo, defender España",
-       "url": "https://elpais.com/opinion/2026-12-23/defender-el-plurilinguismo-defender-espana.html",
-       "seccion": "Opinión"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Apenas lo menciona en sus titulares principales.",
-     "noticias": [
-      {
-       "titular": "Álvarez de Toledo anuncia una ambiciosa reforma del Reglamento en su estreno como presidenta y marca ya el cambio: \"Este Congreso tiene que ser contrapeso\"",
-       "url": "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html",
-       "seccion": "España"
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Sitúa la respuesta de Armengol, que defiende el derecho lingüístico de los diputados, y las tomas de posesión en lenguas propias.",
-     "noticias": [
-      {
-       "titular": "Armengol replica a Álvarez de Toledo: “Si la primera promesa es quitar derechos, mal vamos”",
-       "url": "https://www.lavanguardia.com/politica/20261223/11715819/armengol-replica-alvarez-toledo-primera-promesa-quitar-derechos-mal.html",
-       "seccion": "Política"
-      },
-      {
-       "titular": "Álvarez de Toledo se ciñe al TC y los diputados toman posesión en sus lenguas y con proclamas",
-       "url": "https://www.lavanguardia.com/politica/20261223/11715834/alvarez-toledo-cine-tc-diputados-toman-posesion-lenguas-proclamas.html",
-       "seccion": "Política"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Mesa del Congreso: cese del letrado y recorte a grupos",
-   "resumen": "La Mesa cesa al letrado mayor y plantea reducir a la mitad la subvención fija por grupo parlamentario, con PP y Vox en mayoría.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Destaca el cese del letrado y la supresión de la figura del coordinador del Grupo Mixto.",
-     "noticias": [
-      {
-       "titular": "La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario",
-       "url": "https://elpais.com/espana/2026-12-23/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario.html",
-       "seccion": "España"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Recoge la denuncia de la oposición sobre el 'asfixiar' a las minorías y el impacto en grupos pequeños.",
-     "noticias": [
-      {
-       "titular": "Álvarez de Toledo destituye de manera fulminante al letrado mayor del Congreso",
-       "url": "https://www.elmundo.es/espana/2026/12/23/6b2bec5bfc6c834a598b4579.html",
-       "seccion": "España"
-      },
-      {
-       "titular": "PP y Vox plantean recortar a la mitad la subvención fija a los grupos y la oposición denuncia un intento de \"asfixiar\" a las minorías",
-       "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0851e4d4d8f5718b456f.html",
-       "seccion": "Artículos Álvaro Carvajal"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Vincula el cese al letrado con la ley de amnistía y la etapa de Armengol.",
-     "noticias": [
-      {
-       "titular": "La Mesa del Congreso cesa al letrado mayor que nombró Armengol y allanó la ley de amnistía",
-       "url": "https://www.abc.es/espana/mesa-congreso-cesa-letrado-mayor-nombro-armengol-20261223163914-nt.html",
-       "seccion": ""
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Subraya que los pinganillos quedan fuera de la primera reunión de la Mesa.",
-     "noticias": [
-      {
-       "titular": "La primera reunión de la Mesa del Congreso aborda un recorte de subvenciones a los grupos y cesa al letrado mayor",
-       "url": "https://www.lavanguardia.com/politica/20261223/11715922/primera-reunion-mesa-congreso-aborda-recorte-subvenciones-politicas-cesa-letrado-mayor.html",
-       "seccion": "Política"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Muerte de Clint Eastwood",
-   "resumen": "El actor y director estadounidense muere a los 96 años en su casa de California por causas naturales.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Combina la noticia con repaso de su filmografía y testimonios de un productor español.",
-     "noticias": [
-      {
-       "titular": "Muere Clint Eastwood, tipo duro y héroe del cine de Hollywood, a los 96 años",
-       "url": "https://elpais.com/us/entretenimiento/2026-12-23/muere-clint-eastwood-el-heroe-de-hollywood-a-los-96-anos.html",
-       "seccion": "Clint Eastwood"
-      },
-      {
-       "titular": "Quince grandes películas de Clint Eastwood y dónde verlas",
-       "url": "https://elpais.com/cultura/cine/2026-12-23/quince-grandes-peliculas-de-clint-eastwood-y-donde-verlas.html",
-       "seccion": "Cultura"
-      },
-      {
-       "titular": "Con Clint Eastwood y un puñado de pesetas por Madrid",
-       "url": "https://elpais.com/cultura/2026-12-23/con-clint-eastwood-y-un-punado-de-pesetas-por-madrid.html",
-       "seccion": "Cultura"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Lo presenta como el último gran clásico del cine americano y valora su huella en la cultura del país.",
-     "noticias": [
-      {
-       "titular": "Muere a los 96 años Clint Eastwood, el último gran clásico del cine americano",
-       "url": "https://www.elmundo.es/cultura/cine/2026/12/23/6b2b2b4ffc6c83125a8b4582.html",
-       "seccion": "cine"
-      },
-      {
-       "titular": "Clint Eastwood, el director que nos enseñó las heridas humanas",
-       "url": "https://www.elmundo.es/cultura/2026/12/23/6b2beecbe85ece930c8b45ac.html",
-       "seccion": "Clint Eastwood"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Ofrece un texto de opinión sobre su figura y su obra como director.",
-     "noticias": [
-      {
-       "titular": "La silla vacía de Clint Eastwood",
-       "url": "https://www.abc.es/opinion/paula-ortiz-silla-vacia-clint-eastwood-20261223174155-nt.html",
-       "seccion": ""
-      },
-      {
-       "titular": "Un jinete solitario",
-       "url": "https://www.abc.es/play/cine/noticias/eduardo-torres-dulce-lifante-jinete-solitario-20261223175548-nt.html",
-       "seccion": ""
-      }
-     ]
-    },
-    {
-     "medio": "lavanguardia",
-     "enfoque": "Incluye su vida sentimental y el trabajo de sus doblajes en España.",
-     "noticias": [
-      {
-       "titular": "Muere Clint Eastwood, leyenda del cine",
-       "url": "https://www.lavanguardia.com/cultura/20261223/11715390/muere-clint-eastwood-leyenda-cine-96-anos.html",
-       "seccion": "Cultura"
-      },
-      {
-       "titular": "Dos matrimonios, seis mujeres y ocho hijos: la tumultuosa vida sentimental de Clint Eastwood",
-       "url": "https://www.lavanguardia.com/gente/20261223/11715440/dos-matrimonios-seis-mujeres-ocho-hijos-tumultuosa-vida-sentimental-clint-eastwood.html",
-       "seccion": "Gente"
-      },
-      {
-       "titular": "“No me gustaba doblar a Clint Eastwood porque era muy hierático, hablaba con monosílabos”",
-       "url": "https://www.lavanguardia.com/cultura/20261223/11716016/eastwood-doblaje-hieratico-constantino-romero.html",
-       "seccion": "Cultura"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Vox en la Mesa y portavocía",
-   "resumen": "Vox sitúa a Pepa Millán como vicepresidenta del Congreso y a Carlos Hernández Quero como portavoz.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Subraya la apuesta por jóvenes valores del partido en puestos de responsabilidad.",
-     "noticias": [
-      {
-       "titular": "Vox pone a Pepa Millán como ‘número dos’ del Congreso y a Carlos H. Quero de portavoz",
-       "url": "https://elpais.com/espana/2026-12-23/pepa-millan-vicepresidenta-primera-del-congreso-de-los-diputados.html",
-       "seccion": "España"
-      }
-     ]
-    },
-    {
-     "medio": "elmundo",
-     "enfoque": "Destaca el perfil joven y la vinculación de Quero con la vivienda.",
-     "noticias": [
-      {
-       "titular": "Vox sorprende con la vicepresidencia del Congreso para Pepa Millán y elige a Carlos Hernández Quero como portavoz",
-       "url": "https://www.elmundo.es/espana/2026/12/23/6b2b9fc2fc6c83350a8b4583.html",
-       "seccion": "Artículos Paloma H. Matellano"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Ronda de consultas del Rey",
-   "resumen": "Felipe VI convoca a los partidos los días 28 y 29 de diciembre para proponer candidato a la presidencia del Gobierno.",
+   "titulo": "Negociación PP-Vox y consultas del Rey",
+   "resumen": "PP y Vox negocian una posible investidura hacia el 11 de enero, con Vox interesado en entrar en el Gobierno. El Rey inicia las consultas con los partidos los días 28 y 29 de diciembre.",
    "medios": [
     {
      "medio": "elmundo",
-     "enfoque": "Compara el número de rondas del Rey con las de Juan Carlos I.",
+     "enfoque": "Pone el foco en los cargos de Vox en el Congreso y en la incertidumbre sobre su entrada en La Moncloa; también en la preparación de la toma de posesión de Feijóo.",
      "noticias": [
       {
-       "titular": "Felipe VI convoca su undécima ronda de consultas el 28 y 29 de diciembre para la investidura de Feijóo: iguala en 12 años la marca de Juan Carlos I en 38",
-       "url": "https://www.elmundo.es/espana/2026/12/23/6b2ba266fdddff171d8b45a1.html",
+       "titular": "Vox coloca a todos sus alfiles en posiciones destacadas y crece la incertidumbre sobre su futuro en el Gobierno",
+       "url": "https://www.elmundo.es/espana/2026/12/23/6b2c1e56e85ecebe1e8b4575.html",
+       "seccion": "Vox"
+      },
+      {
+       "titular": "La Casa Real se reserva ya el 12 y el 13 de enero para la toma de posesión de Feijóo",
+       "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0d2521efa0756e8b4599.html",
        "seccion": "Alberto Núñez Feijóo"
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Vincula la ronda con la reunión previa del Rey con la presidenta del Congreso.",
+     "enfoque": "Destaca la fecha previsible de investidura y la intención de Abascal de formar parte del Gobierno.",
      "noticias": [
+      {
+       "titular": "Las negociaciones PP y Vox: posible investidura la semana del 11 de enero",
+       "url": "https://www.lavanguardia.com/politica/20261224/11716025/negociaciones-pp-vox-novedades-reyes-posible-investidura-semana-11-enero.html",
+       "seccion": "Política"
+      },
       {
        "titular": "El Rey convoca la ronda de consultas con los partidos para proponer un candidato a presidente del Gobierno",
        "url": "https://www.lavanguardia.com/politica/20261223/11716055/rey-recibira-partidos-lunes-martes-proponer-candidato-investidura-presidente-gobierno-servimedia20261223.html",
        "seccion": "Política"
+      }
+     ]
+    },
+    {
+     "medio": "elpais",
+     "enfoque": "Centra el análisis en la relación tensa entre Feijóo y Álvarez de Toledo.",
+     "noticias": [
+      {
+       "titular": "Cuando Feijóo criticaba a Álvarez de Toledo por “perder los papeles” y ella le afeaba sus “gallegadas”",
+       "url": "https://elpais.com/espana/2026-12-24/cuando-feijoo-criticaba-a-alvarez-de-toledo-por-perder-los-papeles-y-ella-le-afeaba-sus-gallegadas.html",
+       "seccion": "España"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Tregua navideña en Ucrania",
+   "resumen": "Rusia y Ucrania se acusan mutuamente de violar la tregua navideña. La UE pide prolongarla hasta el 8 de enero o dos semanas más.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Recoge la petición europea de mantener la tregua y la cifra de violaciones que atribuye el Kremlin a Kiev; añade la presión rusa sobre Zaporiyia.",
+     "noticias": [
+      {
+       "titular": "Europa pide que la tregua siga hasta el 8 de enero mientras Moscú y Kiev denuncian incumplimientos",
+       "url": "https://www.elmundo.es/internacional/2026/12/24/6b2cf7b7fdddff183b8b457c.html",
+       "seccion": "Ucrania"
       },
       {
-       "titular": "La derecha estrena con la constitución de las Cortes una nueva etapa de poder en España",
-       "url": "https://www.lavanguardia.com/politica/20261223/11715518/cayetana-alvarez-toledo-elegida-nueva-presidenta-congreso.html",
+       "titular": "Los planes de Rusia para destruir Zaporiyia: \"Quieren asustarnos para que nos vayamos\"",
+       "url": "https://www.elmundo.es/internacional/2026/12/23/6b2bf478fc6c83350a8b459d.html",
+       "seccion": "Guerra Ucrania Rusia"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Subraya el respaldo de la UE a Zelenski y la acusación de Moscú de más de 300 violaciones; añade el papel de Starlink.",
+     "noticias": [
+      {
+       "titular": "La UE respalda a Zelenski y pide extender dos semanas la tregua de Navidad entre Ucrania y Rusia",
+       "url": "https://www.lavanguardia.com/internacional/20261224/11716394/la-ue-respalda-a-zelenski-y-pide-extender-dos-semanas-la-tregua-de-navidad-entre-ucrania-y-rusia.html",
+       "seccion": "Internacional"
+      },
+      {
+       "titular": "SpaceX admite que limitó Starlink en Ucrania y debilitó sus defensas aéreas ante ataques rusos",
+       "url": "https://www.lavanguardia.com/internacional/20261224/11716274/spacex-admite-limito-starlink-ucrania-debilito-defensas-aereas-ataques-rusos.html",
+       "seccion": "Internacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Despedida de Sánchez a las tropas en el exterior",
+   "resumen": "El presidente en funciones se despidió de las tropas desplegadas en misiones internacionales en la videoconferencia navideña.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Recoge el agradecimiento a las unidades y el papel de España en el mundo.",
+     "noticias": [
+      {
+       "titular": "Sánchez se despide de las tropas en el exterior: “Gracias por contribuir a que España sea un país respetado en todo el mundo”",
+       "url": "https://elpais.com/espana/2026-12-24/sanchez-se-despide-de-las-tropas-en-el-exterior-gracias-por-contribuir-a-que-espana-sea-un-pais-respetado-en-todo-el-mundo.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca el tono emocionado del mensaje en la videoconferencia navideña.",
+     "noticias": [
+      {
+       "titular": "Sánchez se despide de las tropas españolas en el exterior: \"Ha sido un inmenso honor\"",
+       "url": "https://www.elmundo.es/espana/2026/12/24/6b2cde10fc6c83a11b8b45f7.html",
+       "seccion": "Pedro Sánchez"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Incluye la referencia a la ministra de Defensa y al abordaje de un buque de la flota fantasma rusa.",
+     "noticias": [
+      {
+       "titular": "Sánchez elogia el abordaje de un buque de la flota fantasma rusa en su último mensaje a las tropas en el exterior",
+       "url": "https://www.abc.es/espana/sanchez-elogia-abordaje-buque-flota-fantasma-rusa-20261224102702-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Recoge la previsión de Sánchez de que España deberá redoblar su compromiso en defensa de la democracia.",
+     "noticias": [
+      {
+       "titular": "Sánchez se despide de las tropas españolas en el exterior: “Ha sido un inmenso honor”",
+       "url": "https://www.lavanguardia.com/politica/20261224/11716363/sanchez-despide-tropas-espanolas-exterior-sido-inmenso-honor.html",
        "seccion": "Política"
       }
      ]
@@ -330,196 +212,196 @@
   {
    "medio": "elpais",
    "nombre": "El País",
-   "resumen": "Prioriza la llegada de Álvarez de Toledo a la presidencia del Congreso y las críticas a sus primeras medidas. Mantiene también la información sobre la muerte de Clint Eastwood y la decisión de RTVE sobre Eurovisión.",
+   "resumen": "Prioriza la sintonía PP-Vox en el Congreso y las lenguas cooficiales, con piezas de opinión sobre el asunto. Incluye también la sanidad madrileña y un caso de saturación de urgencias.",
    "noticias": [
     {
-     "titular": "Álvarez de Toledo se estrena como presidenta del Congreso anunciando una reforma para “regenerar” la Cámara baja",
-     "url": "https://elpais.com/espana/2026-12-23/alvarez-de-toledo-se-estrena-como-presidenta-del-congreso-anunciando-una-reforma-para-regenerar-la-camara-baja.html",
-     "seccion": "Cayetana Álvarez de Toledo",
-     "resumen": "Anuncia una reforma para regenerar el Congreso y recoge su postura sobre el uso del castellano y las lenguas cooficiales."
-    },
-    {
-     "titular": "El PSOE y las izquierdas cargan contra la prohibición de las lenguas cooficiales en el Congreso: “Mal vamos”",
-     "url": "https://elpais.com/espana/2026-12-23/el-psoe-y-las-izquierdas-cargan-contra-la-prohibicion-de-las-lenguas-cooficiales-en-el-congreso-mal-vamos.html",
-     "seccion": "Elecciones Generales",
-     "resumen": "El PSOE y las izquierdas critican la prohibición de lenguas cooficiales en el Congreso y se coordinan para la votación de la Mesa."
-    },
-    {
-     "titular": "La Mesa del Congreso cesa al letrado mayor y propone reducir a la mitad la asignación por grupo parlamentario",
-     "url": "https://elpais.com/espana/2026-12-23/la-mesa-del-congreso-cesa-al-letrado-mayor-y-propone-reducir-a-la-mitad-la-asignacion-por-grupo-parlamentario.html",
+     "titular": "PP y Vox abren su primer frente en el Congreso: el uso de las lenguas cooficiales",
+     "url": "https://elpais.com/espana/2026-12-24/pp-y-vox-abren-su-primer-frente-en-el-congreso-el-uso-de-las-lenguas-cooficiales.html",
      "seccion": "España",
-     "resumen": "La Mesa cesa al letrado mayor, propone reducir a la mitad la asignación por grupo y suprimir el coordinador del Grupo Mixto con la mayoría de PP y Vox."
+     "resumen": "PP y Vox coinciden en limitar el uso de lenguas cooficiales en la sesión constitutiva, un cambio respecto a la postura de Feijóo en 2022."
     },
     {
-     "titular": "Vox pone a Pepa Millán como ‘número dos’ del Congreso y a Carlos H. Quero de portavoz",
-     "url": "https://elpais.com/espana/2026-12-23/pepa-millan-vicepresidenta-primera-del-congreso-de-los-diputados.html",
+     "titular": "El PSOE estudiará acudir al Tribunal Constitucional si el Congreso prohíbe el uso de las lenguas cooficiales",
+     "url": "https://elpais.com/espana/2026-12-24/el-psoe-estudiara-acudir-al-tribunal-constitucional-si-el-congreso-prohibe-el-uso-de-las-lenguas-cooficiales.html",
      "seccion": "España",
-     "resumen": "Vox sitúa a Pepa Millán como vicepresidenta segunda y a Carlos Hernández Quero como portavoz."
+     "resumen": "El PSOE valora acudir al Constitucional si la mayoría de PP y Vox restringe el catalán, gallego y euskera en la Cámara."
     },
     {
-     "titular": "Asarta, el general de Vox que abrió la sesión con un “¡viva España!\"",
-     "url": "https://elpais.com/espana/2026-12-23/asarta-el-general-en-cuya-espana-no-caben-los-independentistas.html",
+     "titular": "Cuando Feijóo criticaba a Álvarez de Toledo por “perder los papeles” y ella le afeaba sus “gallegadas”",
+     "url": "https://elpais.com/espana/2026-12-24/cuando-feijoo-criticaba-a-alvarez-de-toledo-por-perder-los-papeles-y-ella-le-afeaba-sus-gallegadas.html",
      "seccion": "España",
-     "resumen": "Alberto Asarta, presidente de la Mesa de edad, abre la sesión con un grito de 'viva España' y la unidad nacional como límite."
+     "resumen": "La relación entre Feijóo y la nueva presidenta del Congreso es tensa, con declaraciones cruzadas desde hace tiempo."
     },
     {
-     "titular": "Muere Clint Eastwood, tipo duro y héroe del cine de Hollywood, a los 96 años",
-     "url": "https://elpais.com/us/entretenimiento/2026-12-23/muere-clint-eastwood-el-heroe-de-hollywood-a-los-96-anos.html",
-     "seccion": "Clint Eastwood",
-     "resumen": "Clint Eastwood muere a los 96 años en su casa de California por causas naturales."
+     "titular": "El Gobierno de Ayuso aprueba 426 millones más para Quirón y Ribera Salud y su portavoz lo omite en la última rueda de prensa del año",
+     "url": "https://elpais.com/espana/madrid/2026-12-24/el-gobierno-de-ayuso-aprueba-426-millones-mas-para-quiron-y-ribera-salud-y-su-portavoz-lo-omite-en-la-ultima-rueda-de-prensa-del-ano.html",
+     "seccion": "Comunidad de Madrid",
+     "resumen": "El Gobierno madrileño aprueba 426 millones adicionales para Quirón y Ribera Salud sin mencionarlos en su rueda de prensa."
     },
     {
-     "titular": "RTVE ratifica su retirada de Eurovisión 2027",
-     "url": "https://elpais.com/television/2026-12-23/rtve-confirma-de-forma-oficial-su-retirada-de-eurovision-2027.html",
-     "seccion": "Televisión",
-     "resumen": "RTVE ratifica por mayoría absoluta su retirada de Eurovisión 2027 en protesta por la participación de Israel."
+     "titular": "Miguel Calleja: “Los agentes del CNI fueron asesinados por temor a que encontrasen a Sadam Husein”",
+     "url": "https://elpais.com/espana/2026-12-24/los-agentes-del-cni-fueron-asesinados-por-temor-a-que-encontrasen-a-sadam-husein.html",
+     "seccion": "España",
+     "resumen": "Entrevista con el coordinador de los agentes del CNI abatidos en Irak en 2003 sobre la misión y su muerte."
+    },
+    {
+     "titular": "Sánchez se despide de las tropas en el exterior: “Gracias por contribuir a que España sea un país respetado en todo el mundo”",
+     "url": "https://elpais.com/espana/2026-12-24/sanchez-se-despide-de-las-tropas-en-el-exterior-gracias-por-contribuir-a-que-espana-sea-un-pais-respetado-en-todo-el-mundo.html",
+     "seccion": "España",
+     "resumen": "Sánchez agradece a las tropas en misiones humanitarias su contribución al prestigio internacional de España."
+    },
+    {
+     "titular": "China amenaza a Estados Unidos con nuevas represalias pese a prorrogar la tregua comercial",
+     "url": "https://elpais.com/internacional/2026-12-24/china-amenaza-a-estados-unidos-con-nuevas-represalias-pese-a-prorrogar-la-tregua-comercial.html",
+     "seccion": "China",
+     "resumen": "China advierte con nuevas represalias a EEUU pese a la prórroga de la tregua comercial, por las restricciones a semiconductores."
     }
    ]
   },
   {
    "medio": "elmundo",
    "nombre": "El Mundo",
-   "resumen": "Pone el foco en la presidencia de Álvarez de Toledo, su reforma del reglamento y el cese del letrado mayor. Incluye también asuntos judiciales como el caso Zapatero y la absolución de Ignacio González.",
+   "resumen": "Pone el foco en Vox y en la maquinaria institucional de la nueva legislatura, con las dudas sobre su entrada en el Gobierno. Dedica además atención al incendio de Ávila, Madrid y Toledo y a la guerra en Ucrania.",
    "noticias": [
     {
-     "titular": "Felipe VI convoca su undécima ronda de consultas el 28 y 29 de diciembre para la investidura de Feijóo: iguala en 12 años la marca de Juan Carlos I en 38",
-     "url": "https://www.elmundo.es/espana/2026/12/23/6b2ba266fdddff171d8b45a1.html",
+     "titular": "Vox coloca a todos sus alfiles en posiciones destacadas y crece la incertidumbre sobre su futuro en el Gobierno",
+     "url": "https://www.elmundo.es/espana/2026/12/23/6b2c1e56e85ecebe1e8b4575.html",
+     "seccion": "Vox",
+     "resumen": "Vox sitúa a Millán, Quero y Figaredo en puestos clave del Congreso, lo que alimenta las dudas sobre su papel en un eventual Gobierno."
+    },
+    {
+     "titular": "La Casa Real se reserva ya el 12 y el 13 de enero para la toma de posesión de Feijóo",
+     "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0d2521efa0756e8b4599.html",
      "seccion": "Alberto Núñez Feijóo",
-     "resumen": "Felipe VI convoca la ronda de consultas para la investidura de Feijóo los días 28 y 29 de diciembre."
+     "resumen": "La Casa Real reserva el 12 y 13 de enero para la toma de posesión de Feijóo, y el 14 para los ministros."
     },
     {
-     "titular": "Álvarez de Toledo anuncia una ambiciosa reforma del Reglamento en su estreno como presidenta y marca ya el cambio: \"Este Congreso tiene que ser contrapeso\"",
-     "url": "https://www.elmundo.es/espana/2026/12/23/6b2b814be9cf4a7a418b45a2.html",
+     "titular": "El PSOE estudiará acudir al Tribunal Constitucional si se prohíben las lenguas cooficiales en el Congreso",
+     "url": "https://www.elmundo.es/espana/2026/12/24/6b2cee01fdddff941d8b457f.html",
      "seccion": "España",
-     "resumen": "Álvarez de Toledo anuncia una reforma del reglamento y promete una presidencia de todos y contrapeso al Gobierno."
+     "resumen": "El PSOE estudiará acudir al Constitucional si se prohíben las lenguas cooficiales y critica a Álvarez de Toledo por reducir asignaciones."
     },
     {
-     "titular": "Álvarez de Toledo destituye de manera fulminante al letrado mayor del Congreso",
-     "url": "https://www.elmundo.es/espana/2026/12/23/6b2bec5bfc6c834a598b4579.html",
-     "seccion": "España",
-     "resumen": "La nueva presidenta destituye al letrado mayor y coloca en su lugar a Sara Sieira, exsecretaria del Senado."
+     "titular": "El PSOE se entrega a tres 'sabelotodo' del Congreso para sobrevivir al 'rodillo' del PP y Vox: \"Hemos puesto experiencia, sabemos lo que viene\"",
+     "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0d6621efa0b8098b45a3.html",
+     "seccion": "PSOE",
+     "resumen": "El PSOE sitúa a Armengol, Simancas y Zaragoza en la Mesa del Congreso para afrontar la mayoría de PP y Vox."
     },
     {
-     "titular": "PP y Vox plantean recortar a la mitad la subvención fija a los grupos y la oposición denuncia un intento de \"asfixiar\" a las minorías",
-     "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0851e4d4d8f5718b456f.html",
-     "seccion": "Artículos Álvaro Carvajal",
-     "resumen": "PP y Vox plantean reducir a la mitad la subvención fija a los grupos, algo que la oposición ve como un intento de asfixiar a las minorías."
+     "titular": "Negra Navidad tras el peor incendio de la historia de España: \"Los caminos ya no echan humo, pero esto es como el día del Juicio Final\"",
+     "url": "https://www.elmundo.es/papel/historias/2026/12/23/6b253c6ffdddff8a038b459e.html",
+     "seccion": "Madrid",
+     "resumen": "Cinco meses después del incendio de Ávila, Madrid y Toledo, los municipios afectados describen el impacto sobre agua, turismo y ganadería."
     },
     {
-     "titular": "Guerra abierta entre la Fiscalía Anticorrupción y el juez Calama: el Ministerio Público solicita que éste deje de instruir el 'caso Zapatero'",
-     "url": "https://www.elmundo.es/espana/2026/12/23/6b2bb4f8e9cf4a507c8b4575.html",
-     "seccion": "Artículos Ángela Martialay",
-     "resumen": "La Fiscalía Anticorrupción pide al juez Calama que deje de instruir el caso Zapatero, en medio de choques entre ambos."
-    },
-    {
-     "titular": "Ucrania llega a Nochebuena con una tregua que expira la noche de Navidad tras otra sangrienta jornada con al menos 15 muertos en ataques rusos contra Zaporiyia y Kiev",
-     "url": "https://www.elmundo.es/internacional/2026/12/23/6b2be3eefdddff9f458b45b2.html",
+     "titular": "Europa pide que la tregua siga hasta el 8 de enero mientras Moscú y Kiev denuncian incumplimientos",
+     "url": "https://www.elmundo.es/internacional/2026/12/24/6b2cf7b7fdddff183b8b457c.html",
      "seccion": "Ucrania",
-     "resumen": "Ucrania y Rusia tienen una tregua navideña que expira en Nochebuena tras nuevos ataques con al menos 15 muertos."
+     "resumen": "Europa pide prolongar la tregua hasta el 8 de enero, mientras Kiev y Moscú se acusan de incumplimientos."
     },
     {
-     "titular": "La Audiencia Nacional absuelve a Ignacio González por la adjudicación del campo de golf del Canal de Isabel II",
-     "url": "https://www.elmundo.es/espana/2026/12/23/6b2ba155e4d4d80d288b4590.html",
-     "seccion": "Artículos Silvia Lorenzo",
-     "resumen": "La Audiencia Nacional absuelve a Ignacio González y a otros acusados por el campo de golf del Canal de Isabel II."
+     "titular": "Anticorrupción estalla contra el juez Calama tras deshacerse de dos piezas secretas de Plus Ultra: \"Ya no es competente para investigar a Zapatero\"",
+     "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0df2fc6c830b6e8b45d7.html",
+     "seccion": "Plus Ultra",
+     "resumen": "Anticorrupción pide que la causa de Plus Ultra pase al juez Ismael Moreno tras las decisiones de Calama."
     }
    ]
   },
   {
    "medio": "abc",
    "nombre": "ABC",
-   "resumen": "Destaca la presidencia de Álvarez de Toledo y el cese del letrado mayor vinculado a Armengol, junto con la investigación europea sobre Vox. Dedica bastante espacio a recetas y contenidos de servicio.",
+   "resumen": "Combina temas de actualidad política con contenidos de sociedad, televisión y servicio navideño. La información sobre la sesión constitutiva y el Congreso tiene presencia destacada.",
    "noticias": [
     {
-     "titular": "La Mesa del Congreso cesa al letrado mayor que nombró Armengol y allanó la ley de amnistía",
-     "url": "https://www.abc.es/espana/mesa-congreso-cesa-letrado-mayor-nombro-armengol-20261223163914-nt.html",
+     "titular": "Begoña Villacís, contundente con el diputado de ERC que acudió al Congreso en chándal: «El escaño no exige elegancia, exige respeto»",
+     "url": "https://www.abc.es/recreo/begona-villacis-contundente-diputado-erc-acudio-congreso-20261224112428-nt.html",
      "seccion": "",
-     "resumen": "La Mesa cesa a Fernando Galindo, nombrado por Armengol, y pone en su lugar a una nueva persona en la secretaría general."
+     "resumen": "La diputada Begoña Villacís critica al diputado de ERC que acudió al Congreso en chándal, en la sesión constitutiva de la legislatura."
     },
     {
-     "titular": "Álvarez de Toledo enmienda a Armengol, promete derribar muros y un Congreso independiente",
-     "url": "https://www.abc.es/espana/alvarez-toledo-enmienda-armengol-promete-derribar-muros-20261223135859-nt.html",
+     "titular": "El PSOE ya estudia recurrir al Constitucional si Álvarez de Toledo elimina los 'pinganillos' del Congreso",
+     "url": "https://www.abc.es/espana/psoe-estudia-recurrir-constitucional-alvarez-toledo-elimina-20261224104347-nt.html",
      "seccion": "",
-     "resumen": "Álvarez de Toledo promete un Congreso independiente y derribar muros tras su acatamiento de la Constitución."
+     "resumen": "El PSOE estudia recurrir al Constitucional si la presidenta del Congreso reduce asignaciones y elimina los pinganillos."
     },
     {
-     "titular": "Rusia mata al menos a 14 personas en Ucrania horas antes del comienzo de la tregua navideña",
-     "url": "https://www.abc.es/internacional/rusia-mata-personas-ucrania-horas-comienzo-tregua-20261223101408-nt.html",
+     "titular": "Sánchez elogia el abordaje de un buque de la flota fantasma rusa en su último mensaje a las tropas en el exterior",
+     "url": "https://www.abc.es/espana/sanchez-elogia-abordaje-buque-flota-fantasma-rusa-20261224102702-nt.html",
      "seccion": "",
-     "resumen": "Rusia ataca Ucrania horas antes de la tregua navideña pactada con mediación de Estados Unidos, con al menos 14 muertos."
+     "resumen": "Sánchez y Robles despiden a las tropas en el exterior y el mensaje incluye una referencia a un abordaje de la flota fantasma rusa."
     },
     {
-     "titular": "La Fiscalía Europea pide al Supremo que supervise la investigación sobre Vox por presunto fraude",
-     "url": "https://www.abc.es/espana/fiscalia-europea-pide-supremo-juez-supervise-investigacion-20261223105922-nt.html",
+     "titular": "Investigan una red cercana a Hermanos Musulmanes por financiar a Hamás desde Valencia",
+     "url": "https://www.abc.es/espana/comunidad-valenciana/investigan-valencia-red-vinculada-hermanos-musulmanes-financiar-20261224115657-nt.html",
      "seccion": "",
-     "resumen": "La Fiscalía Europea pide al Supremo que supervise su investigación sobre Vox por presunto fraude de fondos europeos."
+     "resumen": "La Guardia Civil investiga una presunta financiación de Hamás desde entidades benéficas de Valencia y Paterna."
     },
     {
-     "titular": "La Justicia de Brasil investigará la candidatura electoral de Lula por presunto abuso de poder",
-     "url": "https://www.abc.es/internacional/justicia-brasil-investigara-candidatura-electoral-lula-presunto-20261223092328-nt.html",
+     "titular": "Endesa reporta un ciberataque que compromete datos personales de clientes",
+     "url": "https://www.abc.es/economia/endesa-reporta-ciberataque-compromete-datos-personales-clientes-20261224125037-nt.html",
      "seccion": "",
-     "resumen": "La Justicia brasileña investiga la candidatura de Lula por presunto abuso de poder, a petición del PL."
+     "resumen": "Endesa informa de un ciberataque a un proveedor que compromete datos personales de clientes, sin afectar a la información bancaria."
     },
     {
-     "titular": "La Audiencia Nacional absuelve a Ignacio González por el campo de golf del Canal de Isabel II",
-     "url": "https://www.abc.es/espana/audiencia-nacional-absuelve-ignacio-gonzalez-campo-golf-20261223113321-nt.html",
+     "titular": "La DGT amplía los plazos administrativos tras el grave ciberataque en sus sistemas informáticos",
+     "url": "https://www.abc.es/motor/economia/dgt-amplia-plazos-administrativos-tras-grave-ciberataque-20261224104123-nt.html",
      "seccion": "",
-     "resumen": "La Audiencia Nacional absuelve a Ignacio González por las adjudicaciones del campo de golf del Canal de Isabel II."
+     "resumen": "La DGT amplía los plazos administrativos tras el ciberataque sufrido por sus sistemas informáticos."
     },
     {
-     "titular": "La nueva presidenta del Congreso, «muy emocionada» a su llegada a Zarzuela",
-     "url": "https://www.abc.es/espana/alvarez-toledo-emocionada-llegada-zarzuela-20261223173133-nt.html",
+     "titular": "Dirigentes de Frente Amplio cargan contra Rufián por decir que no hay nada «votable» a la izquierda de Sánchez",
+     "url": "https://www.abc.es/espana/dirigentes-frente-amplio-cargan-rufian-decir-votable-20261224124642-nt.html",
      "seccion": "",
-     "resumen": "Álvarez de Toledo llega a Zarzuela y es recibida por Felipe VI tras su elección como presidenta del Congreso."
+     "resumen": "Dirigentes de Frente Amplio critican a Rufián por sus reproches a la izquierda estatal."
     }
    ]
   },
   {
    "medio": "lavanguardia",
    "nombre": "La Vanguardia",
-   "resumen": "Pone el foco en el cambio de ciclo político con la llegada de la derecha al Congreso y en las lenguas cooficiales. Dedica también varios textos a la muerte de Clint Eastwood.",
+   "resumen": "Prioriza la negociación para la investidura y la reforma del reglamento del Congreso. Incluye también asuntos internacionales como Ucrania, Israel y la tregua navideña.",
    "noticias": [
     {
-     "titular": "Álvarez de Toledo reivindica el uso del español y promete reformar el reglamento del Congreso",
-     "url": "https://www.lavanguardia.com/politica/20261223/11715763/cayetana-alvarez-toledo-promete-regeneracion-reforma-reglamento-congreso.html",
+     "titular": "Las negociaciones PP y Vox: posible investidura la semana del 11 de enero",
+     "url": "https://www.lavanguardia.com/politica/20261224/11716025/negociaciones-pp-vox-novedades-reyes-posible-investidura-semana-11-enero.html",
      "seccion": "Política",
-     "resumen": "Álvarez de Toledo reivindica el español y anuncia una reforma del reglamento con cambios que califica de ambiciosos."
-    },
-    {
-     "titular": "La derecha estrena con la constitución de las Cortes una nueva etapa de poder en España",
-     "url": "https://www.lavanguardia.com/politica/20261223/11715518/cayetana-alvarez-toledo-elegida-nueva-presidenta-congreso.html",
-     "seccion": "Política",
-     "resumen": "La constitución de las Cortes abre una nueva etapa de gobierno de PP y Vox tras ocho años y medio de ejecutivos progresistas."
-    },
-    {
-     "titular": "La primera reunión de la Mesa del Congreso aborda un recorte de subvenciones a los grupos y cesa al letrado mayor",
-     "url": "https://www.lavanguardia.com/politica/20261223/11715922/primera-reunion-mesa-congreso-aborda-recorte-subvenciones-politicas-cesa-letrado-mayor.html",
-     "seccion": "Política",
-     "resumen": "La Mesa aborda el recorte de subvenciones a los grupos y el cese del letrado mayor, sin tratar los pinganillos."
+     "resumen": "PP y Vox negocian una posible investidura la semana del 11 de enero, y Abascal quiere entrar en el Gobierno."
     },
     {
      "titular": "El Rey convoca la ronda de consultas con los partidos para proponer un candidato a presidente del Gobierno",
      "url": "https://www.lavanguardia.com/politica/20261223/11716055/rey-recibira-partidos-lunes-martes-proponer-candidato-investidura-presidente-gobierno-servimedia20261223.html",
      "seccion": "Política",
-     "resumen": "El Rey convoca los días 28 y 29 de diciembre la ronda de consultas para proponer candidato a presidente del Gobierno."
+     "resumen": "El Rey recibirá a los partidos los días 28 y 29 de diciembre para proponer candidato a la presidencia del Gobierno."
     },
     {
-     "titular": "Armengol replica a Álvarez de Toledo: “Si la primera promesa es quitar derechos, mal vamos”",
-     "url": "https://www.lavanguardia.com/politica/20261223/11715819/armengol-replica-alvarez-toledo-primera-promesa-quitar-derechos-mal.html",
+     "titular": "Cayetana Álvarez de Toledo, un anticipo de lo que viene",
+     "url": "https://www.lavanguardia.com/politica/20261223/11715991/cayetana-alvarez-toledo-anticipo-viene.html",
      "seccion": "Política",
-     "resumen": "Armengol responde a la presidenta del Congreso y defiende el derecho lingüístico de los diputados a usar las lenguas cooficiales."
+     "resumen": "Álvarez de Toledo anuncia una reforma del reglamento que afectará al funcionamiento de la Cámara y al uso de las lenguas cooficiales."
     },
     {
-     "titular": "Del “bajo la mirada de Isabel y Fernando” del presidente de la mesa de edad a la camiseta independentista del secretario",
-     "url": "https://www.lavanguardia.com/politica/20261223/11715543/mirada-isabel-fernando-presidente-mesa-edad-camiseta-indepe-secretario-segundo.html",
+     "titular": "El PSOE estudiará recurrir al TC si se eliminan las lenguas cooficiales del Congreso",
+     "url": "https://www.lavanguardia.com/politica/20261224/11716317/psoe-estudia-recurrir-tc-eliminan-lenguas-cooficiales-congreso.html",
      "seccion": "Política",
-     "resumen": "Asarta insiste en la unidad de España y Àlex Ramon, de ERC, acude con una prenda con una estelada en la sesión."
+     "resumen": "El PSOE estudia recurrir al TC si se eliminan las lenguas cooficiales y critica la reducción de asignaciones a los grupos."
     },
     {
-     "titular": "Muere Clint Eastwood, leyenda del cine",
-     "url": "https://www.lavanguardia.com/cultura/20261223/11715390/muere-clint-eastwood-leyenda-cine-96-anos.html",
-     "seccion": "Cultura",
-     "resumen": "Clint Eastwood muere a los 96 años en su rancho de Carmel, según la información publicada."
+     "titular": "La UE respalda a Zelenski y pide extender dos semanas la tregua de Navidad entre Ucrania y Rusia",
+     "url": "https://www.lavanguardia.com/internacional/20261224/11716394/la-ue-respalda-a-zelenski-y-pide-extender-dos-semanas-la-tregua-de-navidad-entre-ucrania-y-rusia.html",
+     "seccion": "Internacional",
+     "resumen": "La UE pide prolongar dos semanas la tregua de Navidad en Ucrania, mientras Moscú acusa a Kiev de más de 300 violaciones."
+    },
+    {
+     "titular": "SpaceX admite que limitó Starlink en Ucrania y debilitó sus defensas aéreas ante ataques rusos",
+     "url": "https://www.lavanguardia.com/internacional/20261224/11716274/spacex-admite-limito-starlink-ucrania-debilito-defensas-aereas-ataques-rusos.html",
+     "seccion": "Internacional",
+     "resumen": "SpaceX reconoce que limitó Starlink en Ucrania, lo que debilitó la defensa aérea frente a ataques rusos."
+    },
+    {
+     "titular": "El ministro israelí Yair Golán descarta mejorar las condiciones en prisión para los palestinos",
+     "url": "https://www.lavanguardia.com/internacional/20261224/11716452/ministro-israeli-yair-golan-descarta-mejorar-condiciones-prision-palestinos.html",
+     "seccion": "Internacional",
+     "resumen": "El ministro israelí Yair Golán descarta mejorar las condiciones de prisión para los palestinos."
     }
    ]
   }

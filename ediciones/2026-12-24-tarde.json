@@ -1,0 +1,409 @@
+{
+ "fecha": "2026-12-24",
+ "franja": "tarde",
+ "generada": "2026-12-24T13:52+01:00",
+ "con_ia": true,
+ "resumen_dia": "El debate sobre el uso de las lenguas cooficiales en el Congreso domina la jornada tras la sesión constitutiva de las Cortes, con el PSOE estudiando recurrir al Tribunal Constitucional. Cayetana Álvarez de Toledo, nueva presidenta del Congreso, anuncia una reforma del reglamento y la reducción de asignaciones a los grupos, mientras PP y Vox negocian una posible investidura hacia el 11 de enero. El Rey iniciará las consultas los días 28 y 29 de diciembre. En el ámbito internacional, Rusia y Ucrania discrepan sobre el cumplimiento de la tregua navideña y la UE pide extenderla.",
+ "temas_comunes": [
+  {
+   "titulo": "Lenguas cooficiales y reglamento del Congreso",
+   "resumen": "PP y Vox impulsan limitar el uso de las lenguas cooficiales en el Congreso, lo que lleva al PSOE a estudiar acudir al Constitucional. La presidenta del Congreso anuncia además una reforma del reglamento.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Subraya la sintonía PP-Vox y el cambio de postura de Feijóo respecto al 'bilingüismo cordial' de 2022.",
+     "noticias": [
+      {
+       "titular": "PP y Vox abren su primer frente en el Congreso: el uso de las lenguas cooficiales",
+       "url": "https://elpais.com/espana/2026-12-24/pp-y-vox-abren-su-primer-frente-en-el-congreso-el-uso-de-las-lenguas-cooficiales.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "El PSOE estudiará acudir al Tribunal Constitucional si el Congreso prohíbe el uso de las lenguas cooficiales",
+       "url": "https://elpais.com/espana/2026-12-24/el-psoe-estudiara-acudir-al-tribunal-constitucional-si-el-congreso-prohibe-el-uso-de-las-lenguas-cooficiales.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "Defender el plurilingüismo, defender España",
+       "url": "https://elpais.com/opinion/2026-12-23/defender-el-plurilinguismo-defender-espana.html",
+       "seccion": "Opinión"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Recoge la posible vía del PSOE ante el Constitucional y la crítica a Álvarez de Toledo por reducir asignaciones.",
+     "noticias": [
+      {
+       "titular": "El PSOE estudiará acudir al Tribunal Constitucional si se prohíben las lenguas cooficiales en el Congreso",
+       "url": "https://www.elmundo.es/espana/2026/12/24/6b2cee01fdddff941d8b457f.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Refleja la reacción del PSOE al plan de eliminar los pinganillos y reducir la asignación de los grupos.",
+     "noticias": [
+      {
+       "titular": "El PSOE ya estudia recurrir al Constitucional si Álvarez de Toledo elimina los 'pinganillos' del Congreso",
+       "url": "https://www.abc.es/espana/psoe-estudia-recurrir-constitucional-alvarez-toledo-elimina-20261224104347-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Enmarca el asunto en la reforma del reglamento anunciada por la presidenta del Congreso.",
+     "noticias": [
+      {
+       "titular": "El PSOE estudiará recurrir al TC si se eliminan las lenguas cooficiales del Congreso",
+       "url": "https://www.lavanguardia.com/politica/20261224/11716317/psoe-estudia-recurrir-tc-eliminan-lenguas-cooficiales-congreso.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "Cayetana Álvarez de Toledo, un anticipo de lo que viene",
+       "url": "https://www.lavanguardia.com/politica/20261223/11715991/cayetana-alvarez-toledo-anticipo-viene.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Negociación PP-Vox y consultas del Rey",
+   "resumen": "PP y Vox negocian una posible investidura hacia el 11 de enero, con Vox interesado en entrar en el Gobierno. El Rey inicia las consultas con los partidos los días 28 y 29 de diciembre.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Pone el foco en los cargos de Vox en el Congreso y en la incertidumbre sobre su entrada en La Moncloa; también en la preparación de la toma de posesión de Feijóo.",
+     "noticias": [
+      {
+       "titular": "Vox coloca a todos sus alfiles en posiciones destacadas y crece la incertidumbre sobre su futuro en el Gobierno",
+       "url": "https://www.elmundo.es/espana/2026/12/23/6b2c1e56e85ecebe1e8b4575.html",
+       "seccion": "Vox"
+      },
+      {
+       "titular": "La Casa Real se reserva ya el 12 y el 13 de enero para la toma de posesión de Feijóo",
+       "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0d2521efa0756e8b4599.html",
+       "seccion": "Alberto Núñez Feijóo"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Destaca la fecha previsible de investidura y la intención de Abascal de formar parte del Gobierno.",
+     "noticias": [
+      {
+       "titular": "Las negociaciones PP y Vox: posible investidura la semana del 11 de enero",
+       "url": "https://www.lavanguardia.com/politica/20261224/11716025/negociaciones-pp-vox-novedades-reyes-posible-investidura-semana-11-enero.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "El Rey convoca la ronda de consultas con los partidos para proponer un candidato a presidente del Gobierno",
+       "url": "https://www.lavanguardia.com/politica/20261223/11716055/rey-recibira-partidos-lunes-martes-proponer-candidato-investidura-presidente-gobierno-servimedia20261223.html",
+       "seccion": "Política"
+      }
+     ]
+    },
+    {
+     "medio": "elpais",
+     "enfoque": "Centra el análisis en la relación tensa entre Feijóo y Álvarez de Toledo.",
+     "noticias": [
+      {
+       "titular": "Cuando Feijóo criticaba a Álvarez de Toledo por “perder los papeles” y ella le afeaba sus “gallegadas”",
+       "url": "https://elpais.com/espana/2026-12-24/cuando-feijoo-criticaba-a-alvarez-de-toledo-por-perder-los-papeles-y-ella-le-afeaba-sus-gallegadas.html",
+       "seccion": "España"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Tregua navideña en Ucrania",
+   "resumen": "Rusia y Ucrania se acusan mutuamente de violar la tregua navideña. La UE pide prolongarla hasta el 8 de enero o dos semanas más.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Recoge la petición europea de mantener la tregua y la cifra de violaciones que atribuye el Kremlin a Kiev; añade la presión rusa sobre Zaporiyia.",
+     "noticias": [
+      {
+       "titular": "Europa pide que la tregua siga hasta el 8 de enero mientras Moscú y Kiev denuncian incumplimientos",
+       "url": "https://www.elmundo.es/internacional/2026/12/24/6b2cf7b7fdddff183b8b457c.html",
+       "seccion": "Ucrania"
+      },
+      {
+       "titular": "Los planes de Rusia para destruir Zaporiyia: \"Quieren asustarnos para que nos vayamos\"",
+       "url": "https://www.elmundo.es/internacional/2026/12/23/6b2bf478fc6c83350a8b459d.html",
+       "seccion": "Guerra Ucrania Rusia"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Subraya el respaldo de la UE a Zelenski y la acusación de Moscú de más de 300 violaciones; añade el papel de Starlink.",
+     "noticias": [
+      {
+       "titular": "La UE respalda a Zelenski y pide extender dos semanas la tregua de Navidad entre Ucrania y Rusia",
+       "url": "https://www.lavanguardia.com/internacional/20261224/11716394/la-ue-respalda-a-zelenski-y-pide-extender-dos-semanas-la-tregua-de-navidad-entre-ucrania-y-rusia.html",
+       "seccion": "Internacional"
+      },
+      {
+       "titular": "SpaceX admite que limitó Starlink en Ucrania y debilitó sus defensas aéreas ante ataques rusos",
+       "url": "https://www.lavanguardia.com/internacional/20261224/11716274/spacex-admite-limito-starlink-ucrania-debilito-defensas-aereas-ataques-rusos.html",
+       "seccion": "Internacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Despedida de Sánchez a las tropas en el exterior",
+   "resumen": "El presidente en funciones se despidió de las tropas desplegadas en misiones internacionales en la videoconferencia navideña.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Recoge el agradecimiento a las unidades y el papel de España en el mundo.",
+     "noticias": [
+      {
+       "titular": "Sánchez se despide de las tropas en el exterior: “Gracias por contribuir a que España sea un país respetado en todo el mundo”",
+       "url": "https://elpais.com/espana/2026-12-24/sanchez-se-despide-de-las-tropas-en-el-exterior-gracias-por-contribuir-a-que-espana-sea-un-pais-respetado-en-todo-el-mundo.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca el tono emocionado del mensaje en la videoconferencia navideña.",
+     "noticias": [
+      {
+       "titular": "Sánchez se despide de las tropas españolas en el exterior: \"Ha sido un inmenso honor\"",
+       "url": "https://www.elmundo.es/espana/2026/12/24/6b2cde10fc6c83a11b8b45f7.html",
+       "seccion": "Pedro Sánchez"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Incluye la referencia a la ministra de Defensa y al abordaje de un buque de la flota fantasma rusa.",
+     "noticias": [
+      {
+       "titular": "Sánchez elogia el abordaje de un buque de la flota fantasma rusa en su último mensaje a las tropas en el exterior",
+       "url": "https://www.abc.es/espana/sanchez-elogia-abordaje-buque-flota-fantasma-rusa-20261224102702-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Recoge la previsión de Sánchez de que España deberá redoblar su compromiso en defensa de la democracia.",
+     "noticias": [
+      {
+       "titular": "Sánchez se despide de las tropas españolas en el exterior: “Ha sido un inmenso honor”",
+       "url": "https://www.lavanguardia.com/politica/20261224/11716363/sanchez-despide-tropas-espanolas-exterior-sido-inmenso-honor.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "medios": [
+  {
+   "medio": "elpais",
+   "nombre": "El País",
+   "resumen": "Prioriza la sintonía PP-Vox en el Congreso y las lenguas cooficiales, con piezas de opinión sobre el asunto. Incluye también la sanidad madrileña y un caso de saturación de urgencias.",
+   "noticias": [
+    {
+     "titular": "PP y Vox abren su primer frente en el Congreso: el uso de las lenguas cooficiales",
+     "url": "https://elpais.com/espana/2026-12-24/pp-y-vox-abren-su-primer-frente-en-el-congreso-el-uso-de-las-lenguas-cooficiales.html",
+     "seccion": "España",
+     "resumen": "PP y Vox coinciden en limitar el uso de lenguas cooficiales en la sesión constitutiva, un cambio respecto a la postura de Feijóo en 2022."
+    },
+    {
+     "titular": "El PSOE estudiará acudir al Tribunal Constitucional si el Congreso prohíbe el uso de las lenguas cooficiales",
+     "url": "https://elpais.com/espana/2026-12-24/el-psoe-estudiara-acudir-al-tribunal-constitucional-si-el-congreso-prohibe-el-uso-de-las-lenguas-cooficiales.html",
+     "seccion": "España",
+     "resumen": "El PSOE valora acudir al Constitucional si la mayoría de PP y Vox restringe el catalán, gallego y euskera en la Cámara."
+    },
+    {
+     "titular": "Cuando Feijóo criticaba a Álvarez de Toledo por “perder los papeles” y ella le afeaba sus “gallegadas”",
+     "url": "https://elpais.com/espana/2026-12-24/cuando-feijoo-criticaba-a-alvarez-de-toledo-por-perder-los-papeles-y-ella-le-afeaba-sus-gallegadas.html",
+     "seccion": "España",
+     "resumen": "La relación entre Feijóo y la nueva presidenta del Congreso es tensa, con declaraciones cruzadas desde hace tiempo."
+    },
+    {
+     "titular": "El Gobierno de Ayuso aprueba 426 millones más para Quirón y Ribera Salud y su portavoz lo omite en la última rueda de prensa del año",
+     "url": "https://elpais.com/espana/madrid/2026-12-24/el-gobierno-de-ayuso-aprueba-426-millones-mas-para-quiron-y-ribera-salud-y-su-portavoz-lo-omite-en-la-ultima-rueda-de-prensa-del-ano.html",
+     "seccion": "Comunidad de Madrid",
+     "resumen": "El Gobierno madrileño aprueba 426 millones adicionales para Quirón y Ribera Salud sin mencionarlos en su rueda de prensa."
+    },
+    {
+     "titular": "Miguel Calleja: “Los agentes del CNI fueron asesinados por temor a que encontrasen a Sadam Husein”",
+     "url": "https://elpais.com/espana/2026-12-24/los-agentes-del-cni-fueron-asesinados-por-temor-a-que-encontrasen-a-sadam-husein.html",
+     "seccion": "España",
+     "resumen": "Entrevista con el coordinador de los agentes del CNI abatidos en Irak en 2003 sobre la misión y su muerte."
+    },
+    {
+     "titular": "Sánchez se despide de las tropas en el exterior: “Gracias por contribuir a que España sea un país respetado en todo el mundo”",
+     "url": "https://elpais.com/espana/2026-12-24/sanchez-se-despide-de-las-tropas-en-el-exterior-gracias-por-contribuir-a-que-espana-sea-un-pais-respetado-en-todo-el-mundo.html",
+     "seccion": "España",
+     "resumen": "Sánchez agradece a las tropas en misiones humanitarias su contribución al prestigio internacional de España."
+    },
+    {
+     "titular": "China amenaza a Estados Unidos con nuevas represalias pese a prorrogar la tregua comercial",
+     "url": "https://elpais.com/internacional/2026-12-24/china-amenaza-a-estados-unidos-con-nuevas-represalias-pese-a-prorrogar-la-tregua-comercial.html",
+     "seccion": "China",
+     "resumen": "China advierte con nuevas represalias a EEUU pese a la prórroga de la tregua comercial, por las restricciones a semiconductores."
+    }
+   ]
+  },
+  {
+   "medio": "elmundo",
+   "nombre": "El Mundo",
+   "resumen": "Pone el foco en Vox y en la maquinaria institucional de la nueva legislatura, con las dudas sobre su entrada en el Gobierno. Dedica además atención al incendio de Ávila, Madrid y Toledo y a la guerra en Ucrania.",
+   "noticias": [
+    {
+     "titular": "Vox coloca a todos sus alfiles en posiciones destacadas y crece la incertidumbre sobre su futuro en el Gobierno",
+     "url": "https://www.elmundo.es/espana/2026/12/23/6b2c1e56e85ecebe1e8b4575.html",
+     "seccion": "Vox",
+     "resumen": "Vox sitúa a Millán, Quero y Figaredo en puestos clave del Congreso, lo que alimenta las dudas sobre su papel en un eventual Gobierno."
+    },
+    {
+     "titular": "La Casa Real se reserva ya el 12 y el 13 de enero para la toma de posesión de Feijóo",
+     "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0d2521efa0756e8b4599.html",
+     "seccion": "Alberto Núñez Feijóo",
+     "resumen": "La Casa Real reserva el 12 y 13 de enero para la toma de posesión de Feijóo, y el 14 para los ministros."
+    },
+    {
+     "titular": "El PSOE estudiará acudir al Tribunal Constitucional si se prohíben las lenguas cooficiales en el Congreso",
+     "url": "https://www.elmundo.es/espana/2026/12/24/6b2cee01fdddff941d8b457f.html",
+     "seccion": "España",
+     "resumen": "El PSOE estudiará acudir al Constitucional si se prohíben las lenguas cooficiales y critica a Álvarez de Toledo por reducir asignaciones."
+    },
+    {
+     "titular": "El PSOE se entrega a tres 'sabelotodo' del Congreso para sobrevivir al 'rodillo' del PP y Vox: \"Hemos puesto experiencia, sabemos lo que viene\"",
+     "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0d6621efa0b8098b45a3.html",
+     "seccion": "PSOE",
+     "resumen": "El PSOE sitúa a Armengol, Simancas y Zaragoza en la Mesa del Congreso para afrontar la mayoría de PP y Vox."
+    },
+    {
+     "titular": "Negra Navidad tras el peor incendio de la historia de España: \"Los caminos ya no echan humo, pero esto es como el día del Juicio Final\"",
+     "url": "https://www.elmundo.es/papel/historias/2026/12/23/6b253c6ffdddff8a038b459e.html",
+     "seccion": "Madrid",
+     "resumen": "Cinco meses después del incendio de Ávila, Madrid y Toledo, los municipios afectados describen el impacto sobre agua, turismo y ganadería."
+    },
+    {
+     "titular": "Europa pide que la tregua siga hasta el 8 de enero mientras Moscú y Kiev denuncian incumplimientos",
+     "url": "https://www.elmundo.es/internacional/2026/12/24/6b2cf7b7fdddff183b8b457c.html",
+     "seccion": "Ucrania",
+     "resumen": "Europa pide prolongar la tregua hasta el 8 de enero, mientras Kiev y Moscú se acusan de incumplimientos."
+    },
+    {
+     "titular": "Anticorrupción estalla contra el juez Calama tras deshacerse de dos piezas secretas de Plus Ultra: \"Ya no es competente para investigar a Zapatero\"",
+     "url": "https://www.elmundo.es/espana/2026/12/23/6b2c0df2fc6c830b6e8b45d7.html",
+     "seccion": "Plus Ultra",
+     "resumen": "Anticorrupción pide que la causa de Plus Ultra pase al juez Ismael Moreno tras las decisiones de Calama."
+    }
+   ]
+  },
+  {
+   "medio": "abc",
+   "nombre": "ABC",
+   "resumen": "Combina temas de actualidad política con contenidos de sociedad, televisión y servicio navideño. La información sobre la sesión constitutiva y el Congreso tiene presencia destacada.",
+   "noticias": [
+    {
+     "titular": "Begoña Villacís, contundente con el diputado de ERC que acudió al Congreso en chándal: «El escaño no exige elegancia, exige respeto»",
+     "url": "https://www.abc.es/recreo/begona-villacis-contundente-diputado-erc-acudio-congreso-20261224112428-nt.html",
+     "seccion": "",
+     "resumen": "La diputada Begoña Villacís critica al diputado de ERC que acudió al Congreso en chándal, en la sesión constitutiva de la legislatura."
+    },
+    {
+     "titular": "El PSOE ya estudia recurrir al Constitucional si Álvarez de Toledo elimina los 'pinganillos' del Congreso",
+     "url": "https://www.abc.es/espana/psoe-estudia-recurrir-constitucional-alvarez-toledo-elimina-20261224104347-nt.html",
+     "seccion": "",
+     "resumen": "El PSOE estudia recurrir al Constitucional si la presidenta del Congreso reduce asignaciones y elimina los pinganillos."
+    },
+    {
+     "titular": "Sánchez elogia el abordaje de un buque de la flota fantasma rusa en su último mensaje a las tropas en el exterior",
+     "url": "https://www.abc.es/espana/sanchez-elogia-abordaje-buque-flota-fantasma-rusa-20261224102702-nt.html",
+     "seccion": "",
+     "resumen": "Sánchez y Robles despiden a las tropas en el exterior y el mensaje incluye una referencia a un abordaje de la flota fantasma rusa."
+    },
+    {
+     "titular": "Investigan una red cercana a Hermanos Musulmanes por financiar a Hamás desde Valencia",
+     "url": "https://www.abc.es/espana/comunidad-valenciana/investigan-valencia-red-vinculada-hermanos-musulmanes-financiar-20261224115657-nt.html",
+     "seccion": "",
+     "resumen": "La Guardia Civil investiga una presunta financiación de Hamás desde entidades benéficas de Valencia y Paterna."
+    },
+    {
+     "titular": "Endesa reporta un ciberataque que compromete datos personales de clientes",
+     "url": "https://www.abc.es/economia/endesa-reporta-ciberataque-compromete-datos-personales-clientes-20261224125037-nt.html",
+     "seccion": "",
+     "resumen": "Endesa informa de un ciberataque a un proveedor que compromete datos personales de clientes, sin afectar a la información bancaria."
+    },
+    {
+     "titular": "La DGT amplía los plazos administrativos tras el grave ciberataque en sus sistemas informáticos",
+     "url": "https://www.abc.es/motor/economia/dgt-amplia-plazos-administrativos-tras-grave-ciberataque-20261224104123-nt.html",
+     "seccion": "",
+     "resumen": "La DGT amplía los plazos administrativos tras el ciberataque sufrido por sus sistemas informáticos."
+    },
+    {
+     "titular": "Dirigentes de Frente Amplio cargan contra Rufián por decir que no hay nada «votable» a la izquierda de Sánchez",
+     "url": "https://www.abc.es/espana/dirigentes-frente-amplio-cargan-rufian-decir-votable-20261224124642-nt.html",
+     "seccion": "",
+     "resumen": "Dirigentes de Frente Amplio critican a Rufián por sus reproches a la izquierda estatal."
+    }
+   ]
+  },
+  {
+   "medio": "lavanguardia",
+   "nombre": "La Vanguardia",
+   "resumen": "Prioriza la negociación para la investidura y la reforma del reglamento del Congreso. Incluye también asuntos internacionales como Ucrania, Israel y la tregua navideña.",
+   "noticias": [
+    {
+     "titular": "Las negociaciones PP y Vox: posible investidura la semana del 11 de enero",
+     "url": "https://www.lavanguardia.com/politica/20261224/11716025/negociaciones-pp-vox-novedades-reyes-posible-investidura-semana-11-enero.html",
+     "seccion": "Política",
+     "resumen": "PP y Vox negocian una posible investidura la semana del 11 de enero, y Abascal quiere entrar en el Gobierno."
+    },
+    {
+     "titular": "El Rey convoca la ronda de consultas con los partidos para proponer un candidato a presidente del Gobierno",
+     "url": "https://www.lavanguardia.com/politica/20261223/11716055/rey-recibira-partidos-lunes-martes-proponer-candidato-investidura-presidente-gobierno-servimedia20261223.html",
+     "seccion": "Política",
+     "resumen": "El Rey recibirá a los partidos los días 28 y 29 de diciembre para proponer candidato a la presidencia del Gobierno."
+    },
+    {
+     "titular": "Cayetana Álvarez de Toledo, un anticipo de lo que viene",
+     "url": "https://www.lavanguardia.com/politica/20261223/11715991/cayetana-alvarez-toledo-anticipo-viene.html",
+     "seccion": "Política",
+     "resumen": "Álvarez de Toledo anuncia una reforma del reglamento que afectará al funcionamiento de la Cámara y al uso de las lenguas cooficiales."
+    },
+    {
+     "titular": "El PSOE estudiará recurrir al TC si se eliminan las lenguas cooficiales del Congreso",
+     "url": "https://www.lavanguardia.com/politica/20261224/11716317/psoe-estudia-recurrir-tc-eliminan-lenguas-cooficiales-congreso.html",
+     "seccion": "Política",
+     "resumen": "El PSOE estudia recurrir al TC si se eliminan las lenguas cooficiales y critica la reducción de asignaciones a los grupos."
+    },
+    {
+     "titular": "La UE respalda a Zelenski y pide extender dos semanas la tregua de Navidad entre Ucrania y Rusia",
+     "url": "https://www.lavanguardia.com/internacional/20261224/11716394/la-ue-respalda-a-zelenski-y-pide-extender-dos-semanas-la-tregua-de-navidad-entre-ucrania-y-rusia.html",
+     "seccion": "Internacional",
+     "resumen": "La UE pide prolongar dos semanas la tregua de Navidad en Ucrania, mientras Moscú acusa a Kiev de más de 300 violaciones."
+    },
+    {
+     "titular": "SpaceX admite que limitó Starlink en Ucrania y debilitó sus defensas aéreas ante ataques rusos",
+     "url": "https://www.lavanguardia.com/internacional/20261224/11716274/spacex-admite-limito-starlink-ucrania-debilito-defensas-aereas-ataques-rusos.html",
+     "seccion": "Internacional",
+     "resumen": "SpaceX reconoce que limitó Starlink en Ucrania, lo que debilitó la defensa aérea frente a ataques rusos."
+    },
+    {
+     "titular": "El ministro israelí Yair Golán descarta mejorar las condiciones en prisión para los palestinos",
+     "url": "https://www.lavanguardia.com/internacional/20261224/11716452/ministro-israeli-yair-golan-descarta-mejorar-condiciones-prision-palestinos.html",
+     "seccion": "Internacional",
+     "resumen": "El ministro israelí Yair Golán descarta mejorar las condiciones de prisión para los palestinos."
+    }
+   ]
+  }
+ ]
+}
