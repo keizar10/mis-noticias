@@ -1,0 +1,419 @@
+{
+ "fecha": "2026-12-25",
+ "franja": "tarde",
+ "generada": "2026-12-25T13:44+01:00",
+ "con_ia": true,
+ "resumen_dia": "El discurso de Navidad del Rey Felipe VI, que pide concordia y superar la división en la nueva legislatura, centra la jornada: el PP lo respalda y la izquierda y los independentistas lo critican. Otros asuntos destacados son el aumento de agresiones y llamadas a emergencias en Madrid en Nochebuena, el mensaje de León XIV sobre los conflictos y la dignidad humana, y la negociación para la investidura con las consultas en la Zarzuela. Internacionalmente aparecen el objeto ruso en Finlandia y el brote de ébola en Congo.",
+ "temas_comunes": [
+  {
+   "titulo": "Mensaje de Navidad del Rey Felipe VI",
+   "resumen": "El Rey pide concordia, respeto y superar la división en la nueva legislatura, y advierte del riesgo de normalizar el enfrentamiento. El PP lo respalda y la izquierda y los independentistas lo rechazan.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Recoge la adhesión del PSOE y del PP a las 'reflexiones' del monarca y las críticas de las izquierdas a su 'falsa equidistancia', además del cambio de formato del mensaje.",
+     "noticias": [
+      {
+       "titular": "El PP y el PSOE cierran filas con el discurso del Rey",
+       "url": "https://elpais.com/espana/2026-12-25/feijoo-y-sus-barones-cierran-filas-con-el-discurso-del-rey.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "Espíritu de equipo",
+       "url": "https://elpais.com/opinion/2026-12-24/espiritu-de-equipo.html",
+       "seccion": "Opinión"
+      },
+      {
+       "titular": "El Rey insta en su mensaje de Navidad a superar el clima de división en la nueva etapa política",
+       "url": "https://elpais.com/espana/2026-12-24/el-rey-insta-en-su-mensaje-de-navidad-a-superar-el-clima-de-division-en-la-nueva-etapa-politica.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "De pie, en movimiento y en una sala cargada de historia: la apuesta de La Zarzuela para renovarse",
+       "url": "https://elpais.com/espana/2026-12-24/de-pie-en-movimiento-y-en-una-sala-cargada-de-historia-la-apuesta-de-la-zarzuela-para-renovarse.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Pone el foco en la llamada a la reconciliación y en la respuesta del PSOE, que califica el discurso de 'bienintencionado', y en la reacción de Feijóo y los barones.",
+     "noticias": [
+      {
+       "titular": "El PSOE califica el mensaje del Rey de \"reflexiones bienintencionadas\", y Feijóo y los barones del PP cierran filas: \"Un alegato inapelable\"",
+       "url": "https://www.elmundo.es/espana/2026/12/25/6b2e10d5e9cf4ae7118b456e.html",
+       "seccion": "Felipe VI"
+      },
+      {
+       "titular": "Felipe VI llama a la reconciliación ante la nueva legislatura y advierte: \"Normalizar el enfrentamiento y la división es fallar como sociedad\"",
+       "url": "https://www.elmundo.es/espana/2026/12/24/6b2d2f8be85ece4c508b4595.html",
+       "seccion": "Felipe VI"
+      },
+      {
+       "titular": "El Rey, un Pepito Grillo cargado de sensatez",
+       "url": "https://www.elmundo.es/espana/2026/12/24/6b2d389b21efa05c4b8b45b2.html",
+       "seccion": "Felipe VI"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Destaca la advertencia sobre el deterioro del Estado de bienestar y los servicios públicos, y los cinco abrazos con que cierra el mensaje.",
+     "noticias": [
+      {
+       "titular": "Cinco abrazos, cinco fotos: los funerales por Adamuz y Urda marcan el final del mensaje",
+       "url": "https://www.abc.es/espana/casa-real/cinco-abrazos-cinco-fotos-zarzuela-funerales-fallecidos-20261224211229-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "El Rey alerta sobre el «deterioro del Estado de bienestar y algunos servicios públicos»",
+       "url": "https://www.abc.es/espana/casa-real/rey-alerta-sobre-deterioro-estado-bienestar-servicios-20261224211005-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Subraya la apelación a 'respeto y concordia' sin renunciar al debate de ideas, el aplauso del PP y el rechazo de la izquierda, y ofrece el discurso íntegro.",
+     "noticias": [
+      {
+       "titular": "El Rey pide “respeto y concordia” en la política y avisa del riesgo de normalizar “el enfrentamiento”",
+       "url": "https://www.lavanguardia.com/politica/20261224/11716744/rey-avisa-riesgo-normalizar-enfrentamiento-division.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "Lee aquí el discurso íntegro de Nochebuena de Felipe VI",
+       "url": "https://www.lavanguardia.com/politica/20261224/11716753/lee-discurso-integro-nochebuena-felipe-vi.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "El PP aplaude el discurso de Felipe VI, que vuelve a recibir el rechazo de la izquierda",
+       "url": "https://www.lavanguardia.com/politica/20261225/11716963/pp-aplaude-discurso-felipe-vi-vuelve-recibir-rechazo-izquierda.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Mensaje del Papa León XIV en Navidad",
+   "resumen": "El Papa denuncia el sufrimiento de los niños en Ucrania, Gaza y Sudán y pide despertar la conciencia frente a la violencia. Habla también de la raíz de las guerras y de los riesgos de la inteligencia artificial.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Centra el mensaje en las violaciones del derecho humanitario y en la defensa del derecho frente a la fuerza.",
+     "noticias": [
+      {
+       "titular": "León XIV denuncia las violaciones del derecho humanitario y el sufrimiento de los niños en Ucrania, Gaza y Sudán",
+       "url": "https://elpais.com/internacional/2026-12-25/leon-xiv-denuncia-las-violaciones-del-derecho-humanitario-y-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan.html",
+       "seccion": "Papa"
+      },
+      {
+       "titular": "El prodigio secreto",
+       "url": "https://elpais.com/opinion/2026-12-25/el-prodigio-secreto.html",
+       "seccion": "Opinión"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca la bendición Urbi et Orbi ante miles de fieles y la atribución de las tragedias al 'sueño de la razón'.",
+     "noticias": [
+      {
+       "titular": "El Papa denuncia en la bendición 'Urbi et Orbi' el sufrimiento de los niños de Gaza, Ucrania y Sudán",
+       "url": "https://www.elmundo.es/internacional/2026/12/25/6b2e53dc21efa007058b4582.html",
+       "seccion": "el Vaticano"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Recoge la afirmación de que la humanidad 'ha perdido el rumbo' y la llamada a recuperar la conciencia.",
+     "noticias": [
+      {
+       "titular": "León XIV alerta en la Urbi et Orbi: «La humanidad ha perdido el rumbo»",
+       "url": "https://www.abc.es/sociedad/leon-xiv-alerta-urbi-orbi-humanidad-perdido-20261225123107-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Subraya la alarma sobre la inteligencia artificial y el 'desprecio de la persona' como raíz de las guerras.",
+     "noticias": [
+      {
+       "titular": "El Papa da la voz de alarma sobre la inteligencia artificial en la misa de Navidad",
+       "url": "https://www.lavanguardia.com/internacional/20261225/11716978/papa-da-voz-alarma-sobre-inteligencia-artificial-misa-navidad.html",
+       "seccion": "Internacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Puigdemont y Macià contra Álvarez de Toledo",
+   "resumen": "Puigdemont pide confrontar a 'los herederos de los duques de Alba' en el Congreso, en el homenaje a Macià. Junqueras acusa a la nueva presidenta del Congreso de tener una obsesión contra el catalán.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Incluye el homenaje a Macià con la intervención de Illla, que habla de las 'lecciones' del expresidente republicano.",
+     "noticias": [
+      {
+       "titular": "Illla asegura que las lecciones de Macià “interpelan” en el momento de cambio de ciclo político",
+       "url": "https://elpais.com/espana/catalunya/2026-12-25/illla-asegura-que-las-lecciones-de-macia-interpelan-en-el-momento-de-cambio-de-ciclo-politico.html",
+       "seccion": "Cataluña"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Recoge la llamada de Puigdemont al 'espíritu combativo' y la respuesta de Junqueras a Álvarez de Toledo.",
+     "noticias": [
+      {
+       "titular": "Puigdemont llama al \"espíritu combativo\" de Macià y pide \"confrontar\" y \"plantar cara a los herederos de los duques de Alba\" en el Congreso",
+       "url": "https://www.elmundo.es/cataluna/2026/12/25/6b2e30a721efa061558b456f.html",
+       "seccion": "Artículos Cristina Rubio"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Centra la noticia en el ataque de Puigdemont a la presidenta del Congreso en el homenaje a Macià en Montjuïc.",
+     "noticias": [
+      {
+       "titular": "Puigdemont arremete contra Cayetana Álvarez de Toledo: «Hay que plantar cara a los nuevos duques de Alba»",
+       "url": "https://www.abc.es/espana/cataluna/puigdemont-arremete-cayetana-alvarez-toledo-plantar-cara-20261225121258-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Investidura: consultas con el Rey",
+   "resumen": "El Rey recibirá la próxima semana a los partidos antes de proponer candidato a la investidura. Cinco formaciones no acudirán a las reuniones. El PSOE prepara el relevo de Sánchez.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Detalla las nueve consultas previstas y la ausencia de Adelante Andalucía, ERC, Junts, Bildu y BNG.",
+     "noticias": [
+      {
+       "titular": "Nueve consultas con el Rey para activar la cuenta atrás de la investidura",
+       "url": "https://elpais.com/espana/2026-12-25/nueve-consultas-con-el-rey-para-activar-la-cuenta-atras-de-la-investidura.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Sitúa el foco en el calendario socialista para el relevo de Sánchez tras la investidura de Feijóo.",
+     "noticias": [
+      {
+       "titular": "El PSOE decidirá la fecha para el relevo de Sánchez tras la investidura de Feijóo",
+       "url": "https://www.lavanguardia.com/politica/20261225/11716770/psoe-decidira-fecha-relevo-sanchez-investidura-feijoo.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "medios": [
+  {
+   "medio": "elpais",
+   "nombre": "El País",
+   "resumen": "Prioriza la reacción política al discurso del Rey y la negociación de la legislatura, junto con la presión sobre los profesores en huelga en Madrid. Incluye también asuntos judiciales y de sociedad.",
+   "noticias": [
+    {
+     "titular": "El PP y el PSOE cierran filas con el discurso del Rey",
+     "url": "https://elpais.com/espana/2026-12-25/feijoo-y-sus-barones-cierran-filas-con-el-discurso-del-rey.html",
+     "seccion": "España",
+     "resumen": "PP y PSOE respaldan en parte el mensaje del Rey, mientras las izquierdas critican su planteamiento sobre la división."
+    },
+    {
+     "titular": "El Rey insta en su mensaje de Navidad a superar el clima de división en la nueva etapa política",
+     "url": "https://elpais.com/espana/2026-12-24/el-rey-insta-en-su-mensaje-de-navidad-a-superar-el-clima-de-division-en-la-nueva-etapa-politica.html",
+     "seccion": "España",
+     "resumen": "Felipe VI pide un debate migratorio sosegado y respeto en la legislatura recién iniciada."
+    },
+    {
+     "titular": "Nueve consultas con el Rey para activar la cuenta atrás de la investidura",
+     "url": "https://elpais.com/espana/2026-12-25/nueve-consultas-con-el-rey-para-activar-la-cuenta-atras-de-la-investidura.html",
+     "seccion": "España",
+     "resumen": "Felipe VI recibirá la próxima semana a los partidos; cinco formaciones no acudirán a las consultas."
+    },
+    {
+     "titular": "Nuevo jarro de agua fría para los profesores en huelga de Madrid: Ayuso les obliga a poner las notas antes del 12 de enero",
+     "url": "https://elpais.com/espana/madrid/2026-12-25/nuevo-jarro-de-agua-fria-para-los-profesores-en-huelga-de-madrid-ayuso-les-obliga-a-poner-las-notas-antes-del-12-de-enero.html",
+     "seccion": "Comunidad de Madrid",
+     "resumen": "La Comunidad de Madrid exige a los docentes en huelga poner las notas de Bachillerato antes del 12 de enero."
+    },
+    {
+     "titular": "El juez que sustituye a Peinado archiva la causa a Barrabés tras más de dos años imputado",
+     "url": "https://elpais.com/espana/2026-12-25/el-juez-que-sustituye-a-peinado-archiva-la-causa-a-barrabes-tras-mas-de-dos-anos-imputado.html",
+     "seccion": "España",
+     "resumen": "Se archiva la causa contra Barrabés, investigado durante más de dos años en el caso Begoña Gómez."
+    },
+    {
+     "titular": "León XIV denuncia las violaciones del derecho humanitario y el sufrimiento de los niños en Ucrania, Gaza y Sudán",
+     "url": "https://elpais.com/internacional/2026-12-25/leon-xiv-denuncia-las-violaciones-del-derecho-humanitario-y-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan.html",
+     "seccion": "Papa",
+     "resumen": "León XIV denuncia las violaciones del derecho humanitario y el sufrimiento infantil en Ucrania, Gaza y Sudán."
+    },
+    {
+     "titular": "Australia, campo de ensayo de los ciberataques que vienen: supermercados en apuros, compras suspendidas y emergencia nacional",
+     "url": "https://elpais.com/tecnologia/2026-12-25/australia-campo-de-ensayo-de-los-ciberataques-que-vienen-supermercados-en-apuros-compras-suspendidas-y-emergencia-nacional.html",
+     "seccion": "Tecnología",
+     "resumen": "Australia prepara medidas excepcionales ante ciberataques que afectan a empresas y pone en marcha cambios legislativos."
+    }
+   ]
+  },
+  {
+   "medio": "elmundo",
+   "nombre": "El Mundo",
+   "resumen": "Combina el discurso del Rey y la reacción política con sucesos y crónicas de actualidad internacional. Dedica espacio a la violencia en Nochebuena en Madrid y a la vivienda.",
+   "noticias": [
+    {
+     "titular": "Felipe VI llama a la reconciliación ante la nueva legislatura y advierte: \"Normalizar el enfrentamiento y la división es fallar como sociedad\"",
+     "url": "https://www.elmundo.es/espana/2026/12/24/6b2d2f8be85ece4c508b4595.html",
+     "seccion": "Felipe VI",
+     "resumen": "El Rey llama a superar las divisiones y a recuperar el pacto de convivencia de la Constitución."
+    },
+    {
+     "titular": "El PSOE califica el mensaje del Rey de \"reflexiones bienintencionadas\", y Feijóo y los barones del PP cierran filas: \"Un alegato inapelable\"",
+     "url": "https://www.elmundo.es/espana/2026/12/25/6b2e10d5e9cf4ae7118b456e.html",
+     "seccion": "Felipe VI",
+     "resumen": "El PSOE habla de 'reflexiones bienintencionadas' y el PP cierra filas con el discurso."
+    },
+    {
+     "titular": "Violenta Nochebuena \"de mucha actividad\" en Madrid: las agresiones se multiplican por cuatro y los avisos por alcohol crecen un 700%",
+     "url": "https://www.elmundo.es/madrid/2026/12/25/6b2e52a0fc6c83227d8b457a.html",
+     "seccion": "Madrid",
+     "resumen": "En Madrid aumentan las agresiones y los avisos por alcohol durante la Nochebuena."
+    },
+    {
+     "titular": "Finlandia apunta a que el objeto derribado el miércoles tras irrumpir en su espacio aéreo era un misil ruso con explosivos",
+     "url": "https://www.elmundo.es/internacional/2026/12/25/6b2e5d69fc6c83bf7d8b457c.html",
+     "seccion": "internacional",
+     "resumen": "Finlandia sostiene que el objeto derribado en su espacio aéreo era un misil ruso con explosivos."
+    },
+    {
+     "titular": "El Papa denuncia en la bendición 'Urbi et Orbi' el sufrimiento de los niños de Gaza, Ucrania y Sudán",
+     "url": "https://www.elmundo.es/internacional/2026/12/25/6b2e53dc21efa007058b4582.html",
+     "seccion": "el Vaticano",
+     "resumen": "El Papa denuncia el sufrimiento de la infancia en Gaza, Ucrania y Sudán en la bendición Urbi et Orbi."
+    },
+    {
+     "titular": "La doble okupación a M., ex funcionario de Hacienda de 75 años, en el centro de Madrid: \"Toda la vida trabajando para el Estado y ahora me lo paga así\"",
+     "url": "https://www.elmundo.es/madrid/2026/12/24/6b2cf7cefc6c83a37b8b4576.html",
+     "seccion": "Vivienda",
+     "resumen": "Un propietario de 75 años sufre una doble okupación de su vivienda en Madrid y reclama leyes de desalojo."
+    },
+    {
+     "titular": "El sospechoso de arrojar a dos bebés por la ventana en Francia, bajo custodia policial tras recibir el alta hospitalaria",
+     "url": "https://www.elmundo.es/internacional/2026/12/25/6b2e5f5ae9cf4a3f148b4589.html",
+     "seccion": "Francia",
+     "resumen": "Un sospechoso de 48 años es custodiado tras arrojar por la ventana a dos bebés en Francia; una murió."
+    }
+   ]
+  },
+  {
+   "medio": "abc",
+   "nombre": "ABC",
+   "resumen": "Abre con los datos de Emergencias en Madrid y con el mensaje del Rey, con énfasis en el Estado de bienestar. Incluye sucesos y contenidos de servicio y estilo de vida.",
+   "noticias": [
+    {
+     "titular": "Suben casi un 300% las agresiones en Nochebuena y un 57% los accidentes",
+     "url": "https://www.abc.es/espana/madrid/suben-300-agresiones-nochebuena-madrid-accidentes-20261225115101-nt.html",
+     "seccion": "",
+     "resumen": "Las llamadas al 112 en Madrid suben un 14% en Nochebuena, con más agresiones y accidentes que el año anterior."
+    },
+    {
+     "titular": "El Rey alerta sobre el «deterioro del Estado de bienestar y algunos servicios públicos»",
+     "url": "https://www.abc.es/espana/casa-real/rey-alerta-sobre-deterioro-estado-bienestar-servicios-20261224211005-nt.html",
+     "seccion": "",
+     "resumen": "El Rey advierte del deterioro del Estado de bienestar y de la degradación de algunos servicios públicos."
+    },
+    {
+     "titular": "León XIV alerta en la Urbi et Orbi: «La humanidad ha perdido el rumbo»",
+     "url": "https://www.abc.es/sociedad/leon-xiv-alerta-urbi-orbi-humanidad-perdido-20261225123107-nt.html",
+     "seccion": "",
+     "resumen": "León XIV afirma que la humanidad ha perdido el rumbo y pide recuperar la conciencia humana."
+    },
+    {
+     "titular": "Puigdemont arremete contra Cayetana Álvarez de Toledo: «Hay que plantar cara a los nuevos duques de Alba»",
+     "url": "https://www.abc.es/espana/cataluna/puigdemont-arremete-cayetana-alvarez-toledo-plantar-cara-20261225121258-nt.html",
+     "seccion": "",
+     "resumen": "Puigdemont pide plantar cara a la presidenta del Congreso en el homenaje a Macià en Montjuïc."
+    },
+    {
+     "titular": "Detenido en Igualada por matar a otro hombre la mañana de Navidad",
+     "url": "https://www.abc.es/espana/cataluna/detenido-igualada-matar-hombre-manana-navidad-20261225120941-nt.html",
+     "seccion": "",
+     "resumen": "Un hombre muere tras una pelea la mañana de Navidad en Igualada y hay un detenido."
+    },
+    {
+     "titular": "Ikea sufre un ciberataque que expone los nombres y correos electrónicos de sus clientes",
+     "url": "https://www.abc.es/economia/ikea-sufre-incidente-ciberseguridad-expone-nombres-correos-20261225112011-nt.html",
+     "seccion": "",
+     "resumen": "Ikea informa de un acceso no autorizado a nombres y correos de clientes a través de un proveedor externo."
+    },
+    {
+     "titular": "Belén celebra una frágil Navidad entre controles fronterizos y bajo la sombra de la guerra de Gaza",
+     "url": "https://www.abc.es/internacional/piedras-vivientes-cristianismo-levantan-fragil-navidad-belen-20261225013700-nt.html",
+     "seccion": "",
+     "resumen": "Belén celebra una Navidad marcada por los controles fronterizos y la guerra de Gaza."
+    }
+   ]
+  },
+  {
+   "medio": "lavanguardia",
+   "nombre": "La Vanguardia",
+   "resumen": "Destaca el discurso del Rey y el balance de la Corona en el año, con el discurso íntegro. Mantiene temas locales de Barcelona e internacionales como el ébola y la tasa a tecnológicas.",
+   "noticias": [
+    {
+     "titular": "El Rey pide “respeto y concordia” en la política y avisa del riesgo de normalizar “el enfrentamiento”",
+     "url": "https://www.lavanguardia.com/politica/20261224/11716744/rey-avisa-riesgo-normalizar-enfrentamiento-division.html",
+     "seccion": "Política",
+     "resumen": "El Rey pide respeto y concordia sin renunciar al debate de ideas y advierte del riesgo de normalizar el enfrentamiento."
+    },
+    {
+     "titular": "Los Reyes, junto a los españoles en un año de tragedias y crisis",
+     "url": "https://www.lavanguardia.com/politica/20261224/11716743/reyes-espanoles-ano-tragedias-crisis.html",
+     "seccion": "Política",
+     "resumen": "La visita a Ceuta y Melilla marca el año de la Corona, en un contexto de tragedias y crisis."
+    },
+    {
+     "titular": "El PP y Vox impulsan un recorte de las subvenciones a los grupos del Congreso",
+     "url": "https://www.lavanguardia.com/politica/20261225/11716771/pp-vox-impulsan-recorte-subvenciones-grupos-congreso.html",
+     "seccion": "Política",
+     "resumen": "PP y Vox impulsan recortar las subvenciones a los grupos del Congreso, con efecto sobre los partidos pequeños."
+    },
+    {
+     "titular": "El PSOE decidirá la fecha para el relevo de Sánchez tras la investidura de Feijóo",
+     "url": "https://www.lavanguardia.com/politica/20261225/11716770/psoe-decidira-fecha-relevo-sanchez-investidura-feijoo.html",
+     "seccion": "Política",
+     "resumen": "El PSOE decidirá la fecha del relevo de Sánchez tras la investidura de Feijóo."
+    },
+    {
+     "titular": "El Papa da la voz de alarma sobre la inteligencia artificial en la misa de Navidad",
+     "url": "https://www.lavanguardia.com/internacional/20261225/11716978/papa-da-voz-alarma-sobre-inteligencia-artificial-misa-navidad.html",
+     "seccion": "Internacional",
+     "resumen": "El Papa alerta sobre la inteligencia artificial y sitúa la raíz de las guerras en el desprecio a la persona."
+    },
+    {
+     "titular": "El descontrolado brote de ébola en Congo navega hacia la superpoblada Kinshasa",
+     "url": "https://www.lavanguardia.com/internacional/20261225/11716525/ebola-navega-kinshasa.html",
+     "seccion": "Internacional",
+     "resumen": "El brote de ébola en Congo podría llegar por el río a Kinshasa, una capital de 17 millones de habitantes."
+    },
+    {
+     "titular": "La UE discutirá la tasa del 3% a las tecnológicas pese al rechazo de Trump",
+     "url": "https://www.lavanguardia.com/economia/20261225/11716686/bruselas-avanza-tasa-digital-grandes-tecnologicas-3-5.html",
+     "seccion": "Economía",
+     "resumen": "La UE debatirá la tasa del 3% a las tecnológicas pese al rechazo de Estados Unidos."
+    }
+   ]
+  }
+ ]
+}
