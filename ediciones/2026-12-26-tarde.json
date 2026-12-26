@@ -1,0 +1,380 @@
+{
+ "fecha": "2026-12-26",
+ "franja": "tarde",
+ "generada": "2026-12-26T13:00+01:00",
+ "con_ia": true,
+ "resumen_dia": "Estados Unidos y Cuba concentran la atención internacional: se avista un buque de guerra estadounidense cerca de la isla y Trump mantiene la posibilidad de una intervención militar. En Ucrania, Rusia lanza misiles contra Kiev tras la tregua navideña, mientras Rumanía y Finlandia denuncian incursiones de aviones rusos. En España, el discurso del Rey de Nochebuena y la reorganización política tras las elecciones, junto con la reacción del PSOE ante una posible elección interna exprés, marcan la agenda nacional.",
+ "temas_comunes": [
+  {
+   "titulo": "Tensión de EE.UU. con Cuba y buque de guerra",
+   "resumen": "Pasajeros de un crucero grabaron un buque de guerra estadounidense a unos 12 kilómetros de la costa cubana el 24 de diciembre. Trump mantiene abierta la posibilidad de una acción militar, y EE.UU. restringe el tráfico aéreo sobre Miami por operaciones especiales.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Subraya la retórica de Trump de el último año y el cerco energético que agrava la situación de la población cubana.",
+     "noticias": [
+      {
+       "titular": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla",
+       "url": "https://elpais.com/america/2026-12-26/de-tomar-cuba-a-decidir-en-semanas-si-lanzara-un-ataque-militar-un-ano-de-amenazas-de-trump-a-la-isla.html",
+       "seccion": "América"
+      },
+      {
+       "titular": "Los pasajeros de un crucero avistan un buque de guerra de Estados Unidos frente a la costa de Cuba",
+       "url": "https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero-avistan-un-buque-de-guerra-de-estados-unidos-frente-a-la-costa-de-cuba.html",
+       "seccion": "América"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca la restricción del tráfico aéreo sobre Miami por operaciones especiales, con fecha y horario concretos.",
+     "noticias": [
+      {
+       "titular": "Estados Unidos restringe el tráfico aéreo sobre Miami por \"operaciones especiales\"",
+       "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f1e92e4d4d843328b4574.html",
+       "seccion": "Cuba"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Centra la noticia en el vídeo del crucero y en el temor a un ataque que se extiende por la isla.",
+     "noticias": [
+      {
+       "titular": "Avistan un buque de guerra de EE.UU. a 12 kilómetros de Cuba en medio de la escalada de tensión",
+       "url": "https://www.abc.es/internacional/avistan-buque-guerra-eeuu-kilometros-cuba-medio-20261226101059-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Recoge la justificación de Trump: impedir que Cuba fabrique armamento.",
+     "noticias": [
+      {
+       "titular": "Los pasajeros de un crucero avistan un buque de guerra de EE.UU. frente a la costa de Cuba",
+       "url": "https://www.lavanguardia.com/internacional/20261226/11717056/avistan-buque-guerra-eeuu-cuba.html",
+       "seccion": "Internacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Ofensiva rusa sobre Kiev tras la tregua",
+   "resumen": "Rusia lanzó misiles contra Kiev al terminar la tregua navideña de 48 horas, según el alcalde de la capital. Están previstas dos treguas más, para Año Nuevo y para la Navidad ortodoxa.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Señala que ambas partes se acusaban de violar el cese al fuego, mediado por Estados Unidos.",
+     "noticias": [
+      {
+       "titular": "El alcalde de Kiev dice que la capital de Ucrania ha sido atacada con misiles tras la tregua por Navidad",
+       "url": "https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html",
+       "seccion": "Estados Unidos"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Aporta el balance de un muerto y 13 heridos y detalla el calendario de las próximas treguas.",
+     "noticias": [
+      {
+       "titular": "Rusia lanza misiles contra Kiev tras el fin de la tregua por Navidad que dejan un muerto y 13 heridos",
+       "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f5e4be85ecef6258b458f.html",
+       "seccion": "Guerra Ucrania Rusia"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Incursiones de drones y aviones rusos en Europa",
+   "resumen": "Rumanía ha realizado 119 misiones contra aeronaves supuestamente rusas este año y ha derribado siete. Finlandia investiga una nueva presunta violación de su espacio aéreo por un avión ruso.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Aporta la cifra de misiones rumanas, casi cinco veces más que en 2025.",
+     "noticias": [
+      {
+       "titular": "Rumania, a la caza de los drones rusos en sus aguas y en su cielo",
+       "url": "https://elpais.com/internacional/2026-12-26/rumania-a-la-caza-de-los-drones-rusos-en-sus-aguas-y-en-su-cielo.html",
+       "seccion": "Rumanía"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Sitúa el caso finlandés junto a la preparación civil de Dinamarca ante ataques aéreos.",
+     "noticias": [
+      {
+       "titular": "Finlandia informa de una nueva presunta violación de su espacio aéreo por parte de un avión ruso",
+       "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f0b05e4d4d8d37e8b4593.html",
+       "seccion": "Europa"
+      },
+      {
+       "titular": "\"Túmbate en el suelo y protege tu cabeza\": Dinamarca prepara a su población contra los ataques aéreos",
+       "url": "https://www.elmundo.es/internacional/2026/12/26/6b16ca05e9cf4a2d7a8b459b.html",
+       "seccion": "Dinamarca"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Mensaje navideño del Rey Felipe VI",
+   "resumen": "El discurso de Nochebuena de Felipe VI fue seguido por 5,5 millones de espectadores de media, con una cuota del 66,1%. Se centró en la cuestión socioeconómica en plena transición tras las elecciones.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca el papel de la Corona como institución que actúa cuando fallan otras, con la visita a Ceuta y Melilla.",
+     "noticias": [
+      {
+       "titular": "2026, el año en el que el Felipe VI se convirtió en la figura clave que siempre está cuando fallan el resto de instituciones",
+       "url": "https://www.elmundo.es/espana/2026/12/26/6b2e975fe4d4d8f5718b4591.html",
+       "seccion": "Felipe VI"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Recoge la audiencia del discurso y analiza su brevedad y su mensaje socioeconómico dirigido al nuevo Gobierno.",
+     "noticias": [
+      {
+       "titular": "El mensaje del Rey logra su mejor cuota desde la pandemia y reúne al 66,1% de la audiencia",
+       "url": "https://www.abc.es/play/television/noticias/mensaje-rey-logra-mejor-cuota-pandemia-reune-20261226093129-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Las siete claves de un discurso que marca deberes al nuevo Gobierno",
+       "url": "https://www.abc.es/espana/casa-real/siete-claves-discurso-marca-deberes-nuevo-gobierno-20261226010728-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "medios": [
+  {
+   "medio": "elpais",
+   "nombre": "El País",
+   "resumen": "Prioriza la política internacional con foco en Cuba y Ucrania, y temas de España como el colectivo de presos de ETA y la entrada de Adelante Andalucía en el Congreso.",
+   "noticias": [
+    {
+     "titular": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla",
+     "url": "https://elpais.com/america/2026-12-26/de-tomar-cuba-a-decidir-en-semanas-si-lanzara-un-ataque-militar-un-ano-de-amenazas-de-trump-a-la-isla.html",
+     "seccion": "América",
+     "resumen": "Repaso al año de amenazas de Trump contra Cuba y al cerco energético que afecta a la población de la isla."
+    },
+    {
+     "titular": "El alcalde de Kiev dice que la capital de Ucrania ha sido atacada con misiles tras la tregua por Navidad",
+     "url": "https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html",
+     "seccion": "Estados Unidos",
+     "resumen": "Kiev sufre ataques con misiles tras la tregua navideña, que ambas partes habían denunciado por violaciones."
+    },
+    {
+     "titular": "La Audiencia Nacional avala las cartas de perdón de los presos de ETA como prueba de reinserción",
+     "url": "https://elpais.com/espana/2026-12-26/la-audiencia-nacional-avala-las-cartas-de-perdon-de-los-presos-de-eta-como-prueba-de-reinsercion.html",
+     "seccion": "España",
+     "resumen": "La Audiencia Nacional confirma la libertad condicional de una presa de ETA al considerar válidas sus cartas de perdón."
+    },
+    {
+     "titular": "Rumania, a la caza de los drones rusos en sus aguas y en su cielo",
+     "url": "https://elpais.com/internacional/2026-12-26/rumania-a-la-caza-de-los-drones-rusos-en-sus-aguas-y-en-su-cielo.html",
+     "seccion": "Rumanía",
+     "resumen": "Rumanía intensifica la caza de drones rusos, con 119 misiones en el año y siete derribos."
+    },
+    {
+     "titular": "Los pasajeros de un crucero avistan un buque de guerra de Estados Unidos frente a la costa de Cuba",
+     "url": "https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero-avistan-un-buque-de-guerra-de-estados-unidos-frente-a-la-costa-de-cuba.html",
+     "seccion": "América",
+     "resumen": "Un vídeo verificado por Reuters muestra un buque estadounidense cerca de la costa cubana."
+    },
+    {
+     "titular": "Arabia Saudí sufre la mayor sacudida económica en un lustro por Ormuz y los ataques hutíes",
+     "url": "https://elpais.com/internacional/2026-12-26/arabia-saudi-sufre-la-mayor-sacudida-economica-en-un-lustro-por-ormuz-y-los-ataques-huties.html",
+     "seccion": "Crisis económica",
+     "resumen": "Arabia Saudí encara su mayor caída económica en años por Ormuz y los ataques hutíes, con proyectos recortados."
+    },
+    {
+     "titular": "EH Bildu aprovecha el éxito electoral para tratar de liderar la batalla contra PP y Vox",
+     "url": "https://elpais.com/espana/2026-12-26/eh-bildu-aprovecha-el-exito-electoral-para-tratar-de-liderar-la-batalla-contra-pp-y-vox.html",
+     "seccion": "España",
+     "resumen": "EH Bildu busca liderar la oposición a PP y Vox en una reunión soberanista en Gernika."
+    },
+    {
+     "titular": "No mandan los tecnomagnates, manda la Casa Blanca",
+     "url": "https://elpais.com/ideas/2026-12-26/no-mandan-los-tecnomagnates-manda-la-casa-blanca.html",
+     "seccion": "Nvidia Corporation",
+     "resumen": "Análisis del control de Washington sobre la exportación de chips de IA, con el caso Nvidia como ejemplo."
+    }
+   ]
+  },
+  {
+   "medio": "elmundo",
+   "nombre": "El Mundo",
+   "resumen": "Pone el foco en la política nacional, con la presión del sanchismo para una elección interna rápida, y en la seguridad europea frente a Rusia.",
+   "noticias": [
+    {
+     "titular": "La 'vieja guardia' de Sánchez quiere arrancar una elección exprés del nuevo líder a partir de enero: \"Daría tiempo\"",
+     "url": "https://www.elmundo.es/espana/2026/12/25/6b2ebe7fe85ecea96a8b4572.html",
+     "seccion": "NLPremium",
+     "resumen": "El sector afín a Sánchez busca adelantar la elección del nuevo líder del partido antes de los autonómicos."
+    },
+    {
+     "titular": "Estados Unidos restringe el tráfico aéreo sobre Miami por \"operaciones especiales\"",
+     "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f1e92e4d4d843328b4574.html",
+     "seccion": "Cuba",
+     "resumen": "EE.UU. restringe el espacio aéreo sobre Miami durante 24 horas por operaciones especiales."
+    },
+    {
+     "titular": "Rusia lanza misiles contra Kiev tras el fin de la tregua por Navidad que dejan un muerto y 13 heridos",
+     "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f5e4be85ecef6258b458f.html",
+     "seccion": "Guerra Ucrania Rusia",
+     "resumen": "Un ataque ruso con misiles sobre Kiev deja un muerto y 13 heridos tras la tregua navideña."
+    },
+    {
+     "titular": "\"Túmbate en el suelo y protege tu cabeza\": Dinamarca prepara a su población contra los ataques aéreos",
+     "url": "https://www.elmundo.es/internacional/2026/12/26/6b16ca05e9cf4a2d7a8b459b.html",
+     "seccion": "Dinamarca",
+     "resumen": "Dinamarca adquiere misiles y drones y envía a la población instrucciones para ataques aéreos."
+    },
+    {
+     "titular": "Finlandia informa de una nueva presunta violación de su espacio aéreo por parte de un avión ruso",
+     "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f0b05e4d4d8d37e8b4593.html",
+     "seccion": "Europa",
+     "resumen": "Finlandia investiga una presunta violación de su espacio aéreo por un avión ruso."
+    },
+    {
+     "titular": "2026, el año en el que el Felipe VI se convirtió en la figura clave que siempre está cuando fallan el resto de instituciones",
+     "url": "https://www.elmundo.es/espana/2026/12/26/6b2e975fe4d4d8f5718b4591.html",
+     "seccion": "Felipe VI",
+     "resumen": "El Rey aparece como figura clave en 2026 con su visita a Ceuta y Melilla junto a las víctimas."
+    },
+    {
+     "titular": "Los 51 días sin AVE (otra vez) que han asfixiado negocios y han dejado una factura en Andalucía de \"al menos\" dos décimas del PIB",
+     "url": "https://www.elmundo.es/andalucia/2026/12/25/6b2a5f7321efa06b248b4596.html",
+     "seccion": "Andalucía",
+     "resumen": "Los 51 días sin AVE en Andalucía dejan pérdidas estimadas de al menos dos décimas del PIB regional."
+    },
+    {
+     "titular": "El sentimiento antiinmigración se dispara en los países nórdicos y reconfigura el mapa político",
+     "url": "https://www.elmundo.es/internacional/2026/12/26/6b12fc51fc6c8320798b45a9.html",
+     "seccion": "Suecia",
+     "resumen": "El sentimiento antiinmigración crece en los países nórdicos y los partidos ultras ganan peso."
+    }
+   ]
+  },
+  {
+   "medio": "abc",
+   "nombre": "ABC",
+   "resumen": "Combina la actualidad política y judicial, como el caso Forestalia y el discurso del Rey, con temas de sociedad y cultura.",
+   "noticias": [
+    {
+     "titular": "El edil del PSOE detenido por el caso Forestalia guardaba datos de obras públicas y copias de informes de la UCO",
+     "url": "https://www.abc.es/espana/aragon/concejal-detenido-forestalia-guardaba-casa-pen-sobre-20261226010843-nt.html",
+     "seccion": "",
+     "resumen": "Un edil socialista detenido en el caso Forestalia guardaba datos de obras públicas y copias de informes de la UCO."
+    },
+    {
+     "titular": "El mensaje del Rey logra su mejor cuota desde la pandemia y reúne al 66,1% de la audiencia",
+     "url": "https://www.abc.es/play/television/noticias/mensaje-rey-logra-mejor-cuota-pandemia-reune-20261226093129-nt.html",
+     "seccion": "",
+     "resumen": "El mensaje de Nochebuena del Rey alcanza 5,5 millones de espectadores y un 66,1% de cuota."
+    },
+    {
+     "titular": "Las siete claves de un discurso que marca deberes al nuevo Gobierno",
+     "url": "https://www.abc.es/espana/casa-real/siete-claves-discurso-marca-deberes-nuevo-gobierno-20261226010728-nt.html",
+     "seccion": "",
+     "resumen": "El discurso marca prioridades al nuevo Gobierno con foco en la cuestión socioeconómica y es más breve que otros años."
+    },
+    {
+     "titular": "Avistan un buque de guerra de EE.UU. a 12 kilómetros de Cuba en medio de la escalada de tensión",
+     "url": "https://www.abc.es/internacional/avistan-buque-guerra-eeuu-kilometros-cuba-medio-20261226101059-nt.html",
+     "seccion": "",
+     "resumen": "Un crucero graba un buque de guerra estadounidense a 12 kilómetros de Cuba en plena escalada de tensión."
+    },
+    {
+     "titular": "Francia cierra su año más convulso y se prepara para la era pos-Macron",
+     "url": "https://www.abc.es/internacional/francia-atrapada-propia-crisis-mira-era-posmacron-20261226010453-nt.html",
+     "seccion": "",
+     "resumen": "Francia cierra un año de inestabilidad política y se prepara para la etapa posterior a Macron."
+    },
+    {
+     "titular": "2026, en imágenes: el inaudito poder de los 'amos' de la inteligencia artificial",
+     "url": "https://www.abc.es/xlsemanal/2026-imagenes--poder-amos-inteligencia-artificial-20261221134754-garc.html",
+     "seccion": "",
+     "resumen": "Repaso al año de la inteligencia artificial, con la dimisión del CEO de Nvidia tras una presunta relación con una espía china."
+    },
+    {
+     "titular": "«No acabo de entender por qué, si yo no he cogido el paro nunca, tengo que estar pagándolo toda mi vida»",
+     "url": "https://www.abc.es/espana/cataluna/jose-elias-empresario-catalan-acabo-entender-cogido-20261226120000-nt.html",
+     "seccion": "",
+     "resumen": "Crítica al sistema de cotización por desempleo, con la propuesta de que cada ciudadano decida si quiere pagarlo."
+    },
+    {
+     "titular": "Juan del Val lleva a su padre de 90 años a urgencias y es claro con la situación de la sanidad en España",
+     "url": "https://www.abc.es/gente/juan-val-lleva-padre-anos-urgencias-claro-20261226110013-nt.html",
+     "seccion": "",
+     "resumen": "Un periodista relata la presión sobre la sanidad pública española: saturación y listas de espera."
+    }
+   ]
+  },
+  {
+   "medio": "lavanguardia",
+   "nombre": "La Vanguardia",
+   "resumen": "Dedica buena parte de su portada a la economía, con el 25 aniversario del euro, y a la política europea y francesa.",
+   "noticias": [
+    {
+     "titular": "El euro cumple 25 años: así ha cambiado la economía española",
+     "url": "https://www.lavanguardia.com/economia/20261226/11716717/euro-cumple-25-anos-asi-cambiado-economia-espanola-moneda-unica.html",
+     "seccion": "Economía",
+     "resumen": "Se cumplen 25 años del euro y se repasa su efecto en la economía española frente a la etapa de la peseta."
+    },
+    {
+     "titular": "Las consecuencias del euro: entre la euforia y también el redondeo",
+     "url": "https://www.lavanguardia.com/economia/20261226/11716718/redondeo-euforia-asi-llego-euro-25-anos.html",
+     "seccion": "Economía",
+     "resumen": "La llegada del euro a los bolsillos generó expectativas y también problemas como el redondeo de precios."
+    },
+    {
+     "titular": "La progresiva pérdida de legitimidad de Emmanuel Macron",
+     "url": "https://www.lavanguardia.com/internacional/20261226/11716678/progresiva-perdida-legitimidad-emmanuel-macron.html",
+     "seccion": "Internacional",
+     "resumen": "Macron pierde legitimidad y su sucesor hereda un legado complejo sin garantías de solución."
+    },
+    {
+     "titular": "Los pasajeros de un crucero avistan un buque de guerra de EE.UU. frente a la costa de Cuba",
+     "url": "https://www.lavanguardia.com/internacional/20261226/11717056/avistan-buque-guerra-eeuu-cuba.html",
+     "seccion": "Internacional",
+     "resumen": "Trump justifica una posible invasión de Cuba para impedir que la isla fabrique armamento."
+    },
+    {
+     "titular": "Otro cuello de botella para la transformación digital: faltan electricistas y soldadores",
+     "url": "https://www.lavanguardia.com/economia/20261226/11716692/cuello-botella-centros-datos-faltan-electricistas-soldadores.html",
+     "seccion": "Economía",
+     "resumen": "La falta de electricistas y soldadores limita la transformación digital por la demanda de estos perfiles."
+    },
+    {
+     "titular": "La paradoja Disney World en el corazón de la economía estadounidense",
+     "url": "https://www.lavanguardia.com/economia/20261226/11713911/paradoja-disney-world-corazon-economia-estadounidense.html",
+     "seccion": "Economía",
+     "resumen": "Análisis de la discriminación de precios en Disney World como reflejo de la economía estadounidense."
+    },
+    {
+     "titular": "Río de Janeiro ‘arde’ en plena Navidad con una ola de calor cinco grados más alta de lo normal",
+     "url": "https://www.lavanguardia.com/internacional/20261225/11716901/rio-janeiro-arde-plena-navidad-ola-calor-cinco-grados-mas-alta-normal.html",
+     "seccion": "Internacional",
+     "resumen": "Río de Janeiro registra una ola de calor cinco grados por encima de lo normal en Navidad."
+    },
+    {
+     "titular": "Dormir menos de cinco horas antes de conducir puede ser tan peligroso como el alcohol",
+     "url": "https://www.lavanguardia.com/vida/20261219/11710151/dormir-menos-cinco-horas-conducir-peligroso-alcohol-brl.html",
+     "seccion": "Sociedad",
+     "resumen": "Una campaña de seguridad vial advierte del riesgo de conducir tras dormir menos de cinco horas."
+    }
+   ]
+  }
+ ]
+}
