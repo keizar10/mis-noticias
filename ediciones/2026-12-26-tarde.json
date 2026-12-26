@@ -1,17 +1,17 @@
 {
  "fecha": "2026-12-26",
  "franja": "tarde",
- "generada": "2026-12-26T13:00+01:00",
+ "generada": "2026-12-26T21:32+01:00",
  "con_ia": true,
- "resumen_dia": "Estados Unidos y Cuba concentran la atención internacional: se avista un buque de guerra estadounidense cerca de la isla y Trump mantiene la posibilidad de una intervención militar. En Ucrania, Rusia lanza misiles contra Kiev tras la tregua navideña, mientras Rumanía y Finlandia denuncian incursiones de aviones rusos. En España, el discurso del Rey de Nochebuena y la reorganización política tras las elecciones, junto con la reacción del PSOE ante una posible elección interna exprés, marcan la agenda nacional.",
+ "resumen_dia": "Estados Unidos intensifica la presión militar sobre Cuba con maniobras y un buque de guerra a 12 km de la isla, mientras crece la tensión con La Habana. En Ucrania, Rusia reanuda los bombardeos tras la primera tregua navideña y se producen incidentes en el Báltico entre cazas polacos y un avión ruso. En España, Salvador Illa responde en su mensaje de Navidad al futuro gobierno de Feijóo y el PP, y se conoce la subida de precios previstas para 2027.",
  "temas_comunes": [
   {
-   "titulo": "Tensión de EE.UU. con Cuba y buque de guerra",
-   "resumen": "Pasajeros de un crucero grabaron un buque de guerra estadounidense a unos 12 kilómetros de la costa cubana el 24 de diciembre. Trump mantiene abierta la posibilidad de una acción militar, y EE.UU. restringe el tráfico aéreo sobre Miami por operaciones especiales.",
+   "titulo": "Tensión de EE.UU. con Cuba",
+   "resumen": "Washington refuerza su despliegue militar cerca de Cuba, con un buque de guerra a unos 12 km de la costa, en un contexto de presión energética y retórica sobre una posible intervención.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Subraya la retórica de Trump de el último año y el cerco energético que agrava la situación de la población cubana.",
+     "enfoque": "Subraya la retórica de Trump de «un año de amenazas» y el cerco energético que agrava la situación de la población cubana.",
      "noticias": [
       {
        "titular": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla",
@@ -27,21 +27,21 @@
     },
     {
      "medio": "elmundo",
-     "enfoque": "Destaca la restricción del tráfico aéreo sobre Miami por operaciones especiales, con fecha y horario concretos.",
+     "enfoque": "Compara los ejercicios militares con los previos a la captura de Maduro en Venezuela.",
      "noticias": [
       {
-       "titular": "Estados Unidos restringe el tráfico aéreo sobre Miami por \"operaciones especiales\"",
-       "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f1e92e4d4d843328b4574.html",
+       "titular": "Estados Unidos estrecha el cerco sobre Cuba con un despliegue militar intimidante",
+       "url": "https://www.elmundo.es/internacional/2026/12/26/6b2fe89e21efa0dc578b458f.html",
        "seccion": "Cuba"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Centra la noticia en el vídeo del crucero y en el temor a un ataque que se extiende por la isla.",
+     "enfoque": "Destaca el buque con helicópteros usado como plataforma para fuerzas especiales, situado la Nochebuena.",
      "noticias": [
       {
-       "titular": "Avistan un buque de guerra de EE.UU. a 12 kilómetros de Cuba en medio de la escalada de tensión",
+       "titular": "Trump redobla la presión en Cuba con un buque de guerra a apenas 12 km de la isla",
        "url": "https://www.abc.es/internacional/avistan-buque-guerra-eeuu-kilometros-cuba-medio-20261226101059-nt.html",
        "seccion": ""
       }
@@ -49,10 +49,10 @@
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Recoge la justificación de Trump: impedir que Cuba fabrique armamento.",
+     "enfoque": "Recoge la justificación de Trump de una posible invasión para impedir que Cuba fabrique armamento.",
      "noticias": [
       {
-       "titular": "Los pasajeros de un crucero avistan un buque de guerra de EE.UU. frente a la costa de Cuba",
+       "titular": "Pasajeros de un crucero avista un buque de guerra de EE.UU. frente a la costa de Cuba",
        "url": "https://www.lavanguardia.com/internacional/20261226/11717056/avistan-buque-guerra-eeuu-cuba.html",
        "seccion": "Internacional"
       }
@@ -61,15 +61,15 @@
    ]
   },
   {
-   "titulo": "Ofensiva rusa sobre Kiev tras la tregua",
-   "resumen": "Rusia lanzó misiles contra Kiev al terminar la tregua navideña de 48 horas, según el alcalde de la capital. Están previstas dos treguas más, para Año Nuevo y para la Navidad ortodoxa.",
+   "titulo": "Rusia reanuda ataques en Ucrania",
+   "resumen": "Tras la tregua navideña, Rusia retoma los bombardeos sobre Kiev y otras ciudades, con víctimas mortales, y ambas partes se acusan de violar el alto el fuego.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Señala que ambas partes se acusaban de violar el cese al fuego, mediado por Estados Unidos.",
+     "enfoque": "Recoge el balance de al menos cuatro muertos en Kiev, Zaporiyia y Donetsk.",
      "noticias": [
       {
-       "titular": "El alcalde de Kiev dice que la capital de Ucrania ha sido atacada con misiles tras la tregua por Navidad",
+       "titular": "Rusia reanuda los bombardeos sobre Ucrania tras concluir la primera fase de tregua navideña",
        "url": "https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html",
        "seccion": "Estados Unidos"
       }
@@ -77,78 +77,112 @@
     },
     {
      "medio": "elmundo",
-     "enfoque": "Aporta el balance de un muerto y 13 heridos y detalla el calendario de las próximas treguas.",
+     "enfoque": "Señala que Rusia no prolonga la tregua y expone las próximas treguas acordadas para enero.",
      "noticias": [
       {
-       "titular": "Rusia lanza misiles contra Kiev tras el fin de la tregua por Navidad que dejan un muerto y 13 heridos",
+       "titular": "Rusia se niega a prolongar la tregua navideña y ataca Kiev con misiles balísticos",
        "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f5e4be85ecef6258b458f.html",
        "seccion": "Guerra Ucrania Rusia"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Señala el cumplimiento «en general» del alto el fuego y las acusaciones mutuas de violaciones.",
+     "noticias": [
+      {
+       "titular": "Rusia ataca Kyiv con misiles tras el fin de la primera tregua navideña de 48 horas",
+       "url": "https://www.lavanguardia.com/internacional/20261226/11717059/rusia-ataca-kyiv-misiles-tregua.html",
+       "seccion": "Internacional"
       }
      ]
     }
    ]
   },
   {
-   "titulo": "Incursiones de drones y aviones rusos en Europa",
-   "resumen": "Rumanía ha realizado 119 misiones contra aeronaves supuestamente rusas este año y ha derribado siete. Finlandia investiga una nueva presunta violación de su espacio aéreo por un avión ruso.",
+   "titulo": "Incidente aéreo entre Polonia y Rusia en el Báltico",
+   "resumen": "Cazas polacos interceptan un avión militar ruso en aguas internacionales; el ministro de Defensa polaco acusa a Moscú de provocaciones.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Aporta la cifra de misiones rumanas, casi cinco veces más que en 2025.",
+     "enfoque": "Centra la noticia en la acusación del ministro polaco de nuevas provocaciones rusas.",
      "noticias": [
       {
-       "titular": "Rumania, a la caza de los drones rusos en sus aguas y en su cielo",
-       "url": "https://elpais.com/internacional/2026-12-26/rumania-a-la-caza-de-los-drones-rusos-en-sus-aguas-y-en-su-cielo.html",
-       "seccion": "Rumanía"
+       "titular": "Cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico",
+       "url": "https://elpais.com/internacional/2026-12-26/cazas-polacos-interceptan-un-avion-militar-ruso-en-aguas-internacionales-del-baltico.html",
+       "seccion": "Polonia"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Sitúa el caso finlandés junto a la preparación civil de Dinamarca ante ataques aéreos.",
+     "enfoque": "Añade que el avión volaba sin transpondedor activado ni plan de vuelo.",
      "noticias": [
       {
-       "titular": "Finlandia informa de una nueva presunta violación de su espacio aéreo por parte de un avión ruso",
-       "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f0b05e4d4d8d37e8b4593.html",
-       "seccion": "Europa"
-      },
+       "titular": "Cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico",
+       "url": "https://www.elmundo.es/internacional/2026/12/26/6b2ffc58e85ece5d5f8b4577.html",
+       "seccion": "Rusia"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Recoge la declaración del ministro sobre las provocaciones a la defensa aérea.",
+     "noticias": [
       {
-       "titular": "\"Túmbate en el suelo y protege tu cabeza\": Dinamarca prepara a su población contra los ataques aéreos",
-       "url": "https://www.elmundo.es/internacional/2026/12/26/6b16ca05e9cf4a2d7a8b459b.html",
-       "seccion": "Dinamarca"
+       "titular": "Cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico",
+       "url": "https://www.lavanguardia.com/internacional/20261226/11717217/cazas-polacos-interceptan-avion-militar-ruso-aguas-internacionales-baltico.html",
+       "seccion": "Internacional"
       }
      ]
     }
    ]
   },
   {
-   "titulo": "Mensaje navideño del Rey Felipe VI",
-   "resumen": "El discurso de Nochebuena de Felipe VI fue seguido por 5,5 millones de espectadores de media, con una cuota del 66,1%. Se centró en la cuestión socioeconómica en plena transición tras las elecciones.",
+   "titulo": "Illa responde al nuevo Gobierno de Feijóo",
+   "resumen": "El president de la Generalitat, en su mensaje de Navidad, plantea reforzar el autogobierno y el uso del catalán ante la próxima investidura de Feijóo y el posible pacto del PP con Vox.",
    "medios": [
     {
-     "medio": "elmundo",
-     "enfoque": "Destaca el papel de la Corona como institución que actúa cuando fallan otras, con la visita a Ceuta y Melilla.",
+     "medio": "elpais",
+     "enfoque": "Enmarca el mensaje como respuesta al pacto del PP y Vox y a la llegada de Feijóo a La Moncloa.",
      "noticias": [
       {
-       "titular": "2026, el año en el que el Felipe VI se convirtió en la figura clave que siempre está cuando fallan el resto de instituciones",
-       "url": "https://www.elmundo.es/espana/2026/12/26/6b2e975fe4d4d8f5718b4591.html",
-       "seccion": "Felipe VI"
+       "titular": "Salvador Illa promete “serenidad y firmeza” para “reforzar el autogobierno” ante un pacto del PP y Vox",
+       "url": "https://elpais.com/espana/catalunya/2026-12-26/salvador-illa-promete-serenidad-y-firmeza-para-reforzar-el-autogobierno-ante-un-pacto-del-pp-y-vox.html",
+       "seccion": "Cataluña"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca el perfil propio de Illa frente a Feijóo y la disposición a acordar sin renunciar a la identidad catalana.",
+     "noticias": [
+      {
+       "titular": "Illa marca perfil ante Feijóo y avisa de que \"reforzará el autogobierno\" y el catalán en su discurso de Navidad",
+       "url": "https://www.elmundo.es/cataluna/2026/12/26/6b301588e4d4d80a228b457c.html",
+       "seccion": "Artículos Cristina Rubio"
       }
      ]
     },
     {
      "medio": "abc",
-     "enfoque": "Recoge la audiencia del discurso y analiza su brevedad y su mensaje socioeconómico dirigido al nuevo Gobierno.",
+     "enfoque": "Destaca el aviso directo al próximo gobierno de Feijóo sobre el refuerzo del autogobierno.",
      "noticias": [
       {
-       "titular": "El mensaje del Rey logra su mejor cuota desde la pandemia y reúne al 66,1% de la audiencia",
-       "url": "https://www.abc.es/play/television/noticias/mensaje-rey-logra-mejor-cuota-pandemia-reune-20261226093129-nt.html",
+       "titular": "Illa advierte a Feijóo que reforzará el autogobierno catalán",
+       "url": "https://www.abc.es/espana/cataluna/illa-advierte-feijoo-reforzara-autogobierno-catalan-20261226210551-nt.html",
        "seccion": ""
-      },
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Subraya el mensaje de optimismo y la idea de «prosperidad compartida».",
+     "noticias": [
       {
-       "titular": "Las siete claves de un discurso que marca deberes al nuevo Gobierno",
-       "url": "https://www.abc.es/espana/casa-real/siete-claves-discurso-marca-deberes-nuevo-gobierno-20261226010728-nt.html",
-       "seccion": ""
+       "titular": "Illa aboga por reforzar el autogobierno y el catalán",
+       "url": "https://www.lavanguardia.com/politica/20261226/11717279/illa-aboga-reforzar-autogobierno-catalan-mensaje-navidad.html",
+       "seccion": "Política"
       }
      ]
     }
@@ -159,220 +193,220 @@
   {
    "medio": "elpais",
    "nombre": "El País",
-   "resumen": "Prioriza la política internacional con foco en Cuba y Ucrania, y temas de España como el colectivo de presos de ETA y la entrada de Adelante Andalucía en el Congreso.",
+   "resumen": "Prioriza la política internacional, con Cuba y Ucrania, y la crítica a la actuación de Washington. En España destaca temas de economía doméstica y de la sociedad, como precios para 2027 y la vivienda.",
    "noticias": [
     {
      "titular": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla",
      "url": "https://elpais.com/america/2026-12-26/de-tomar-cuba-a-decidir-en-semanas-si-lanzara-un-ataque-militar-un-ano-de-amenazas-de-trump-a-la-isla.html",
      "seccion": "América",
-     "resumen": "Repaso al año de amenazas de Trump contra Cuba y al cerco energético que afecta a la población de la isla."
-    },
-    {
-     "titular": "El alcalde de Kiev dice que la capital de Ucrania ha sido atacada con misiles tras la tregua por Navidad",
-     "url": "https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html",
-     "seccion": "Estados Unidos",
-     "resumen": "Kiev sufre ataques con misiles tras la tregua navideña, que ambas partes habían denunciado por violaciones."
-    },
-    {
-     "titular": "La Audiencia Nacional avala las cartas de perdón de los presos de ETA como prueba de reinserción",
-     "url": "https://elpais.com/espana/2026-12-26/la-audiencia-nacional-avala-las-cartas-de-perdon-de-los-presos-de-eta-como-prueba-de-reinsercion.html",
-     "seccion": "España",
-     "resumen": "La Audiencia Nacional confirma la libertad condicional de una presa de ETA al considerar válidas sus cartas de perdón."
-    },
-    {
-     "titular": "Rumania, a la caza de los drones rusos en sus aguas y en su cielo",
-     "url": "https://elpais.com/internacional/2026-12-26/rumania-a-la-caza-de-los-drones-rusos-en-sus-aguas-y-en-su-cielo.html",
-     "seccion": "Rumanía",
-     "resumen": "Rumanía intensifica la caza de drones rusos, con 119 misiones en el año y siete derribos."
+     "resumen": "Análisis de un año de amenazas de Trump a Cuba, con maniobras militares y un cerco energético que empeora la situación de la población."
     },
     {
      "titular": "Los pasajeros de un crucero avistan un buque de guerra de Estados Unidos frente a la costa de Cuba",
      "url": "https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero-avistan-un-buque-de-guerra-de-estados-unidos-frente-a-la-costa-de-cuba.html",
      "seccion": "América",
-     "resumen": "Un vídeo verificado por Reuters muestra un buque estadounidense cerca de la costa cubana."
+     "resumen": "Un vídeo verificado por Reuters muestra un buque militar estadounidense a 12 km de la costa cubana, según pasajeros de un crucero."
     },
     {
-     "titular": "Arabia Saudí sufre la mayor sacudida económica en un lustro por Ormuz y los ataques hutíes",
-     "url": "https://elpais.com/internacional/2026-12-26/arabia-saudi-sufre-la-mayor-sacudida-economica-en-un-lustro-por-ormuz-y-los-ataques-huties.html",
-     "seccion": "Crisis económica",
-     "resumen": "Arabia Saudí encara su mayor caída económica en años por Ormuz y los ataques hutíes, con proyectos recortados."
+     "titular": "Rusia reanuda los bombardeos sobre Ucrania tras concluir la primera fase de tregua navideña",
+     "url": "https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html",
+     "seccion": "Estados Unidos",
+     "resumen": "Rusia reanuda los bombardeos al terminar la primera fase de la tregua navideña, con al menos cuatro muertos."
     },
     {
-     "titular": "EH Bildu aprovecha el éxito electoral para tratar de liderar la batalla contra PP y Vox",
-     "url": "https://elpais.com/espana/2026-12-26/eh-bildu-aprovecha-el-exito-electoral-para-tratar-de-liderar-la-batalla-contra-pp-y-vox.html",
+     "titular": "Cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico",
+     "url": "https://elpais.com/internacional/2026-12-26/cazas-polacos-interceptan-un-avion-militar-ruso-en-aguas-internacionales-del-baltico.html",
+     "seccion": "Polonia",
+     "resumen": "Cazas polacos interceptan un avión militar ruso en el Báltico; Varsovia acusa a Moscú de nuevas provocaciones."
+    },
+    {
+     "titular": "Salvador Illa promete “serenidad y firmeza” para “reforzar el autogobierno” ante un pacto del PP y Vox",
+     "url": "https://elpais.com/espana/catalunya/2026-12-26/salvador-illa-promete-serenidad-y-firmeza-para-reforzar-el-autogobierno-ante-un-pacto-del-pp-y-vox.html",
+     "seccion": "Cataluña",
+     "resumen": "Illa ofrece serenidad y acuerdos ante la llegada de Feijóo a La Moncloa y el pacto del PP con Vox."
+    },
+    {
+     "titular": "¿Qué sube y qué baja en 2027? La inflación se modera, pero la vivienda seguirá encareciéndose",
+     "url": "https://elpais.com/economia/2026-12-26/que-sube-y-que-baja-en-2027-la-inflacion-se-modera-pero-la-vivienda-seguira-encareciendose.html",
+     "seccion": "Economía",
+     "resumen": "Qué subirá en 2027: pensiones, salario mínimo, sueldos públicos, peajes, energía y telefonía, mientras la inflación se modera y la vivienda sigue encareciéndose."
+    },
+    {
+     "titular": "La Audiencia Nacional avala las cartas de perdón de los presos de ETA como prueba de reinserción",
+     "url": "https://elpais.com/espana/2026-12-26/la-audiencia-nacional-avala-las-cartas-de-perdon-de-los-presos-de-eta-como-prueba-de-reinsercion.html",
      "seccion": "España",
-     "resumen": "EH Bildu busca liderar la oposición a PP y Vox en una reunión soberanista en Gernika."
+     "resumen": "La Audiencia Nacional considera que las cartas de perdón de presos de ETA sirven como prueba de reinserción en el caso de Ana Belén Egues."
     },
     {
      "titular": "No mandan los tecnomagnates, manda la Casa Blanca",
      "url": "https://elpais.com/ideas/2026-12-26/no-mandan-los-tecnomagnates-manda-la-casa-blanca.html",
      "seccion": "Nvidia Corporation",
-     "resumen": "Análisis del control de Washington sobre la exportación de chips de IA, con el caso Nvidia como ejemplo."
+     "resumen": "Análisis de cómo Washington controla la venta de chips de IA, como en el caso Nvidia, por encima de las grandes tecnológicas."
     }
    ]
   },
   {
    "medio": "elmundo",
    "nombre": "El Mundo",
-   "resumen": "Pone el foco en la política nacional, con la presión del sanchismo para una elección interna rápida, y en la seguridad europea frente a Rusia.",
+   "resumen": "Pone el foco en la escalada militar con Cuba y en sucesos graves de España, como el apuñalamiento en Bilbao. También incluye temas internacionales como el sentimiento antiinmigración en los países nórdicos.",
    "noticias": [
     {
-     "titular": "La 'vieja guardia' de Sánchez quiere arrancar una elección exprés del nuevo líder a partir de enero: \"Daría tiempo\"",
-     "url": "https://www.elmundo.es/espana/2026/12/25/6b2ebe7fe85ecea96a8b4572.html",
-     "seccion": "NLPremium",
-     "resumen": "El sector afín a Sánchez busca adelantar la elección del nuevo líder del partido antes de los autonómicos."
-    },
-    {
-     "titular": "Estados Unidos restringe el tráfico aéreo sobre Miami por \"operaciones especiales\"",
-     "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f1e92e4d4d843328b4574.html",
+     "titular": "Estados Unidos estrecha el cerco sobre Cuba con un despliegue militar intimidante",
+     "url": "https://www.elmundo.es/internacional/2026/12/26/6b2fe89e21efa0dc578b458f.html",
      "seccion": "Cuba",
-     "resumen": "EE.UU. restringe el espacio aéreo sobre Miami durante 24 horas por operaciones especiales."
+     "resumen": "Estados Unidos aumenta el cerco a Cuba con ejercicios militares similares a los previos a la captura de Maduro."
     },
     {
-     "titular": "Rusia lanza misiles contra Kiev tras el fin de la tregua por Navidad que dejan un muerto y 13 heridos",
+     "titular": "Rusia se niega a prolongar la tregua navideña y ataca Kiev con misiles balísticos",
      "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f5e4be85ecef6258b458f.html",
      "seccion": "Guerra Ucrania Rusia",
-     "resumen": "Un ataque ruso con misiles sobre Kiev deja un muerto y 13 heridos tras la tregua navideña."
+     "resumen": "Rusia rechaza prolongar la tregua y ataca Kiev con misiles balísticos; se fijan nuevas treguas para enero."
     },
     {
-     "titular": "\"Túmbate en el suelo y protege tu cabeza\": Dinamarca prepara a su población contra los ataques aéreos",
-     "url": "https://www.elmundo.es/internacional/2026/12/26/6b16ca05e9cf4a2d7a8b459b.html",
-     "seccion": "Dinamarca",
-     "resumen": "Dinamarca adquiere misiles y drones y envía a la población instrucciones para ataques aéreos."
+     "titular": "Cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico",
+     "url": "https://www.elmundo.es/internacional/2026/12/26/6b2ffc58e85ece5d5f8b4577.html",
+     "seccion": "Rusia",
+     "resumen": "Los cazas polacos interceptan un avión ruso que volaba sin transpondedor ni plan de vuelo."
     },
     {
-     "titular": "Finlandia informa de una nueva presunta violación de su espacio aéreo por parte de un avión ruso",
-     "url": "https://www.elmundo.es/internacional/2026/12/26/6b2f0b05e4d4d8d37e8b4593.html",
-     "seccion": "Europa",
-     "resumen": "Finlandia investiga una presunta violación de su espacio aéreo por un avión ruso."
-    },
-    {
-     "titular": "2026, el año en el que el Felipe VI se convirtió en la figura clave que siempre está cuando fallan el resto de instituciones",
-     "url": "https://www.elmundo.es/espana/2026/12/26/6b2e975fe4d4d8f5718b4591.html",
-     "seccion": "Felipe VI",
-     "resumen": "El Rey aparece como figura clave en 2026 con su visita a Ceuta y Melilla junto a las víctimas."
-    },
-    {
-     "titular": "Los 51 días sin AVE (otra vez) que han asfixiado negocios y han dejado una factura en Andalucía de \"al menos\" dos décimas del PIB",
-     "url": "https://www.elmundo.es/andalucia/2026/12/25/6b2a5f7321efa06b248b4596.html",
-     "seccion": "Andalucía",
-     "resumen": "Los 51 días sin AVE en Andalucía dejan pérdidas estimadas de al menos dos décimas del PIB regional."
+     "titular": "Illa marca perfil ante Feijóo y avisa de que \"reforzará el autogobierno\" y el catalán en su discurso de Navidad",
+     "url": "https://www.elmundo.es/cataluna/2026/12/26/6b301588e4d4d80a228b457c.html",
+     "seccion": "Artículos Cristina Rubio",
+     "resumen": "Illa avisa a Feijóo de que reforzará el autogobierno y el catalán, y tiende la mano a acuerdos sin renunciar a la identidad."
     },
     {
      "titular": "El sentimiento antiinmigración se dispara en los países nórdicos y reconfigura el mapa político",
      "url": "https://www.elmundo.es/internacional/2026/12/26/6b12fc51fc6c8320798b45a9.html",
      "seccion": "Suecia",
-     "resumen": "El sentimiento antiinmigración crece en los países nórdicos y los partidos ultras ganan peso."
+     "resumen": "El sentimiento antiinmigración crece en los países nórdicos y los partidos ultras ganan peso en la región."
+    },
+    {
+     "titular": "Un detenido tras apuñalar a tres ancianos de 81, 86 y 91 años en el Parque Etxebarria de Bilbao",
+     "url": "https://www.elmundo.es/pais-vasco/2026/12/26/6b2fb56d21efa0931c8b4589.html",
+     "seccion": "País Vasco",
+     "resumen": "Un hombre de 38 años, con tratamiento psiquiátrico, está detenido por apuñalar a tres ancianos en Bilbao."
+    },
+    {
+     "titular": "Jorge Alayeto, preso político hispanovenezolano recién liberado: \"Jamás pensé que aguantaría tanto. Dos presos no lo hicieron y se suicidaron por la falta de humanidad\"",
+     "url": "https://www.elmundo.es/internacional/2026/12/26/6b2e446be9cf4a646c8b4576.html",
+     "seccion": "Venezuela",
+     "resumen": "Jorge Alayeto, preso político hispanovenezolano liberado, describe las torturas sufridas en Caracas."
+    },
+    {
+     "titular": "Los submarinos de Kim Jong-un: la apuesta de Corea del Norte por esconder sus armas nucleares bajo el mar",
+     "url": "https://www.elmundo.es/internacional/2026/12/25/6b222426fc6c836e768b45b9.html",
+     "seccion": "Corea del Norte",
+     "resumen": "Corea del Norte desarrolla submarinos capaces de lanzar misiles nucleares, con posible ayuda tecnológica rusa."
     }
    ]
   },
   {
    "medio": "abc",
    "nombre": "ABC",
-   "resumen": "Combina la actualidad política y judicial, como el caso Forestalia y el discurso del Rey, con temas de sociedad y cultura.",
+   "resumen": "Abre con la política catalana y la presión de EE.UU. sobre Cuba, y dedica espacio a sucesos y a temas de consumo. Incluye también la subida de precios frente a los salarios en 2026.",
    "noticias": [
     {
-     "titular": "El edil del PSOE detenido por el caso Forestalia guardaba datos de obras públicas y copias de informes de la UCO",
-     "url": "https://www.abc.es/espana/aragon/concejal-detenido-forestalia-guardaba-casa-pen-sobre-20261226010843-nt.html",
+     "titular": "Illa advierte a Feijóo que reforzará el autogobierno catalán",
+     "url": "https://www.abc.es/espana/cataluna/illa-advierte-feijoo-reforzara-autogobierno-catalan-20261226210551-nt.html",
      "seccion": "",
-     "resumen": "Un edil socialista detenido en el caso Forestalia guardaba datos de obras públicas y copias de informes de la UCO."
+     "resumen": "Illa anuncia que reforzará el autogobierno catalán ante el próximo gobierno de Feijóo, en su mensaje de Navidad."
     },
     {
-     "titular": "El mensaje del Rey logra su mejor cuota desde la pandemia y reúne al 66,1% de la audiencia",
-     "url": "https://www.abc.es/play/television/noticias/mensaje-rey-logra-mejor-cuota-pandemia-reune-20261226093129-nt.html",
-     "seccion": "",
-     "resumen": "El mensaje de Nochebuena del Rey alcanza 5,5 millones de espectadores y un 66,1% de cuota."
-    },
-    {
-     "titular": "Las siete claves de un discurso que marca deberes al nuevo Gobierno",
-     "url": "https://www.abc.es/espana/casa-real/siete-claves-discurso-marca-deberes-nuevo-gobierno-20261226010728-nt.html",
-     "seccion": "",
-     "resumen": "El discurso marca prioridades al nuevo Gobierno con foco en la cuestión socioeconómica y es más breve que otros años."
-    },
-    {
-     "titular": "Avistan un buque de guerra de EE.UU. a 12 kilómetros de Cuba en medio de la escalada de tensión",
+     "titular": "Trump redobla la presión en Cuba con un buque de guerra a apenas 12 km de la isla",
      "url": "https://www.abc.es/internacional/avistan-buque-guerra-eeuu-kilometros-cuba-medio-20261226101059-nt.html",
      "seccion": "",
-     "resumen": "Un crucero graba un buque de guerra estadounidense a 12 kilómetros de Cuba en plena escalada de tensión."
+     "resumen": "Un buque de guerra estadounidense con helicópteros se sitúa a 12 km de Cuba la Nochebuena, como plataforma de fuerzas especiales."
     },
     {
-     "titular": "Francia cierra su año más convulso y se prepara para la era pos-Macron",
-     "url": "https://www.abc.es/internacional/francia-atrapada-propia-crisis-mira-era-posmacron-20261226010453-nt.html",
+     "titular": "Tres ancianos, apuñalados en el Parque Etxebarria de Bilbao",
+     "url": "https://www.abc.es/espana/pais-vasco/tres-ancianos-apunalados-parque-etxebarria-bilbao-20261226154043-nt.html",
      "seccion": "",
-     "resumen": "Francia cierra un año de inestabilidad política y se prepara para la etapa posterior a Macron."
+     "resumen": "Tres ancianos de 81, 86 y 91 años apuñalados en Bilbao; el de 86 años tiene las heridas más graves."
     },
     {
-     "titular": "2026, en imágenes: el inaudito poder de los 'amos' de la inteligencia artificial",
-     "url": "https://www.abc.es/xlsemanal/2026-imagenes--poder-amos-inteligencia-artificial-20261221134754-garc.html",
+     "titular": "Deslizamientos de tierra, inundaciones y ríos desbordados dejan 17 muertos en Navidad en Ecuador",
+     "url": "https://www.abc.es/internacional/deslizamientos-tierra-inundaciones-rios-desbordados-dejan-muertos-20261226153559-nt.html",
      "seccion": "",
-     "resumen": "Repaso al año de la inteligencia artificial, con la dimisión del CEO de Nvidia tras una presunta relación con una espía china."
+     "resumen": "Deslizamientos e inundaciones por El Niño dejan 17 muertos en un solo día en la provincia ecuatoriana de Esmeraldas."
     },
     {
-     "titular": "«No acabo de entender por qué, si yo no he cogido el paro nunca, tengo que estar pagándolo toda mi vida»",
-     "url": "https://www.abc.es/espana/cataluna/jose-elias-empresario-catalan-acabo-entender-cogido-20261226120000-nt.html",
+     "titular": "El asesinato del chino Jacky Liang por menores negros prende el odio interracial en EE.UU.",
+     "url": "https://www.abc.es/internacional/asesinato-chino-jacky-liang-menores-negros-prende-20261226010355-nt.html",
      "seccion": "",
-     "resumen": "Crítica al sistema de cotización por desempleo, con la propuesta de que cada ciudadano decida si quiere pagarlo."
+     "resumen": "El asesinato de un inmigrante chino por adolescentes negros en Nueva York reaviva las tensiones raciales en EE.UU."
     },
     {
-     "titular": "Juan del Val lleva a su padre de 90 años a urgencias y es claro con la situación de la sanidad en España",
-     "url": "https://www.abc.es/gente/juan-val-lleva-padre-anos-urgencias-claro-20261226110013-nt.html",
+     "titular": "2026, el año en el que los precios devoraron la frágil subida de salarios",
+     "url": "https://www.abc.es/economia/cuentas-corrientes/2027-ano-precios-devoraron-fragil-subida-salarios-20261226150424-nt.html",
      "seccion": "",
-     "resumen": "Un periodista relata la presión sobre la sanidad pública española: saturación y listas de espera."
+     "resumen": "Los precios suben más que los salarios en 2026, tras el impacto económico de la guerra de Irán desde marzo."
+    },
+    {
+     "titular": "La línea 6 de Metro cierra hasta el 4 de enero entre Ciudad Universitaria y Plaza Elíptica",
+     "url": "https://www.abc.es/espana/madrid/linea-cierra-enero-ciudad-universitaria-plaza-eliptica-20261226171522-nt.html",
+     "seccion": "",
+     "resumen": "La línea 6 de Metro de Madrid queda cortada hasta el 4 de enero por obras para trenes sin conductor."
+    },
+    {
+     "titular": "Emergencias de la Comunidad de Madrid rectifica las cifras de intervenciones en Nochebuena",
+     "url": "https://www.abc.es/espana/madrid/emergencias-madrid-rectifica-cifras-intervenciones-nochebuena-20261226120645-nt.html",
+     "seccion": "",
+     "resumen": "Emergencias de Madrid rectifica el balance de intervenciones de la madrugada de Nochebuena."
     }
    ]
   },
   {
    "medio": "lavanguardia",
    "nombre": "La Vanguardia",
-   "resumen": "Dedica buena parte de su portada a la economía, con el 25 aniversario del euro, y a la política europea y francesa.",
+   "resumen": "Prioriza la política catalana y la actualidad internacional, con Rusia, Polonia y Cuba. Incluye también sucesos de EE.UU. y el tiempo inusual en Barcelona.",
    "noticias": [
     {
-     "titular": "El euro cumple 25 años: así ha cambiado la economía española",
-     "url": "https://www.lavanguardia.com/economia/20261226/11716717/euro-cumple-25-anos-asi-cambiado-economia-espanola-moneda-unica.html",
-     "seccion": "Economía",
-     "resumen": "Se cumplen 25 años del euro y se repasa su efecto en la economía española frente a la etapa de la peseta."
+     "titular": "Illa aboga por reforzar el autogobierno y el catalán",
+     "url": "https://www.lavanguardia.com/politica/20261226/11717279/illa-aboga-reforzar-autogobierno-catalan-mensaje-navidad.html",
+     "seccion": "Política",
+     "resumen": "Illa defiende reforzar el autogobierno y el catalán, y lanza un mensaje de prosperidad compartida."
     },
     {
-     "titular": "Las consecuencias del euro: entre la euforia y también el redondeo",
-     "url": "https://www.lavanguardia.com/economia/20261226/11716718/redondeo-euforia-asi-llego-euro-25-anos.html",
-     "seccion": "Economía",
-     "resumen": "La llegada del euro a los bolsillos generó expectativas y también problemas como el redondeo de precios."
-    },
-    {
-     "titular": "La progresiva pérdida de legitimidad de Emmanuel Macron",
-     "url": "https://www.lavanguardia.com/internacional/20261226/11716678/progresiva-perdida-legitimidad-emmanuel-macron.html",
+     "titular": "Rusia ataca Kyiv con misiles tras el fin de la primera tregua navideña de 48 horas",
+     "url": "https://www.lavanguardia.com/internacional/20261226/11717059/rusia-ataca-kyiv-misiles-tregua.html",
      "seccion": "Internacional",
-     "resumen": "Macron pierde legitimidad y su sucesor hereda un legado complejo sin garantías de solución."
+     "resumen": "Rusia ataca Kiev con misiles al terminar la tregua de 48 horas, con acusaciones mutuas de violaciones del alto el fuego."
     },
     {
-     "titular": "Los pasajeros de un crucero avistan un buque de guerra de EE.UU. frente a la costa de Cuba",
+     "titular": "Cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico",
+     "url": "https://www.lavanguardia.com/internacional/20261226/11717217/cazas-polacos-interceptan-avion-militar-ruso-aguas-internacionales-baltico.html",
+     "seccion": "Internacional",
+     "resumen": "Cazas polacos interceptan un avión militar ruso en aguas internacionales del Báltico."
+    },
+    {
+     "titular": "Pasajeros de un crucero avista un buque de guerra de EE.UU. frente a la costa de Cuba",
      "url": "https://www.lavanguardia.com/internacional/20261226/11717056/avistan-buque-guerra-eeuu-cuba.html",
      "seccion": "Internacional",
-     "resumen": "Trump justifica una posible invasión de Cuba para impedir que la isla fabrique armamento."
+     "resumen": "Un crucero avista un buque de guerra estadounidense frente a Cuba; Trump justifica una posible invasión para impedir que la isla fabrique armas."
     },
     {
-     "titular": "Otro cuello de botella para la transformación digital: faltan electricistas y soldadores",
-     "url": "https://www.lavanguardia.com/economia/20261226/11716692/cuello-botella-centros-datos-faltan-electricistas-soldadores.html",
-     "seccion": "Economía",
-     "resumen": "La falta de electricistas y soldadores limita la transformación digital por la demanda de estos perfiles."
+     "titular": "Un hombre mata a una mujer y a tres niños en un domicilio de Florida",
+     "url": "https://www.lavanguardia.com/sucesos/20261226/11717281/hombre-mata-mujer-tres-ninos-domicilio-florida.html",
+     "seccion": "Sucesos",
+     "resumen": "Un hombre mata a una mujer y tres niños en un domicilio de Florida y después intenta suicidarse."
     },
     {
-     "titular": "La paradoja Disney World en el corazón de la economía estadounidense",
-     "url": "https://www.lavanguardia.com/economia/20261226/11713911/paradoja-disney-world-corazon-economia-estadounidense.html",
-     "seccion": "Economía",
-     "resumen": "Análisis de la discriminación de precios en Disney World como reflejo de la economía estadounidense."
+     "titular": "Barcelona vive la noche de Navidad más calurosa en 113 años: 22,6 grados",
+     "url": "https://www.lavanguardia.com/local/barcelona/20261226/11717208/barcelona-vive-noche-navidad-mas-calurosa-ultimos-113-anos-22-6-c.html",
+     "seccion": "Barcelona",
+     "resumen": "Barcelona registra la noche de Navidad más cálida en 113 años, con 22,6 grados."
     },
     {
-     "titular": "Río de Janeiro ‘arde’ en plena Navidad con una ola de calor cinco grados más alta de lo normal",
-     "url": "https://www.lavanguardia.com/internacional/20261225/11716901/rio-janeiro-arde-plena-navidad-ola-calor-cinco-grados-mas-alta-normal.html",
-     "seccion": "Internacional",
-     "resumen": "Río de Janeiro registra una ola de calor cinco grados por encima de lo normal en Navidad."
+     "titular": "Alerta por fuertes rachas de viento este domingo en comarcas de Lleida, Girona y Tarragona",
+     "url": "https://www.lavanguardia.com/local/catalunya/20261226/11717150/alerta-fuertes-rachas-viento-domingo-comarcas-lleida-girona-tarragona.html",
+     "seccion": "Catalunya",
+     "resumen": "Alerta por rachas de viento en comarcas de Lleida, Girona y Tarragona para el domingo."
     },
     {
-     "titular": "Dormir menos de cinco horas antes de conducir puede ser tan peligroso como el alcohol",
-     "url": "https://www.lavanguardia.com/vida/20261219/11710151/dormir-menos-cinco-horas-conducir-peligroso-alcohol-brl.html",
-     "seccion": "Sociedad",
-     "resumen": "Una campaña de seguridad vial advierte del riesgo de conducir tras dormir menos de cinco horas."
+     "titular": "La gafa inteligente llega a España: así graban sin tu consentimiento",
+     "url": "https://www.lavanguardia.com/neo/gadgets/20261226/11715846/gafas-inteligentes-llegan-espana-grabaron-sin-consentimiento.html",
+     "seccion": "Gadgets",
+     "resumen": "Las gafas inteligentes con cámara llegan a España y plantean riesgos de grabación sin consentimiento."
     }
    ]
   }
