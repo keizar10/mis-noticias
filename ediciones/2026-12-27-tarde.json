@@ -1,17 +1,17 @@
 {
  "fecha": "2026-12-27",
  "franja": "tarde",
- "generada": "2026-12-27T13:13+01:00",
+ "generada": "2026-12-27T22:09+01:00",
  "con_ia": true,
- "resumen_dia": "La ronda de consultas del Rey se ve marcada por las ausencias de varios partidos y por la negociación del PP con Vox sobre el calendario de la legislatura. En el ámbito exterior, la crisis en Ucrania y las tensiones con Rusia, la presión sobre Trump en EEUU y Epstein, y los ataques en Oriente Medio ocupan buena parte de la portada. En España, la crisis de ciberseguridad y la investigación sobre el asalto de Ceuta son otros de los asuntos principales.",
+ "resumen_dia": "Feijóo reclama a los grupos que no acudirán a la ronda de consultas con el Rey que reconsideren su decisión, mientras PP y Vox negocian un acuerdo de gobierno sin fechas cerradas. En el plano internacional, crece la preocupación por una posible intervención militar de EEUU en Cuba, y Serbia encamina la presidencia hacia el candidato del movimiento estudiantil. Israel y Hezbolá vuelven a intercambiar golpes en Líbano y Gaza, con la muerte de una niña palestina de 11 años.",
  "temas_comunes": [
   {
-   "titulo": "Ronda de consultas con el Rey y petición de Feijóo",
-   "resumen": "Feijóo pide a los partidos que no acudirán a la ronda de consultas con el Rey que reconsideren su decisión. Cinco formaciones no asisten, según recogen los diarios.",
+   "titulo": "Plante de partidos a la ronda de consultas con el Rey",
+   "resumen": "Varios grupos parlamentarios no acudirán a la ronda de contactos con Felipe VI en diciembre. Feijóo pide que reconsideren la decisión y la califica de falta de educación.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Destaca la petición de Feijóo sobre la compatibilidad entre discrepancia ideológica y respeto.",
+     "enfoque": "Destaca la petición de Feijóo y su apelación a respetar la discrepancia ideológica.",
      "noticias": [
       {
        "titular": "Feijóo pide a los grupos que no irán a consultas con el Rey que reconsideren su postura",
@@ -22,7 +22,7 @@
     },
     {
      "medio": "elmundo",
-     "enfoque": "Recoge la frase de Feijóo sobre la falta de épica en la desconsideración y la reconstrucción de la España sin muros.",
+     "enfoque": "Recoge la cita de Feijóo sobre la 'desconsideración' y la réplica del PSOE, que le acusa de usar insultos.",
      "noticias": [
       {
        "titular": "Feijóo pide a los partidos que no asistirán a la ronda de contactos con el Rey que reconsideren su decisión: \"No hay épica en la desconsideración\"",
@@ -32,11 +32,22 @@
      ]
     },
     {
-     "medio": "lavanguardia",
-     "enfoque": "Subraya que Feijóo califica de mala educación la ausencia de cinco formaciones, práctica habitual entre independentistas y republicanos.",
+     "medio": "abc",
+     "enfoque": "Subraya que Feijóo habla de mala educación y recuerda que la ronda es la undécima del reinado.",
      "noticias": [
       {
-       "titular": "Feijóo pide a los partidos que plantan al Rey en la ronda de consultas una “reconsideración”",
+       "titular": "Feijóo insta a los grupos nacionalistas que se replanteen el plantón al Rey: «En realidad es mala educación»",
+       "url": "https://www.abc.es/espana/feijoo-insta-grupos-nacionalistas-replanteen-planton-rey-20261227130005-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Señala que son cinco formaciones las ausentes y que la práctica es habitual entre independentistas y republicanos.",
+     "noticias": [
+      {
+       "titular": "Feijóo pide a los partidos que no irán a consultas que “reconsideren” su plante al Rey",
        "url": "https://www.lavanguardia.com/politica/20261227/11717616/feijoo-respeto-institucional-pide-partidos-planton-rey-reconsideren.html",
        "seccion": "Política"
       }
@@ -45,98 +56,151 @@
    ]
   },
   {
-   "titulo": "Negociación PP-Vox y calendario de la legislatura",
-   "resumen": "El PP busca cerrar un acuerdo con Vox para tener nuevo presidente antes del Consejo Europeo de enero, mientras Vox se niega a fijar plazos.",
+   "titulo": "Ofensiva de EEUU y reacciones sobre Cuba",
+   "resumen": "Washington estudia opciones militares contra el Gobierno cubano, con reacciones de rechazo en EEUU y de países de la región. Algunas naciones caribeñas ofrecen mediar entre ambos países.",
    "medios": [
     {
      "medio": "elpais",
-     "enfoque": "Pone el acento en la resistencia de Vox a fijar fechas y en la incógnita sobre su entrada en el Gobierno.",
+     "enfoque": "Pone el foco en las voces de rechazo dentro de EEUU y en la oferta de mediación de países caribeños.",
      "noticias": [
       {
-       "titular": "Vox enfría las prisas del PP por cerrar un acuerdo: “Dar una fecha es imposible”",
-       "url": "https://elpais.com/espana/2026-12-27/vox-enfria-las-prisas-del-pp-por-cerrar-un-acuerdo-dar-una-fecha-es-imposible.html",
-       "seccion": "Gobierno de España"
-      }
-     ]
-    },
-    {
-     "medio": "abc",
-     "enfoque": "Vincula el resultado electoral con la búsqueda de inversión extranjera y el giro de la política nacional.",
-     "noticias": [
-      {
-       "titular": "Inversores internacionales se ponen en contacto con el entorno de Feijóo para acelerar los planes de inversión",
-       "url": "https://www.abc.es/economia/inversores-internacionales-ponen-contacto-nuevo-gobierno-acelerar-20261227015355-nt.html",
-       "seccion": ""
-      },
-      {
-       "titular": "La desaparición de Sánchez busca desactivar el 'antisanchismo' en las elecciones de mayo",
-       "url": "https://www.abc.es/espana/desaparicion-sanchez-busca-desactivar-antisanchismo-elecciones-mayo-20261227015658-nt.html",
-       "seccion": ""
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Crisis de Ucrania y tensiones con Rusia",
-   "resumen": "Finlandia ha abatido un misil ruso y convoca al embajador ruso. Europa aumenta su preocupación ante posibles ataques híbridos rusos.",
-   "medios": [
-    {
-     "medio": "elpais",
-     "enfoque": "Enfoca los ataques híbridos atribuidos a Putin y el riesgo de escalada más allá de Ucrania.",
-     "noticias": [
-      {
-       "titular": "2026, el año en el que Rusia estiró las líneas rojas de Europa",
-       "url": "https://elpais.com/internacional/2026-12-27/2026-el-ano-en-el-que-rusia-estiro-las-lineas-rojas-de-europa.html",
-       "seccion": "Unión Europea"
+       "titular": "Crecen las voces de rechazo a una intervención militar de Estados Unidos en Cuba",
+       "url": "https://elpais.com/us/2026-12-27/naciones-caribenas-ofrecen-mediar-entre-estados-unidos-y-cuba-en-medio-de-la-creciente-tension.html",
+       "seccion": "Estados Unidos"
       }
      ]
     },
     {
      "medio": "elmundo",
-     "enfoque": "Centra la atención en el misil abatido por Finlandia y en la desconfianza de Ucrania hacia Trump.",
+     "enfoque": "Detalla las opciones del Pentágono, desde invasión a gran escala hasta captura de dirigentes, y el rechazo de legisladores de ambos partidos.",
      "noticias": [
       {
-       "titular": "El misil ruso abatido por Finlandia estaba a sólo tres minutos de un polvorín que arma a Ucrania",
-       "url": "https://www.elmundo.es/internacional/2026/12/27/6b2ffde421efa0b6628b4580.html",
-       "seccion": "Rusia"
+       "titular": "Las opciones del Pentágono en Cuba: de una invasión a gran escala a la captura de Miguel Díaz-Canel",
+       "url": "https://www.elmundo.es/internacional/2026/12/27/6b3128b2e85ece601e8b456d.html",
+       "seccion": "Cuba"
       },
       {
-       "titular": "Zelenski deja de adular a Trump y Europa comienza a cortar su inteligencia con Washington",
-       "url": "https://www.elmundo.es/internacional/2026/12/26/6b2c086de4d4d86e168b4578.html",
-       "seccion": "Guerra Ucrania Rusia"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "titulo": "Ataques israelíes y tensiones en Oriente Medio",
-   "resumen": "Israel ha atacado de nuevo el Líbano y ha matado al jefe del Estado Mayor de Hizbulá. En Israel, seguidores de Netanyahu protestan contra el Gobierno.",
-   "medios": [
-    {
-     "medio": "elmundo",
-     "enfoque": "Subraya el nuevo ataque israelí sobre el Líbano y la respuesta del presidente libanés.",
-     "noticias": [
+       "titular": "La Patria Grande sale en tromba a apoyar a la 'Disneylandia socialista' de la dictadura castrista",
+       "url": "https://www.elmundo.es/internacional/2026/12/27/6b313d16e4d4d8d5498b4577.html",
+       "seccion": "Cuba"
+      },
       {
-       "titular": "Israel vuelve a atacar el Líbano tras haber eliminado al jefe del Estado mayor de Hizbulá",
-       "url": "https://www.elmundo.es/internacional/2026/12/27/6b30c1bcfc6c83ea748b4570.html",
-       "seccion": "Líbano"
+       "titular": "Republicanos y demócratas cierran filas contra una ofensiva de Trump en Cuba: \"No más muertes en otra guerra para cambiar un régimen\"",
+       "url": "https://www.elmundo.es/internacional/2026/12/27/6b315cc1e4d4d85a7f8b4571.html",
+       "seccion": "Cuba"
       }
      ]
     },
     {
      "medio": "lavanguardia",
-     "enfoque": "Pone el foco en las protestas de Tel Aviv, con policías heridos y detenidos, y en la confirmación de Hizbulá.",
+     "enfoque": "Enfoca la reacción internacional y de legisladores estadounidenses, incluidos republicanos, contra una invasión.",
      "noticias": [
       {
-       "titular": "Las protestas a favor de Netanyahu en Tel Aviv dejan 31 policías heridos y un centenar de detenidos",
-       "url": "https://www.lavanguardia.com/internacional/20261227/11717536/protestas-favor-netanyahu-tel-aviv.html",
+       "titular": "La comunidad internacional se moviliza ante un posible ataque de EE.UU. a Cuba",
+       "url": "https://www.lavanguardia.com/internacional/20261227/11717771/comunidad-internacional-moviliza-posible-ataque-ee-uu-cuba.html",
+       "seccion": "Internacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Elecciones presidenciales en Serbia",
+   "resumen": "El candidato del movimiento estudiantil, Radomir Saicic, obtiene una victoria holgada según los primeros datos preliminares, por encima del 80% de los votos.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Destaca el perfil del candidato, profesor de química de 65 años, y supera el 80% de los votos.",
+     "noticias": [
+      {
+       "titular": "El candidato de la Lista Estudiantil se impone de forma holgada en las presidenciales de Serbia, según las primeras proyecciones",
+       "url": "https://elpais.com/internacional/2026-12-27/el-candidato-de-la-lista-estudiantil-se-impone-de-forma-holgada-en-las-presidenciales-de-serbia-segun-las-primeras-proyecciones.html",
+       "seccion": "Serbia"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Presenta la victoria como el fin de 14 años de Vucic y apunta a la formación del nuevo Gobierno.",
+     "noticias": [
+      {
+       "titular": "El 'profesor' de los estudiantes gana la Presidencia de Serbia y entierra 14 años de Vucic, según datos preliminares",
+       "url": "https://www.elmundo.es/internacional/2026/12/27/6b3168e3e9cf4a590e8b4572.html",
+       "seccion": "Serbia"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Recoge la cifra de 86,6% que aporta la propia Lista Estudiantil y el contexto de la explosión en una fábrica de armamento.",
+     "noticias": [
+      {
+       "titular": "El candidato del movimiento estudiantil vence con claridad en las elecciones presidenciales de Serbia, según las primeras proyecciones",
+       "url": "https://www.abc.es/internacional/candidato-movimiento-estudiantil-vence-claridad-elecciones-presidenciales-20261227215106-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Serbia vota en unas presidenciales con los líderes del movimiento estudiantil como favoritos",
+       "url": "https://www.abc.es/internacional/serbia-vota-presidenciales-lideres-movimiento-universitario-favoritos-20261227105145-nt.html",
+       "seccion": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Ofensiva israelí en Líbano y violencia en Gaza",
+   "resumen": "Israel ataca Líbano y mata al jefe del Estado Mayor de Hizbulá, Bilal Abu Issa. En Gaza, soldados israelíes matan a una niña de 11 años y otros dos palestinos pese al alto el fuego.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Centra su información en Hezbolá, con el entierro de su jefe militar, y en el cambio de jefe de Gobierno israelí.",
+     "noticias": [
+      {
+       "titular": "Hezbolá entierra en medio de una demostración de fuerza a su jefe militar, asesinado por Israel",
+       "url": "https://elpais.com/internacional/2026-12-27/hezbola-entierra-en-medio-de-una-demostracion-de-fuerza-a-su-jefe-militar-asesinado-por-israel.html",
+       "seccion": "Guerra"
+      },
+      {
+       "titular": "Palizas a los presos palestinos, violaciones y sarna, el atroz legado penitenciario de Netanyahu: “Ojalá hubiese muerto antes de entrar”",
+       "url": "https://elpais.com/internacional/2026-12-27/palizas-a-los-presos-palestinos-violaciones-y-sarna-el-atroz-legado-penitenciario-de-netanyahu-ojala-hubiese-muerto-antes-de-entrar.html",
+       "seccion": "Israel"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Combina el nuevo ataque israelí en Líbano con la muerte de la niña en Gaza y la continuidad de los bombardeos pese al alto el fuego.",
+     "noticias": [
+      {
+       "titular": "Israel vuelve a atacar el Líbano tras haber eliminado al jefe del Estado mayor de Hizbulá",
+       "url": "https://www.elmundo.es/internacional/2026/12/27/6b30c1bcfc6c83ea748b4570.html",
+       "seccion": "Líbano"
+      },
+      {
+       "titular": "Soldados israelíes matan a una niña de 11 años en Gaza cuando volvía de la escuela",
+       "url": "https://www.elmundo.es/internacional/2026/12/27/6b313ebf21efa081538b45a2.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Sitúa la violencia interna por las protestas contra el nuevo Gobierno israelí junto a la guerra en Líbano.",
+     "noticias": [
+      {
+       "titular": "Eisenkot tiene al enemigo en casa",
+       "url": "https://www.lavanguardia.com/internacional/20261227/11717614/eisenkot-enemigo-casa.html",
        "seccion": "Internacional"
       },
       {
        "titular": "Hizbulah confirma la muerte de su jefe de Estado Mayor en un ataque de Israel",
        "url": "https://www.lavanguardia.com/internacional/20261227/11717541/hizbulah-confirma-muerte-jefe-mayor.html",
+       "seccion": "Internacional"
+      },
+      {
+       "titular": "Soldados israelíes matan a una niña de 11 años en Gaza cuando volvía de la escuela",
+       "url": "https://www.lavanguardia.com/internacional/20261227/11717708/soldados-israelies-matan-nina-11-anos-gaza-volvia-escuela.html",
        "seccion": "Internacional"
       }
      ]
@@ -148,196 +212,190 @@
   {
    "medio": "elpais",
    "nombre": "El País",
-   "resumen": "Prioriza la negociación política en torno a la investidura y el calendario de la legislatura, junto a la situación de Vox y el PP. Mantiene también peso en la política internacional (Rusia, Israel, EEUU) y en temas de sociedad y cultura.",
+   "resumen": "Prioriza la política nacional con la negociación PP-Vox y la petición de Feijóo al Rey, junto con temas internacionales como Rusia, Cuba y Serbia. Incluye también análisis de opinión y reportajes sociales.",
    "noticias": [
-    {
-     "titular": "Feijóo pide a los grupos que no irán a consultas con el Rey que reconsideren su postura",
-     "url": "https://elpais.com/espana/elecciones-generales/2026-12-27/feijoo-pide-a-los-grupos-que-no-iran-a-consultas-con-el-rey-que-reconsideren-su-postura.html",
-     "seccion": "Elecciones Generales",
-     "resumen": "Feijóo pide a los grupos que no acudirán a la ronda de consultas con el Rey que reconsideren su decisión, defendiendo que la discrepancia ideológica es compatible con el respeto."
-    },
     {
      "titular": "Vox enfría las prisas del PP por cerrar un acuerdo: “Dar una fecha es imposible”",
      "url": "https://elpais.com/espana/2026-12-27/vox-enfria-las-prisas-del-pp-por-cerrar-un-acuerdo-dar-una-fecha-es-imposible.html",
      "seccion": "Gobierno de España",
-     "resumen": "Vox rechaza fijar una fecha para cerrar el acuerdo con el PP, que busca tener nuevo presidente antes del Consejo Europeo de enero y un pacto para cinco presupuestos; también sigue abierta la cuestión de su entrada en el Gobierno."
+     "resumen": "El PP quiere tener nuevo presidente antes del Consejo Europeo de enero, pero Vox rehúsa fijar plazos y no aclara si entrará en el Gobierno."
+    },
+    {
+     "titular": "Feijóo pide a los grupos que no irán a consultas con el Rey que reconsideren su postura",
+     "url": "https://elpais.com/espana/elecciones-generales/2026-12-27/feijoo-pide-a-los-grupos-que-no-iran-a-consultas-con-el-rey-que-reconsideren-su-postura.html",
+     "seccion": "Elecciones Generales",
+     "resumen": "Feijóo pide a los grupos que no acudirán a consultas con el Rey que reconsideren, defendiendo que la discrepancia es compatible con el respeto."
+    },
+    {
+     "titular": "Crecen las voces de rechazo a una intervención militar de Estados Unidos en Cuba",
+     "url": "https://elpais.com/us/2026-12-27/naciones-caribenas-ofrecen-mediar-entre-estados-unidos-y-cuba-en-medio-de-la-creciente-tension.html",
+     "seccion": "Estados Unidos",
+     "resumen": "Crece el rechazo en EEUU a una intervención militar en Cuba, mientras varios países caribeños se ofrecen a mediar."
     },
     {
      "titular": "2026, el año en el que Rusia estiró las líneas rojas de Europa",
      "url": "https://elpais.com/internacional/2026-12-27/2026-el-ano-en-el-que-rusia-estiro-las-lineas-rojas-de-europa.html",
      "seccion": "Unión Europea",
-     "resumen": "Crece la preocupación en Europa por los ataques híbridos atribuidos a Rusia contra países que apoyan a Ucrania y por la posibilidad de que deriven en una escalada más allá de Ucrania."
+     "resumen": "Moscú eleva la tensión con ataques híbridos contra países que apoyan a Ucrania, y crece el temor a una escalada fuera de Ucrania."
+    },
+    {
+     "titular": "El candidato de la Lista Estudiantil se impone de forma holgada en las presidenciales de Serbia, según las primeras proyecciones",
+     "url": "https://elpais.com/internacional/2026-12-27/el-candidato-de-la-lista-estudiantil-se-impone-de-forma-holgada-en-las-presidenciales-de-serbia-segun-las-primeras-proyecciones.html",
+     "seccion": "Serbia",
+     "resumen": "Radomir Saicic, candidato de la Lista Estudiantil, supera el 80% de votos en las presidenciales serbias según proyecciones."
+    },
+    {
+     "titular": "Hezbolá entierra en medio de una demostración de fuerza a su jefe militar, asesinado por Israel",
+     "url": "https://elpais.com/internacional/2026-12-27/hezbola-entierra-en-medio-de-una-demostracion-de-fuerza-a-su-jefe-militar-asesinado-por-israel.html",
+     "seccion": "Guerra",
+     "resumen": "Hezbolá entierra a su jefe militar, muerto en un ataque israelí tras la llegada al poder de Eisenkot."
     },
     {
      "titular": "Palizas a los presos palestinos, violaciones y sarna, el atroz legado penitenciario de Netanyahu: “Ojalá hubiese muerto antes de entrar”",
      "url": "https://elpais.com/internacional/2026-12-27/palizas-a-los-presos-palestinos-violaciones-y-sarna-el-atroz-legado-penitenciario-de-netanyahu-ojala-hubiese-muerto-antes-de-entrar.html",
      "seccion": "Israel",
-     "resumen": "Denuncias de maltrato a presos palestinos en cárceles y centros militares israelíes, agravado desde 2023, que reaparecen con el cambio de Gobierno en Israel."
+     "resumen": "Informe sobre malos tratos a presos palestinos en cárceles israelíes, con el foco renovado tras el cambio de Gobierno."
     },
     {
-     "titular": "El fantasma de Epstein persigue a Trump hasta el final de su mandato",
-     "url": "https://elpais.com/us/2026-12-27/el-fantasma-de-epstein-persigue-a-trump-hasta-el-final-de-su-mandato.html",
-     "seccion": "Estados Unidos",
-     "resumen": "El Congreso de EEUU prepara un enfrentamiento con Trump tras revertir su veto a una ley que obliga a publicar dos millones de documentos pendientes sobre Epstein."
-    },
-    {
-     "titular": "La oposición a una intervención militar de Trump en Cuba aumenta también entre los republicanos",
-     "url": "https://elpais.com/us/2026-12-27/la-oposicion-a-una-intervencion-militar-de-trump-en-cuba-aumenta-tambien-entre-los-republicanos.html",
-     "seccion": "Donald Trump",
-     "resumen": "Aumenta la oposición entre republicanos a una posible intervención militar de Trump en Cuba para cambiar el régimen; los demócratas prometen obstaculizarla."
-    },
-    {
-     "titular": "El incendio mortal del bar de Crans-Montana, un desgarro que perdura un año después",
-     "url": "https://elpais.com/internacional/2026-12-27/el-incendio-mortal-del-bar-de-crans-montana-un-desgarro-que-perdura-un-ano-despues.html",
-     "seccion": "Suiza",
-     "resumen": "Se cumple un año del incendio mortal en un bar de Crans-Montana (Suiza), con 41 muertos y 115 heridos, y la localidad sigue afectada por la investigación judicial."
-    },
-    {
-     "titular": "España ya no vende casas solo a jubilados británicos o alemanes",
-     "url": "https://elpais.com/economia/vivienda/2026-12-27/espana-ya-no-vende-casas-solo-a-jubilados-britanicos-o-alemanes.html",
-     "seccion": "Vivienda",
-     "resumen": "Los compradores extranjeros de vivienda en España se diversifican: marroquíes, holandeses, rumanos, italianos y polacos ganan peso frente a británicos y alemanes."
+     "titular": "Los equipos de emergencia no logran reflotar la embarcación de recreo encallada en Lanzarote con 1.500 litros de gasoil",
+     "url": "https://elpais.com/espana/2026-12-27/los-equipos-de-emergencia-tratan-de-reflotar-una-embarcacion-de-recreo-encallada-en-lanzarote-con-1500-litros-de-gasoil.html",
+     "seccion": "España",
+     "resumen": "Un barco de recreo encallado en Lanzarote con gasoil a bordo no se ha podido reflotar; no hay vertidos detectados."
     }
    ]
   },
   {
    "medio": "elmundo",
    "nombre": "El Mundo",
-   "resumen": "Pone el foco en la política nacional, con la ronda de consultas del Rey y las embajadas de PP y Vox, y en la seguridad internacional con Rusia, Ucrania y Oriente Medio. Incluye también casos judiciales y la conexión de Hamas con la Hermandad Musulmana en España.",
+   "resumen": "Destaca la crisis con Cuba y la reacción de la política nacional ante el plante al Rey. También incluye temas de guerra y sucesos de alcance nacional.",
    "noticias": [
+    {
+     "titular": "Las opciones del Pentágono en Cuba: de una invasión a gran escala a la captura de Miguel Díaz-Canel",
+     "url": "https://www.elmundo.es/internacional/2026/12/27/6b3128b2e85ece601e8b456d.html",
+     "seccion": "Cuba",
+     "resumen": "El Pentágono estudia opciones que van desde una gran invasión hasta la captura de Díaz-Canel, sin plan de transición claro."
+    },
+    {
+     "titular": "Republicanos y demócratas cierran filas contra una ofensiva de Trump en Cuba: \"No más muertes en otra guerra para cambiar un régimen\"",
+     "url": "https://www.elmundo.es/internacional/2026/12/27/6b315cc1e4d4d85a7f8b4571.html",
+     "seccion": "Cuba",
+     "resumen": "Legisladores republicanos y demócratas rechazan una ofensiva militar en Cuba por su legalidad y coste."
+    },
     {
      "titular": "Feijóo pide a los partidos que no asistirán a la ronda de contactos con el Rey que reconsideren su decisión: \"No hay épica en la desconsideración\"",
      "url": "https://www.elmundo.es/espana/2026/12/27/6b30e8a321efa0e1068b458f.html",
      "seccion": "Política",
-     "resumen": "Feijóo pide a los partidos que no asistirán a la ronda con el Rey que reconsideren, apelando al respeto y a la discrepancia ideológica."
+     "resumen": "Feijóo pide reconsiderar el plante al Rey; el PSOE responde acusándole de usar insultos."
     },
     {
-     "titular": "Hernández de Cos, el 'milagro español' del año al que quería tentar Feijóo y ha logrado el BCE: \"No aceptaré instrucciones\"",
-     "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/27/6b2bed9fe9cf4adc1e8b456f.html",
-     "seccion": "Banco Central Europeo",
-     "resumen": "Hernández de Cos se perfila como próximo presidente del BCE, con el mayor cargo nunca dado a un español en la UE, y declina ser ministro."
-    },
-    {
-     "titular": "La operación antiterrorista de Valencia destapa cómo los Hermanos Musulmanes se han infiltrado en España y toda la UE para financiar a Hamas",
-     "url": "https://www.elmundo.es/espana/2026/12/27/6b2fa45fe4d4d8c8368b4584.html",
-     "seccion": "Terrorismo",
-     "resumen": "Una operación antiterrorista en Valencia vincula a los Hermanos Musulmanes con la financiación de Hamas; España se suma a otros países europeos que señalan a la organización."
-    },
-    {
-     "titular": "El misil ruso abatido por Finlandia estaba a sólo tres minutos de un polvorín que arma a Ucrania",
-     "url": "https://www.elmundo.es/internacional/2026/12/27/6b2ffde421efa0b6628b4580.html",
-     "seccion": "Rusia",
-     "resumen": "Finlandia abatió un misil ruso cerca de un depósito de armas que abastece a Ucrania y convoca por segunda vez al embajador ruso tras la posible incursión de un avión ucraniano... de un Antonov An-124."
+     "titular": "El PSOE denuncia el \"paripé\" de la negociación de PP y Vox con una \"agenda ultra\" ya pactada: \"¿A qué juegan? ¿A ver si Abascal quiere o no quiere?\"",
+     "url": "https://www.elmundo.es/comunidad-valenciana/2026/12/27/6b30f6d9fdddffd6628b4580.html",
+     "seccion": "PSOE",
+     "resumen": "El PSOE critica la negociación PP-Vox y sostiene que hay una agenda ya pactada."
     },
     {
      "titular": "Zelenski deja de adular a Trump y Europa comienza a cortar su inteligencia con Washington",
      "url": "https://www.elmundo.es/internacional/2026/12/26/6b2c086de4d4d86e168b4578.html",
      "seccion": "Guerra Ucrania Rusia",
-     "resumen": "Ucrania acusa a Trump de estar del lado de Putin y varios servicios de inteligencia europeos dejan de enviar informes sobre ataques rusos a la Casa Blanca."
+     "resumen": "Ucrania acusa a Trump de estar del lado de Putin y Europa reduce el intercambio de inteligencia con EEUU."
+    },
+    {
+     "titular": "El 'profesor' de los estudiantes gana la Presidencia de Serbia y entierra 14 años de Vucic, según datos preliminares",
+     "url": "https://www.elmundo.es/internacional/2026/12/27/6b3168e3e9cf4a590e8b4572.html",
+     "seccion": "Serbia",
+     "resumen": "El profesor Radomir Saicic gana la Presidencia serbia según datos preliminares, con el país a la espera del nuevo Gobierno."
     },
     {
      "titular": "Israel vuelve a atacar el Líbano tras haber eliminado al jefe del Estado mayor de Hizbulá",
      "url": "https://www.elmundo.es/internacional/2026/12/27/6b30c1bcfc6c83ea748b4570.html",
      "seccion": "Líbano",
-     "resumen": "Israel vuelve a atacar el Líbano tras matar al jefe del Estado Mayor de Hizbulá, según recoge la información."
+     "resumen": "Israel ataca de nuevo Líbano tras matar al jefe del Estado Mayor de Hizbulá; el presidente libanés defiende la soberanía."
     },
     {
-     "titular": "Miguel Díaz-Canel: \"Aquí no habrá ni rendición ni sorpresas\"",
-     "url": "https://www.elmundo.es/internacional/2026/12/26/6b303f2ee4d4d8d3088b458f.html",
-     "seccion": "internacional",
-     "resumen": "El presidente cubano Díaz-Canel descarta rendirse o sorpresas, en un discurso que recuerda al empleado por Maduro antes de su extracción."
-    },
-    {
-     "titular": "ERC, EH Bildu y BNG constituyen un grupo conjunto en el Senado: Naciones por la Soberanía",
-     "url": "https://www.elmundo.es/espana/2026/12/27/6b30fa3ae85eceba308b4577.html",
+     "titular": "Soldados israelíes matan a una niña de 11 años en Gaza cuando volvía de la escuela",
+     "url": "https://www.elmundo.es/internacional/2026/12/27/6b313ebf21efa081538b45a2.html",
      "seccion": "",
-     "resumen": "ERC, EH Bildu y BNG forman en el Senado el grupo Naciones por la Soberanía, con 12 senadores y el tercer grupo más numeroso de la Cámara."
+     "resumen": "Soldados israelíes matan a una niña de 11 años en Gaza pese al alto el fuego."
     }
    ]
   },
   {
    "medio": "abc",
    "nombre": "ABC",
-   "resumen": "Destaca asuntos de actualidad política como la desaparición de Sánchez en la campaña y la búsqueda de inversión extranjera tras las elecciones, y la investigación sobre el contratista marroquí de Exteriores. Combina estos temas con sucesos y contenidos de estilo de vida.",
+   "resumen": "Combina información política y de actualidad con una fuerte presencia de sucesos, deportes y cultura. Recoge el plante al Rey y la crisis en Serbia.",
    "noticias": [
     {
-     "titular": "Inversores internacionales se ponen en contacto con el entorno de Feijóo para acelerar los planes de inversión",
-     "url": "https://www.abc.es/economia/inversores-internacionales-ponen-contacto-nuevo-gobierno-acelerar-20261227015355-nt.html",
+     "titular": "Feijóo insta a los grupos nacionalistas que se replanteen el plantón al Rey: «En realidad es mala educación»",
+     "url": "https://www.abc.es/espana/feijoo-insta-grupos-nacionalistas-replanteen-planton-rey-20261227130005-nt.html",
      "seccion": "",
-     "resumen": "Inversores extranjeros contactan con el entorno de Feijóo para acelerar proyectos en España tras las elecciones generales del 29 de noviembre."
+     "resumen": "Feijóo pide a los grupos que no acudirán a la ronda con el Rey que reconsideren, y la califica de mala educación."
     },
     {
-     "titular": "Exteriores admite ahora que el contratista marroquí con datos de guardias civiles hace labores «operativas»",
-     "url": "https://www.abc.es/espana/exteriores-admite-contratista-marroqui-datos-guardias-civiles-20261227015534-nt.html",
+     "titular": "El candidato del movimiento estudiantil vence con claridad en las elecciones presidenciales de Serbia, según las primeras proyecciones",
+     "url": "https://www.abc.es/internacional/candidato-movimiento-estudiantil-vence-claridad-elecciones-presidenciales-20261227215106-nt.html",
      "seccion": "",
-     "resumen": "Exteriores reconoce que el contratista marroquí con acceso a datos de guardias civiles realiza labores operativas, tras su contratación directa por la FIAP."
+     "resumen": "La Lista Estudiantil reivindica la victoria de Saicic con el 86,6% según sus resultados preliminares."
     },
     {
-     "titular": "La desaparición de Sánchez busca desactivar el 'antisanchismo' en las elecciones de mayo",
-     "url": "https://www.abc.es/espana/desaparicion-sanchez-busca-desactivar-antisanchismo-elecciones-mayo-20261227015658-nt.html",
+     "titular": "Serbia vota en unas presidenciales con los líderes del movimiento estudiantil como favoritos",
+     "url": "https://www.abc.es/internacional/serbia-vota-presidenciales-lideres-movimiento-universitario-favoritos-20261227105145-nt.html",
      "seccion": "",
-     "resumen": "Análisis sobre cómo el resultado electoral se interpreta como un voto contra Sánchez y busca desactivar el antisanchismo de cara a las próximas citas."
+     "resumen": "Serbia vota en presidenciales con el movimiento estudiantil como favorito, tras la explosión de una fábrica de armamento."
     },
     {
-     "titular": "Muere la pianista Rosa Capilla tras ser asaltada en la calle el día de Navidad",
-     "url": "https://www.abc.es/espana/cataluna/muere-pianista-rosa-capilla-tras-asaltada-calle-20261227123306-nt.html",
+     "titular": "Los cabos de la Guardia Civil se plantan: cobrar como jefes cuando ejercen el mando",
+     "url": "https://www.abc.es/espana/cabos-guardia-civil-plantan-cobrar-jefes-ejercen-20261227174054-nt.html",
      "seccion": "",
-     "resumen": "Muere a los 93 años la pianista Rosa Capilla tras ser asaltada el día de Navidad en Vilasar de Mar."
+     "resumen": "La Asociación de Cabos de la Guardia Civil reclama cobrar como jefes cuando ejercen el mando, con 36 fallos judiciales favorables."
     },
     {
-     "titular": "Susqueda, escenario de un crimen que desaparece bajo el agua",
-     "url": "https://www.abc.es/espana/cataluna/susqueda-escenario-crimen-desaparece-bajo-agua-20261227013537-nt.html",
+     "titular": "Suspendidas las labores para reflotar la embarcación encallada en Lanzarote",
+     "url": "https://www.abc.es/espana/canarias/suspendidas-labores-reflotar-embarcacion-encallada-lanzarote-tras-20261227210129-nt.html",
      "seccion": "",
-     "resumen": "Jordi Magentí irá a juicio por el doble asesinato de Susqueda de 2017, pese a no haber testigos ni ADN, basándose en indicios."
+     "resumen": "Se suspenden las labores para reflotar el barco en Lanzarote tras localizar una fisura en la proa; no hay vertidos."
     },
     {
-     "titular": "Pepa Millán, la sustituta que acabó convertida en segunda autoridad del Congreso",
-     "url": "https://www.abc.es/espana/pepa-millan-sustituta-acabo-convertida-segunda-autoridad-20261227015522-nt.html",
+     "titular": "Muere en el frente el vallista ucraniano Viktor Solyanov",
+     "url": "https://www.abc.es/deportes/muere-frente-vallista-ucraniano-viktor-solyanov-20261227173520-nt.html",
      "seccion": "",
-     "resumen": "Pepa Millán es nombrada vicepresidenta primera del Congreso, en la sesión constitutiva de la Cámara."
+     "resumen": "La Federación ucraniana de atletismo confirma la muerte en el frente del vallista Viktor Solyanov."
     },
     {
-     "titular": "Denuncian a Moreira, piloto de MotoGP, por conducir ebrio y chocar contra seis coches",
-     "url": "https://www.abc.es/deportes/motos/denuncian-moreira-piloto-motogp-conducir-ebrio-chocar-20261227114543-nt.html",
+     "titular": "La Policía busca al autor del apuñalamiento mortal de un hombre en plena calle en Carabanchel",
+     "url": "https://www.abc.es/espana/madrid/muere-hombre-anos-tras-apunalado-cuchillo-cuello-20261227131319-nt.html",
      "seccion": "",
-     "resumen": "El piloto de MotoGP Diogo Moreira es denunciado por conducir ebrio y chocar contra varios coches en Lleida, según informa Segre."
+     "resumen": "La Policía busca al autor del apuñalamiento mortal de un hombre en Carabanchel."
+    },
+    {
+     "titular": "Un incendio en un edificio en la calle Montera obliga a desalojar a diez personas",
+     "url": "https://www.abc.es/espana/madrid/incendio-edificio-calle-montera-obliga-desalojar-diez-20261227190555-nt.html",
+     "seccion": "",
+     "resumen": "Un incendio en un edificio de oficinas de Montera obliga a desalojar a una decena de personas."
     }
    ]
   },
   {
    "medio": "lavanguardia",
    "nombre": "La Vanguardia",
-   "resumen": "Prioriza la crisis de ciberseguridad y la gestión de la crisis migratoria de Ceuta, con foco en Marruecos y el Gobierno. Da también espacio a la política catalana y a las protestas a favor de Netanyahu en Israel.",
+   "resumen": "Prioriza la política española con un enfoque en Cataluña y la negociación nacional, además de la tensión en Oriente Medio. Incluye temas económicos y sociales cercanos.",
    "noticias": [
     {
-     "titular": "Los ciberataques encienden la alerta: en España se disparan por encima de la UE",
-     "url": "https://www.lavanguardia.com/economia/20261227/11717214/ciberataques-encienden-alertas-empresas-bancos-autoridades.html",
-     "seccion": "Economía",
-     "resumen": "Los ciberataques crecen en España por encima de la media europea, y organismos financieros como el BCE, la CNMV y el Banco de España siguen la situación de cerca."
-    },
-    {
-     "titular": "Félix Barrio, director del Incibe: “Las infraestructuras críticas están protegidas”",
-     "url": "https://www.lavanguardia.com/economia/20261227/11717221/infraestructuras-criticas-protegidas.html",
-     "seccion": "Economía",
-     "resumen": "El director del Incibe asegura que las infraestructuras críticas están protegidas frente a los ciberataques de estos días."
-    },
-    {
-     "titular": "Las pesquisas sobre el asalto de Ceuta ponen el foco en Marruecos y la respuesta de Sánchez",
-     "url": "https://www.lavanguardia.com/politica/20261227/11717253/pesquisas-sobre-asalto-ceuta-ponen-foco-marruecos-sanchez.html",
+     "titular": "Feijóo pide a los partidos que no irán a consultas que “reconsideren” su plante al Rey",
+     "url": "https://www.lavanguardia.com/politica/20261227/11717616/feijoo-respeto-institucional-pide-partidos-planton-rey-reconsideren.html",
      "seccion": "Política",
-     "resumen": "La jueza Tardón investiga las responsabilidades por el asalto de Ceuta, dirigiendo la causa hacia la actuación o inacción del Gobierno y hacia Marruecos."
+     "resumen": "Feijóo pide reconsiderar el plante de cinco formaciones al Rey, que califica de mala educación."
     },
     {
-     "titular": "Unos 6.000 menores esperan en Ceuta y Canarias su traslado",
+     "titular": "Unos 6.000 menores esperan en Ceuta y Canarias sus traslados a la Península",
      "url": "https://www.lavanguardia.com/politica/20261227/11717250/6000-menores-esperan-ceuta-canarias-traslados-peninsula.html",
      "seccion": "Política",
-     "resumen": "Unos 6.000 menores esperan en Ceuta y Canarias su traslado; el reparto obligatorio entre comunidades depende del voto de PP y Vox."
+     "resumen": "Unos 6.000 menores esperan en Ceuta y Canarias su traslado a la Península; PP y Vox pueden tumbar el reparto obligatorio."
     },
     {
-     "titular": "Las protestas a favor de Netanyahu en Tel Aviv dejan 31 policías heridos y un centenar de detenidos",
-     "url": "https://www.lavanguardia.com/internacional/20261227/11717536/protestas-favor-netanyahu-tel-aviv.html",
+     "titular": "La comunidad internacional se moviliza ante un posible ataque de EE.UU. a Cuba",
+     "url": "https://www.lavanguardia.com/internacional/20261227/11717771/comunidad-internacional-moviliza-posible-ataque-ee-uu-cuba.html",
      "seccion": "Internacional",
-     "resumen": "Las protestas de seguidores de Netanyahu en Tel Aviv dejan 31 policías heridos y cerca de cien detenidos; Netanyahu pide seguir hasta la caída del Gobierno."
+     "resumen": "Legisladores de EEUU, también republicanos, piden a Trump que no ataque Cuba."
     },
     {
      "titular": "Hizbulah confirma la muerte de su jefe de Estado Mayor en un ataque de Israel",
@@ -346,16 +404,28 @@
      "resumen": "Hizbulá confirma la muerte de su jefe de Estado Mayor, Bilal Abu Isa, en un ataque israelí."
     },
     {
-     "titular": "Feijóo pide a los partidos que plantan al Rey en la ronda de consultas una “reconsideración”",
-     "url": "https://www.lavanguardia.com/politica/20261227/11717616/feijoo-respeto-institucional-pide-partidos-planton-rey-reconsideren.html",
-     "seccion": "Política",
-     "resumen": "Feijóo pide a los partidos que no acuden a la ronda con el Rey que reconsideren su postura y califica de mala educación la ausencia de cinco formaciones."
+     "titular": "Eisenkot tiene al enemigo en casa",
+     "url": "https://www.lavanguardia.com/internacional/20261227/11717614/eisenkot-enemigo-casa.html",
+     "seccion": "Internacional",
+     "resumen": "Las protestas contra el nuevo Gobierno israelí generan violencia interna mientras continúa la guerra en Líbano."
     },
     {
-     "titular": "Albiol: “La carpeta de Catalunya tendrá fórmula propia en el gobierno”",
-     "url": "https://www.lavanguardia.com/politica/20261227/11716006/albiol-carpeta-catalunya-tendra-formula-propia-gobierno.html",
-     "seccion": "Política",
-     "resumen": "Albiol plantea que la cuestión catalana tenga un espacio propio en un eventual Gobierno y propone a Illa una reunión si actúa como president."
+     "titular": "Los ciberataques encienden las alertas: en España se disparan más que en la UE",
+     "url": "https://www.lavanguardia.com/economia/20261227/11717214/ciberataques-encienden-alertas-empresas-bancos-autoridades.html",
+     "seccion": "Economía",
+     "resumen": "Los ciberataques crecen en España más que en la UE, y los supervisores financieros siguen la situación de cerca."
+    },
+    {
+     "titular": "Soldados israelíes matan a una niña de 11 años en Gaza cuando volvía de la escuela",
+     "url": "https://www.lavanguardia.com/internacional/20261227/11717708/soldados-israelies-matan-nina-11-anos-gaza-volvia-escuela.html",
+     "seccion": "Internacional",
+     "resumen": "Soldados israelíes matan a una niña de 11 años en Gaza al volver del colegio."
+    },
+    {
+     "titular": "El gobernador del Banco de Israel, Amir Yaron, anuncia su dimisión",
+     "url": "https://www.lavanguardia.com/economia/20261227/11717656/gobernador-banco-israel-amir-yaron-anuncia-dimision.html",
+     "seccion": "Economía",
+     "resumen": "El gobernador del Banco de Israel, Amir Yaron, anuncia su dimisión dos años antes de que termine su mandato."
     }
    ]
   }
