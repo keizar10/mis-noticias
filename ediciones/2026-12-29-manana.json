@@ -1,0 +1,456 @@
+{
+ "fecha": "2026-12-29",
+ "franja": "mañana",
+ "generada": "2026-12-29T01:49+01:00",
+ "con_ia": true,
+ "resumen_dia": "Estados Unidos ha lanzado un ataque militar contra instalaciones en La Habana, con el argumento de destruir un programa de drones, y Trump no descarta nuevas operaciones. Cuba responde con la ruptura de relaciones diplomáticas y el despliegue militar en la capital, mientras la UE, China, Francia y Rusia piden contención o denuncian el ataque. En España, PP y Vox discrepan sobre la postura ante Cuba en plena ronda de consultas del Rey para la investidura.",
+ "temas_comunes": [
+  {
+   "titulo": "Ataque de EE UU contra La Habana",
+   "resumen": "Washington bombardeó instalaciones en el puerto de La Habana con el objetivo declarado de eliminar un programa de drones y misiles. Cuba habla de un golpe limitado con al menos un herido y anuncia que no renunciará a defenderse.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Subraya la amenaza de Trump de nuevos bombardeos, la ruptura de relaciones por parte de Cuba y las dudas sobre el arsenal mostrado por Washington.",
+     "noticias": [
+      {
+       "titular": "Estados Unidos lanza un “ataque de precisión” contra Cuba",
+       "url": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html",
+       "seccion": "Cuba"
+      },
+      {
+       "titular": "Ataque de EE UU a Cuba, en vivo | Trump no descarta nuevos ataques en Cuba y Díaz-Canel avisa de que no renunciarán a su derecho a defenderse",
+       "url": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
+       "seccion": "América"
+      },
+      {
+       "titular": "Trump mantiene su amenaza contra el régimen de Cuba: “No hemos terminado”",
+       "url": "https://elpais.com/us/2026-12-28/trump-mantiene-su-amenaza-contra-el-regimen-de-cuba-no-hemos-terminado.html",
+       "seccion": "Estados Unidos"
+      },
+      {
+       "titular": "Así ha sido el ataque relámpago de Trump sobre Cuba: cazas F-35 y 32 bombas sobre el puerto de La Habana",
+       "url": "https://elpais.com/us/2026-12-28/asi-ha-sido-el-ataque-relampago-de-trump-sobre-cuba-cazas-f-35-y-32-bombas-sobre-el-puerto-de-la-habana.html",
+       "seccion": "Ataque Estados Unidos a Cuba"
+      },
+      {
+       "titular": "Análisis del arsenal por el que Estados Unidos ha atacado a Cuba: un dron naval de gran eslora y un puñado de aparatos no tripulados de bajo coste",
+       "url": "https://elpais.com/america/2026-12-28/analisis-del-arsenal-por-el-que-estados-unidos-ha-atacado-a-cuba-un-dron-naval-de-gran-eslora-y-un-punado-de-aparatos-no-tripulados-de-bajo-coste.html",
+       "seccion": "Ataque Estados Unidos a Cuba"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Pone el foco en el origen del ataque, en el tamaño de las armas exhibidas por la Casa Blanca y en el contexto de la relación bilateral tras las elecciones de noviembre.",
+     "noticias": [
+      {
+       "titular": "Bombas de 100 kilos para acabar con drones de juguete",
+       "url": "https://www.elmundo.es/internacional/2026/12/28/6b328a96e9cf4aae428b45ac.html",
+       "seccion": "Cuba"
+      },
+      {
+       "titular": "Ataque de EEUU a Cuba, el culmen de una de las relaciones más tensas del último siglo",
+       "url": "https://www.elmundo.es/internacional/2026/12/28/6b32652e21efa0167e8b457e.html",
+       "seccion": "Cuba"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Destaca el despliegue de francotiradores y tropas cubanas en La Habana y el discurso de Díaz-Canel sobre el derecho a defenderse.",
+     "noticias": [
+      {
+       "titular": "El régimen despliega francotiradores en La Habana y ordena a sus tropas prepararse para el combate",
+       "url": "https://www.abc.es/internacional/regimen-cubano-despliega-francotiradores-habana-ordena-tropas-20261228204500-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Díaz-Canel: «Cuba no atacará a EE.UU., pero no renunciaremos a nuestro derecho a defendernos»",
+       "url": "https://www.abc.es/internacional/estados-unidos-ataca-cuba-directo-ultima-hora-20261228084630-di.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Recoge el ataque como primer bombardeo estadounidense sobre Cuba desde la revolución y los detalles operativos ofrecidos por el Estado Mayor.",
+     "noticias": [
+      {
+       "titular": "EE.UU. bombardea por primera vez Cuba desde el triunfo castrista",
+       "url": "https://www.lavanguardia.com/internacional/20261229/11718428/bomba-guerra-ee-uu-bombardea-primera-vez-cuba-triunfo-castrista.html",
+       "seccion": "Internacional"
+      },
+      {
+       "titular": "Así ha sido el ataque de EE.UU. a Cuba: cuatro cazas, nocturnidad y “bombas pequeñas”",
+       "url": "https://www.lavanguardia.com/internacional/20261228/11718396/asi-sido-ataque-ee-uu-cuba-cuatro-cazas-nocturnidad-bombas-pequenas.html",
+       "seccion": "Internacional"
+      },
+      {
+       "titular": "Díaz-Canel niega que Cuba tenga armamento para atacar a EE.UU. y descarta una escalada",
+       "url": "https://www.lavanguardia.com/internacional/20261228/11718016/cuba-responde-ataque-ee-uu-exigimos-respeto-soberania-cubana.html",
+       "seccion": "Internacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Reacción internacional y división latinoamericana",
+   "resumen": "Varios gobiernos piden contención y respeto al derecho internacional, mientras otros países de la región respaldan la acción. Rusia la califica de agresión no provocada.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Muestra la división latinoamericana, con Argentina y Colombia a favor y Brasil y México en contra, y el consenso europeo que incluye a Le Pen.",
+     "noticias": [
+      {
+       "titular": "América Latina, dividida por el ataque a Cuba: Argentina y Colombia lo defienden, Brasil y México lo condenan",
+       "url": "https://elpais.com/america/2026-12-28/america-latina-dividida-por-el-ataque-a-cuba-argentina-lo-defiende-brasil-y-mexico-lo-condenan.html",
+       "seccion": "América"
+      },
+      {
+       "titular": "Europa exige el respeto al derecho internacional en un inusual consenso que incluye a la ultraderecha de Le Pen",
+       "url": "https://elpais.com/internacional/2026-12-28/europa-exige-el-respeto-al-derecho-internacional-en-un-inusual-consenso-que-incluye-a-la-ultraderecha-de-le-pen.html",
+       "seccion": "Unión Europea"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Centra la reacción en China, Francia, Berlín, Roma y Rusia, que consideran la acción contraria al derecho internacional.",
+     "noticias": [
+      {
+       "titular": "China y Francia creen que el ataque de EE.UU. a Cuba “viola el derecho internacional”",
+       "url": "https://www.lavanguardia.com/internacional/20261228/11718057/italia-sobre-ataque-ee-uu-cuba-esperamos-haya-escalada.html",
+       "seccion": "Internacional"
+      },
+      {
+       "titular": "Rusia dice que los ataques son “una agresión no provocada”",
+       "url": "https://www.lavanguardia.com/internacional/20261228/11717990/rusia-observa-los-ataques-tras-haber-advertido-a-washington-contra-medidas-precipitadas-contra-cuba.html",
+       "seccion": "Internacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Debate político en EE UU y España sobre Cuba",
+   "resumen": "Los demócratas estadounidenses critican la operación por no contar con aval del Congreso. En España, PP y Vox muestran posturas distintas y el PSOE pide a Feijóo condenar la acción.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Recoge las críticas demócratas en el Congreso estadounidense y el respaldo de Vox a Trump frente a la apelación del PP al derecho internacional.",
+     "noticias": [
+      {
+       "titular": "Los demócratas cargan contra Trump por su operación en Cuba sin el aval del Congreso: “EE UU no necesita otra guerra”",
+       "url": "https://elpais.com/us/2026-12-28/los-democratas-cargan-contra-trump-por-su-operacion-en-cuba-sin-el-aval-del-congreso.html",
+       "seccion": "Ataque Estados Unidos a Cuba"
+      },
+      {
+       "titular": "Feijóo y Abascal discrepan sobre Cuba: el PP pide respeto al Derecho Internacional frente al respaldo de Vox a Trump",
+       "url": "https://elpais.com/espana/2026-12-28/abascal-apoya-la-intervencion-de-trump-en-cuba-mientras-feijoo-guarda-silencio.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Señala las diferencias entre PP y Vox en política exterior mientras negocian un pacto de gobierno, y el silencio del ministro Albares.",
+     "noticias": [
+      {
+       "titular": "Las diferencias de PP y Vox en política exterior quedan al descubierto mientras negocian un pacto de gobierno",
+       "url": "https://www.elmundo.es/espana/2026/12/29/6b32bc3afdddff63118b457b.html",
+       "seccion": "Cuba"
+      },
+      {
+       "titular": "Cuba, último territorio de ultramar, con 183.000 españoles y un reto para Feijóo: \"Con el PSOE España perdió la oportunidad de participar en la democratización\"",
+       "url": "https://www.elmundo.es/espana/2026/12/28/6b32a05fe85ece95238b4594.html",
+       "seccion": "Cuba"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Recoge la petición del PSOE a Feijóo de condenar la agresión y la respuesta del PP pidiendo respeto al derecho internacional.",
+     "noticias": [
+      {
+       "titular": "Feijóo pide respeto al Derecho Internacional y una transición pacífica en Cuba",
+       "url": "https://www.lavanguardia.com/politica/20261228/11718165/abascal-apoya-ataque-estados-unidos-cuba-limitar-capacidad-ofensiva.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "El PSOE exige a Feijóo que se sitúe en contra de “la agresión” de Trump a Cuba",
+       "url": "https://www.lavanguardia.com/politica/20261228/11718047/psoe-situa-guerra-izquierda-condena-ataque-trump-cuba.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Repercusión entre la comunidad cubana",
+   "resumen": "Parte del exilio cubano celebra el ataque en Miami, mientras en La Habana la población expresa temor a una escalada militar.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Contrasta la celebración del exilio en Miami con el miedo a una invasión entre los habitantes de La Habana.",
+     "noticias": [
+      {
+       "titular": "El exilio cubano en Miami, rendido ante el ataque a la isla: “Trump les va a meter mano”",
+       "url": "https://elpais.com/us/2026-12-28/el-exilio-cubano-en-miami-celebra-el-ataque-que-se-vaya-ya-la-dictadura.html",
+       "seccion": "Estados Unidos"
+      },
+      {
+       "titular": "Amanece en La Habana entre el miedo a una invasión y el deseo de cambio",
+       "url": "https://elpais.com/internacional/2026-12-28/amanece-en-la-habana-entre-el-miedo-a-una-invasion-y-el-deseo-de-cambio.html",
+       "seccion": "Ataque Estados Unidos a Cuba"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Describe la celebración en la Pequeña Habana y la mezcla de preocupación y alegría entre la comunidad cubana en Cataluña.",
+     "noticias": [
+      {
+       "titular": "“¡Cuba libre!”: el exilio cubano celebra en Miami el ataque de Trump a la isla",
+       "url": "https://www.lavanguardia.com/internacional/20261228/11718161/cuba-libre-exilio-cubano-celebra-miami-ataque-trump-isla.html",
+       "seccion": "Internacional"
+      },
+      {
+       "titular": "La comunidad cubana en Catalunya recibe entre la preocupación y la alegría el ataque a la isla",
+       "url": "https://www.lavanguardia.com/internacional/20261228/11718229/comunidad-cubana-catalunya-recibe-preocupacion-alegria-ataque-isla.html",
+       "seccion": "Internacional"
+      },
+      {
+       "titular": "Los cubanos, a la espera del cambio",
+       "url": "https://www.lavanguardia.com/internacional/20261228/11717989/cubanos-espera-cambio-eeuu-ataque-cuba.html",
+       "seccion": "Internacional"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "medios": [
+  {
+   "medio": "elpais",
+   "nombre": "El País",
+   "resumen": "Prioriza el ataque a Cuba desde todos los ángulos: el anuncio de Trump, la respuesta cubana, la división latinoamericana y las críticas internas en EE UU. Combina la información con varias opiniones que reclaman la voz de los cubanos y cuestionan la legalidad de la acción.",
+   "noticias": [
+    {
+     "titular": "Así ha sido el ataque relámpago de Trump sobre Cuba: cazas F-35 y 32 bombas sobre el puerto de La Habana",
+     "url": "https://elpais.com/us/2026-12-28/asi-ha-sido-el-ataque-relampago-de-trump-sobre-cuba-cazas-f-35-y-32-bombas-sobre-el-puerto-de-la-habana.html",
+     "seccion": "Ataque Estados Unidos a Cuba",
+     "resumen": "Relato del ataque nocturno con cazas F-35 y 32 bombas sobre el puerto de La Habana, con un herido según las autoridades cubanas."
+    },
+    {
+     "titular": "Estados Unidos lanza un “ataque de precisión” contra Cuba",
+     "url": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html",
+     "seccion": "Cuba",
+     "resumen": "Trump habla de un ataque de precisión para eliminar un programa de drones y amenaza con más bombardeos si Cuba responde."
+    },
+    {
+     "titular": "Ataque de EE UU a Cuba, en vivo | Trump no descarta nuevos ataques en Cuba y Díaz-Canel avisa de que no renunciarán a su derecho a defenderse",
+     "url": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
+     "seccion": "América",
+     "resumen": "Cuba rompe relaciones diplomáticas con Estados Unidos tras la operación, mientras Díaz-Canel defiende el derecho a defenderse."
+    },
+    {
+     "titular": "Los demócratas cargan contra Trump por su operación en Cuba sin el aval del Congreso: “EE UU no necesita otra guerra”",
+     "url": "https://elpais.com/us/2026-12-28/los-democratas-cargan-contra-trump-por-su-operacion-en-cuba-sin-el-aval-del-congreso.html",
+     "seccion": "Ataque Estados Unidos a Cuba",
+     "resumen": "Los líderes demócratas del Congreso critican la operación por no contar con su aval y anuncian medidas para limitar al presidente."
+    },
+    {
+     "titular": "América Latina, dividida por el ataque a Cuba: Argentina y Colombia lo defienden, Brasil y México lo condenan",
+     "url": "https://elpais.com/america/2026-12-28/america-latina-dividida-por-el-ataque-a-cuba-argentina-lo-defiende-brasil-y-mexico-lo-condenan.html",
+     "seccion": "América",
+     "resumen": "Argentina y Colombia respaldan la acción, mientras Brasil y México la condenan; Lula la considera una violación del derecho internacional."
+    },
+    {
+     "titular": "Europa exige el respeto al derecho internacional en un inusual consenso que incluye a la ultraderecha de Le Pen",
+     "url": "https://elpais.com/internacional/2026-12-28/europa-exige-el-respeto-al-derecho-internacional-en-un-inusual-consenso-que-incluye-a-la-ultraderecha-de-le-pen.html",
+     "seccion": "Unión Europea",
+     "resumen": "La UE pide respeto al derecho internacional y desescalada, con un respaldo inusual que incluye a la ultraderecha francesa."
+    },
+    {
+     "titular": "Feijóo y Abascal discrepan sobre Cuba: el PP pide respeto al Derecho Internacional frente al respaldo de Vox a Trump",
+     "url": "https://elpais.com/espana/2026-12-28/abascal-apoya-la-intervencion-de-trump-en-cuba-mientras-feijoo-guarda-silencio.html",
+     "seccion": "España",
+     "resumen": "Feijóo pide respeto al derecho internacional mientras Abascal anuncia que apoyará cualquier acción contra la capacidad ofensiva del régimen cubano."
+    },
+    {
+     "titular": "Análisis del arsenal por el que Estados Unidos ha atacado a Cuba: un dron naval de gran eslora y un puñado de aparatos no tripulados de bajo coste",
+     "url": "https://elpais.com/america/2026-12-28/analisis-del-arsenal-por-el-que-estados-unidos-ha-atacado-a-cuba-un-dron-naval-de-gran-eslora-y-un-punado-de-aparatos-no-tripulados-de-bajo-coste.html",
+     "seccion": "Ataque Estados Unidos a Cuba",
+     "resumen": "Análisis del material mostrado por Washington: un dron naval y drones de bajo coste, fáciles de interceptar según las imágenes difundidas."
+    }
+   ]
+  },
+  {
+   "medio": "elmundo",
+   "nombre": "El Mundo",
+   "resumen": "Combina el ataque a Cuba con la política nacional, en especial las diferencias entre PP y Vox en la ronda de consultas del Rey. Incluye también temas económicos y sociales como la renta agraria y las tarjetas revolving.",
+   "noticias": [
+    {
+     "titular": "Ataque de EEUU a Cuba, el culmen de una de las relaciones más tensas del último siglo",
+     "url": "https://www.elmundo.es/internacional/2026/12/28/6b32652e21efa0167e8b457e.html",
+     "seccion": "Cuba",
+     "resumen": "Análisis del ataque como culminación de una relación tensa, tras el revés republicano en las elecciones de noviembre."
+    },
+    {
+     "titular": "Bombas de 100 kilos para acabar con drones de juguete",
+     "url": "https://www.elmundo.es/internacional/2026/12/28/6b328a96e9cf4aae428b45ac.html",
+     "seccion": "Cuba",
+     "resumen": "Las armas mostradas por la Casa Blanca, bombas de 100 kilos contra drones, son de baja sofisticación según el texto, sin indicios claros de tecnología iraní."
+    },
+    {
+     "titular": "Las diferencias de PP y Vox en política exterior quedan al descubierto mientras negocian un pacto de gobierno",
+     "url": "https://www.elmundo.es/espana/2026/12/29/6b32bc3afdddff63118b457b.html",
+     "seccion": "Cuba",
+     "resumen": "PP y Vox discrepan en política exterior, incluido el ataque a Cuba, mientras negocian un pacto de gobierno."
+    },
+    {
+     "titular": "PP y Vox llegan sin pacto a la ronda con el Rey y piden \"calma y discreción\": \"El mejor acuerdo es el que no se cuenta hasta que sucede\"",
+     "url": "https://www.elmundo.es/espana/2026/12/28/6b32b153fdddff8a098b456d.html",
+     "seccion": "Felipe VI",
+     "resumen": "PP y Vox llegan sin acuerdo a la primera jornada de consultas del Rey; solo UPN apoya a Feijóo."
+    },
+    {
+     "titular": "La desesperada búsqueda de 'una Delcy' cubana para la 'Cubastroika'",
+     "url": "https://www.elmundo.es/internacional/2026/12/28/6b329bdce85ece13778b4592.html",
+     "seccion": "Cuba",
+     "resumen": "Rubio buscó sin éxito en La Habana una figura similar a la que impulsó en Venezuela."
+    },
+    {
+     "titular": "El régimen cubano se atrinchera y endurece la represión contra los opositores",
+     "url": "https://www.elmundo.es/internacional/2026/12/28/6b32b8a5e4d4d897198b4584.html",
+     "seccion": "Cuba",
+     "resumen": "El régimen cubano endurece la represión con detenciones de opositores, activistas y periodistas independientes."
+    },
+    {
+     "titular": "La renta de un trabajador agrario se desploma un 9,7% en 2026, hasta niveles de 1990, y expulsa a 17.900 profesionales del sector",
+     "url": "https://www.elmundo.es/economia/macroeconomia/2026/12/29/6b3270f7fc6c83ba668b4574.html",
+     "seccion": "economía",
+     "resumen": "La renta de los trabajadores agrarios cae un 9,7% en 2026, hasta niveles de 1990, por sequía y costes."
+    },
+    {
+     "titular": "Feijóo tendrá que recalcular el coste de los residuos nucleares tras detectar el Supremo una partida inflada casi al doble en el plan de Sánchez",
+     "url": "https://www.elmundo.es/economia/empresas/2026/12/29/6b2c0811e9cf4abd7e8b457b.html",
+     "seccion": "Artículos Paula María",
+     "resumen": "El Supremo anula una partida del coste de residuos nucleares que, según la sentencia, casi duplica el real."
+    }
+   ]
+  },
+  {
+   "medio": "abc",
+   "nombre": "ABC",
+   "resumen": "Dedica buena parte de su portada a la crisis cubana en directo, con foco en el despliegue militar en La Habana y el discurso de Díaz-Canel. Mantiene también la información política nacional sobre la ronda de consultas del Rey y la constitución de las Cortes.",
+   "noticias": [
+    {
+     "titular": "El régimen despliega francotiradores en La Habana y ordena a sus tropas prepararse para el combate",
+     "url": "https://www.abc.es/internacional/regimen-cubano-despliega-francotiradores-habana-ordena-tropas-20261228204500-nt.html",
+     "seccion": "",
+     "resumen": "El régimen cubano despliega francotiradores y moviliza a sus tropas en el centro de La Habana, incluido el entorno del Ministerio del Interior."
+    },
+    {
+     "titular": "Díaz-Canel: «Cuba no atacará a EE.UU., pero no renunciaremos a nuestro derecho a defendernos»",
+     "url": "https://www.abc.es/internacional/estados-unidos-ataca-cuba-directo-ultima-hora-20261228084630-di.html",
+     "seccion": "",
+     "resumen": "Díaz-Canel afirma que Cuba no atacará a EE UU, pero que se defenderá; según él, las primeras instalaciones alcanzadas fueron militares."
+    },
+    {
+     "titular": "El papel de Vox marca el primer día de consultas con el Rey",
+     "url": "https://www.abc.es/espana/papel-vox-marca-primer-dia-consultas-rey-20261228205321-nt.html",
+     "seccion": "",
+     "resumen": "La primera jornada de consultas del Rey para la investidura transcurre con poco ruido y con el papel de Vox como eje."
+    },
+    {
+     "titular": "Vicente Vallés: «Sánchez decidió casi agotar el plazo para constituir las Cortes, alargando los periodos sin terminar de irse»",
+     "url": "https://www.abc.es/play/television/noticias/vicente-valles-pedro-sanchez-decidio-agotar-plazo-20261228092035-nt.html",
+     "seccion": "",
+     "resumen": "Vallés señala que Sánchez agotó casi el plazo para constituir las Cortes tras las elecciones de noviembre, que se constituyeron el 23 de diciembre."
+    },
+    {
+     "titular": "La UE celebra el cambio histórico en Serbia pero esperará a ver el rumbo de los estudiantes",
+     "url": "https://www.abc.es/internacional/ue-celebra-cambio-historico-serbia-esperara-ver-20261228191546-nt.html",
+     "seccion": "",
+     "resumen": "La UE celebra el cambio político en Serbia tras la victoria de una coalición fundada por estudiantes, aunque prefiere esperar su rumbo."
+    },
+    {
+     "titular": "El calendario de subastas de Letras del Tesoro en 2027: consulta todas las rentabilidades de este año",
+     "url": "https://www.abc.es/economia/cuentas-corrientes/calendario-subastas-letras-tesoro-2027-consulta-rentabilidades-20261229011925-nt.html",
+     "seccion": "",
+     "resumen": "Las Letras del Tesoro rinden cerca del 3% en las últimas subastas, algo que no se veía desde 2024, impulsadas por la inflación."
+    },
+    {
+     "titular": "Últimos días para pedir la ayuda de 525 euros al alquiler para pensionistas no contributivos: requisitos y cómo solicitarla",
+     "url": "https://www.abc.es/economia/cuentas-corrientes/ultimos-dias-pedir-ayuda-525-euros-alquiler-20261229011945-nt.html",
+     "seccion": "",
+     "resumen": "Plazo a punto de agotarse para pedir la ayuda de 525 euros al alquiler para pensionistas no contributivos."
+    },
+    {
+     "titular": "Una antigua megafábrica de Villaverde se transformará en un barrio de más de 2.200 pisos",
+     "url": "https://www.abc.es/espana/madrid/antigua-megafabrica-villaverde-transformara-nuevo-barrio-22000-20261229012147-nt.html",
+     "seccion": "",
+     "resumen": "La antigua fábrica de Standard Eléctrica en Villaverde se convertirá en un barrio de más de 2.200 viviendas."
+    }
+   ]
+  },
+  {
+   "medio": "lavanguardia",
+   "nombre": "La Vanguardia",
+   "resumen": "Pone el foco internacional en el ataque a Cuba, con detalles operativos, reacciones de otros gobiernos y repercusión en la comunidad cubana en España. Añade el impacto en vuelos y la petición del PSOE a Feijóo.",
+   "noticias": [
+    {
+     "titular": "EE.UU. bombardea por primera vez Cuba desde el triunfo castrista",
+     "url": "https://www.lavanguardia.com/internacional/20261229/11718428/bomba-guerra-ee-uu-bombardea-primera-vez-cuba-triunfo-castrista.html",
+     "seccion": "Internacional",
+     "resumen": "Primer bombardeo de EE UU sobre Cuba desde la revolución, justificado con la destrucción de un programa de drones y misiles en La Habana."
+    },
+    {
+     "titular": "Así ha sido el ataque de EE.UU. a Cuba: cuatro cazas, nocturnidad y “bombas pequeñas”",
+     "url": "https://www.lavanguardia.com/internacional/20261228/11718396/asi-sido-ataque-ee-uu-cuba-cuatro-cazas-nocturnidad-bombas-pequenas.html",
+     "seccion": "Internacional",
+     "resumen": "El jefe del Estado Mayor Conjunto describe una operación nocturna con cuatro cazas y bombas pequeñas."
+    },
+    {
+     "titular": "China y Francia creen que el ataque de EE.UU. a Cuba “viola el derecho internacional”",
+     "url": "https://www.lavanguardia.com/internacional/20261228/11718057/italia-sobre-ataque-ee-uu-cuba-esperamos-haya-escalada.html",
+     "seccion": "Internacional",
+     "resumen": "China y Francia consideran que el ataque viola el derecho internacional y se suman a las peticiones de contención de Berlín y Roma."
+    },
+    {
+     "titular": "Rusia dice que los ataques son “una agresión no provocada”",
+     "url": "https://www.lavanguardia.com/internacional/20261228/11717990/rusia-observa-los-ataques-tras-haber-advertido-a-washington-contra-medidas-precipitadas-contra-cuba.html",
+     "seccion": "Internacional",
+     "resumen": "Rusia califica los ataques de agresión no provocada y recuerda su solidaridad con La Habana."
+    },
+    {
+     "titular": "Díaz-Canel niega que Cuba tenga armamento para atacar a EE.UU. y descarta una escalada",
+     "url": "https://www.lavanguardia.com/internacional/20261228/11718016/cuba-responde-ataque-ee-uu-exigimos-respeto-soberania-cubana.html",
+     "seccion": "Internacional",
+     "resumen": "Díaz-Canel niega que Cuba disponga de armamento para atacar a EE UU y descarta una escalada."
+    },
+    {
+     "titular": "Air Europa, American Airlines y Lufthansa cancelan los vuelos a Cuba por el ataque",
+     "url": "https://www.lavanguardia.com/economia/20261228/11718133/espana-limita-impacto-economico-conflicto-cuba-hoteleras-salieron-julio.html",
+     "seccion": "Economía",
+     "resumen": "Air Europa, American Airlines y Lufthansa cancelan vuelos a Cuba tras el ataque."
+    },
+    {
+     "titular": "“¡Cuba libre!”: el exilio cubano celebra en Miami el ataque de Trump a la isla",
+     "url": "https://www.lavanguardia.com/internacional/20261228/11718161/cuba-libre-exilio-cubano-celebra-miami-ataque-trump-isla.html",
+     "seccion": "Internacional",
+     "resumen": "Centenares de personas celebran en la Pequeña Habana de Miami la operación, con la esperanza de un cambio político."
+    },
+    {
+     "titular": "El PSOE exige a Feijóo que se sitúe en contra de “la agresión” de Trump a Cuba",
+     "url": "https://www.lavanguardia.com/politica/20261228/11718047/psoe-situa-guerra-izquierda-condena-ataque-trump-cuba.html",
+     "seccion": "Política",
+     "resumen": "El PSOE exige a Feijóo que se posicione contra la agresión de Trump, mientras el Frente Amplio pide condenarla."
+    }
+   ]
+  }
+ ]
+}
