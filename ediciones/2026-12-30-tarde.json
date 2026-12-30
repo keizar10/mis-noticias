@@ -1,0 +1,571 @@
+{
+ "fecha": "2026-12-30",
+ "franja": "tarde",
+ "generada": "2026-12-30T23:33+01:00",
+ "con_ia": true,
+ "resumen_dia": "Cuba centra la atención internacional tras el ataque estadounidense: Díaz-Canel descarta rendirse y Trump afirma que hay contacto diario con La Habana. En España, Feijóo fija su investidura para el 12-13 de enero sin cerrar la entrada de Vox en el Gobierno, y el detenido por el ciberataque a la DGT queda en prisión provisional. También destaca el homenaje de Sánchez a Azaña en Francia, uno de sus últimos actos como presidente en funciones.",
+ "temas_comunes": [
+  {
+   "titulo": "Tensión entre EE UU y Cuba tras el ataque",
+   "resumen": "Díaz-Canel rechaza rendirse ante Washington, que asegura mantener contactos diarios con La Habana. La Casa Blanca atribuye al régimen cubano la filtración de fotos de drones.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Pone el foco en la cita de Trump con la ultraderecha latinoamericana y en la ausencia de varios dirigentes regionales.",
+     "noticias": [
+      {
+       "titular": "Díaz-Canel asegura que Cuba no va a “plegarse y rendirse o arrodillarse” ante Estados Unidos",
+       "url": "https://elpais.com/america/2026-12-30/diaz-canel-asegura-que-cuba-no-va-plegarse-y-rendirse-o-arrodillarse-ante-estados-unidos.html",
+       "seccion": "Cuba"
+      },
+      {
+       "titular": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su criticado ataque contra Cuba",
+       "url": "https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html",
+       "seccion": "Estados Unidos"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Subraya el ultimátum de la Casa Blanca, la actividad militar en Guantánamo y los rumores sobre la cúpula cubana.",
+     "noticias": [
+      {
+       "titular": "Escalada entre La Habana y Washington: Díaz-Canel rechaza rendirse ante el \"imperio\" en pleno aumento de la represión y la tensión militar",
+       "url": "https://www.elmundo.es/internacional/2026/12/30/6b3552b0fdddff13438b459f.html",
+       "seccion": "Cuba"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Recoge la atribución a miembros del régimen de la filtración de las fotos de los drones.",
+     "noticias": [
+      {
+       "titular": "La Casa Blanca atribuye a miembros del régimen cubano la filtración de las fotos de los drones",
+       "url": "https://www.abc.es/internacional/casa-blanca-atribuye-miembros-regimen-cubano-filtracion-20261231202209-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Se centra en la división de la población cubana entre resistir o cambiar y en la búsqueda de interlocutores por parte de Rubio.",
+     "noticias": [
+      {
+       "titular": "Resistir o cambio, la agresión de EE.UU. divide a los cubanos",
+       "url": "https://www.lavanguardia.com/internacional/20261230/11719091/agresion-ee-uu-divide-cubanos-ganas-resistir-deseos-cambio.html",
+       "seccion": "Internacional"
+      },
+      {
+       "titular": "Tras el ataque contra La Habana, Marco Rubio reanuda la difícil búsqueda del “Delcy cubano”",
+       "url": "https://www.lavanguardia.com/internacional/20261230/11719024/ataque-habana-marco-rubio-reanuda-dificil-busqueda-delcy-cubano.html",
+       "seccion": "Internacional"
+      },
+      {
+       "titular": "Díaz-Canel asegura que Cuba no va a “arrodillarse ante el imperio” tras los ataques estadounidenses",
+       "url": "https://www.lavanguardia.com/internacional/20261230/11719666/diaz-canel-asegura-cuba-arrodillarse-imperio-ataques-estadounidenses.html",
+       "seccion": "Internacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Investidura de Feijóo y dudas de Vox",
+   "resumen": "Feijóo será votado para la investidura el 12 y 13 de enero, mientras Vox no confirma si entrará en el Gobierno. Armengol pide a la militancia del PSOE defender el legado de Sánchez.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Destaca que el apoyo de Vox se limita por ahora a su voto afirmativo, sin pacto de estabilidad.",
+     "noticias": [
+      {
+       "titular": "Feijóo pone fecha a su investidura mientras Abascal deja en el aire el acuerdo de Gobierno",
+       "url": "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "Armengol manda una carta a la militancia del PSOE para reivindicar el legado de Sánchez frente a la “embestida reaccionaria” de PP y Vox",
+       "url": "https://elpais.com/espana/2026-12-30/armengol-reivindica-el-legado-marcadamente-socialdemocrata-de-sanchez-en-una-carta-a-la-militancia-del-psoe.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Resalta el plazo de 15 días que Feijóo da a Vox para decidir su entrada en el Gobierno.",
+     "noticias": [
+      {
+       "titular": "Feijóo da 15 días a Vox para decidir si entra en el Gobierno",
+       "url": "https://www.elmundo.es/espana/2026/12/29/6b33feb4e4d4d8012b8b458c.html",
+       "seccion": "Alberto Núñez Feijóo"
+      },
+      {
+       "titular": "'Delenda est Sánchez': comienza el Año 1 de \"la reconstrucción\"",
+       "url": "https://www.elmundo.es/papel/2026/12/29/6b2d6098e4d4d8b8078b4573.html",
+       "seccion": "NLPremium"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Subraya que Abascal condiciona la entrada en el Consejo de Ministros al alcance del pacto.",
+     "noticias": [
+      {
+       "titular": "Feijóo será investido el día 13, pero aún no sabe si Vox estará en su Gobierno",
+       "url": "https://www.lavanguardia.com/politica/20261230/11719051/feijoo-sera-investido-dia-13-aun-vox-estara-gobierno.html",
+       "seccion": "Política"
+      },
+      {
+       "titular": "Armengol arenga a la militancia del PSOE para ganar en las elecciones de mayo",
+       "url": "https://www.lavanguardia.com/politica/20261230/11719734/armengol-arenga-militancia-psoe-ganar-elecciones-mayo.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Ciberataque a la DGT y detenido en Barcelona",
+   "resumen": "Un joven de 21 años detenido en Barcelona por el ciberataque a la DGT queda en prisión provisional sin fianza. La DGT recupera la matriculación de vehículos.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Explica que el joven usó una herramienta de IA para burlar la seguridad y que la DGT recupera servicios.",
+     "noticias": [
+      {
+       "titular": "Prisión para el joven detenido como presunto autor del ciberataque que afectó a la DGT",
+       "url": "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Centra la información en el delito imputado: revelación de secretos y acceso ilegal a datos.",
+     "noticias": [
+      {
+       "titular": "Prisión provisional y sin fianza para el detenido de 21 años en Barcelona por el hackeo a la DGT",
+       "url": "https://www.elmundo.es/economia/2026/12/30/6b343c6afc6c83126d8b45ad.html",
+       "seccion": "Cibervigilancia"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Destaca el uso de IA por el arrestado y el impacto en trámites administrativos de toda España.",
+     "noticias": [
+      {
+       "titular": "Prisión provisional y sin fianza para el hacker detenido por el ciberataque ayudado por IA a la DGT",
+       "url": "https://www.abc.es/economia/guardia-civil-detiene-barcelona-autor-ciberataque-dgt-20261230081018-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Aporta el perfil del detenido, un estudiante de 21 años, y el envío a prisión por el juez.",
+     "noticias": [
+      {
+       "titular": "El juez envía a prisión al hacker chino sospechoso del ciberataque contra la DGT",
+       "url": "https://www.lavanguardia.com/vida/20261230/11719268/detenido-barcelona-sospechoso-ciberataque-dgt.html",
+       "seccion": "Sociedad"
+      },
+      {
+       "titular": "¿Quién es el hacker de la DGT? Un estudiante de 21 años con nociones básicas de informática",
+       "url": "https://www.lavanguardia.com/vida/20261230/11719542/estudiante-21-anos-conocimientos-basicos-informatica-hackeo-dgt.html",
+       "seccion": "Sociedad"
+      },
+      {
+       "titular": "La DGT recupera la matriculación de vehículos tras la detención del hacker detrás del ciberataque",
+       "url": "https://www.lavanguardia.com/vida/20261230/11719328/dgt-recupera-matriculacion-vehiculos-detencion-hacker-detras-ciberataque.html",
+       "seccion": "Sociedad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Homenaje de Sánchez a Azaña en Francia",
+   "resumen": "Sánchez viaja a Montauban para una ofrenda floral en la tumba de Manuel Azaña, en lo que puede ser uno de sus últimos viajes como presidente en funciones.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Recuerda las visitas previas del presidente en funciones a la tumba en 2019 y 2021.",
+     "noticias": [
+      {
+       "titular": "Sánchez retoma su agenda pública para rendir homenaje a Azaña",
+       "url": "https://elpais.com/espana/2026-12-30/sanchez-retoma-su-agenda-publica-para-rendir-homenaje-a-azana.html",
+       "seccion": "Pedro Sánchez"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Vincula el acto con el compromiso de PP y Vox de derogar la Ley de Memoria Democrática.",
+     "noticias": [
+      {
+       "titular": "Sánchez viaja a Francia para hacer una simbólica ofrenda floral en la tumba de Azaña en el que previsiblemente será su último viaje como presidente",
+       "url": "https://www.elmundo.es/espana/2026/12/30/6b34df1b21efa0a11c8b45aa.html",
+       "seccion": "Pedro Sánchez"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Subraya el simbolismo del viaje y que podría ser el último como presidente.",
+     "noticias": [
+      {
+       "titular": "Sánchez despide el año con un homenaje en la tumba de Azaña en Francia",
+       "url": "https://www.abc.es/espana/sanchez-despide-ano-homenaje-tumba-manuel-azana-20261230114703-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Destaca la presencia del ministro Ángel Víctor Torres en el acto.",
+     "noticias": [
+      {
+       "titular": "Sánchez homenajea en Francia a Azaña en uno de los últimos actos de su mandato presidencial",
+       "url": "https://www.lavanguardia.com/politica/20261230/11719410/sanchez-viaja-francia-ofrenda-floral-tumba-azana.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Guerra en Ucrania: tregua de Año Nuevo y canje de prisioneros",
+   "resumen": "Rusia y Ucrania intercambian prisioneros en un canje de 350 hombres por bando, con más entregas previstas el jueves, mientras se acusan mutuamente de ataques antes de una tregua de 48 horas.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Enfoca el ataque a la red energética ucraniana antes de la tregua y el canje de 1.400 prisioneros.",
+     "noticias": [
+      {
+       "titular": "Rusia ataca la red energética de Ucrania antes de la tregua de Año Nuevo mientras arranca un canje de 1.400 prisioneros",
+       "url": "https://www.elmundo.es/internacional/2026/12/30/6b351bc7fdddff79598b45ba.html",
+       "seccion": "Ucrania"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Destaca los ataques mutuos horas antes de entrar en vigor la tregua.",
+     "noticias": [
+      {
+       "titular": "Putin se ceba con Ucrania horas antes de que entre en vigor otro algo el fuego",
+       "url": "https://www.abc.es/internacional/nueva-tregua-rusia-alumbra-final-ano-guerra-20261230141237-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Pone la cifra del canje, 350 presos por bando, y lo presenta como el mayor de la guerra.",
+     "noticias": [
+      {
+       "titular": "Rusia y Ucrania intercambian 350 presos de guerra cada uno",
+       "url": "https://www.lavanguardia.com/internacional/20261230/11719605/rusia-y-ucrania-intercambian-350-prisioneros-de-guerra-cada-uno.html",
+       "seccion": "Internacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Barça y Sekulic tras la derrota en Estambul",
+   "resumen": "El Barça pierde 101-75 ante el Anadolu Efes en la Euroliga y aumentan las dudas sobre la continuidad del entrenador Sekulic.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca la duodécima derrota en 15 partidos y la impotencia en el centenario del club.",
+     "noticias": [
+      {
+       "titular": "El Barça se descompone en Estambul y deja a Sekulic contra las cuerdas",
+       "url": "https://www.elmundo.es/deportes/baloncesto/euroliga/2026/12/30/6b355f9cfc6c833d448b4598.html",
+       "seccion": "Euroliga"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Pone el foco en la dificultad para entender que se mantuviera al técnico tras la racha de derrotas.",
+     "noticias": [
+      {
+       "titular": "El Barça de Sekulic muere en Estambul",
+       "url": "https://www.abc.es/deportes/baloncesto/barca-sekulic-muere-estambul-20261230202304-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Recoge la situación insostenible del entrenador y sus explicaciones por las lesiones.",
+     "noticias": [
+      {
+       "titular": "Otro bochorno del Barça deja a Sekulic en una situación insostenible",
+       "url": "https://www.lavanguardia.com/deportes/20261230/11719834/bochorno-barca-deja-sekulic-situacion-insostenible.html",
+       "seccion": "Deportes"
+      },
+      {
+       "titular": "Sekulic, abatido tras la derrota: “No ganamos por muchas razones”",
+       "url": "https://www.lavanguardia.com/deportes/baloncesto/20261230/11719838/sekulic-barca-derrota-efes-euroliga.html",
+       "seccion": "Baloncesto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Anuncio de Meta sobre humanos y la IA",
+   "resumen": "El responsable de IA de Meta, Alexandr Wang, afirmó que la inteligencia artificial superará a las personas y calificó de retrasados a los humanos; después se disculpó y acusó al New York Times de sacar sus palabras de contexto.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Centra la noticia en la previsión de que la IA suplantará a las personas en la generación de negocios.",
+     "noticias": [
+      {
+       "titular": "El jefe de IA de Meta califica de “retrasados” a los humanos y vaticina que la tecnología terminará por suplantarlos",
+       "url": "https://elpais.com/us/2026-12-30/el-jefe-de-ia-de-meta-califica-de-retrasados-a-los-humanos-y-vaticina-que-la-tecnologia-terminara-por-suplantarlos.html",
+       "seccion": "Estados Unidos"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Incluye la disculpa de Wang y su queja sobre el contexto de la cita.",
+     "noticias": [
+      {
+       "titular": "Alexandr Wang, jefe de IA de Meta a los 29 años, llama \"retrasados\" a los humanos",
+       "url": "https://www.elmundo.es/economia/empresas/2026/12/30/6b34c1b3fc6c83b4148b459b.html",
+       "seccion": "Meta"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "medios": [
+  {
+   "medio": "elpais",
+   "nombre": "El País",
+   "resumen": "Prioriza la política nacional, con la investidura de Feijóo y la agenda de Sánchez, y la crisis con Cuba. Incluye también sucesos y temas de sociedad y cultura.",
+   "noticias": [
+    {
+     "titular": "Díaz-Canel asegura que Cuba no va a “plegarse y rendirse o arrodillarse” ante Estados Unidos",
+     "url": "https://elpais.com/america/2026-12-30/diaz-canel-asegura-que-cuba-no-va-plegarse-y-rendirse-o-arrodillarse-ante-estados-unidos.html",
+     "seccion": "Cuba",
+     "resumen": "Díaz-Canel afirma que ceder ante Washington tras el ataque al astillero supondría una humillación para el país."
+    },
+    {
+     "titular": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su criticado ataque contra Cuba",
+     "url": "https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html",
+     "seccion": "Estados Unidos",
+     "resumen": "Trump presenta su relación con la ultraderecha latinoamericana y asegura que habla con La Habana a diario, en una cita con ausencias regionales."
+    },
+    {
+     "titular": "Feijóo pone fecha a su investidura mientras Abascal deja en el aire el acuerdo de Gobierno",
+     "url": "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html",
+     "seccion": "España",
+     "resumen": "Feijóo fija su investidura para el 12 y 13 de enero, mientras Vox solo garantiza su voto afirmativo sin pacto de estabilidad."
+    },
+    {
+     "titular": "Armengol manda una carta a la militancia del PSOE para reivindicar el legado de Sánchez frente a la “embestida reaccionaria” de PP y Vox",
+     "url": "https://elpais.com/espana/2026-12-30/armengol-reivindica-el-legado-marcadamente-socialdemocrata-de-sanchez-en-una-carta-a-la-militancia-del-psoe.html",
+     "seccion": "España",
+     "resumen": "Armengol pide a la militancia del PSOE defender el legado de Sánchez ante lo que describe como una embestida de PP y Vox."
+    },
+    {
+     "titular": "Prisión para el joven detenido como presunto autor del ciberataque que afectó a la DGT",
+     "url": "https://elpais.com/espana/2026-12-30/detenido-en-barcelona-el-presunto-autor-del-ciberataque-que-afecto-a-la-dgt.html",
+     "seccion": "España",
+     "resumen": "El joven detenido por el ciberataque a la DGT usó una herramienta de IA para saltar los sistemas de seguridad y queda en prisión."
+    },
+    {
+     "titular": "Sánchez retoma su agenda pública para rendir homenaje a Azaña",
+     "url": "https://elpais.com/espana/2026-12-30/sanchez-retoma-su-agenda-publica-para-rendir-homenaje-a-azana.html",
+     "seccion": "Pedro Sánchez",
+     "resumen": "Sánchez homenajea a Azaña en Francia, lugar al que ya acudió en 2019 y 2021."
+    },
+    {
+     "titular": "Muere Carlos Robles, actor de ‘Águila Roja’ o ‘El internado’, tras caer desde un tejado en un accidente laboral",
+     "url": "https://elpais.com/cultura/2026-12-30/muere-carlos-robles-actor-de-aguila-roja-o-el-internado-tras-caer-desde-un-tejado-en-un-accidente-laboral.html",
+     "seccion": "Cultura",
+     "resumen": "Muere el actor Carlos Robles tras caer de un tejado en una nave industrial de Toledo mientras trabajaba."
+    },
+    {
+     "titular": "Madrid concede ocho semanas extra de permiso de maternidad a las empleadas municipales y solo una a los hombres",
+     "url": "https://elpais.com/espana/madrid/2026-12-30/madrid-concede-ocho-semanas-extra-de-permiso-de-maternidad-a-las-empleadas-municipales-mujeres-y-solo-una-a-los-hombres.html",
+     "seccion": "Comunidad de Madrid",
+     "resumen": "Madrid amplía el permiso de maternidad de ocho semanas para sus empleadas municipales frente a una para los hombres."
+    }
+   ]
+  },
+  {
+   "medio": "elmundo",
+   "nombre": "El Mundo",
+   "resumen": "Destaca el inicio de la etapa tras la victoria de PP y Vox y el plazo que Feijóo da a Vox. Mantiene un peso alto de la crisis cubana y de la guerra en Ucrania.",
+   "noticias": [
+    {
+     "titular": "'Delenda est Sánchez': comienza el Año 1 de \"la reconstrucción\"",
+     "url": "https://www.elmundo.es/papel/2026/12/29/6b2d6098e4d4d8b8078b4573.html",
+     "seccion": "NLPremium",
+     "resumen": "Análisis del inicio de una nueva etapa política tras la victoria de PP y Vox y los retos de Feijóo y Abascal."
+    },
+    {
+     "titular": "Feijóo da 15 días a Vox para decidir si entra en el Gobierno",
+     "url": "https://www.elmundo.es/espana/2026/12/29/6b33feb4e4d4d8012b8b458c.html",
+     "seccion": "Alberto Núñez Feijóo",
+     "resumen": "Feijóo concede 15 días a Vox para decidir si forma parte del Consejo de Ministros, con investidura el 12 y 13 de enero."
+    },
+    {
+     "titular": "Escalada entre La Habana y Washington: Díaz-Canel rechaza rendirse ante el \"imperio\" en pleno aumento de la represión y la tensión militar",
+     "url": "https://www.elmundo.es/internacional/2026/12/30/6b3552b0fdddff13438b459f.html",
+     "seccion": "Cuba",
+     "resumen": "Díaz-Canel rechaza rendirse ante el ultimátum estadounidense en un contexto de actividad militar en Guantánamo y aumento de la represión."
+    },
+    {
+     "titular": "Sánchez viaja a Francia para hacer una simbólica ofrenda floral en la tumba de Azaña en el que previsiblemente será su último viaje como presidente",
+     "url": "https://www.elmundo.es/espana/2026/12/30/6b34df1b21efa0a11c8b45aa.html",
+     "seccion": "Pedro Sánchez",
+     "resumen": "Sánchez viaja a Francia para una ofrenda floral a Azaña, posiblemente su último viaje como presidente, con PP y Vox comprometidos a derogar la Ley de Memoria Democrática."
+    },
+    {
+     "titular": "Rusia ataca la red energética de Ucrania antes de la tregua de Año Nuevo mientras arranca un canje de 1.400 prisioneros",
+     "url": "https://www.elmundo.es/internacional/2026/12/30/6b351bc7fdddff79598b45ba.html",
+     "seccion": "Ucrania",
+     "resumen": "Rusia ataca la red energética ucraniana antes de una tregua de 48 horas que empieza el miércoles y un canje de 1.400 prisioneros."
+    },
+    {
+     "titular": "La insólita disculpa de Putin: por qué el Kremlin admite por primera vez el fallo de un misil sobre la OTAN",
+     "url": "https://www.elmundo.es/internacional/2026/12/30/6b33b39efdddffcd7b8b457b.html",
+     "seccion": "Rusia",
+     "resumen": "El Kremlin reconoce por primera vez el fallo de un misil que derribó un dron sobre territorio de la OTAN."
+    },
+    {
+     "titular": "El Barça se descompone en Estambul y deja a Sekulic contra las cuerdas",
+     "url": "https://www.elmundo.es/deportes/baloncesto/euroliga/2026/12/30/6b355f9cfc6c833d448b4598.html",
+     "seccion": "Euroliga",
+     "resumen": "El Barça pierde 101-75 ante el Anadolu Efes y acumula su duodécima derrota en 15 partidos."
+    },
+    {
+     "titular": "Muere Carlos Robles, el actor de Águila Roja que denunció la cara invisible de su profesión: \"Las facturas hay que pagarlas\"",
+     "url": "https://www.elmundo.es/cultura/cine/2026/12/30/6b34c3a8e4d4d8c93c8b4586.html",
+     "seccion": "cultura",
+     "resumen": "Muere el actor Carlos Robles tras caer de un tejado en Toledo; CCOO denuncia que estos accidentes son evitables."
+    }
+   ]
+  },
+  {
+   "medio": "abc",
+   "nombre": "ABC",
+   "resumen": "Prioriza la actualidad de cierre de año con el homenaje de Sánchez a Azaña y la crisis cubana. Mezcla noticias de política con contenidos de servicio y recetas navideñas.",
+   "noticias": [
+    {
+     "titular": "La Casa Blanca atribuye a miembros del régimen cubano la filtración de las fotos de los drones",
+     "url": "https://www.abc.es/internacional/casa-blanca-atribuye-miembros-regimen-cubano-filtracion-20261231202209-nt.html",
+     "seccion": "",
+     "resumen": "La Casa Blanca atribuye a miembros del régimen cubano la filtración de las fotos de drones publicadas por Trump."
+    },
+    {
+     "titular": "Sánchez despide el año con un homenaje en la tumba de Azaña en Francia",
+     "url": "https://www.abc.es/espana/sanchez-despide-ano-homenaje-tumba-manuel-azana-20261230114703-nt.html",
+     "seccion": "",
+     "resumen": "Sánchez homenajea a Azaña en Montauban en una de sus últimas visitas como presidente."
+    },
+    {
+     "titular": "Prisión provisional y sin fianza para el hacker detenido por el ciberataque ayudado por IA a la DGT",
+     "url": "https://www.abc.es/economia/guardia-civil-detiene-barcelona-autor-ciberataque-dgt-20261230081018-nt.html",
+     "seccion": "",
+     "resumen": "Prisión provisional sin fianza para el joven de origen chino detenido por el ciberataque a la DGT, que usó IA."
+    },
+    {
+     "titular": "Putin se ceba con Ucrania horas antes de que entre en vigor otro algo el fuego",
+     "url": "https://www.abc.es/internacional/nueva-tregua-rusia-alumbra-final-ano-guerra-20261230141237-nt.html",
+     "seccion": "",
+     "resumen": "Rusia y Ucrania se acusan de ataques mortales horas antes de entrar en vigor una tregua de 48 horas por Año Nuevo."
+    },
+    {
+     "titular": "El Barça de Sekulic muere en Estambul",
+     "url": "https://www.abc.es/deportes/baloncesto/barca-sekulic-muere-estambul-20261230202304-nt.html",
+     "seccion": "",
+     "resumen": "El Barça cae en Estambul y se cuestiona la continuidad de Sekulic tras la nueva derrota."
+    },
+    {
+     "titular": "El PSOE-A se prepara para un escenario sin Montero: «No aguanta otra campaña»",
+     "url": "https://www.abc.es/espana/andalucia/psoe-andaluz-prepara-escenario-maria-jesus-montero-20261230070717-nts.html",
+     "seccion": "",
+     "resumen": "El PSOE andaluz se prepara para un escenario sin María Jesús Montero al frente de la federación."
+    },
+    {
+     "titular": "Polonia y Rumanía, primeros objetivos de Rusia en caso de conflicto con la OTAN",
+     "url": "https://www.abc.es/internacional/rusia-amenaza-atacar-primero-polonia-rumania-conflicto-20261230111248-nt.html",
+     "seccion": "",
+     "resumen": "Según el servicio de inteligencia exterior ruso, Polonia y Rumanía serían los primeros objetivos en un conflicto con la OTAN."
+    },
+    {
+     "titular": "Una explosión en Carabanchel (Madrid) afecta a tres viviendas y obliga a movilizar 10 dotaciones de bomberos",
+     "url": "https://www.abc.es/espana/madrid/explosion-carabanchel-madrid-afecta-tres-viviendas-obliga-20261230230045-nt.html",
+     "seccion": "",
+     "resumen": "Una explosión en Carabanchel obliga a movilizar diez dotaciones de bomberos y afecta a tres viviendas."
+    }
+   ]
+  },
+  {
+   "medio": "lavanguardia",
+   "nombre": "La Vanguardia",
+   "resumen": "Prioriza la actualidad política nacional y la crisis con Cuba desde un enfoque internacional. Incluye también la investigación del ciberataque y temas de consumo.",
+   "noticias": [
+    {
+     "titular": "Díaz-Canel asegura que Cuba no va a “arrodillarse ante el imperio” tras los ataques estadounidenses",
+     "url": "https://www.lavanguardia.com/internacional/20261230/11719666/diaz-canel-asegura-cuba-arrodillarse-imperio-ataques-estadounidenses.html",
+     "seccion": "Internacional",
+     "resumen": "Díaz-Canel descarta arrodillarse ante Estados Unidos y sostiene que los drones mostrados por Washington no eran una amenaza."
+    },
+    {
+     "titular": "Tras el ataque contra La Habana, Marco Rubio reanuda la difícil búsqueda del “Delcy cubano”",
+     "url": "https://www.lavanguardia.com/internacional/20261230/11719024/ataque-habana-marco-rubio-reanuda-dificil-busqueda-delcy-cubano.html",
+     "seccion": "Internacional",
+     "resumen": "Rubio retoma los contactos con un nieto de Raúl Castro en la búsqueda de un interlocutor en Cuba."
+    },
+    {
+     "titular": "Resistir o cambio, la agresión de EE.UU. divide a los cubanos",
+     "url": "https://www.lavanguardia.com/internacional/20261230/11719091/agresion-ee-uu-divide-cubanos-ganas-resistir-deseos-cambio.html",
+     "seccion": "Internacional",
+     "resumen": "La población cubana se divide entre resistir o cambiar tras la agresión estadounidense, mientras el Gobierno pide cerrar filas."
+    },
+    {
+     "titular": "Feijóo será investido el día 13, pero aún no sabe si Vox estará en su Gobierno",
+     "url": "https://www.lavanguardia.com/politica/20261230/11719051/feijoo-sera-investido-dia-13-aun-vox-estara-gobierno.html",
+     "seccion": "Política",
+     "resumen": "Feijóo será investido el día 13, pero Abascal condiciona la entrada de Vox en el Gobierno al alcance del pacto."
+    },
+    {
+     "titular": "Sánchez homenajea en Francia a Azaña en uno de los últimos actos de su mandato presidencial",
+     "url": "https://www.lavanguardia.com/politica/20261230/11719410/sanchez-viaja-francia-ofrenda-floral-tumba-azana.html",
+     "seccion": "Política",
+     "resumen": "Sánchez viaja a Montauban con el ministro Ángel Víctor Torres para homenajear a Azaña."
+    },
+    {
+     "titular": "El juez envía a prisión al hacker chino sospechoso del ciberataque contra la DGT",
+     "url": "https://www.lavanguardia.com/vida/20261230/11719268/detenido-barcelona-sospechoso-ciberataque-dgt.html",
+     "seccion": "Sociedad",
+     "resumen": "El juez envía a prisión al hacker chino sospechoso del ciberataque contra la DGT."
+    },
+    {
+     "titular": "Rusia y Ucrania intercambian 350 presos de guerra cada uno",
+     "url": "https://www.lavanguardia.com/internacional/20261230/11719605/rusia-y-ucrania-intercambian-350-prisioneros-de-guerra-cada-uno.html",
+     "seccion": "Internacional",
+     "resumen": "Rusia y Ucrania intercambian 350 prisioneros cada uno, con otro canje previsto el jueves en el mayor de la guerra."
+    },
+    {
+     "titular": "Consumo amplía la alerta sobre semillas tóxicas a más marcas de pimientas",
+     "url": "https://www.lavanguardia.com/vida/20261230/11719763/consumo-amplia-alerta-sobre-semillas-toxicas-mas-marcas-sazonadores-pimientas.html",
+     "seccion": "Sociedad",
+     "resumen": "Consumo amplía la alerta por semillas tóxicas a más marcas de pimienta con materia prima de Brasil."
+    }
+   ]
+  }
+ ]
+}
