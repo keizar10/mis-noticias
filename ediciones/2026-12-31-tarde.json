@@ -1,0 +1,464 @@
+{
+ "fecha": "2026-12-31",
+ "franja": "tarde",
+ "generada": "2026-12-31T14:34+01:00",
+ "con_ia": true,
+ "resumen_dia": "La CIA concluye que los drones cubanos no podían alcanzar Estados Unidos, lo que contradice a Trump, que justificó los ataques contra la isla. Washington enviará a terceros países a cubanos que no pueden ser deportados a Cuba, y La Habana suspende los vuelos de expulsados. En España, Feijóo inicia el 7 de enero una ronda de contactos con los partidos excluyendo a Bildu, con ERC, BNG y Compromís rechazando acudir, mientras el PSOE irá con críticas. Ceuta, cinco meses después del salto masivo, sigue con miles de migrantes sin control y con la investigación judicial apuntando a Marruecos.",
+ "temas_comunes": [
+  {
+   "titulo": "Ataques de EEUU a Cuba y la versión de la CIA",
+   "resumen": "La CIA concluye que los drones cubanos no podían alcanzar territorio estadounidense, desmintiendo la justificación de Trump. Washington recomienda a sus ciudadanos abandonar Cuba y La Habana reacciona interrumpiendo los vuelos de deportados.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Pone el foco en el desmentido de la CIA a Trump y en la medida de Washington de enviar a terceros países a cubanos que no pueden ser deportados.",
+     "noticias": [
+      {
+       "titular": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos",
+       "url": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html",
+       "seccion": "Cuba"
+      },
+      {
+       "titular": "Estados Unidos enviará a terceros países a los cubanos que ya no pueden ser deportados a su país",
+       "url": "https://elpais.com/us/migracion/2026-12-30/estados-unidos-enviara-a-terceros-paises-a-los-cubanos-que-ya-no-pueden-ser-deportados-a-su-pais.html",
+       "seccion": "Estados Unidos"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca la situación de la población cubana, con preocupación por el hambre, y el aviso de EEUU a sus ciudadanos, además de la liberación de un opositor.",
+     "noticias": [
+      {
+       "titular": "Entre las chabolas de Cuba rozadas por el ataque: preocupa más el hambre que los misiles estadounidenses",
+       "url": "https://www.elmundo.es/internacional/2026/12/31/6b36205d21efa0d2748b45cb.html",
+       "seccion": "Cuba"
+      },
+      {
+       "titular": "La CIA rebate a Trump y concluye que los drones cubanos no podían alcanzar el territorio estadounidense",
+       "url": "https://www.elmundo.es/internacional/2026/12/31/6b3611b1fdddffe12c8b45a4.html",
+       "seccion": "Cuba"
+      },
+      {
+       "titular": "El Gobierno cubano libera al líder opositor Manuel Costa Morúa",
+       "url": "https://www.elmundo.es/internacional/2026/12/31/6b364c9821efa039548b456e.html",
+       "seccion": "Cuba"
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Se centra en la vida cotidiana en la isla tras el ataque y en las dudas sobre la democratización y el impacto en los aliados de Trump en la región.",
+     "noticias": [
+      {
+       "titular": "Fiesta y supervivencia en Cuba: la normalidad escalofriante después del ataque de EE.UU.",
+       "url": "https://www.lavanguardia.com/internacional/20261231/11719790/fiesta-supervivencia-cuba-normalidad-escalofriante-ataque-ee-uu.html",
+       "seccion": "Internacional"
+      },
+      {
+       "titular": "Cuba: ¿ahogará Trump la democratización desde dentro?",
+       "url": "https://www.lavanguardia.com/historiayvida/historia-contemporanea/20261231/11719603/cuba-ahogara-trump-democratizacion.html",
+       "seccion": "Historia contemporánea"
+      },
+      {
+       "titular": "Pese al “love fest” en Mar-a-Lago, Cuba complica la vida a los aliados de Trump en América Latina",
+       "url": "https://www.lavanguardia.com/internacional/20261231/11718923/pese-love-fest-mar-lago-cuba-complica-vida-aliados-trump-america-latina.html",
+       "seccion": "Internacional"
+      },
+      {
+       "titular": "La inteligencia de EE.UU. rechaza que Cuba desarrolle misiles como dice Trump",
+       "url": "https://www.lavanguardia.com/internacional/20261231/11720053/inteligencia-ee-uu-rechaza-cuba-desarrolle-misiles-dice-trump.html",
+       "seccion": "Internacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Ronda de contactos de Feijóo y exclusión de Bildu",
+   "resumen": "Feijóo convoca desde el 7 de enero a los partidos del Congreso, excluyendo a EH Bildu. El PSOE acudirá, mientras ERC, BNG y Compromís rechazan la cita por el veto a Bildu.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Recoge la carta de Feijóo, la asistencia del PSOE con críticas a la opacidad con Vox y el rechazo de ERC, Compromís y BNG.",
+     "noticias": [
+      {
+       "titular": "Feijóo convoca a todos los partidos, salvo Bildu, a una ronda de contactos desde el 7 enero",
+       "url": "https://elpais.com/espana/2026-12-31/feijoo-iniciara-una-ronda-de-contactos-con-todos-los-grupos-excepto-bildu-desde-el-7-de-enero.html",
+       "seccion": "España"
+      },
+      {
+       "titular": "El PSOE acudirá a la ronda de contactos de Feijóo, pero critica la opacidad de sus negociaciones con Vox: “¿De qué quiere hablar?”",
+       "url": "https://elpais.com/espana/2026-12-31/el-psoe-acudira-a-la-ronda-de-contactos-de-feijoo-pero-critica-la-opacidad-de-sus-negociaciones-con-vox-de-que-quiere-hablar.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Subraya la justificación de Feijóo al excluir a Bildu por no condenar el terrorismo y la respuesta crítica de ERC.",
+     "noticias": [
+      {
+       "titular": "Feijóo arrancará el 7 de enero una ronda de contactos con los partidos y excluye a Bildu \"por no condenar los años de sufrimiento por el terrorismo\"",
+       "url": "https://www.elmundo.es/espana/2026/12/31/6b3612e5fc6c83935a8b45bf.html",
+       "seccion": "PP"
+      },
+      {
+       "titular": "ERC no acudirá a la ronda de contactos de Feijóo por su veto a EH Bildu: \"Mal empieza, ningún partido debería aceptarlo\"",
+       "url": "https://www.elmundo.es/cataluna/2026/12/31/6b364615e9cf4ab5578b459b.html",
+       "seccion": "Artículos Gerard Melgar"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Enmarca la ronda como paso previo a la investidura, con fecha del pleno el 12 y 13 de enero.",
+     "noticias": [
+      {
+       "titular": "Feijóo arrancará el 7 de enero una ronda de contactos para su investidura y excluye a Bildu",
+       "url": "https://www.abc.es/espana/feijoo-arrancara-enero-ronda-contactos-investidura-excluye-20261231102128-nt.html",
+       "seccion": ""
+      },
+      {
+       "titular": "Tamara Falcó, sobre si Vox debe entrar en el Gobierno del PP presidido por Feijóo: «Al final los que deciden son los votantes»",
+       "url": "https://www.abc.es/play/television/noticias/tamara-falco-contundente-sobre-vox-debe-entrar-20261231103149-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Indica que BNG y ERC no acudirán y que las reuniones empezarán la semana siguiente, cinco días antes del pleno.",
+     "noticias": [
+      {
+       "titular": "BNG y ERC no acudirán a la cita con Feijóo antes de la investidura",
+       "url": "https://www.lavanguardia.com/politica/20261231/11720082/feijoo-anuncia-ronda-contactos-todos-grupos-politicos-salvo-bildu.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Crisis migratoria en Ceuta",
+   "resumen": "Cinco meses después del salto masivo a Ceuta, persisten miles de migrantes fuera de control. La instrucción judicial examina la implicación de Marruecos.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Hace una reconstrucción cronológica del mayor colapso de la frontera, con testimonios y documentos desclasificados.",
+     "noticias": [
+      {
+       "titular": "Ceuta: cronología del mayor colapso de la frontera",
+       "url": "https://elpais.com/espana/2026-12-31/ceuta-cronologia-del-mayor-colapso-de-la-frontera.html",
+       "seccion": "España"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Describe la aparente calma en la ciudad con un grupo de 2.000 a 3.000 migrantes que eluden controles y señala a Marruecos en la instrucción judicial.",
+     "noticias": [
+      {
+       "titular": "Ni los millones de la UE ni la buena sintonía de Moncloa: Marruecos sigue teniendo la llave de la frontera sur",
+       "url": "https://www.elmundo.es/espana/2026/12/31/6b3551f2fc6c83d4158b45bd.html",
+       "seccion": "Ceuta"
+      },
+      {
+       "titular": "La falsa normalidad de Ceuta cinco meses después: miles de inmigrantes escondidos en bosques, acantilados y pisos-patera",
+       "url": "https://www.elmundo.es/espana/2026/12/30/6b35047bfdddff195d8b4599.html",
+       "seccion": "Ceuta"
+      },
+      {
+       "titular": "Marruecos, bajo la lupa de la instrucción judicial cinco meses después del salto masivo",
+       "url": "https://www.elmundo.es/espana/2026/12/31/6b3554dce9cf4a787b8b459b.html",
+       "seccion": "inmigración"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Ciberataque a la DGT",
+   "resumen": "El ciberataque del 22 de diciembre a la DGT ha paralizado bajas de vehículos. Hasta 60.000 coches quedan pendientes de matricular y se prevé que la normalidad tarde semanas.",
+   "medios": [
+    {
+     "medio": "abc",
+     "enfoque": "Informa de que los afectados no pagarán el impuesto de circulación de 2027 por las bajas pendientes.",
+     "noticias": [
+      {
+       "titular": "Los afectados por el ciberataque a la DGT no pagarán el impuesto de circulación de 2027 por las bajas pendientes",
+       "url": "https://www.abc.es/motor/economia/afectados-ciberataque-dgt-pagaran-impuesto-circulacion-2027-20261231115734-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Cuantifica los coches pendientes de matricular y vincula el episodio a la oleada de ciberataques impulsados por IA.",
+     "noticias": [
+      {
+       "titular": "Hasta 60.000 coches pendientes de matricular por el ciberataque a la DGT",
+       "url": "https://www.lavanguardia.com/vida/20261231/11720128/dgt-ciberataque-hackeo-matricular-coches-concesionario.html",
+       "seccion": "Sociedad"
+      },
+      {
+       "titular": "La IA impulsa la oleada de ciberataques por parte de hackers inexpertos",
+       "url": "https://www.lavanguardia.com/vida/20261231/11719729/ciberataques-herramientas-ia-explotan-atacantes-conocimientos-limitados.html",
+       "seccion": "Sociedad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Euríbor y Ibex en el cierre de 2026",
+   "resumen": "El euríbor termina 2026 en máximos de más de dos años por la guerra de Irán, mientras el Ibex sube un 12,8% en el año.",
+   "medios": [
+    {
+     "medio": "abc",
+     "enfoque": "Pone el acento en el euríbor en el 3,33% de media en diciembre, con la guerra de Irán como factor de tensión.",
+     "noticias": [
+      {
+       "titular": "El euríbor cierra 2026 en máximos de más de dos años por la guerra de Irán",
+       "url": "https://www.abc.es/economia/euribor-cierra-2026-maximos-dos-anos-guerra-20261231123956-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca el alza del Ibex y el efecto del petróleo sobre Repsol tras el conflicto en Irán.",
+     "noticias": [
+      {
+       "titular": "El Ibex cierra 2026 con un alza del 12,8% y la bolsa española duplica su valor en cuatro años de subidas",
+       "url": "https://www.elmundo.es/economia/2026/12/31/6b3638ecfdddfffd1f8b4576.html",
+       "seccion": "Artículos Laura de la Quintana"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "medios": [
+  {
+   "medio": "elpais",
+   "nombre": "El País",
+   "resumen": "Prioriza la política exterior con Cuba y la crisis migratoria, junto a la agenda parlamentaria y temas de economía doméstica como la jubilación y los carburantes.",
+   "noticias": [
+    {
+     "titular": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos",
+     "url": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html",
+     "seccion": "Cuba",
+     "resumen": "La CIA no respalda la afirmación de Trump de que Cuba tenía drones capaces de llegar a EEUU, que había servido de justificación a los ataques."
+    },
+    {
+     "titular": "Estados Unidos enviará a terceros países a los cubanos que ya no pueden ser deportados a su país",
+     "url": "https://elpais.com/us/migracion/2026-12-30/estados-unidos-enviara-a-terceros-paises-a-los-cubanos-que-ya-no-pueden-ser-deportados-a-su-pais.html",
+     "seccion": "Estados Unidos",
+     "resumen": "EEUU buscará destinos en terceros países para cubanos que no pueden ser devueltos a la isla, y La Habana frena los vuelos de expulsados."
+    },
+    {
+     "titular": "Ceuta: cronología del mayor colapso de la frontera",
+     "url": "https://elpais.com/espana/2026-12-31/ceuta-cronologia-del-mayor-colapso-de-la-frontera.html",
+     "seccion": "España",
+     "resumen": "Reconstrucción cronológica del mayor colapso fronterizo de Ceuta, con testimonios y documentos desclasificados por el Gobierno."
+    },
+    {
+     "titular": "Feijóo convoca a todos los partidos, salvo Bildu, a una ronda de contactos desde el 7 enero",
+     "url": "https://elpais.com/espana/2026-12-31/feijoo-iniciara-una-ronda-de-contactos-con-todos-los-grupos-excepto-bildu-desde-el-7-de-enero.html",
+     "seccion": "España",
+     "resumen": "Feijóo ha enviado carta a los grupos del Congreso para una ronda de contactos desde el 7 de enero, sin Bildu."
+    },
+    {
+     "titular": "El PSOE acudirá a la ronda de contactos de Feijóo, pero critica la opacidad de sus negociaciones con Vox: “¿De qué quiere hablar?”",
+     "url": "https://elpais.com/espana/2026-12-31/el-psoe-acudira-a-la-ronda-de-contactos-de-feijoo-pero-critica-la-opacidad-de-sus-negociaciones-con-vox-de-que-quiere-hablar.html",
+     "seccion": "España",
+     "resumen": "El PSOE irá a la ronda pero pide explicaciones sobre sus negociaciones con Vox; ERC, Compromís y BNG no acudirán."
+    },
+    {
+     "titular": "¿A qué edad me puedo jubilar en 2027? El retiro a los 66 años y diez meses llega a su fin",
+     "url": "https://elpais.com/economia/2026-12-31/a-que-edad-me-puedo-jubilar-en-2027-el-retiro-a-los-66-anos-y-diez-meses-llega-a-su-fin.html",
+     "seccion": "Economía",
+     "resumen": "La edad de jubilación con más de 38,5 años cotizados se mantiene en 65 años en 2027, al acabar el periodo de 66 años y diez meses."
+    },
+    {
+     "titular": "Último día para repostar gasolina con 20 céntimos de descuento: qué más sube y baja con el cambio de año",
+     "url": "https://elpais.com/economia/2026-12-31/ultimo-dia-para-repostar-gasolina-con-20-centimos-de-descuento-que-mas-sube-y-baja-con-el-cambio-de-ano.html",
+     "seccion": "Economía",
+     "resumen": "El descuento de 20 céntimos en gasolina termina; en enero el diésel mantiene la rebaja y la gasolina baja a 15 céntimos."
+    },
+    {
+     "titular": "El discurso migratorio de Vox amenaza con enfrentar a la Iglesia con el nuevo Gobierno",
+     "url": "https://elpais.com/espana/2026-12-31/el-discurso-migratorio-de-vox-amenaza-con-enfrentar-a-la-iglesia-con-el-nuevo-gobierno.html",
+     "seccion": "España",
+     "resumen": "Los obispos respaldan la regularización y rechazan conceptos del discurso migratorio de Vox, lo que abre tensión con el nuevo Gobierno."
+    }
+   ]
+  },
+  {
+   "medio": "elmundo",
+   "nombre": "El Mundo",
+   "resumen": "Pone el foco en Ceuta y la implicación de Marruecos, así como en la crisis cubana y la ronda de Feijóo con la exclusión de Bildu.",
+   "noticias": [
+    {
+     "titular": "Marruecos, bajo la lupa de la instrucción judicial cinco meses después del salto masivo",
+     "url": "https://www.elmundo.es/espana/2026/12/31/6b3554dce9cf4a787b8b459b.html",
+     "seccion": "inmigración",
+     "resumen": "La instrucción judicial examina la posible implicación de Rabat en el salto masivo, sin descartar responsabilidades de cargos españoles."
+    },
+    {
+     "titular": "La falsa normalidad de Ceuta cinco meses después: miles de inmigrantes escondidos en bosques, acantilados y pisos-patera",
+     "url": "https://www.elmundo.es/espana/2026/12/30/6b35047bfdddff195d8b4599.html",
+     "seccion": "Ceuta",
+     "resumen": "Cinco meses después, entre 2.000 y 3.000 migrantes siguen fuera de control en Ceuta pese a la aparente calma."
+    },
+    {
+     "titular": "Ni los millones de la UE ni la buena sintonía de Moncloa: Marruecos sigue teniendo la llave de la frontera sur",
+     "url": "https://www.elmundo.es/espana/2026/12/31/6b3551f2fc6c83d4158b45bd.html",
+     "seccion": "Ceuta",
+     "resumen": "Análisis sobre el papel de Marruecos como controlador del flujo migratorio pese a los fondos de la UE y la relación con Moncloa."
+    },
+    {
+     "titular": "Feijóo arrancará el 7 de enero una ronda de contactos con los partidos y excluye a Bildu \"por no condenar los años de sufrimiento por el terrorismo\"",
+     "url": "https://www.elmundo.es/espana/2026/12/31/6b3612e5fc6c83935a8b45bf.html",
+     "seccion": "PP",
+     "resumen": "Feijóo iniciará el 7 de enero contactos con los partidos y excluye a Bildu por no condenar el terrorismo."
+    },
+    {
+     "titular": "La CIA rebate a Trump y concluye que los drones cubanos no podían alcanzar el territorio estadounidense",
+     "url": "https://www.elmundo.es/internacional/2026/12/31/6b3611b1fdddffe12c8b45a4.html",
+     "seccion": "Cuba",
+     "resumen": "La CIA concluye que los drones cubanos no podían alcanzar EEUU y Washington pide a sus ciudadanos salir de Cuba."
+    },
+    {
+     "titular": "Entre las chabolas de Cuba rozadas por el ataque: preocupa más el hambre que los misiles estadounidenses",
+     "url": "https://www.elmundo.es/internacional/2026/12/31/6b36205d21efa0d2748b45cb.html",
+     "seccion": "Cuba",
+     "resumen": "Crónica desde barrios humildes de Cuba, donde preocupa más el hambre que los misiles tras el ataque."
+    },
+    {
+     "titular": "El Gobierno cubano libera al líder opositor Manuel Costa Morúa",
+     "url": "https://www.elmundo.es/internacional/2026/12/31/6b364c9821efa039548b456e.html",
+     "seccion": "Cuba",
+     "resumen": "El Gobierno cubano libera al opositor Manuel Costa Morúa tras su detención del lunes."
+    },
+    {
+     "titular": "El Ibex cierra 2026 con un alza del 12,8% y la bolsa española duplica su valor en cuatro años de subidas",
+     "url": "https://www.elmundo.es/economia/2026/12/31/6b3638ecfdddfffd1f8b4576.html",
+     "seccion": "Artículos Laura de la Quintana",
+     "resumen": "El Ibex cierra 2026 con una subida del 12,8%, impulsado en parte por Repsol con el petróleo al alza tras la guerra en Irán."
+    }
+   ]
+  },
+  {
+   "medio": "abc",
+   "nombre": "ABC",
+   "resumen": "Destaca la agenda política de la investidura de Feijóo y la negociación con Vox, junto a asuntos de sociedad y sucesos del cierre de año.",
+   "noticias": [
+    {
+     "titular": "Feijóo arrancará el 7 de enero una ronda de contactos para su investidura y excluye a Bildu",
+     "url": "https://www.abc.es/espana/feijoo-arrancara-enero-ronda-contactos-investidura-excluye-20261231102128-nt.html",
+     "seccion": "",
+     "resumen": "Feijóo convoca a los grupos, excepto Bildu, a contactos desde el 7 de enero con vistas a la investidura."
+    },
+    {
+     "titular": "Tamara Falcó, sobre si Vox debe entrar en el Gobierno del PP presidido por Feijóo: «Al final los que deciden son los votantes»",
+     "url": "https://www.abc.es/play/television/noticias/tamara-falco-contundente-sobre-vox-debe-entrar-20261231103149-nt.html",
+     "seccion": "",
+     "resumen": "El pleno de investidura se fija para el 12 y 13 de enero, aunque aún no hay acuerdo con Vox."
+    },
+    {
+     "titular": "Esperanza Aguirre, sobre las negociaciones entre PP y Vox para formar Gobierno: «Santiago Abascal está diciendo la verdad. Están pactando el programa»",
+     "url": "https://www.abc.es/play/television/noticias/esperanza-aguirre-contundente-sobre-negociaciones-pp-vox-20261231091516-nt.html",
+     "seccion": "",
+     "resumen": "Esperanza Aguirre defiende que PP y Vox negocian el programa en secreto, sin detalles sobre reparto de ministerios."
+    },
+    {
+     "titular": "El euríbor cierra 2026 en máximos de más de dos años por la guerra de Irán",
+     "url": "https://www.abc.es/economia/euribor-cierra-2026-maximos-dos-anos-guerra-20261231123956-nt.html",
+     "seccion": "",
+     "resumen": "El euríbor cierra 2026 en un 3,33% de media en diciembre, máximo en casi dos años y medio por la guerra de Irán."
+    },
+    {
+     "titular": "Los afectados por el ciberataque a la DGT no pagarán el impuesto de circulación de 2027 por las bajas pendientes",
+     "url": "https://www.abc.es/motor/economia/afectados-ciberataque-dgt-pagaran-impuesto-circulacion-2027-20261231115734-nt.html",
+     "seccion": "",
+     "resumen": "Los vehículos afectados por el ciberataque a la DGT no pagarán el impuesto de circulación de 2027 si la baja está pendiente."
+    },
+    {
+     "titular": "Una avalancha en Cachemira (India) deja al menos 60 muertos y decenas de desaparecidos",
+     "url": "https://www.abc.es/internacional/avalancha-cachemira-india-deja-muertos-decenas-desaparecidos-20261231122126-nt.html",
+     "seccion": "",
+     "resumen": "Una avalancha en Cachemira deja al menos 60 muertos y decenas de desaparecidos."
+    },
+    {
+     "titular": "Rusia acusa a Ucrania de violar la tregua con ataques de drones y artillería",
+     "url": "https://www.abc.es/internacional/rusia-acusa-ucrania-violar-tregua-ataques-drones-20261231112041-nt.html",
+     "seccion": "",
+     "resumen": "Rusia acusa a Ucrania de violar la tregua de fin de año con ataques de drones y artillería."
+    },
+    {
+     "titular": "León XIV anima a los fieles a peregrinar a Compostela y deja en el aire su propio viaje",
+     "url": "https://www.abc.es/espana/galicia/puerta-santa-20261231125642-nt.html",
+     "seccion": "",
+     "resumen": "El papa León XIV anima a peregrinar a Compostela con la apertura de la Puerta Santa que inicia el Año Santo de 2027."
+    }
+   ]
+  },
+  {
+   "medio": "lavanguardia",
+   "nombre": "La Vanguardia",
+   "resumen": "Combina la crisis cubana con el análisis del impacto de Trump y la agenda económica y política de 2027, con foco en ciberataques e IA.",
+   "noticias": [
+    {
+     "titular": "La inteligencia de EE.UU. rechaza que Cuba desarrolle misiles como dice Trump",
+     "url": "https://www.lavanguardia.com/internacional/20261231/11720053/inteligencia-ee-uu-rechaza-cuba-desarrolle-misiles-dice-trump.html",
+     "seccion": "Internacional",
+     "resumen": "La CIA concluye que los drones cubanos no podían alcanzar territorio estadounidense, según la inteligencia de EEUU."
+    },
+    {
+     "titular": "Fiesta y supervivencia en Cuba: la normalidad escalofriante después del ataque de EE.UU.",
+     "url": "https://www.lavanguardia.com/internacional/20261231/11719790/fiesta-supervivencia-cuba-normalidad-escalofriante-ataque-ee-uu.html",
+     "seccion": "Internacional",
+     "resumen": "Crónica de la vida cotidiana en Cuba tras el ataque, con la población centrada en el abastecimiento y las celebraciones."
+    },
+    {
+     "titular": "Hasta 60.000 coches pendientes de matricular por el ciberataque a la DGT",
+     "url": "https://www.lavanguardia.com/vida/20261231/11720128/dgt-ciberataque-hackeo-matricular-coches-concesionario.html",
+     "seccion": "Sociedad",
+     "resumen": "Hasta 60.000 vehículos siguen pendientes de matricular por el ciberataque a la DGT y la normalidad podría tardar semanas."
+    },
+    {
+     "titular": "La IA impulsa la oleada de ciberataques por parte de hackers inexpertos",
+     "url": "https://www.lavanguardia.com/vida/20261231/11719729/ciberataques-herramientas-ia-explotan-atacantes-conocimientos-limitados.html",
+     "seccion": "Sociedad",
+     "resumen": "La IA facilita ciberataques de hackers sin experiencia por la disponibilidad de software y sistemas mal protegidos."
+    },
+    {
+     "titular": "Trump veta la venta de coches chinos en EE.UU. hasta el 2042",
+     "url": "https://www.lavanguardia.com/economia/20261231/11720045/eeuu-veta-prohibe-venta-coches-chinos-china.html",
+     "seccion": "Economía",
+     "resumen": "Trump firma el veto a la venta de coches chinos en EEUU hasta 2042 por motivos de seguridad e industria."
+    },
+    {
+     "titular": "BNG y ERC no acudirán a la cita con Feijóo antes de la investidura",
+     "url": "https://www.lavanguardia.com/politica/20261231/11720082/feijoo-anuncia-ronda-contactos-todos-grupos-politicos-salvo-bildu.html",
+     "seccion": "Política",
+     "resumen": "BNG y ERC no acudirán a la ronda de Feijóo; las reuniones empezarán cinco días antes del pleno de investidura."
+    },
+    {
+     "titular": "Los retos de la economía española en 2027: frenándose y sin fondos europeos",
+     "url": "https://www.lavanguardia.com/economia/20261231/11719803/retos-economia-espanola-2027-frenandose-fondos-europeos.html",
+     "seccion": "Economía",
+     "resumen": "La economía española afronta 2027 sin fondos europeos y con retos en vivienda, impuestos, inflación y migración."
+    },
+    {
+     "titular": "Los fondos europeos acaban con reformas pendientes en vivienda, industria y lobbies",
+     "url": "https://www.lavanguardia.com/economia/20261231/11720159/fondos-europeos-llegan-reformas-pendientes-vivienda-industria-administracion-lobbies.html",
+     "seccion": "Economía",
+     "resumen": "Fedea señala que la inestabilidad parlamentaria desde 2023 ha frenado reformas pendientes financiadas con fondos europeos."
+    }
+   ]
+  }
+ ]
+}
