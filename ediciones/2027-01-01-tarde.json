@@ -1,0 +1,416 @@
+{
+ "fecha": "2027-01-01",
+ "franja": "tarde",
+ "generada": "2027-01-01T15:01+01:00",
+ "con_ia": true,
+ "resumen_dia": "Cuba centra buena parte de la actualidad internacional: Trump sostiene que la isla cambiará de régimen y el Pentágono revisa planes ante una posible caída del castrismo, tras el bombardeo del puerto de La Habana. Irán y China también acaparan titulares, con amenazas cruzadas de Teherán y Pekín por la prohibición estadounidense a los coches chinos. En España, la subida de pensiones y la jubilación a los 67 años marcan el inicio de 2027, mientras el PP avanza hacia la investidura de Feijóo.",
+ "temas_comunes": [
+  {
+   "titulo": "Cuba y la presión de Trump",
+   "resumen": "Trump afirma que los Castro saldrán de Cuba y no descarta nuevas opciones militares tras el bombardeo del puerto de La Habana. El Pentágono revisa planes ante una posible caída del régimen.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Destaca el despliegue militar en La Habana y el ambiente de miedo y hartazgo entre los habitantes.",
+     "noticias": [
+      {
+       "titular": "Cuba celebra 68 años de Revolución blindada, bajo la amenaza de Trump y llena de incertidumbre: “¡Merecemos vivir mejor!”",
+       "url": "https://elpais.com/america/2027-01-01/cuba-celebra-68-anos-de-revolucion-blindada-bajo-la-amenaza-de-trump-y-llena-de-incertidumbre-merecemos-vivir-mejor.html",
+       "seccion": "América"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Pone el foco en las negociaciones directas que podrían avanzar y en los sondeos sobre la opinión de los españoles.",
+     "noticias": [
+      {
+       "titular": "El 69% cree que el castrismo caerá por la presión de EEUU, pero sólo el 25% defiende apoyar a Trump",
+       "url": "https://www.elmundo.es/espana/encuestas/2026/12/31/6b369082e85ece8b2d8b4578.html",
+       "seccion": "sigma2"
+      },
+      {
+       "titular": "Trump asegura que los Castro se irán de Cuba y Raúl reaparece en el Granma",
+       "url": "https://www.elmundo.es/internacional/2027/01/01/6b374f8ce9cf4a120d8b4595.html",
+       "seccion": "Cuba"
+      },
+      {
+       "titular": "Cuba, trampolín a la Casa Blanca o Bahía de Cochinos para Marco Rubio",
+       "url": "https://www.elmundo.es/internacional/2026/12/31/6b360064e9cf4a120d8b4573.html",
+       "seccion": "Estados Unidos"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Subraya los planes del Pentágono para una entrada en Cuba ante un eventual desplome del régimen.",
+     "noticias": [
+      {
+       "titular": "El Pentágono prepara planes de entrada en Cuba ante una eventual caída del castrismo",
+       "url": "https://www.abc.es/internacional/pentagono-prepara-planes-entrada-cuba-ante-eventual-20270101010428-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Recoge la frase de Trump de que todas las opciones están abiertas y el pronunciamiento de Raúl Castro.",
+     "noticias": [
+      {
+       "titular": "Trump asegura que en Cuba “todas las opciones están abiertas” y Raúl Castro rompe su silencio",
+       "url": "https://www.lavanguardia.com/internacional/20270101/11720468/trump-asegura-cuba-todas-opciones-abiertas-raul-castro-rompe-silencio.html",
+       "seccion": "Internacional"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Jubilación a los 67 años y pensiones",
+   "resumen": "La edad ordinaria de jubilación llega a los 67 años tras el calendario de 2013 y las pensiones suben un 3,5% en enero de 2027.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Recuerda que el ministro Valeriano Gómez cumple el último hito del pacto de 2011 y que la edad efectiva media es de 65,4 años.",
+     "noticias": [
+      {
+       "titular": "España culmina tres lustros después la reforma que retrasa la edad legal de jubilación a los 67 años",
+       "url": "https://elpais.com/economia/2027-01-01/espana-culmina-tres-lustros-despues-la-reforma-que-retrasa-la-edad-legal-de-jubilacion-a-los-67-anos.html",
+       "seccion": "Pensiones"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Detalla que la revalorización de pensiones se aprobó antes de Año Nuevo, con la subida del 3,5%.",
+     "noticias": [
+      {
+       "titular": "Las pensiones suben en enero tras aprobarse su revalorización antes de Año Nuevo",
+       "url": "https://www.abc.es/economia/cuentas-corrientes/queda-subida-pensiones-2027-espana-tras-revalorizacion-20270101063000-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Centra el titular en los años de cotización necesarios para retirarse a los 65 y en la subida de precios de 2027.",
+     "noticias": [
+      {
+       "titular": "Año nuevo, precios nuevos: lo que sube y lo que baja en 2027",
+       "url": "https://www.lavanguardia.com/economia/20270101/11720371/sube-baja-2027.html",
+       "seccion": "Economía"
+      },
+      {
+       "titular": "La jubilación cambia desde hoy: los años que tendrás que cotizar para retirarte a los 65",
+       "url": "https://www.lavanguardia.com/economia/20270101/11720139/jubilacion-espana-cambio-1-de-enero-65-67-anos-cotizar-cuanto-pension.html",
+       "seccion": "Economía"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Tensión comercial entre EEUU y China por los coches",
+   "resumen": "Estados Unidos prohíbe la venta de coches chinos hasta 2042 y Pekín anuncia contramedidas, que podrían incluir materias primas como tierras raras.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Recoge la calificación de la ley como unilateral y proteccionista por parte del Ministerio de Comercio chino.",
+     "noticias": [
+      {
+       "titular": "China responderá con “contramedidas” al cierre del mercado estadounidense a sus coches",
+       "url": "https://elpais.com/economia/2027-01-01/china-respondera-con-contramedidas-al-cierre-del-mercado-estadounidense-a-sus-coches.html",
+       "seccion": "Economía"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Se fija en el posible uso de baterías, minerales y tierras raras como palancas de presión china.",
+     "noticias": [
+      {
+       "titular": "China amenaza con represalias por el veto de EEUU a sus coches: baterías, minerales y tierras raras",
+       "url": "https://www.elmundo.es/economia/2027/01/01/6b378699e9cf4af01d8b456f.html",
+       "seccion": "China"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Investidura de Feijóo y nuevo Gobierno",
+   "resumen": "Feijóo será investido presidente el 14 de enero según la ronda de contactos con el Rey. El PSOE critica el trato del PP a los socios y el PP y Vox negocian.",
+   "medios": [
+    {
+     "medio": "elmundo",
+     "enfoque": "Destaca las críticas del PSOE a PNV y Coalición Canaria por el trato del PP.",
+     "noticias": [
+      {
+       "titular": "El PSOE azuza al PNV y Coalición Canaria contra el nuevo Gobierno por el \"desprecio absoluto\" y la \"falta de respeto\" del PP",
+       "url": "https://www.elmundo.es/espana/2026/12/31/6b3697d7e85ece6c1b8b456f.html",
+       "seccion": "NLPremium"
+      }
+     ]
+    },
+    {
+     "medio": "abc",
+     "enfoque": "Sitúa la investidura el 14 de enero y la herencia institucional que deja Sánchez.",
+     "noticias": [
+      {
+       "titular": "Feijóo hereda de Sánchez un país institucionalmente debilitado",
+       "url": "https://www.abc.es/espana/feijoo-hereda-sanchez-pais-institucionalmente-debilitado-20270101010310-nt.html",
+       "seccion": ""
+      }
+     ]
+    },
+    {
+     "medio": "lavanguardia",
+     "enfoque": "Analiza la negociación PP-Vox sobre el significado de remigrar y la presencia de ministros catalanes.",
+     "noticias": [
+      {
+       "titular": "Yo “remigro”, tú “remigras”...",
+       "url": "https://www.lavanguardia.com/opinion/20270101/11720403/remigro-remigras.html",
+       "seccion": "Opinión"
+      },
+      {
+       "titular": "¿Quién será el ministro catalán de Feijóo?",
+       "url": "https://www.lavanguardia.com/politica/20270101/11715247/sera-ministro-catalan-feijoo.html",
+       "seccion": "Política"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Violencia de género y agresión sexual en Mallorca",
+   "resumen": "Cinco personas, cuatro menores y un adulto, han sido detenidas por agredir sexualmente a una menor en Sineu. El año cierra con 52 mujeres asesinadas.",
+   "medios": [
+    {
+     "medio": "elpais",
+     "enfoque": "Enmarca el caso junto al balance de 52 mujeres asesinadas en 2026 y el aumento de víctimas con protección.",
+     "noticias": [
+      {
+       "titular": "Detenidos cuatro menores y un adulto por violar en grupo a una adolescente en Mallorca",
+       "url": "https://elpais.com/sociedad/2027-01-01/detenidos-cuatro-menores-y-un-adulto-por-violar-en-grupo-a-una-adolescente-en-mallorca.html",
+       "seccion": "Violencia género"
+      },
+      {
+       "titular": "2026 termina con 52 mujeres asesinadas en un año marcado por la llegada del negacionismo al Gobierno",
+       "url": "https://elpais.com/sociedad/2027-01-01/2026-termina-con-52-mujeres-asesinadas-en-un-ano-marcado-por-la-llegada-del-negacionismo-al-gobierno.html",
+       "seccion": "Violencia género"
+      }
+     ]
+    },
+    {
+     "medio": "elmundo",
+     "enfoque": "Informa de la detención y de los cargos no autorizados hechos con el móvil de la víctima.",
+     "noticias": [
+      {
+       "titular": "Cuatro menores y un adulto, detenidos en Sineu (Mallorca) por agredir sexualmente a una menor ebria y drogada",
+       "url": "https://www.elmundo.es/baleares/2027/01/01/6b37664721efa0e0738b4571.html",
+       "seccion": "Guardia Civil"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "medios": [
+  {
+   "medio": "elpais",
+   "nombre": "El País",
+   "resumen": "Prioriza la situación en Cuba y la amenaza de Trump, junto a la tensión con Irán y China. En cultura y televisión dedica espacio a las Campanadas y al especial de La 2.",
+   "noticias": [
+    {
+     "titular": "Cuba celebra 68 años de Revolución blindada, bajo la amenaza de Trump y llena de incertidumbre: “¡Merecemos vivir mejor!”",
+     "url": "https://elpais.com/america/2027-01-01/cuba-celebra-68-anos-de-revolucion-blindada-bajo-la-amenaza-de-trump-y-llena-de-incertidumbre-merecemos-vivir-mejor.html",
+     "seccion": "América",
+     "resumen": "Cuba celebra el aniversario de su Revolución bajo despliegue militar tras el bombardeo estadounidense, con la población dividida entre temor y cansancio."
+    },
+    {
+     "titular": "Trump asegura que no hay “nada inminente” contra Irán pero que se están ”portando mal\"",
+     "url": "https://elpais.com/internacional/2027-01-01/trump-asegura-que-no-hay-nada-inminente-contra-iran-pero-que-se-estan-portando-mal.html",
+     "seccion": "Ataque contra Irán",
+     "resumen": "Trump dice que no hay nada inminente contra Irán, y el canciller iraní responde que su país está preparado para la guerra."
+    },
+    {
+     "titular": "China responderá con “contramedidas” al cierre del mercado estadounidense a sus coches",
+     "url": "https://elpais.com/economia/2027-01-01/china-respondera-con-contramedidas-al-cierre-del-mercado-estadounidense-a-sus-coches.html",
+     "seccion": "Economía",
+     "resumen": "Pekín anuncia contramedidas tras la ley estadounidense que veta los coches chinos hasta 2042."
+    },
+    {
+     "titular": "España culmina tres lustros después la reforma que retrasa la edad legal de jubilación a los 67 años",
+     "url": "https://elpais.com/economia/2027-01-01/espana-culmina-tres-lustros-despues-la-reforma-que-retrasa-la-edad-legal-de-jubilacion-a-los-67-anos.html",
+     "seccion": "Pensiones",
+     "resumen": "España completa la reforma que eleva a 67 años la edad legal de jubilación, aunque la edad efectiva media es de 65,4 años."
+    },
+    {
+     "titular": "2026 termina con 52 mujeres asesinadas en un año marcado por la llegada del negacionismo al Gobierno",
+     "url": "https://elpais.com/sociedad/2027-01-01/2026-termina-con-52-mujeres-asesinadas-en-un-ano-marcado-por-la-llegada-del-negacionismo-al-gobierno.html",
+     "seccion": "Violencia género",
+     "resumen": "2026 cierra con 52 mujeres asesinadas por violencia de género, con más víctimas protegidas y más consultas al 016."
+    },
+    {
+     "titular": "Detenidos cuatro menores y un adulto por violar en grupo a una adolescente en Mallorca",
+     "url": "https://elpais.com/sociedad/2027-01-01/detenidos-cuatro-menores-y-un-adulto-por-violar-en-grupo-a-una-adolescente-en-mallorca.html",
+     "seccion": "Violencia género",
+     "resumen": "Detenidos cuatro menores y un adulto por violar en grupo a una adolescente en Mallorca tras haber consumido alcohol y fármacos."
+    },
+    {
+     "titular": "El Supremo absuelve a un capitán al que denunciaron por acoso cinco mujeres soldado",
+     "url": "https://elpais.com/espana/2027-01-01/el-supremo-absuelve-a-un-capitan-al-que-denunciaron-por-acoso-cinco-mujeres-soldado.html",
+     "seccion": "España",
+     "resumen": "El Supremo absuelve a un capitán denunciado por acoso, al considerar su conducta inapropiada pero no delictiva."
+    }
+   ]
+  },
+  {
+   "medio": "elmundo",
+   "nombre": "El Mundo",
+   "resumen": "Combina la política exterior sobre Cuba y EEUU con la agenda nacional del PP y PSOE. Incluye sucesos y sondeos propios.",
+   "noticias": [
+    {
+     "titular": "Trump asegura que los Castro se irán de Cuba y Raúl reaparece en el Granma",
+     "url": "https://www.elmundo.es/internacional/2027/01/01/6b374f8ce9cf4a120d8b4595.html",
+     "seccion": "Cuba",
+     "resumen": "Trump afirma que los Castro saldrán de Cuba mientras avanzan contactos directos, según el Miami Herald, con los problemas de un posible acuerdo aún presentes."
+    },
+    {
+     "titular": "Cuba, trampolín a la Casa Blanca o Bahía de Cochinos para Marco Rubio",
+     "url": "https://www.elmundo.es/internacional/2026/12/31/6b360064e9cf4a120d8b4573.html",
+     "seccion": "Estados Unidos",
+     "resumen": "Rubio busca capitalizar una posible transición en Cuba mientras crecen las dudas sobre el coste político de la intervención militar."
+    },
+    {
+     "titular": "Hackers de Corea del Norte utilizaron IA estadounidense para robar rostros, archivos y criptomonedas",
+     "url": "https://www.elmundo.es/papel/futuro/2026/12/31/6b33eaaee9cf4ae66e8b456e.html",
+     "seccion": "Inteligencia artificial",
+     "resumen": "Hackers norcoreanos usaron chatbots de IA estadounidenses en una operación que robó 400 millones de dólares a más de 1.400 víctimas, según el FBI."
+    },
+    {
+     "titular": "El PSOE azuza al PNV y Coalición Canaria contra el nuevo Gobierno por el \"desprecio absoluto\" y la \"falta de respeto\" del PP",
+     "url": "https://www.elmundo.es/espana/2026/12/31/6b3697d7e85ece6c1b8b456f.html",
+     "seccion": "NLPremium",
+     "resumen": "El PSOE pide a PNV y Coalición Canaria que rechacen el trato del PP, y acudirá a la ronda de contactos para la investidura de Feijóo."
+    },
+    {
+     "titular": "China amenaza con represalias por el veto de EEUU a sus coches: baterías, minerales y tierras raras",
+     "url": "https://www.elmundo.es/economia/2027/01/01/6b378699e9cf4af01d8b456f.html",
+     "seccion": "China",
+     "resumen": "China advierte que puede responder al veto a sus coches con control sobre baterías, minerales y tierras raras."
+    },
+    {
+     "titular": "La tragedia de Crans-Montana cumple un año: 92 segundos de fuego ante las cámaras, 41 muertos, 17 investigados por homicidio y años sin inspecciones",
+     "url": "https://www.elmundo.es/internacional/2026/12/31/6b3555ebfc6c83ce5b8b45c0.html",
+     "seccion": "Suiza",
+     "resumen": "Se cumple un año de la tragedia de Crans-Montana, con 41 muertos, 17 investigados y años sin inspecciones en el local."
+    },
+    {
+     "titular": "Cuatro menores y un adulto, detenidos en Sineu (Mallorca) por agredir sexualmente a una menor ebria y drogada",
+     "url": "https://www.elmundo.es/baleares/2027/01/01/6b37664721efa0e0738b4571.html",
+     "seccion": "Guardia Civil",
+     "resumen": "Cuatro menores y un adulto detenidos en Sineu por agredir sexualmente a una menor ebria y drogada, con cargos investigados hechos desde su móvil."
+    }
+   ]
+  },
+  {
+   "medio": "abc",
+   "nombre": "ABC",
+   "resumen": "Pone el acento en la política nacional, con la investidura de Feijóo y la subida de pensiones. Incluye también temas de sociedad y agenda de Año Nuevo.",
+   "noticias": [
+    {
+     "titular": "Feijóo hereda de Sánchez un país institucionalmente debilitado",
+     "url": "https://www.abc.es/espana/feijoo-hereda-sanchez-pais-institucionalmente-debilitado-20270101010310-nt.html",
+     "seccion": "",
+     "resumen": "Feijóo será presidente el 14 de enero tras la ronda de contactos con el Rey, y queda por decidir si gobernará en solitario o en coalición."
+    },
+    {
+     "titular": "Las pensiones suben en enero tras aprobarse su revalorización antes de Año Nuevo",
+     "url": "https://www.abc.es/economia/cuentas-corrientes/queda-subida-pensiones-2027-espana-tras-revalorizacion-20270101063000-nt.html",
+     "seccion": "",
+     "resumen": "Las pensiones suben en enero un 3,5% tras su aprobación por la Diputación Permanente antes de Año Nuevo."
+    },
+    {
+     "titular": "El Pentágono prepara planes de entrada en Cuba ante una eventual caída del castrismo",
+     "url": "https://www.abc.es/internacional/pentagono-prepara-planes-entrada-cuba-ante-eventual-20270101010428-nt.html",
+     "seccion": "",
+     "resumen": "El Pentágono pide al Mando Sur revisar planes de actuación ante una posible caída del castrismo, incluidos planes de entrada en Cuba."
+    },
+    {
+     "titular": "El Papa denuncia la decapitación de cristianos en el norte de Mozambique en el primer Ángelus del año",
+     "url": "https://www.abc.es/sociedad/papa-abre-2027-denunciando-decapitacion-cristianos-norte-20270101132152-nt.html",
+     "seccion": "",
+     "resumen": "El Papa León XIV denuncia la decapitación de cristianos en el norte de Mozambique en su primer Ángelus del año."
+    },
+    {
+     "titular": "La borrasca Eric no da tregua: diez comunidades con avisos por oleaje, viento, nieve o lluvia",
+     "url": "https://www.abc.es/sociedad/borrasca-eric-bienvenida-2027-diez-comunidades-avisos-20270101095741-nt.html",
+     "seccion": "",
+     "resumen": "La borrasca Eric deja avisos en diez comunidades por oleaje, viento, nevadas y lluvias."
+    },
+    {
+     "titular": "Ayuso reivindica el papel de Madrid en el cambio que llega a España en 2027 y pide un futuro sin bandos",
+     "url": "https://www.abc.es/espana/madrid/ayuso-reivindica-papel-madrid-cambio-llega-espana-20261231210437-nt.html",
+     "seccion": "",
+     "resumen": "Ayuso pide en su mensaje de Año Nuevo un futuro sin bandos y reivindica el papel de Madrid."
+    },
+    {
+     "titular": "Muere un niño de 18 meses al caer a una piscina privada en Alicante",
+     "url": "https://www.abc.es/espana/comunidad-valenciana/alicante/muere-nino-meses-caer-piscina-privada-alicante-20270101121628-nt.html",
+     "seccion": "",
+     "resumen": "Un niño de 18 meses muere al caer a una piscina privada en Crevillent (Alicante) en Nochevieja."
+    }
+   ]
+  },
+  {
+   "medio": "lavanguardia",
+   "nombre": "La Vanguardia",
+   "resumen": "Abre con la economía doméstica de 2027: precios, vivienda y jubilación. Dedica también atención a la política nacional y a la noche de Nochevieja en Cataluña.",
+   "noticias": [
+    {
+     "titular": "Año nuevo, precios nuevos: lo que sube y lo que baja en 2027",
+     "url": "https://www.lavanguardia.com/economia/20270101/11720371/sube-baja-2027.html",
+     "seccion": "Economía",
+     "resumen": "Suben vivienda, gas, telefonía y peajes, y también el SMI, pensiones y sueldos públicos, mientras la inflación se modera sin bajar del todo."
+    },
+    {
+     "titular": "La jubilación cambia desde hoy: los años que tendrás que cotizar para retirarte a los 65",
+     "url": "https://www.lavanguardia.com/economia/20270101/11720139/jubilacion-espana-cambio-1-de-enero-65-67-anos-cotizar-cuanto-pension.html",
+     "seccion": "Economía",
+     "resumen": "Se completa el calendario que eleva a 67 años la edad ordinaria de jubilación, con los años de cotización necesarios para retirarse a los 65."
+    },
+    {
+     "titular": "Trump asegura que en Cuba “todas las opciones están abiertas” y Raúl Castro rompe su silencio",
+     "url": "https://www.lavanguardia.com/internacional/20270101/11720468/trump-asegura-cuba-todas-opciones-abiertas-raul-castro-rompe-silencio.html",
+     "seccion": "Internacional",
+     "resumen": "Trump afirma que todas las opciones sobre Cuba están abiertas y Raúl Castro rompe su silencio."
+    },
+    {
+     "titular": "España se suma a la línea dura de la UE en inmigración con las llegadas en auge",
+     "url": "https://www.lavanguardia.com/politica/20270101/11720361/espana-suma-linea-dura-ue-inmigracion-llegadas-auge.html",
+     "seccion": "Política",
+     "resumen": "Las llegadas irregulares a España suben en 2026, con repunte de la ruta canaria, en línea con la dureza de la UE en inmigración."
+    },
+    {
+     "titular": "Yo “remigro”, tú “remigras”...",
+     "url": "https://www.lavanguardia.com/opinion/20270101/11720403/remigro-remigras.html",
+     "seccion": "Opinión",
+     "resumen": "PP y Vox deberán aclarar qué significa remigrar en su negociación."
+    },
+    {
+     "titular": "¿Quién será el ministro catalán de Feijóo?",
+     "url": "https://www.lavanguardia.com/politica/20270101/11715247/sera-ministro-catalan-feijoo.html",
+     "seccion": "Política",
+     "resumen": "Repaso histórico de los ministros catalanes en los gobiernos desde la democracia, en el contexto del futuro Gobierno de Feijóo."
+    },
+    {
+     "titular": "La Nochevieja catalana se salda con 63 detenidos, 22 incendios y sin muertes en las carreteras",
+     "url": "https://www.lavanguardia.com/local/barcelona/20270101/11720507/nochevieja-catalana-salda-63-detenidos-22-incendios-muertes-carreteras.html",
+     "seccion": "Barcelona",
+     "resumen": "La Nochevieja en Cataluña termina con 63 detenidos, 22 incendios y sin muertes en carreteras."
+    }
+   ]
+  }
+ ]
+}
